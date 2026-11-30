@@ -22,7 +22,7 @@ const weights: Record<TitleWeight, string> = {
 };
 
 const accentTones: Record<TitleAccentTone, string> = {
-  primary: "text-heading-accent" /* the common case: gold in dark, ochre in light */,
+  primary: "text-title-accent" /* the common case: gold in dark, a deeper ochre in light */,
   faint: "text-white/35" /* hero accent */,
 };
 

@@ -12,6 +12,7 @@
   --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile base) */
   --color-amber-deep: oklch(0.6864 0.0941 67.81); /* → --secondary (section button bg) */
   --color-amber-ochre: oklch(0.5845 0.1205 81.85); /* #9f7300 → --heading-accent (light), at the 3.0 floor */
+  --color-amber-umber: oklch(0.555 0.1205 81.85); /* #966a00 → --title-accent (light), under the ochre */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
   /* Status — WhatsApp, stock and live dots */
@@ -163,7 +164,8 @@
   --color-line: var(--line); /* borders & dividers */
   --color-line-neutral: var(--line-neutral); /* the untinted line, where the gold would read wrong */
   --color-shade: var(--shade); /* shadow color (shadow-shade) */
-  --color-heading-accent: var(--heading-accent); /* section heading accent: title span + eyebrow */
+  --color-heading-accent: var(--heading-accent); /* section eyebrow accent: text + line */
+  --color-title-accent: var(--title-accent); /* section title accent span */
 
   /* Radius per role — surfaces 20px (off-scale), small & interior 2xl, short pieces xl */
   --radius-card: 1.25rem; /* content cards */
@@ -190,6 +192,7 @@
   --line-neutral: var(--line); /* untinted here already; only light needs its own */
   --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
+  --title-accent: var(--heading-accent); /* unchanged here: only the light theme darkens the title */
 }
 
 /* Light theme */
@@ -208,6 +211,7 @@
   --line-neutral: --alpha(var(--color-eclipse) / 14%);
   --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber-ochre); /* darker gold: the vivid one washes out here */
+  --title-accent: var(--color-amber-umber); /* the title a touch darker than the eyebrow */
 }
 
 /* Mobile amber; the desktop amber from lg+ */
