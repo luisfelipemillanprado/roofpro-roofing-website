@@ -2,6 +2,8 @@ export interface ContactProps {
   tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
 }
 
+export type EmailFormStatus = "idle" | "submitting" | "sent" | "error";
+
 export interface EmailFormProps {
   emailLabel: string;
   emailPlaceholder: string;

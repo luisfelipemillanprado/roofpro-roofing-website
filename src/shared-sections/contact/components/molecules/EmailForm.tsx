@@ -1,10 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState, type SubmitEvent } from "react";
+import { useEffect, useState, type SubmitEvent } from "react";
 import { ActionButton } from "@/common/call-to-actions/components/ActionButton";
-import type { EmailFormProps } from "@/shared-sections/contact/types";
-
-type Status = "idle" | "submitting" | "sent" | "error";
+import type { EmailFormProps, EmailFormStatus } from "@/shared-sections/contact/types";
 
 /* client island: only the form needs state, keeping the section server-rendered */
 export const EmailForm = ({
@@ -16,16 +14,7 @@ export const EmailForm = ({
   errorLabel,
 }: EmailFormProps) => {
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<Status>("idle");
-  /* render time: the server flags submissions faster than a human could type */
-  const renderedAt = useRef(0);
-  /* honeypot mirror: bots fill hidden fields, humans leave it empty */
-  const [contactTime, setContactTime] = useState("");
-
-  /* stamp the mount time once, off the render path to stay pure */
-  useEffect(() => {
-    renderedAt.current = Date.now();
-  }, []);
+  const [status, setStatus] = useState<EmailFormStatus>("idle");
 
   /* clear the confirmation after a pause; auto-cleans on unmount or status change */
   useEffect(() => {
@@ -44,8 +33,10 @@ export const EmailForm = ({
         headers: { "content-type": "application/json" },
         body: JSON.stringify({
           email,
-          contact_time: contactTime,
-          elapsedMs: Date.now() - renderedAt.current,
+          /* bots fill the hidden field, humans leave it empty */
+          contact_time: new FormData(e.currentTarget).get("contact_time"),
+          /* time on the page: the server flags submissions faster than a human could type */
+          elapsedMs: performance.now(),
         }),
       });
       if (!res.ok) throw new Error("request failed");
@@ -79,8 +70,6 @@ export const EmailForm = ({
         tabIndex={-1}
         autoComplete="off"
         aria-hidden="true"
-        value={contactTime}
-        onChange={(e) => setContactTime(e.target.value)}
         className="sr-only"
       />
       <ActionButton

@@ -10,15 +10,12 @@ function sweep(now: number) {
   }
 }
 
-export function checkRateLimit(key: string): boolean {
+export const checkRateLimit = (key: string) => {
   const now = Date.now();
   sweep(now);
   const recent = (hits.get(key) ?? []).filter((timestamp) => now - timestamp < WINDOW_MS);
-  if (recent.length >= MAX_HITS) {
-    hits.set(key, recent);
-    return false;
-  }
-  recent.push(now);
+  const allowed = recent.length < MAX_HITS;
+  if (allowed) recent.push(now);
   hits.set(key, recent);
-  return true;
-}
+  return allowed;
+};
