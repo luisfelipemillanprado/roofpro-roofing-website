@@ -35,7 +35,7 @@
         "body": ["Casi nada sale de este sitio. Estas son las únicas excepciones:"],
         "bullets": [
           "El proveedor de correo: tu mensaje lo entrega un proveedor externo que se encarga del envío y de nada más. Por nuestra parte lo leen las personas que responden las consultas.",
-          "El proveedor de mapas: el mapa de la página de Zonas de Servicio lo dibuja un proveedor externo. Cuando ese mapa carga, tu navegador le pide las imágenes directamente, así que tu dirección de red llega hasta él. Es la única parte del sitio en la que interviene alguien más, y ocurre en esa única página.",
+          "El proveedor de mapas: el mapa de la página de Zonas de Servicio y de cada página de servicio lo dibuja un proveedor externo. Cuando ese mapa carga, tu navegador le pide las imágenes directamente, así que tu dirección de red llega hasta él. Es la única parte del sitio en la que tu navegador contacta con alguien más, y ocurre solo en esas páginas.",
           "La ley: entregaríamos información si la ley nos lo exigiera, y te lo diríamos salvo que se nos prohibiera hacerlo."
         ]
       },
@@ -274,7 +274,7 @@
       "limits": {
         "title": "Dónde se queda corto",
         "body": [
-          "El mapa de nuestras oficinas en la página de Zonas de Servicio viene de un proveedor externo y se dibuja como imagen y no como texto, así que un lector de pantalla no puede leer lo que muestra.",
+          "El mapa de nuestras oficinas en la página de Zonas de Servicio y en cada página de servicio viene de un proveedor externo y se dibuja como imagen y no como texto, así que un lector de pantalla no puede leer lo que muestra.",
           "Cada oficina que aparece en ese mapa está además a su lado como texto normal, con su nombre y su dirección. Nada del mapa está solo en el mapa, así que si no puedes usarlo no pierdes más que el mapa.",
           "No conocemos otras carencias, lo cual no es lo mismo que no haberlas."
         ]

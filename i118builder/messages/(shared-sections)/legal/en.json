@@ -35,7 +35,7 @@
         "body": ["Almost nothing leaves this site. These are the only exceptions:"],
         "bullets": [
           "The email provider: your message is delivered by an outside provider that handles the sending and nothing more. On our side, the people who answer enquiries read it.",
-          "The map provider: the map on the Service Areas page is drawn by an outside provider. When that map loads, your browser asks them for the imagery directly, so your network address reaches them. That is the only part of the site that involves anyone else, and it happens on that one page.",
+          "The map provider: the map on the Service Areas page and on each service page is drawn by an outside provider. When that map loads, your browser asks them for the imagery directly, so your network address reaches them. That is the only part of the site where your browser contacts anyone else, and it happens only on those pages.",
           "The law: we would hand information over if the law required it of us, and we would tell you unless we were forbidden to."
         ]
       },
@@ -272,7 +272,7 @@
       "limits": {
         "title": "Where it falls short",
         "body": [
-          "The map of our offices on the Service Areas page comes from an outside provider and is drawn as a picture rather than as text, so a screen reader cannot read what is on it.",
+          "The map of our offices on the Service Areas page and on each service page comes from an outside provider and is drawn as a picture rather than as text, so a screen reader cannot read what is on it.",
           "Every office shown on that map is also listed beside it as ordinary text, with its name and street address. Nothing on the map is only on the map, so if you cannot use it you lose nothing but the map itself.",
           "We are not aware of other gaps, which is not the same as there being none."
         ]
