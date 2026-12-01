@@ -1,17 +1,19 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import { notFound } from "next/navigation";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
+import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
-import type { Locale } from "@/i18n/routing";
+import { routing } from "@/i18n/routing";
 import { metadataFacts, shareImage } from "@/i18n/metadata";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { company } from "@/data/site";
 
-/* share card for every route of a locale: the home hero, as a png */
+/* share card for every route of a locale: the home hero, as a jpeg */
 export const alt = shareImage.alt;
 export const size = shareImage.size;
-export const contentType = "image/png";
+export const contentType = shareImage.type;
 
 /* satori takes inline styles only, no css variables: these mirror the --color-contrast scrim and white text */
 const SCRIM = "linear-gradient(to right, rgba(29,34,38,0.92), rgba(29,34,38,0.7) 55%, rgba(29,34,38,0.25))";
@@ -29,10 +31,18 @@ const asset = async (path: string, width: number, height: number, format: "jpeg"
 /* the site's own faces as ttf (satori reads no woff2): jakarta for display, inter for body */
 const font = (file: string) => readFile(join(process.cwd(), "src/app/styles/og-fonts", file));
 
+/* SSG: one card per locale; the layout's own params do not reach a route handler */
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }));
+}
+
 export default async function OpengraphImage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  const tHero = await getTranslations({ locale: locale as Locale, namespace: "page-header.pages.home" });
-  const tMeta = await getTranslations({ locale: locale as Locale, namespace: "metadata" });
+  /* next drops dynamicParams here, so made-up locales stop before the drawing */
+  if (!hasLocale(routing.locales, locale)) notFound();
+
+  const tHero = await getTranslations({ locale, namespace: "page-header.pages.home" });
+  const tMeta = await getTranslations({ locale, namespace: "metadata" });
   const [hero, logo, jakartaExtraBold, interRegular] = await Promise.all([
     asset(pageHeaderData.images.default.src, size.width, size.height, "jpeg"),
     asset(company.logo, LOGO_SIZE * 2, LOGO_SIZE * 2, "png"),
@@ -40,7 +50,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
     font("Inter-Regular.ttf"),
   ]);
 
-  return new ImageResponse(
+  const card = new ImageResponse(
     <div style={{ display: "flex", position: "relative", width: "100%", height: "100%" }}>
       <img src={hero} alt="" width={size.width} height={size.height} style={{ position: "absolute" }} />
       <div
@@ -100,4 +110,10 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
       ],
     },
   );
+  /* satori only draws png: over a megabyte here, past the 600 KB whatsapp reads */
+  const jpeg = await sharp(await card.arrayBuffer())
+    .jpeg({ quality: 90 })
+    .toBuffer();
+  card.headers.set("content-type", contentType);
+  return new Response(new Uint8Array(jpeg), { headers: card.headers });
 }

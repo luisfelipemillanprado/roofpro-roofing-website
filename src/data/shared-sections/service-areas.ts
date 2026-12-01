@@ -26,13 +26,14 @@ export const serviceAreasData = {
   /* offices map: MapLibre style url (swap provider by changing it) + Miami-only geography */
   map: {
     styleUrl: "https://tiles.openfreemap.org/styles/liberty",
-    /* map region + control labels: by key */
+    /* map region, control and notice labels: by key */
     labels: {
       region: "mapAlt",
       zoomIn: "map.zoomIn",
       zoomOut: "map.zoomOut",
       closePopup: "map.closePopup",
       toggleAttribution: "map.toggleAttribution",
+      unavailable: "map.unavailable",
     },
     /* opening frame, and the zoom floor: the area of the previous static map (North Miami to Coral Gables, the bay, Miami Beach) */
     view: { west: -80.345, south: 25.715, east: -80.105, north: 25.9 },

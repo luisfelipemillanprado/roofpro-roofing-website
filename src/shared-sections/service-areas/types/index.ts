@@ -21,13 +21,14 @@ interface GeoBox {
   north: number;
 }
 
-/* map UI strings (MapLibre locale + region label) */
+/* map UI strings (MapLibre locale + region label + no-WebGL2 notice) */
 interface OfficeMapLabels {
   region: string;
   zoomIn: string;
   zoomOut: string;
   closePopup: string;
   toggleAttribution: string;
+  unavailable: string;
 }
 
 /* rendering only: style url (provider), initial view, pan limit, pins; services plug in elsewhere */
