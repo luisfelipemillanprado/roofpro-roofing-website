@@ -100,7 +100,7 @@ src/
     [locale]/
       layout.tsx                 # root layout: <html lang>, fonts, viewport, theme, metadata, shell
       not-found.tsx              # localized 404 inside the shell
-      opengraph-image.tsx        # per-locale share card (1200x630 png), bypassed by the proxy
+      opengraph-image.tsx        # per-locale share card (1200x630 jpeg), bypassed by the proxy
       [...rest]/page.tsx         # unknown paths in a locale → notFound(), 404 title + noindex
       page.tsx                   # Home                → /            (and /es)
       services/page.tsx          # Services            → /services

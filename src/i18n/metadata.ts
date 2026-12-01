@@ -14,8 +14,8 @@ export const metadataFacts = {
 export const absoluteUrl = (href: string, locale: Locale) =>
   `${company.siteUrl}${getPathname({ href, locale })}`;
 
-/* the [locale]/opengraph-image card: its size and alt, shared with the route that draws it */
-export const shareImage = { size: { width: 1200, height: 630 }, alt: company.name };
+/* the [locale]/opengraph-image card, shared with the route that draws it; crawlers do not all read webp */
+export const shareImage = { size: { width: 1200, height: 630 }, alt: company.name, type: "image/jpeg" };
 
 /* a route's own title and description; the home omits it and keeps the brand card */
 interface RouteCopy {
@@ -37,7 +37,7 @@ export const routeMetadata = async (locale: Locale, href: string, copy?: RouteCo
       url: `/${locale}/opengraph-image`,
       ...shareImage.size,
       alt: shareImage.alt,
-      type: "image/png",
+      type: shareImage.type,
     },
   ];
 
