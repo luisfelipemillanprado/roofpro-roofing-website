@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import {
+  GPUInitializationError,
   LngLatBounds,
   MapLibreMap,
   Marker,
@@ -58,23 +59,32 @@ export const OfficeMapCanvas = ({ styleUrl, view, limit, offices, labels }: Offi
     if (!container) return undefined;
 
     const miami = new LngLatBounds([view.west, view.south], [view.east, view.north]);
-    const map = new MapLibreMap({
-      container,
-      bounds: miami,
-      fitBoundsOptions: { padding: FIT_PADDING },
-      maxBounds: new LngLatBounds([limit.west, limit.south], [limit.east, limit.north]),
-      maxZoom: 17,
-      dragRotate: false,
-      pitchWithRotate: false,
-      touchPitch: false,
-      locale: {
-        "Map.Title": labels.region,
-        "NavigationControl.ZoomIn": labels.zoomIn,
-        "NavigationControl.ZoomOut": labels.zoomOut,
-        "Popup.Close": labels.closePopup,
-        "AttributionControl.ToggleAttribution": labels.toggleAttribution,
-      },
-    });
+    let map: MapLibreMap;
+    try {
+      map = new MapLibreMap({
+        container,
+        bounds: miami,
+        fitBoundsOptions: { padding: FIT_PADDING },
+        maxBounds: new LngLatBounds([limit.west, limit.south], [limit.east, limit.north]),
+        maxZoom: 17,
+        dragRotate: false,
+        pitchWithRotate: false,
+        touchPitch: false,
+        locale: {
+          "Map.Title": labels.region,
+          "NavigationControl.ZoomIn": labels.zoomIn,
+          "NavigationControl.ZoomOut": labels.zoomOut,
+          "Popup.Close": labels.closePopup,
+          "AttributionControl.ToggleAttribution": labels.toggleAttribution,
+        },
+      });
+    } catch (error) {
+      if (!(error instanceof GPUInitializationError)) throw error;
+      /* no WebGL2: the notice takes the frame, the page stays up */
+      container.className = "grid h-full place-items-center p-6 text-center text-body text-foreground-muted";
+      container.textContent = labels.unavailable;
+      return undefined;
+    }
     map.touchZoomRotate.disableRotation();
     map.keyboard.disableRotation();
     map.addControl(new NavigationControl({ showCompass: false }), "top-right");

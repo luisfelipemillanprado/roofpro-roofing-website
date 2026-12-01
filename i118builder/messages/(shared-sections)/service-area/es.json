@@ -8,7 +8,8 @@
     "zoomIn": "Acercar",
     "zoomOut": "Alejar",
     "closePopup": "Cerrar",
-    "toggleAttribution": "Créditos Del Mapa"
+    "toggleAttribution": "Créditos Del Mapa",
+    "unavailable": "Mapa no disponible en este dispositivo."
   },
   "action": {
     "contact": "Contactar Ahora",

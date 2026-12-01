@@ -8,7 +8,8 @@
     "zoomIn": "Zoom In",
     "zoomOut": "Zoom Out",
     "closePopup": "Close",
-    "toggleAttribution": "Map Credits"
+    "toggleAttribution": "Map Credits",
+    "unavailable": "Map unavailable on this device."
   },
   "action": {
     "contact": "Contact Us Now",

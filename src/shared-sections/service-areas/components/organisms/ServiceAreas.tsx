@@ -61,6 +61,7 @@ export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
                     zoomOut: t(map.labels.zoomOut),
                     closePopup: t(map.labels.closePopup),
                     toggleAttribution: t(map.labels.toggleAttribution),
+                    unavailable: t(map.labels.unavailable),
                   }}
                 />
               }
