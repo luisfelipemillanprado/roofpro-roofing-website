@@ -51,6 +51,7 @@
   },
   "action": {
     "upgrade": "Upgrade Your Roof",
+    "home": "Back to Home",
     "viewServices": "View Our Services",
     "viewProjects": "View Our Projects",
     "viewShop": "Browse the Shop",

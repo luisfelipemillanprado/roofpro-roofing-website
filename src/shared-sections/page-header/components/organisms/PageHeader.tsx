@@ -27,6 +27,7 @@ export const PageHeader = async ({
   titleLead,
   titleAccent,
   description,
+  primaryCta = "upgrade",
   secondaryCta,
   image = "default",
   id,
@@ -65,8 +66,8 @@ export const PageHeader = async ({
           <Reveal delay={0.2}>
             <div className="mt-1">
               <HeroActions
-                primaryHref={ctaHref.href}
-                primaryLabel={t(ctaHref.key)}
+                primaryHref={ctaHref[primaryCta].href}
+                primaryLabel={t(ctaHref[primaryCta].key)}
                 secondaryHref={secondaryCtaHref[secondaryCta].href}
                 secondaryLabel={t(secondaryCtaHref[secondaryCta].key)}
               />

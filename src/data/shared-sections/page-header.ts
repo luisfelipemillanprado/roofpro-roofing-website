@@ -14,8 +14,11 @@ export const pageHeaderData = {
   titleLeadKey: "titleLead",
   titleAccentKey: "titleAccent",
   descriptionKey: "description",
-  /* section CTA: i18n key (text) + href (destination) */
-  ctaHref: { key: "action.upgrade", href: "#contact" },
+  /* primary CTA per page: i18n key (text) + href (destination); the 404 leads home */
+  ctaHref: {
+    upgrade: { key: "action.upgrade", href: "#contact" },
+    home: { key: "action.home", href: "/" },
+  },
   /* rotating ghost CTA per page: i18n key (text) + href (destination) */
   secondaryCtaHref: {
     services: { key: "action.viewServices", href: "/services" },

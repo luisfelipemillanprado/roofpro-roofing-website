@@ -1,0 +1,10 @@
+{
+  "title": "Something Went Wrong",
+  "titleLead": "Something",
+  "titleAccent": "Went Wrong.",
+  "description": "This page could not load properly. Please try again in a moment, or head back home while we fix it.",
+  "action": {
+    "retry": "Try Again",
+    "home": "Back to Home"
+  }
+}
