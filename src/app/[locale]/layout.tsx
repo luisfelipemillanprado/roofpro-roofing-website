@@ -65,8 +65,8 @@ export default async function LocaleLayout({ children, params }: Props) {
 
   /* Cache locale for static rendering */
   setRequestLocale(locale);
-  /* the client only reads the navbar copy (theme and language toggles); the rest stays on the server */
-  const { navbar } = await getMessages();
+  /* the client only reads the navbar copy and the error page's; the rest stays on the server */
+  const { navbar, error } = await getMessages();
 
   return (
     <html
@@ -85,7 +85,7 @@ export default async function LocaleLayout({ children, params }: Props) {
             disableTransitionOnChange: true,
           }}
         >
-          <NextIntlClientProvider messages={{ navbar }}>
+          <NextIntlClientProvider messages={{ navbar, error }}>
             {/* Site-wide chrome: shared across every locale route */}
             <Navbar />
             <main>{children}</main>

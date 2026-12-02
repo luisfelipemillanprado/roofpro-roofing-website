@@ -1,0 +1,10 @@
+{
+  "title": "Algo Salió Mal",
+  "titleLead": "Algo Salió",
+  "titleAccent": "Mal.",
+  "description": "Esta página no se pudo cargar bien. Inténtalo de nuevo en un momento o vuelve al inicio mientras lo arreglamos.",
+  "action": {
+    "retry": "Intentar De Nuevo",
+    "home": "Volver Al Inicio"
+  }
+}
