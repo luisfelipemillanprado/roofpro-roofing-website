@@ -33,6 +33,8 @@ export interface PageHeaderProps {
   titleLead: string;
   titleAccent: string;
   description: string;
+  /* primary CTA target; defaults to the quote, the 404 leads home */
+  primaryCta?: "upgrade" | "home";
   /* rotating ghost CTA target per page */
   secondaryCta: "services" | "projects" | "shop" | "work";
   /* background variant (paired src + alt); defaults to the shared image */

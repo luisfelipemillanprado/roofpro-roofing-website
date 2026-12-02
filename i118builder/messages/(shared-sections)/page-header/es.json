@@ -51,6 +51,7 @@
   },
   "action": {
     "upgrade": "Renueva Tu Techo",
+    "home": "Volver Al Inicio",
     "viewServices": "Nuestros Servicios",
     "viewProjects": "Nuestros Proyectos",
     "viewShop": "Ver La Tienda",

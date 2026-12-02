@@ -24,7 +24,8 @@ paths:
   real action/submit button uses `ActionButton` (`"use client"`). The navbar toggles
   (theme, language, mobile menu, dropdown) stay as their own native `<button>`s — never
   unified.
-- **Page composition:** `PageHeader`'s primary CTA targets the `#contact` anchor, and the
+- **Page composition:** `PageHeader`'s primary CTA targets the `#contact` anchor (the 404
+  sets `primaryCta="home"` to lead back home instead), and the
   `Contact` section renders `id="contact"`. A full content page that uses `PageHeader` must
   also render `Contact` so the anchor resolves. The two minimal detail routes
   `gallery/[slug]` and `team/[slug]` are the current exception — they render only
