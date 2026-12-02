@@ -9,9 +9,6 @@ const nextConfig: NextConfig = {
   },
   /* hide the floating dev indicator badge */
   devIndicators: false,
-  images: {
-    formats: ["image/avif", "image/webp"],
-  },
   /* CLAUDE.md already instructs agents; keep next dev from writing an AGENTS.md */
   agentRules: false,
   experimental: {

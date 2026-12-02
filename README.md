@@ -17,7 +17,7 @@ The coding conventions Claude follows in this repo are documented in
   translations, message keys type-checked via [`src/global.d.ts`](src/global.d.ts).
 - **next-themes** — class-based light/dark with **dark as the default** (`enableSystem: false`).
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
-  (Plus Jakarta Sans + Inter), **next/image** (AVIF/WebP), **clsx** for class composition.
+  (Plus Jakarta Sans + Inter), **next/image** (WebP), **clsx** for class composition.
 - **Tooling** — **Knip** (dead code), **dependency-cruiser** (architecture), **ESLint**
   (flat config), **Prettier** (+ `prettier-plugin-tailwindcss`), **Husky** + **lint-staged**,
   **commitlint** (conventional commits).
@@ -325,8 +325,8 @@ If you invoke `tsc` directly, run `pnpm i18n:build` first so the generated `mess
   [`src/app/globals.css`](src/app/globals.css) and the fonts in
   [`src/app/styles/fonts.ts`](src/app/styles/fonts.ts).
 - **Photography:** drop `.webp` images into `public/images/` and update the paths in
-  `src/data/`. Output formats (AVIF/WebP) are configured in
-  [`next.config.ts`](next.config.ts).
+  `src/data/`. Next serves them as WebP, its default output format, so
+  [`next.config.ts`](next.config.ts) sets none.
 
 ### Before launch
 
