@@ -31,6 +31,9 @@ const asset = async (path: string, width: number, height: number, format: "jpeg"
 /* the site's own faces as ttf (satori reads no woff2): jakarta for display, inter for body */
 const font = (file: string) => readFile(join(process.cwd(), "src/app/styles/og-fonts", file));
 
+/* fixed locale set: made-up ones 404 before the drawing */
+export const dynamicParams = false;
+
 /* SSG: one card per locale; the layout's own params do not reach a route handler */
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -38,7 +41,6 @@ export function generateStaticParams() {
 
 export default async function OpengraphImage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  /* next drops dynamicParams here, so made-up locales stop before the drawing */
   if (!hasLocale(routing.locales, locale)) notFound();
 
   const tHero = await getTranslations({ locale, namespace: "page-header.pages.home" });
