@@ -91,7 +91,10 @@ messages/{en,es}.json            # GENERATED (gitignored) — never edit by hand
 src/
   app/
     global-not-found.tsx         # 404 for unmatched urls (experimental.globalNotFound)
+    global-error.tsx             # root error boundary: its own html, fonts and copy
+    apple-icon.png               # iOS home-screen icon (180px, the logo on #1a2126)
     Providers.tsx                # next-themes provider
+    types/index.ts               # ProvidersProps
     globals.css                  # design tokens + base layer + custom utilities
     styles/fonts.ts              # font definitions, shared by the root layout and the global 404
     styles/og-fonts/             # Jakarta + Inter as ttf (and their OFL) for the share card
@@ -100,8 +103,9 @@ src/
     [locale]/
       layout.tsx                 # root layout: <html lang>, fonts, viewport, theme, metadata, shell
       not-found.tsx              # localized 404 inside the shell
+      error.tsx                  # page error boundary: retry + way home, shell kept
       opengraph-image.tsx        # per-locale share card (1200x630 jpeg), bypassed by the proxy
-      [...rest]/page.tsx         # unknown paths in a locale → notFound(), 404 title + noindex
+      [...rest]/page.tsx         # unknown paths in a locale → notFound(), 404 title
       page.tsx                   # Home                → /            (and /es)
       services/page.tsx          # Services            → /services
       services/[slug]/page.tsx   # Service detail      → /services/:slug   (SSG)
@@ -110,6 +114,7 @@ src/
       projects/page.tsx          # Project gallery     → /projects
       areas/page.tsx             # Service areas       → /areas
       about/page.tsx             # About               → /about
+      privacy|terms|accessibility/page.tsx  # Legal  → /privacy, /terms, /accessibility
   common/<slice>/components/            # primitives (Button, ActionButton, Media, …)
   shared-sections/<slice>/components/   # organisms reused by ≥2 routes (services, pitch, …)
   layout/<slice>/components/            # app-shell chrome (navbar, footer, floating-contact)
