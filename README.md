@@ -194,11 +194,11 @@ every route, and `Pitch` renders three variants (`why-choose`, `process`, `value
 - **Home (`/`):** PageHeader → Marquee → About → Services → Why Choose Us (Pitch) →
   Projects → Testimonials → Products → Contact.
 - **Services (`/services`):** PageHeader → Marquee → Services → Process (Pitch) →
-  Testimonials → FAQ → Products → Contact.
+  Testimonials → FAQ → Showreel → Products → Contact.
 - **Service detail (`/services/[slug]`):** PageHeader → Marquee → ServiceOverview →
   ServiceProcess → FAQ → ServiceAreas → Products → Contact.
-- **Shop (`/shop`):** PageHeader → Marquee → ShopCatalog (search / category / filter /
-  sort) → Coverage → Contact.
+- **Shop (`/shop`):** PageHeader → Marquee → ShopCatalog (search / category / sort) →
+  Brands → Contact.
 - **Product detail (`/shop/[slug]`):** PageHeader → Marquee → ProductOverview → ProductInfo
   (description / specifications / features) → Results → Products → Contact.
 - **Projects (`/projects`):** PageHeader → Marquee → Projects → Testimonials → FAQ →
@@ -206,13 +206,19 @@ every route, and `Pitch` renders three variants (`why-choose`, `process`, `value
 - **Areas (`/areas`):** PageHeader → Marquee → ServiceAreas → Products → Contact.
 - **About (`/about`):** PageHeader → Marquee → About → Values (Pitch) → Projects →
   Testimonials → FAQ → Products → Contact.
+- **Legal (`/privacy`, `/terms`, `/accessibility`):** PageHeader → Marquee → Legal →
+  Products → Contact.
+- **404:** inside a locale, `[locale]/not-found.tsx`: PageHeader (back home + services) →
+  Marquee → Products → Brands → Contact. URLs the proxy leaves without a locale (e.g.
+  `/file.html`) get `global-not-found.tsx`: the hero alone, in the default locale.
 
 The dynamic routes — `services/[slug]` and `shop/[slug]` — enumerate a **fixed** set of
 valid slugs from `src/data/` via `generateStaticParams` and set `dynamicParams = false`, so
 any unknown slug 404s. There is no free-form slug generation.
 
-> The footer's legal links (privacy / terms) are placeholders pending their pages.
 > `ServiceAreas` ships both as the `/areas` page and as a section on service-detail pages.
+> A localized 404 reached through `notFound()` arrives as an empty server shell drawn in the
+> browser: an open Next.js bug ([#99287](https://github.com/vercel/next.js/issues/99287)).
 
 ## Theming
 
@@ -258,7 +264,8 @@ link) are tracked in the `accessibility-review` skill and in `.claude/MEMORY.md`
 
 ## Getting Started
 
-Requires Node.js and pnpm (`corepack enable` picks up the pinned `pnpm@10.33.0`). Manage
+Requires Node.js 20.9 or later (`engines` in `package.json`, which Vercel also uses to pick
+its Node version) and pnpm (`corepack enable` picks up the pinned `pnpm@10.33.0`). Manage
 dependencies with **pnpm**, not npm or yarn.
 
 ```bash
@@ -294,12 +301,13 @@ i18n builder first, so a clean clone works without a separate build step.
   `tsconfig.json`.
 - **`pnpm check`** runs Knip and dependency-cruiser together.
 - **`pnpm exec playwright test`** runs full-page visual regression
-  ([`playwright.config.ts`](playwright.config.ts), specs in `e2e/`): 5 routes × EN/ES ×
+  ([`playwright.config.ts`](playwright.config.ts), specs in `e2e/`): 10 routes × EN/ES ×
   desktop/mobile against a production build on port 3100, with baselines in
   `e2e/__screenshots__/`. Update intentional changes with `--update-snapshots`.
 - **`pnpm lint`** uses the ESLint flat config
-  ([`eslint.config.mjs`](eslint.config.mjs)): `eslint-config-next` plus
-  `eslint-config-prettier` last.
+  ([`eslint.config.mjs`](eslint.config.mjs)) from the Next.js docs:
+  `eslint-config-next/core-web-vitals` and `eslint-config-next/typescript`, with
+  `eslint-config-prettier` after them.
 - **`pnpm format` / `format:check`** run Prettier, configured by
   [`.prettierrc.mjs`](.prettierrc.mjs) (printWidth 110, double quotes, semicolons, trailing
   commas) with `prettier-plugin-tailwindcss` sorting class lists against
@@ -342,9 +350,9 @@ values:
 - **Builder credit (`#`)** in [`src/data/global/layout.ts`](src/data/global/layout.ts)
   (`footer.builder`).
 - **Contact form email:** the form posts to `src/app/api/contact/route.ts` (Node.js
-  runtime) which sends through Amazon SES. It works in dev without config; set `AWS_REGION`,
-  `SES_FROM`, and `CONTACT_TO` (see [`.env.example`](.env.example)) and verify an SES
-  identity to activate real delivery. Hardening: honeypot, time-trap, origin check, and an
+  runtime) which sends through Amazon SES. Set `AWS_REGION`, `SES_FROM`, `CONTACT_TO` and
+  the AWS credentials (see [`.env.example`](.env.example)) and verify an SES identity;
+  without them the API answers 502 and the form shows its error message. Hardening: honeypot, time-trap, origin check, and an
   in-memory rate limit (swap for Upstash/Vercel KV in production).
 - **Shop product detail** is scaffolding: `src/data/features/shop/product-detail.ts` shares one set
   of placeholder values across every product, and `ProductTabs` renders placeholder bodies.
@@ -354,6 +362,13 @@ values:
 Optimized for Vercel (zero-config); any Node host works via `pnpm build` + `pnpm start`.
 The known routes and every slug enumerated by `generateStaticParams` are statically
 prerendered for the supported locales (`en`, `es`).
+
+[`next.config.ts`](next.config.ts) sends security headers on every response: the Next.js
+docs' "Without Nonces" Content Security Policy (nonces would end static rendering), plus the
+offices map's tile host in `connect-src` and MapLibre's `worker-src 'self'`;
+`X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and HSTS with
+`includeSubDomains; preload`. `X-Powered-By` is off. Changing the map provider
+(`styleUrl` in `src/data/shared-sections/service-areas.ts`) means updating `connect-src`.
 
 ## Development notes
 

@@ -26,7 +26,5 @@ paths:
   unified.
 - **Page composition:** `PageHeader`'s primary CTA targets the `#contact` anchor (the 404
   sets `primaryCta="home"` to lead back home instead), and the
-  `Contact` section renders `id="contact"`. A full content page that uses `PageHeader` must
-  also render `Contact` so the anchor resolves. The two minimal detail routes
-  `gallery/[slug]` and `team/[slug]` are the current exception — they render only
-  `PageHeader` + media + a back-link and omit `Contact`.
+  `Contact` section renders `id="contact"`. Every page that uses `PageHeader` must also
+  render `Contact` so the anchor resolves.

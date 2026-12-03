@@ -25,7 +25,7 @@ is green.
    pnpm exec playwright test
    ```
 
-   Runs full-page screenshot regression (5 routes × EN/ES × desktop 1280×800 + Pixel 7)
+   Runs full-page screenshot regression (10 routes × EN/ES × desktop 1280×800 + Pixel 7)
    against a production build on **port 3100**. Baselines live in
    `e2e/__screenshots__/{desktop,mobile}/`.
 

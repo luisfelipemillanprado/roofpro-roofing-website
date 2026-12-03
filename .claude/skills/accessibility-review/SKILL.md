@@ -41,8 +41,10 @@ These are not yet consistent in the codebase — always verify them on interacti
   (a swap of only a border color). Keyboard focus must be clearly
   visible; a color-only border change on a dark surface is weak. `EmailForm` is the reference
   fix — a `focus-visible:outline-2 outline-offset-2` ring.
-- **Dialog keyboard completeness:** `ProjectViewer` moves focus in and handles `Escape` but
-  does **not** trap `Tab` inside or restore focus to the trigger on close. `MobileMenu` is a
+- **Dialog keyboard completeness:** `Modal` (behind the image and carousel viewers) is the
+  reference: focus moves to its close button, the page behind goes `inert`, `Escape` closes
+  it and focus returns to the opener. The one `Tab` step through the browser chrome is a
+  permanent won't-fix; don't flag it. `MobileMenu` is a
   disclosure (trigger with `aria-expanded`/`aria-controls`, no dialog role): `Escape` closes it
   and returns focus to the trigger, but focus does not move into the panel on open — verify
   before shipping menu changes.
