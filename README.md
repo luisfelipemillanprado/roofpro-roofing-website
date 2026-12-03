@@ -371,7 +371,8 @@ prerendered for the supported locales (`en`, `es`).
 
 [`next.config.ts`](next.config.ts) sends security headers on every response: the Next.js
 docs' "Without Nonces" Content Security Policy (nonces would end static rendering), plus the
-offices map's tile host in `connect-src` and MapLibre's `worker-src 'self'`;
+offices map's tile host in `connect-src` and MapLibre's `worker-src 'self'`
+(`upgrade-insecure-requests` is left out in development, which serves plain http);
 `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and HSTS with
 `includeSubDomains; preload`. `X-Powered-By` is off. Changing the map provider
 (`styleUrl` in `src/data/shared-sections/service-areas.ts`) means updating `connect-src`.
