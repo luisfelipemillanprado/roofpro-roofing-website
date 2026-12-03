@@ -14,6 +14,8 @@ export interface YearsBadgeProps {
 export interface ContactCardProps {
   label: string;
   phone: string;
+  /* tel: link the whole card dials */
+  href: string;
 }
 
 interface StatItem {

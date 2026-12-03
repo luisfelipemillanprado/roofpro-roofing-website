@@ -56,7 +56,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
               line2={t(`years.${years.key}.line2`)}
             />
           }
-          contact={<ContactCard label={t(call.key)} phone={call.number} />}
+          contact={<ContactCard label={t(call.key)} phone={call.number} href={call.href} />}
           heading={
             <SectionHeading
               eyebrow={t(heading.eyebrow)}

@@ -50,7 +50,7 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
 
             {/* card straddles the image's bottom edge */}
             <div className="absolute bottom-0 left-6 translate-y-1/2">
-              <ContactCard label={ta(call.key)} phone={call.number} />
+              <ContactCard label={ta(call.key)} phone={call.number} href={call.href} />
             </div>
           </div>
 
