@@ -12,7 +12,9 @@ export const HeroWrapper = ({ children, image, imageAlt, id }: HeroWrapperProps)
         src={image}
         alt={imageAlt}
         fill
-        priority
+        /* the page's largest paint: fetched at once and ahead of everything else */
+        loading="eager"
+        fetchPriority="high"
         sizes="100vw"
         placeholder="blur"
         blurDataURL={blurs.image}

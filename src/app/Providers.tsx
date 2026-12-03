@@ -1,13 +1,7 @@
 "use client";
 
-import type { ReactNode } from "react";
-import { ThemeProvider as NextThemesProvider, type ThemeProviderProps } from "next-themes";
-
-export interface ProvidersProps {
-  children: ReactNode;
-  /* Forwarded to next-themes' ThemeProvider */
-  themeProps?: ThemeProviderProps;
-}
+import { ThemeProvider as NextThemesProvider } from "next-themes";
+import type { ProvidersProps } from "@/app/types";
 
 /* theme provider; the choice persists in localStorage across locales */
 export const Providers = ({ children, themeProps }: ProvidersProps) => {

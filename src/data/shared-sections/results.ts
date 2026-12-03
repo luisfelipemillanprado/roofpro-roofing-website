@@ -1,5 +1,4 @@
-/* Results section: finished jobs filed by the material they show off, text by key.
-   Shares the project photography; categories mirror the shop category keys. */
+/* Results section: finished jobs by the material they show; shop category keys, project photos, text by key */
 export const resultsData = {
   heading: {
     eyebrow: "eyebrow",

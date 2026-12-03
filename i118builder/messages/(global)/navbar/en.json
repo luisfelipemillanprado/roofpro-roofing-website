@@ -3,7 +3,7 @@
     "contact": "Contact Us"
   },
   "toggleMenu": "Open menu",
-  "selectLanguage": "Select language",
+  "selectLanguage": "{current}, Select language",
   "toggleTheme": "Change theme",
   "logoLabel": "{name} home",
   "links": {

@@ -1,3 +1,5 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 /* one brand logo: image path + the brand name, which is the alt */
 interface BrandItem {
   key: string;
@@ -11,5 +13,5 @@ export interface BrandsListProps {
 }
 
 export interface BrandsProps {
-  tone?: "base" | "muted" /* section surface; keeps page section alternation correct */;
+  tone?: SectionWrapperTone /* section surface; keeps page section alternation correct */;
 }

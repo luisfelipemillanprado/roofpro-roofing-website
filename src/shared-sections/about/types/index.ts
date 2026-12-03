@@ -1,6 +1,8 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 export interface AboutProps {
   variant: "learnMore" | "contact";
-  tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
 }
 
 export interface YearsBadgeProps {

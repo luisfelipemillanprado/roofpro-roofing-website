@@ -37,6 +37,7 @@ export const Title = ({
   accent,
   accentTone = "primary",
   accentInline = false,
+  visuallyHidden = false,
 }: TitleProps) => (
   <Tag
     className={clsx(
@@ -45,6 +46,7 @@ export const Title = ({
       weights[weight],
       tracking && "tracking-wide",
       truncate && "truncate",
+      visuallyHidden && "sr-only",
     )}
   >
     <span>{text}</span>

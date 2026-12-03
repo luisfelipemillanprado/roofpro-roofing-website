@@ -25,7 +25,7 @@ function getObserver(): IntersectionObserver {
 
 /* true once the element has been 20% in view; visibility in state to survive re-renders */
 export const useRevealOnScroll = () => {
-  const ref = useRef<HTMLElement>(null);
+  const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);
 
   useEffect(() => {

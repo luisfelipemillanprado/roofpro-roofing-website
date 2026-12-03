@@ -1,3 +1,5 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 /* page variants + per-service slugs; selects the faqData bundle */
 type FaqVariant =
   | "services"
@@ -18,7 +20,7 @@ type FaqVariant =
 
 export interface FaqProps {
   variant: FaqVariant;
-  tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
 }
 
 export interface FaqCardProps {

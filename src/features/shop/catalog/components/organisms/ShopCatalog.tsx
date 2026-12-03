@@ -1,6 +1,8 @@
-import { getTranslations } from "next-intl/server";
+import { NextIntlClientProvider } from "next-intl";
+import { getMessages, getTranslations } from "next-intl/server";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Container } from "@/common/container/components/Container";
+import { Title } from "@/common/title/components/Title";
 import { ShopBrowser } from "@/features/shop/catalog/components/organisms/ShopBrowser";
 import { shopProductsData } from "@/data/features/shop/products";
 import { shopCatalogData } from "@/data/features/shop/catalog";
@@ -12,6 +14,7 @@ const { categories, sortOrder } = shopCatalogData;
 /* shop catalog: search, sort and category chips over the product grid */
 export const ShopCatalog = async ({ tone = "base" }: ShopCatalogProps) => {
   const t = await getTranslations("shop-page");
+  const { "shop-page": shop } = await getMessages();
   /* resolve: data literals + i18n labels */
   const items = shopProductsData.items.map((product) => ({
     slug: product.slug,
@@ -41,16 +44,21 @@ export const ShopCatalog = async ({ tone = "base" }: ShopCatalogProps) => {
   return (
     <SectionWrapper id="catalog" tone={tone} backdrop="octagonal">
       <Container>
-        <ShopBrowser
-          items={items}
-          categories={categoryItems}
-          viewLabel={t("action.view")}
-          searchLabel={t("search.label")}
-          searchPlaceholder={t("search.placeholder")}
-          searchSubmitLabel={t("action.search")}
-          sortLabel={t("sort.label")}
-          sortOptions={sortItems}
-        />
+        {/* the hero h1 leads straight to the product h3s, so the outline gets the missing h2 */}
+        <Title as="h2" text={t("catalogTitle")} visuallyHidden />
+        {/* the result count is counted in the browser, so only its message travels there */}
+        <NextIntlClientProvider messages={{ "shop-page": { search: { results: shop.search.results } } }}>
+          <ShopBrowser
+            items={items}
+            categories={categoryItems}
+            viewLabel={t("action.view")}
+            searchLabel={t("search.label")}
+            searchPlaceholder={t("search.placeholder")}
+            searchSubmitLabel={t("action.search")}
+            sortLabel={t("sort.label")}
+            sortOptions={sortItems}
+          />
+        </NextIntlClientProvider>
       </Container>
     </SectionWrapper>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { SearchBar } from "@/features/shop/catalog/components/molecules/SearchBar";
 import { CategoryStrip } from "@/features/shop/catalog/components/molecules/CategoryStrip";
 import { SortDropdown } from "@/features/shop/catalog/components/molecules/SortDropdown";
@@ -18,6 +19,7 @@ export const ShopBrowser = ({
   sortLabel,
   sortOptions,
 }: ShopBrowserProps) => {
+  const t = useTranslations("shop-page.search");
   const [category, setCategory] = useState(categories[0]!.key);
   /* query is what the box holds; search is what the list has been told to use */
   const [query, setQuery] = useState("");
@@ -63,6 +65,12 @@ export const ShopBrowser = ({
         }}
       />
       <ProductCardList cards={results.items} viewLabel={viewLabel} />
+      {/* screen readers hear what the grid now holds; a missed search falls back silently, as on screen */}
+      <p role="status" className="sr-only">
+        {search.trim() !== "" && results.category !== null
+          ? ""
+          : t("results", { count: results.items.length })}
+      </p>
     </div>
   );
 };

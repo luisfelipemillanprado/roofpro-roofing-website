@@ -3,7 +3,7 @@
     "contact": "Contactar"
   },
   "toggleMenu": "Abrir menú",
-  "selectLanguage": "Seleccionar idioma",
+  "selectLanguage": "{current}, Seleccionar idioma",
   "toggleTheme": "Cambiar tema",
   "logoLabel": "Inicio de {name}",
   "links": {

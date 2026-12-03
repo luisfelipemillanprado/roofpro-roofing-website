@@ -4,24 +4,17 @@ import { useRevealOnScroll } from "@/utils/hooks/viewport/useRevealOnScroll";
 import type { RevealProps } from "@/common/reveal/types";
 
 /* client scroll reveal wrapper; children stay server rendered */
-export const Reveal = ({
-  children,
-  className,
-  variant = "fade-up",
-  delay = 0,
-  as: Tag = "div",
-}: RevealProps) => {
+export const Reveal = ({ children, delay = 0 }: RevealProps) => {
   const { ref, shown } = useRevealOnScroll();
 
   return (
-    <Tag
-      /* @ts-expect-error — ref type varies across the allowed intrinsic tags */
+    <div
       ref={ref}
-      data-reveal={variant}
-      className={`${className ?? ""} ${shown ? "is-visible" : ""}`}
+      data-reveal
+      className={shown ? "is-visible" : undefined}
       style={delay ? { animationDelay: `${delay}s` } : undefined}
     >
       {children}
-    </Tag>
+    </div>
   );
 };
