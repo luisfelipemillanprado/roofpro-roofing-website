@@ -81,8 +81,8 @@
   --z-index-overlay: 50; /* fixed chrome: navbar, mobile menu, floating contact */
   --z-index-modal: 60; /* dialogs above everything (image viewer) */
 
-  /* Marquee (utility: animate-marquee) */
-  --animate-marquee: marquee 28s linear infinite;
+  /* Marquee (utility: animate-marquee): 42s over 6 copies, one copy every 14s */
+  --animate-marquee: marquee 42s linear infinite;
   /* Brands strip (utility: animate-marquee-slow): a longer loop, so the logos drift gently */
   --animate-marquee-slow: marquee 48s linear infinite;
   @keyframes marquee {
