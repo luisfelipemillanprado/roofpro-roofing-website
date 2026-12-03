@@ -17,7 +17,7 @@ export const company = {
   satisfaction: 98,
   /* why-choose: certified roofers stat figure */
   certifiedRoofers: 40,
-  /* pitch stats + testimonials badge: Google rating score and review count */
+  /* pitch stats + rating badges: Google rating score (all but products) and review count */
   googleScore: 4.9,
   googleReviews: 820,
   /* areas: branch name and street address, by the key the section's photo and pin share */

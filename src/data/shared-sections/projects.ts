@@ -8,8 +8,8 @@ export const projectsData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* rating badge: score, completed projects with a + suffix, then its label by key */
-  badge: { score: 4.7, key: "badge", count: `${company.projectsCompleted}+` },
+  /* rating badge: the Google score, completed projects with a + suffix, then its label by key */
+  badge: { score: company.googleScore, key: "badge", count: `${company.projectsCompleted}+` },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/projects" },
