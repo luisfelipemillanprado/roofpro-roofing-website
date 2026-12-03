@@ -10,9 +10,9 @@ export const aboutData = {
   },
   /* image: founder portrait shown on /about in place of the video */
   image: { src: "/images/founder/founder.webp", altKey: "imageAlt" },
-  /* badge + contact card: value from company, label by key */
+  /* badge + contact card: values and the tel link from company, label by key */
   years: { key: "experience", value: `${company.yearsExperience}+` },
-  call: { key: "callAnytime", number: company.phone },
+  call: { key: "callAnytime", number: company.phone, href: company.phoneHref },
   /* company name: ICU arg for videoAlt + description */
   name: company.name,
   heading: {

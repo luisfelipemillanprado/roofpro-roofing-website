@@ -47,6 +47,7 @@ export const layoutData = {
       { key: "shop", href: "/shop", icon: "shop" },
     ] satisfies NavLinkData[],
     phone: company.phone,
+    phoneHref: company.phoneHref,
     ctaHref: { key: "action.contact", href: "#contact" },
     menuId: "mobile-menu",
   },
