@@ -19,9 +19,9 @@ type Props = {
   params: Promise<{ locale: string }>;
 };
 
-/* Server-rendered <meta>: dark browser chrome + color-scheme hint */
+/* Server-rendered <meta>: dark browser chrome (the navbar stays dark) + light color-scheme hint */
 export const viewport: Viewport = {
-  colorScheme: "dark",
+  colorScheme: "light",
   themeColor: "#1a2126",
 };
 
@@ -80,7 +80,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <Providers
           themeProps={{
             attribute: "class",
-            defaultTheme: "dark",
+            defaultTheme: "light",
             enableSystem: false,
             disableTransitionOnChange: true,
           }}

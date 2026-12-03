@@ -15,7 +15,7 @@ The coding conventions Claude follows in this repo are documented in
   (`@theme`, `@theme inline`, `@layer base`, `@utility`, `@custom-variant`).
 - **next-intl v4** — locale routing (`localePrefix: "as-needed"`), server/client
   translations, message keys type-checked via [`src/global.d.ts`](src/global.d.ts).
-- **next-themes** — class-based light/dark with **dark as the default** (`enableSystem: false`).
+- **next-themes** — class-based light/dark with **light as the default** (`enableSystem: false`).
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
   (Plus Jakarta Sans + Inter), **next/image** (WebP), **clsx** for class composition.
 - **Tooling** — **Knip** (dead code), **dependency-cruiser** (architecture), **ESLint**
@@ -235,9 +235,10 @@ Theming is CSS-first in [`src/app/globals.css`](src/app/globals.css):
   `--foreground`, `--foreground-muted`, `--line`) reference those primitives; `@theme inline`
   aliases them to generated color utilities (`bg-surface-panel`, `text-foreground`,
   `text-foreground-muted`, `border-line`, `bg-primary`…).
-- **Dark is the default** — the roles are defined on `:root` (and `.theme-dark`, which pins
-  dark on a subtree such as the navbar); `.light` overrides the runtime variables. The
-  `light:` variant is defined with `@custom-variant` (dark needs none).
+- **Dark is the CSS base, light the default theme** — the roles are defined dark on `:root`
+  (and `.theme-dark`, which pins dark on a subtree such as the navbar); `.light`, which
+  next-themes applies by default, overrides the runtime variables. The `light:` variant is
+  defined with `@custom-variant` (dark needs none).
 - The layering scale is `--z-index-*` under `@theme`, used as `z-behind`, `z-dropdown`,
   `z-overlay` and `z-modal`.
 - The type scale is `@theme` too: fluid `--text-*` sizes, `--leading-heading` and
