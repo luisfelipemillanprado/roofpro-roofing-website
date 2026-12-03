@@ -13,7 +13,7 @@ export const RatingBadge = ({ score, logo, caption }: RatingBadgeProps) => (
         <TextNumber size="base" text={`${score}`} />
         <Stars rating={score} />
       </div>
-      <Text size="caption" tone="muted" text={caption} />
+      <Text size="caption" tone="muted" weight="semibold" text={caption} />
     </div>
   </div>
 );
