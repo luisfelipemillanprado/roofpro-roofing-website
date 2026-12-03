@@ -1,8 +1,10 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 type LegalVariant = "privacy" | "terms" | "accessibility";
 
 export interface LegalProps {
   variant: LegalVariant;
-  tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
 }
 
 /* one translated section; lead is "" and bullets empty when that copy has none */

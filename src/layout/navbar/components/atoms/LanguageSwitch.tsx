@@ -8,7 +8,7 @@ import { localeNames, routing, type Locale } from "@/i18n/routing";
 import { Text } from "@/common/text/components/Text";
 
 export const LanguageSwitch = () => {
-  const locale = useLocale() as Locale;
+  const locale = useLocale();
   const t = useTranslations("navbar");
   const router = useRouter();
   const pathname = usePathname();

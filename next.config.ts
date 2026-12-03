@@ -22,7 +22,6 @@ const csp = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
-  reactStrictMode: true,
   /* pin the root here, or a stray home-directory lockfile is inferred instead */
   turbopack: {
     root: import.meta.dirname,
@@ -57,6 +56,7 @@ const nextConfig: NextConfig = {
   },
 };
 
-const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+/* finds src/i18n/request.ts on its own (next-intl docs) */
+const withNextIntl = createNextIntlPlugin();
 
 export default withNextIntl(nextConfig);

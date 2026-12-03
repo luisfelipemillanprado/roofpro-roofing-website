@@ -1,5 +1,7 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 export interface ContactProps {
-  tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
 }
 
 export type EmailFormStatus = "idle" | "submitting" | "sent" | "error";

@@ -1,8 +1,8 @@
-type SectionTone = "base" | "muted" /* section surface; keeps page section alternation correct */;
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 
 /* branch offices over an interactive Miami map */
 export interface ServiceAreasProps {
-  tone?: SectionTone;
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
 }
 
 /* one office pin: [latitude, longitude]; null until real coordinates are approved (no pin drawn) */

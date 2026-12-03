@@ -5,11 +5,11 @@ import type { Locale } from "@/i18n/routing";
 
 type Props = { params: Promise<{ locale: string }> };
 
-/* the 404 head, since a not-found file takes no metadata; noindex keeps it out of search */
+/* the 404 tab title; Next adds noindex to every 404 response on its own */
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale: locale as Locale, namespace: "not-found" });
-  return { title: t("title"), robots: { index: false, follow: true } };
+  return { title: t("title") };
 }
 
 /* unknown paths inside a locale: hand them to the localized not-found */

@@ -1,3 +1,5 @@
+import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+
 /* material a finished job is filed under; mirrors the shop category keys */
 type ResultCategory =
   | "shingles"
@@ -10,6 +12,6 @@ type ResultCategory =
 
 export interface ResultsProps {
   category: ResultCategory; /* narrows the set to the jobs that show this material */
-  tone?: "base" | "muted"; /* section surface; keeps page section alternation correct */
+  tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
   limit?: number;
 }
