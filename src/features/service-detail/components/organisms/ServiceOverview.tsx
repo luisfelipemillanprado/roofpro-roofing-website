@@ -34,7 +34,8 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
                 src={item.image}
                 alt={ts(`items.${item.key}.title`)}
                 shape="feature"
-                sizes="(max-width: 1024px) 100vw, 50vw"
+                /* full container width at every breakpoint, capped at 1280px */
+                sizes="(max-width: 1280px) 100vw, 1280px"
               />
             </div>
 

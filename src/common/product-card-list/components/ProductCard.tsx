@@ -26,7 +26,8 @@ export const ProductCard = ({
       src={image}
       alt={title}
       shape="wide"
-      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+      /* the list grid: 1 column, 2 from sm, 3 from xl inside the 1280px container */
+      sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 410px"
     />
 
     <div className="grid grid-cols-[1fr_auto] items-center gap-4 px-5.5 py-4.5">

@@ -14,6 +14,8 @@ export const BrandsList = ({ items }: BrandsListProps) => (
           sizes="128px"
           /* eager: a clipped track moved by transform never intersects, so lazy never fires */
           loading="eager"
+          /* low: the logos sit far below, so they wait behind the hero photo */
+          fetchPriority="low"
           placeholder="blur"
           blurDataURL={blurs.logo}
           className="object-contain"
