@@ -8,6 +8,8 @@ export const productsData = {
   },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
+  /* proof badge beside the CTA: caption by key; score and review total come from the catalog */
+  badge: { key: "badge" },
   /* teaser picks by slug: shingles lead, then a spread, since the catalog is ordered in blocks */
   featured: [
     "timberline-hdz-pewter-gray",

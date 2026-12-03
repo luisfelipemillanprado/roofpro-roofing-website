@@ -1,7 +1,8 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
-import { RatingBadge } from "@/shared-sections/testimonials/components/molecules/RatingBadge";
+import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
+import { GoogleMark } from "@/shared-sections/testimonials/components/atoms/GoogleMark";
 import { TestimonialList } from "@/shared-sections/testimonials/components/molecules/TestimonialList";
 import { getTranslations } from "next-intl/server";
 import { testimonialsData } from "@/data/shared-sections/testimonials";
@@ -35,14 +36,19 @@ export const Testimonials = async ({
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badge={
+              <ProofBadge
+                value={String(rating.score)}
+                stars={rating.score}
+                caption={`${rating.count} ${t("reviews")}`}
+              >
+                <GoogleMark src={google} />
+              </ProofBadge>
+            }
           >
-            {/* below md sits under the heading (row badge|button); beside it from md stacks vertically */}
-            <div className="grid justify-items-center gap-6 sm:grid-flow-col sm:items-center sm:justify-center sm:*:first:order-2 sm:*:last:order-1 md:max-xl:grid-flow-row md:max-xl:justify-items-start">
-              <Button href={ctaHref[variant].href} variant="secondary" pulse>
-                {t(ctaHref[variant].key)}
-              </Button>
-              <RatingBadge score={rating.score} count={rating.count} reviews={t("reviews")} logo={google} />
-            </div>
+            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+              {t(ctaHref[variant].key)}
+            </Button>
           </SectionHeader>
 
           <TestimonialList cards={cards} logo={google} />

@@ -13,8 +13,8 @@ export const testimonialsData = {
     viewAll: { key: "action.viewAll", href: "/about" },
     contact: { key: "action.contact", href: "#contact" },
   },
-  /* Google review badge: score plus review count with a + suffix */
-  rating: { score: `${company.googleScore}`, count: `${company.googleReviews}+` },
+  /* Google review badge: score (shown and starred) plus review count with a + suffix */
+  rating: { score: company.googleScore, count: `${company.googleReviews}+` },
   /* Google logo asset, rendered by the GoogleMark atom */
   google: "/images/google/google.webp",
   /* per-page groups of six, gender mixed; about reuses six picks */

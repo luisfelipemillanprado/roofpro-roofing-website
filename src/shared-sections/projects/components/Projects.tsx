@@ -1,4 +1,6 @@
+import { Hammer } from "lucide-react";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
+import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
@@ -9,7 +11,7 @@ import { projectsData } from "@/data/shared-sections/projects";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, items, viewer } = projectsData;
+const { heading, badge, ctaHref, items, viewer } = projectsData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
   const t = await getTranslations("project");
@@ -31,6 +33,11 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badge={
+              <ProofBadge value={badge.value} caption={t(badge.key)}>
+                <Hammer aria-hidden className="size-6.5 text-primary" />
+              </ProofBadge>
+            }
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

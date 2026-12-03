@@ -6,7 +6,7 @@ const sizes: Record<TextSize, string> = {
   lead: "text-lead leading-relaxed" /* section/page descriptions, footer tagline, shop tabs, legal page prose */,
   body: "text-body leading-relaxed" /* card body, buttons, navbar, footer, hero rating, contact phone, shop tab prose, product price unit, stock, rating and about pills */,
   caption:
-    "text-caption leading-relaxed" /* marquee, stat captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions */,
+    "text-caption leading-relaxed" /* marquee, stat and proof badge captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions */,
   note: "text-note leading-relaxed" /* hero availability badge, navbar locale code */,
   label: "text-label leading-relaxed" /* eyebrows, hero material labels */,
 };

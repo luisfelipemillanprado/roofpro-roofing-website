@@ -1,4 +1,6 @@
+import { ShoppingBag } from "lucide-react";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
+import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { ProductCardList } from "@/common/product-card-list/components/ProductCardList";
@@ -6,11 +8,14 @@ import { getTranslations } from "next-intl/server";
 import { productsData } from "@/data/shared-sections/products";
 import { shopProductsData } from "@/data/features/shop/products";
 import { formatPrice } from "@/utils/helpers/price";
+import { catalogRating } from "@/utils/helpers/rating";
 import type { ProductsProps } from "@/shared-sections/products/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, featured } = productsData;
+const { heading, badge, ctaHref, featured } = productsData;
 const { items } = shopProductsData;
+/* the badge rates the whole catalog the CTA leads to, not just the picks */
+const rating = catalogRating(items);
 
 export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }: ProductsProps) => {
   const t = await getTranslations("products");
@@ -44,6 +49,15 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badge={
+              <ProofBadge
+                value={String(rating.score)}
+                stars={rating.score}
+                caption={t(badge.key, { count: rating.reviews })}
+              >
+                <ShoppingBag aria-hidden className="size-6.5 text-primary" />
+              </ProofBadge>
+            }
           >
             <Button href={ctaHref.href} variant="secondary" pulse>
               {t(ctaHref.key)}
