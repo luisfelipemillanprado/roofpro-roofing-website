@@ -47,7 +47,7 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={score} logo={logo} caption={t(badge.key, { count: badge.count })} />}
+            badge={<RatingBadge score={score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref.href} variant="secondary" pulse>
               {t(ctaHref.key)}

@@ -1,3 +1,5 @@
+import { shopProductsData } from "@/data/features/shop/products";
+
 /* Products section: heading + CTA; cards from the shop catalog */
 export const productsData = {
   heading: {
@@ -8,8 +10,8 @@ export const productsData = {
   },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
-  /* rating badge caption: over N products, rounded down from the shop catalog's 71 */
-  badge: { key: "badge", count: 70 },
+  /* rating badge caption: the shop catalog's size with a + suffix, then its label by key */
+  badge: { key: "badge", count: `${shopProductsData.items.length}+` },
   /* teaser picks by slug: shingles lead, then a spread, since the catalog is ordered in blocks */
   featured: [
     "timberline-hdz-pewter-gray",
