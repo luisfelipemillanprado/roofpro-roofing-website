@@ -2,6 +2,9 @@
   "name": "roofpro",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
   "scripts": {
     "dev": "concurrently \"tsx i118builder/index.ts --watch\" \"next dev\"",
     "build": "tsx i118builder/index.ts && next build",
