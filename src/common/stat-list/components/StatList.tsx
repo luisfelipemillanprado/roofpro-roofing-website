@@ -4,14 +4,14 @@ import { Text } from "@/common/text/components/Text";
 import { TextNumber } from "@/common/text/components/TextNumber";
 import type { StatListProps } from "@/common/stat-list/types";
 
-/* stats: mobile grid; a single column from sm, two from lg, all content-width */
+/* stats: centered two-column grid (a full 2x2 from sm), a single column from md, two from lg */
 export const StatList = ({ stats }: StatListProps) => (
   <div
     className={clsx(
-      "grid grid-cols-2 gap-x-3 gap-y-7 sm:w-fit sm:grid-cols-1 md:gap-x-6 lg:grid-cols-[auto_auto]",
+      "grid grid-cols-2 gap-x-3 gap-y-7 sm:w-fit sm:gap-x-6 md:grid-cols-1 lg:grid-cols-[auto_auto]",
       stats.length === 4
         ? "[&>*:first-child]:col-span-2 sm:[&>*:first-child]:col-span-1 [&>*:last-child]:hidden sm:[&>*:last-child]:grid"
-        : "[&>*:first-child]:col-span-2 sm:[&>*:first-child]:col-span-1 lg:[&>*:last-child]:col-span-2",
+        : "[&>*:first-child]:col-span-2 sm:max-md:[&>*:first-child]:justify-center md:[&>*:first-child]:col-span-1 lg:[&>*:last-child]:col-span-2",
     )}
   >
     {stats.map(({ key, icon, value, label }) => (

@@ -36,12 +36,11 @@ export const Pitch = async ({ variant, tone = "base" }: PitchProps) => {
         <PitchWrapper
           heading={
             <SectionHeading
-              align="left"
+              align="center-until-md"
               eyebrow={t(`${variant}.eyebrow`)}
               title={t(`${variant}.titleLead`)}
               accent={t(`${variant}.titleAccent`)}
               description={t(`${variant}.description`)}
-              accentWrap="own-line"
             />
           }
           stats={<StatList stats={statItems} />}

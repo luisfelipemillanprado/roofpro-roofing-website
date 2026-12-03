@@ -7,11 +7,12 @@ export interface SectionHeadingProps {
   accent: string;
   description: string;
   size?: TitleSize; /* forwarded to Title */
-  align?: "left" | "center"; /* center: left on tablet; left: cluster from sm; omit: split bands, from lg */
+  align?:
+    | "left"
+    | "center"
+    | "center-until-md"; /* center: left on tablet; left: cluster from sm; center-until-md: centered while stacked, flush from md; omit: split bands, from lg */
   flushFrom?: "md"; /* stays centered while stacked, goes left-flush once the CTA sits beside it */
-  accentWrap?:
-    | "first-word-up"
-    | "own-line"; /* accent's first word ends line 1 when it fits / accent always opens line 2 */
+  accentWrap?: "first-word-up"; /* the accent's first word ends line 1 wherever it fits */
 }
 
 export interface SectionHeaderProps extends Pick<
