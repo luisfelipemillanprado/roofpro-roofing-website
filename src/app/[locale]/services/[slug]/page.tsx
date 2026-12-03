@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { routeMetadata } from "@/i18n/metadata";
 import { breadcrumbJsonLd } from "@/i18n/structured-data";
@@ -44,7 +44,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ServiceDetailPage({ params }: Props) {
   const { locale, slug } = await params;
-  setRequestLocale(locale as Locale);
 
   /* untrusted param -> resolve or 404 */
   const service = items.find((item) => item.slug === slug);

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { blurs } from "@/data/blurs";
-import type { GoogleMarkProps } from "@/shared-sections/testimonials/types";
+import type { GoogleMarkProps } from "@/common/google-mark/types";
 
 /* Google logo for the rating badge and card footer */
 export const GoogleMark = ({ src }: GoogleMarkProps) => (

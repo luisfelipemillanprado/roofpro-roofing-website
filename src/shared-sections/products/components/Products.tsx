@@ -1,16 +1,19 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { ProductCardList } from "@/common/product-card-list/components/ProductCardList";
 import { getTranslations } from "next-intl/server";
 import { productsData } from "@/data/shared-sections/products";
 import { shopProductsData } from "@/data/features/shop/products";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import { formatPrice } from "@/utils/helpers/price";
 import type { ProductsProps } from "@/shared-sections/products/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, featured } = productsData;
+const { heading, badge, ctaHref, featured } = productsData;
 const { items } = shopProductsData;
+const { logo } = googleRatingData;
 
 export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }: ProductsProps) => {
   const t = await getTranslations("products");
@@ -44,6 +47,8 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badgeSide="right"
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref.href} variant="secondary" pulse>
               {t(ctaHref.key)}

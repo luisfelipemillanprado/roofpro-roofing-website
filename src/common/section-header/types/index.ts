@@ -16,4 +16,6 @@ export interface SectionHeaderProps extends Pick<
   "eyebrow" | "title" | "accent" | "description"
 > {
   children: ReactNode; /* the call to action beside the heading */
+  badge?: ReactNode; /* social proof paired with the CTA */
+  badgeSide?: "left" | "right"; /* the badge's side of the CTA from sm (above/below it md–xl) */
 }

@@ -1,3 +1,5 @@
+import { company } from "@/data/site";
+
 /* Services section: ordered items (image), text by key */
 export const servicesData = {
   heading: {
@@ -6,6 +8,8 @@ export const servicesData = {
     titleAccent: "titleAccent",
     description: "description",
   },
+  /* rating badge: the Google score, 10+ (rounded down from the twelve below), then its label by key */
+  badge: { score: company.googleScore, key: "badge", count: "10+" },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/services" },

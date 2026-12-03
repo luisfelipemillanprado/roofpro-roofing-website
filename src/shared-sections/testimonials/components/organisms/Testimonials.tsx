@@ -1,14 +1,16 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
-import { RatingBadge } from "@/shared-sections/testimonials/components/molecules/RatingBadge";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { TestimonialList } from "@/shared-sections/testimonials/components/molecules/TestimonialList";
 import { getTranslations } from "next-intl/server";
 import { testimonialsData } from "@/data/shared-sections/testimonials";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { TestimonialsProps } from "@/shared-sections/testimonials/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, rating, google, items } = testimonialsData;
+const { heading, ctaHref, badge, items } = testimonialsData;
+const { logo } = googleRatingData;
 
 export const Testimonials = async ({
   variant,
@@ -35,17 +37,14 @@ export const Testimonials = async ({
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
-            {/* below md sits under the heading (row badge|button); beside it from md stacks vertically */}
-            <div className="grid justify-items-center gap-6 sm:grid-flow-col sm:items-center sm:justify-center sm:*:first:order-2 sm:*:last:order-1 md:max-xl:grid-flow-row md:max-xl:justify-items-start">
-              <Button href={ctaHref[variant].href} variant="secondary" pulse>
-                {t(ctaHref[variant].key)}
-              </Button>
-              <RatingBadge score={rating.score} count={rating.count} reviews={t("reviews")} logo={google} />
-            </div>
+            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+              {t(ctaHref[variant].key)}
+            </Button>
           </SectionHeader>
 
-          <TestimonialList cards={cards} logo={google} />
+          <TestimonialList cards={cards} logo={logo} />
         </div>
       </Container>
     </SectionWrapper>

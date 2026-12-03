@@ -2,7 +2,7 @@ import type { TextNumberProps, TextNumberSize } from "@/common/text/types";
 
 /* number size per tier */
 const sizes: Record<TextNumberSize, string> = {
-  base: "text-body leading-relaxed" /* inline numbers: testimonials rating */,
+  base: "text-body leading-relaxed" /* inline numbers: rating badges (testimonials, services, projects, products) */,
   price: "text-price leading-tight" /* product card price */,
   stat: "text-xl" /* 20px — pitch stats (all variants) + service-detail process stats */,
   headline: "text-headline sm:text-3xl" /* 30px from sm — About stats */,

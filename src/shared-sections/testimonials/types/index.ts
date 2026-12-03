@@ -27,14 +27,3 @@ export interface TestimonialListProps {
   cards: TestimonialCardItem[];
   logo: string;
 }
-
-export interface RatingBadgeProps {
-  score: string;
-  count: string;
-  reviews: string;
-  logo: string;
-}
-
-export interface GoogleMarkProps {
-  src: string;
-}

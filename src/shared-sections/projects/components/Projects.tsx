@@ -1,4 +1,5 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
@@ -6,10 +7,12 @@ import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/compon
 import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { projectsData } from "@/data/shared-sections/projects";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, items, viewer } = projectsData;
+const { heading, badge, ctaHref, items, viewer } = projectsData;
+const { logo } = googleRatingData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
   const t = await getTranslations("project");
@@ -31,6 +34,8 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
+            badgeSide="right"
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

@@ -14,7 +14,8 @@ const csp = [
   "base-uri 'self'",
   "form-action 'self'",
   "frame-ancestors 'none'",
-  "upgrade-insecure-requests",
+  /* dev serves plain http, where an upgraded redirect fails (the locale switch to /) */
+  ...(isDev ? [] : ["upgrade-insecure-requests"]),
   /* map style, tiles, glyphs and sprites: the host of styleUrl in data/shared-sections/service-areas.ts */
   "connect-src 'self' https://tiles.openfreemap.org",
   /* MapLibre's documented requirement for its worker */

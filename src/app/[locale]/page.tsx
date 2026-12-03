@@ -1,4 +1,4 @@
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { websiteJsonLd } from "@/i18n/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
@@ -19,8 +19,6 @@ type Props = {
 
 export default async function Home({ params }: Props) {
   const { locale } = await params;
-  /* Cache locale for static rendering */
-  setRequestLocale(locale as Locale);
   const t = await getTranslations("page-header.pages.home");
 
   return (
