@@ -177,7 +177,8 @@ i118builder/messages/  →  i118builder/index.ts  →  messages/{en,es}.json  �
   `.prettierignore`). **Do not edit them by hand** — edit the split sources and rebuild.
 - Rebuild with `pnpm i18n:build` (one-shot) or `pnpm dev` (watch mode). The builder is
   wired ahead of `next build`, and next-intl loads the generated file for the active locale
-  via [`src/i18n/request.ts`](src/i18n/request.ts).
+  via [`src/i18n/request.ts`](src/i18n/request.ts), which reads that locale from the
+  `[locale]` root param (`next/root-params`), so pages need no `setRequestLocale`.
 - **Only the `navbar` and `error` messages reach the browser:** the root layout hands
   `NextIntlClientProvider` those two namespaces, since the theme and language toggles and the
   error page are the only client components that translate. `global-error.tsx` has no layout,

@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { metadataFacts, routeMetadata } from "@/i18n/metadata";
 import { businessJsonLd } from "@/i18n/structured-data";
@@ -63,8 +63,6 @@ export default async function LocaleLayout({ children, params }: Props) {
     notFound();
   }
 
-  /* Cache locale for static rendering */
-  setRequestLocale(locale);
   /* the client only reads the navbar copy and the error page's; the rest stays on the server */
   const { navbar, error } = await getMessages();
 

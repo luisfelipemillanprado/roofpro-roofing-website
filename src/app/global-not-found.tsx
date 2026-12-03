@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { inter, jakarta } from "@/app/styles/fonts";
 import { NotFound } from "@/shared-sections/not-found/components/NotFound";
@@ -16,8 +16,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 /* unmatched urls: no layout above, so it brings its own html, styles and fonts */
 export default function GlobalNotFound() {
-  setRequestLocale(locale);
-
   return (
     <html lang={locale} className={`${inter.variable} ${jakarta.variable}`}>
       <body className="antialiased">
