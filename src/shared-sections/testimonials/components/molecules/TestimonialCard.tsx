@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Quote } from "lucide-react";
-import { GoogleMark } from "@/shared-sections/testimonials/components/atoms/GoogleMark";
+import { GoogleMark } from "@/common/google-mark/components/GoogleMark";
 import { Stars } from "@/common/stars/components/Stars";
 import { Text } from "@/common/text/components/Text";
 import { blurs } from "@/data/blurs";

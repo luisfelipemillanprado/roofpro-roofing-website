@@ -3,7 +3,7 @@
   "titleLead": "Suministro Premium",
   "titleAccent": "Pensado Para Durar",
   "description": "Explora productos de techado premium como las tejas asfálticas fabricadas para soportar clima severo, garantizar calidad perdurable y proteger inversiones.",
-  "badge": "{count, plural, one {# reseña de productos.} other {# reseñas de productos.}}",
+  "badge": "Más de {count} productos.",
   "action": {
     "viewAll": "Ver Más Productos"
   }

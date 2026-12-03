@@ -1,6 +1,5 @@
-import { Hammer } from "lucide-react";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
-import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
@@ -8,10 +7,12 @@ import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/compon
 import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { projectsData } from "@/data/shared-sections/projects";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, items, viewer } = projectsData;
+const { score, logo } = googleRatingData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
   const t = await getTranslations("project");
@@ -33,11 +34,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={
-              <ProofBadge value={badge.value} caption={t(badge.key)}>
-                <Hammer aria-hidden className="size-6.5 text-primary" />
-              </ProofBadge>
-            }
+            badge={<RatingBadge score={score} logo={logo} caption={t(badge.key, { count: badge.count })} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

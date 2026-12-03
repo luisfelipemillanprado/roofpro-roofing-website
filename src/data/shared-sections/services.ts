@@ -1,5 +1,3 @@
-import { company } from "@/data/site";
-
 /* Services section: ordered items (image), text by key */
 export const servicesData = {
   heading: {
@@ -8,8 +6,8 @@ export const servicesData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* proof badge beside the CTA: certified roofers figure, caption by key */
-  badge: { key: "badge", value: `${company.certifiedRoofers}+` },
+  /* rating badge caption: over N services, rounded down from the twelve below */
+  badge: { key: "badge", count: 10 },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/services" },

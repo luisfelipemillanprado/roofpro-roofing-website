@@ -8,8 +8,8 @@ export const projectsData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* proof badge beside the CTA: completed projects figure, caption by key */
-  badge: { key: "badge", value: `${company.projectsCompleted}+` },
+  /* rating badge caption: over N projects, the completed projects figure */
+  badge: { key: "badge", count: company.projectsCompleted },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/projects" },

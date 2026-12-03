@@ -1,16 +1,17 @@
-import { HardHat } from "lucide-react";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
-import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { servicesData } from "@/data/shared-sections/services";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { ServicesProps } from "@/shared-sections/services/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, items } = servicesData;
+const { score, logo } = googleRatingData;
 
 export const Services = async ({ variant, tone = "muted", limit }: ServicesProps) => {
   const t = await getTranslations("service");
@@ -34,11 +35,7 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={
-              <ProofBadge value={badge.value} caption={t(badge.key)}>
-                <HardHat aria-hidden className="size-6.5 text-primary" />
-              </ProofBadge>
-            }
+            badge={<RatingBadge score={score} logo={logo} caption={t(badge.key, { count: badge.count })} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

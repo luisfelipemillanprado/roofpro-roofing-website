@@ -27,7 +27,3 @@ export interface TestimonialListProps {
   cards: TestimonialCardItem[];
   logo: string;
 }
-
-export interface GoogleMarkProps {
-  src: string;
-}

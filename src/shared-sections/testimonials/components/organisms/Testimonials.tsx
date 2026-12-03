@@ -1,15 +1,16 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Button } from "@/common/call-to-actions/components/Button";
-import { ProofBadge } from "@/common/proof-badge/components/ProofBadge";
-import { GoogleMark } from "@/shared-sections/testimonials/components/atoms/GoogleMark";
+import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { TestimonialList } from "@/shared-sections/testimonials/components/molecules/TestimonialList";
 import { getTranslations } from "next-intl/server";
 import { testimonialsData } from "@/data/shared-sections/testimonials";
+import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { TestimonialsProps } from "@/shared-sections/testimonials/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, rating, google, items } = testimonialsData;
+const { heading, ctaHref, rating, items } = testimonialsData;
+const { score, logo } = googleRatingData;
 
 export const Testimonials = async ({
   variant,
@@ -36,22 +37,14 @@ export const Testimonials = async ({
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={
-              <ProofBadge
-                value={String(rating.score)}
-                stars={rating.score}
-                caption={`${rating.count} ${t("reviews")}`}
-              >
-                <GoogleMark src={google} />
-              </ProofBadge>
-            }
+            badge={<RatingBadge score={score} logo={logo} caption={`${rating.count} ${t("reviews")}`} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}
             </Button>
           </SectionHeader>
 
-          <TestimonialList cards={cards} logo={google} />
+          <TestimonialList cards={cards} logo={logo} />
         </div>
       </Container>
     </SectionWrapper>
