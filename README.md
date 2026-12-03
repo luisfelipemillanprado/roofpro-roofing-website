@@ -176,8 +176,10 @@ i118builder/messages/  →  i118builder/index.ts  →  messages/{en,es}.json  �
 - **Only the `navbar` and `error` messages reach the browser:** the root layout hands
   `NextIntlClientProvider` those two namespaces, since the theme and language toggles and the
   error page are the only client components that translate. `global-error.tsx` has no layout,
-  so it imports the `error` sources itself. Server components read every namespace; a new
-  client component that translates must add its namespace there.
+  so it imports the `error` sources itself. The shop catalog wraps its browser in its own
+  provider carrying only `shop-page.search.results`, the result count it announces. Server
+  components read every namespace; a new client component that translates must receive its
+  messages the same way.
 - **To add a locale:** add the `<locale>.json` sources under `i118builder/messages/`
   (mirroring the existing folder structure) and register the locale in
   [`src/i18n/routing.ts`](src/i18n/routing.ts).

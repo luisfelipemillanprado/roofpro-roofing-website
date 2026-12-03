@@ -10,7 +10,7 @@ export const IncludedPanel = ({ icon, title, description, items }: IncludedPanel
     <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
       <IconBadge icon={icon} size="feature" tone="muted" />
       <div className="grid gap-1.5">
-        <Title as="h3" size="feature" weight="bold" text={title} />
+        <Title as="h2" size="feature" weight="bold" text={title} />
         <Text size="body" tone="muted" text={description} />
       </div>
     </div>

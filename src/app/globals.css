@@ -418,6 +418,9 @@ html:has([data-mobile-menu]) {
 
 /* Outside any layer so it overrides components */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   [data-reveal] {
     opacity: 1;
     animation: none;

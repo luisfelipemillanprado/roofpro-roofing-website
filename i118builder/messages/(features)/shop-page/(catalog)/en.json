@@ -1,7 +1,9 @@
 {
+  "catalogTitle": "Product Catalog",
   "search": {
     "label": "Search Products",
-    "placeholder": "Search products, brands and more"
+    "placeholder": "Search products, brands and more",
+    "results": "{count, plural, one {# product found} other {# products found}}"
   },
   "sort": {
     "label": "Sort by",

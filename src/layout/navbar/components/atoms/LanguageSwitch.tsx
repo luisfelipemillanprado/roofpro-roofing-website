@@ -28,11 +28,12 @@ export const LanguageSwitch = () => {
       type="button"
       onClick={switchLocale}
       disabled={isPending}
-      aria-label={t("selectLanguage")}
+      /* the name opens with the code on the button, so voice control can say what it sees */
+      aria-label={t("selectLanguage", { current: locale.toUpperCase() })}
       title={localeNames[next]}
       className="group inline-grid h-9 grid-flow-col items-center gap-1.5 rounded-full border border-line bg-eclipse px-3 disabled:opacity-60"
     >
-      <Globe className="size-4.25 text-foreground transition-colors group-hover:text-primary" />
+      <Globe aria-hidden className="size-4.25 text-foreground transition-colors group-hover:text-primary" />
       <Text
         as="span"
         size="note"

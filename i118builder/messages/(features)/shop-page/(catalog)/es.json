@@ -1,7 +1,9 @@
 {
+  "catalogTitle": "Catálogo De Productos",
   "search": {
     "label": "Buscar Productos",
-    "placeholder": "Busca productos, marcas y más"
+    "placeholder": "Busca productos, marcas y más",
+    "results": "{count, plural, one {# producto encontrado} other {# productos encontrados}}"
   },
   "sort": {
     "label": "Ordenar",
