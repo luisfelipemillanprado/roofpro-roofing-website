@@ -41,6 +41,7 @@ export const Pitch = async ({ variant, tone = "base" }: PitchProps) => {
               title={t(`${variant}.titleLead`)}
               accent={t(`${variant}.titleAccent`)}
               description={t(`${variant}.description`)}
+              accentWrap="own-line"
             />
           }
           stats={<StatList stats={statItems} />}

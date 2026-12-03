@@ -9,6 +9,9 @@ export interface SectionHeadingProps {
   size?: TitleSize; /* forwarded to Title */
   align?: "left" | "center"; /* center: left on tablet; left: cluster from sm; omit: split bands, from lg */
   flushFrom?: "md"; /* stays centered while stacked, goes left-flush once the CTA sits beside it */
+  accentWrap?:
+    | "first-word-up"
+    | "own-line"; /* accent's first word ends line 1 when it fits / accent always opens line 2 */
 }
 
 export interface SectionHeaderProps extends Pick<

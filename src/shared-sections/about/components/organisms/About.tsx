@@ -63,6 +63,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
               title={t(heading.titleLead)}
               accent={t(heading.titleAccent)}
               description={t(heading.description, { name })}
+              accentWrap="first-word-up"
             />
           }
           points={<SellingPoints items={pointItems} />}

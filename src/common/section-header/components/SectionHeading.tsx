@@ -13,16 +13,20 @@ export const SectionHeading = ({
   size = "section",
   align,
   flushFrom,
+  accentWrap,
 }: SectionHeadingProps) => {
   const isCenter = align === "center";
+  const firstWordUp = accentWrap === "first-word-up";
   /* flushFrom row heading forces the accent onto its own line at lg for the two-line look */
-  const accentInline = flushFrom
+  const defaultInline = flushFrom
     ? "until-lg"
     : isCenter
       ? true
       : align === "left" && size === "banner"
         ? false
         : "until-lg";
+  /* first-word-up flows from sm, so that word ends line 1 only when it fits; own-line never joins */
+  const accentInline = accentWrap ? firstWordUp : defaultInline;
 
   return (
     /* gap-5.25 (not 5.5) absorbs the title's 1.3 half-leading, keeping the rhythm even */
@@ -41,9 +45,11 @@ export const SectionHeading = ({
       {/* title sets the width; description wraps within it, never wider */}
       <div
         className={clsx(
-          "grid w-fit gap-5.25 sm:max-w-113",
+          "grid w-fit gap-5.25",
+          /* first-word-up widens the title so that word fits beside the lead: 500px, 552px from lg */
+          firstWordUp ? "sm:max-w-125 lg:max-w-138" : "sm:max-w-113",
           /* the banner title grows to 48px at lg, where its two lines need ~600px */
-          size === "banner" ? "lg:max-w-150" : "lg:max-w-126",
+          !firstWordUp && (size === "banner" ? "lg:max-w-150" : "lg:max-w-126"),
           /* the copy hugs the start; only a centered heading hands the row its alignment back */
           "justify-self-start",
           isCenter && "sm:justify-self-auto",
