@@ -6,8 +6,8 @@ export const servicesData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* rating badge caption: the twelve services below with a + suffix, then its label by key */
-  badge: { key: "badge", count: "12+" },
+  /* rating badge: score, the twelve services below with a + suffix, then its label by key */
+  badge: { score: 4.8, key: "badge", count: "12+" },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/services" },

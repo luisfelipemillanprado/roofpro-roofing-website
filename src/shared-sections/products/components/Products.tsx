@@ -13,7 +13,7 @@ import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, featured } = productsData;
 const { items } = shopProductsData;
-const { score, logo } = googleRatingData;
+const { logo } = googleRatingData;
 
 export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }: ProductsProps) => {
   const t = await getTranslations("products");
@@ -47,7 +47,7 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref.href} variant="secondary" pulse>
               {t(ctaHref.key)}

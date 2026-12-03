@@ -10,7 +10,7 @@ import type { TestimonialsProps } from "@/shared-sections/testimonials/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, ctaHref, badge, items } = testimonialsData;
-const { score, logo } = googleRatingData;
+const { logo } = googleRatingData;
 
 export const Testimonials = async ({
   variant,
@@ -37,7 +37,7 @@ export const Testimonials = async ({
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

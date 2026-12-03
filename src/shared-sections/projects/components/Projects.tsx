@@ -12,7 +12,7 @@ import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, items, viewer } = projectsData;
-const { score, logo } = googleRatingData;
+const { logo } = googleRatingData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
   const t = await getTranslations("project");
@@ -34,7 +34,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

@@ -11,7 +11,7 @@ import type { ServicesProps } from "@/shared-sections/services/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, items } = servicesData;
-const { score, logo } = googleRatingData;
+const { logo } = googleRatingData;
 
 export const Services = async ({ variant, tone = "muted", limit }: ServicesProps) => {
   const t = await getTranslations("service");
@@ -35,7 +35,7 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

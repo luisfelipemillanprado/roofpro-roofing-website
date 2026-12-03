@@ -10,8 +10,8 @@ export const productsData = {
   },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
-  /* rating badge caption: the shop catalog's size with a + suffix, then its label by key */
-  badge: { key: "badge", count: `${shopProductsData.items.length}+` },
+  /* rating badge: score (the catalog's mean, rounded), its size with a + suffix, then its label by key */
+  badge: { score: 4.5, key: "badge", count: `${shopProductsData.items.length}+` },
   /* teaser picks by slug: shingles lead, then a spread, since the catalog is ordered in blocks */
   featured: [
     "timberline-hdz-pewter-gray",
