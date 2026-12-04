@@ -1,4 +1,4 @@
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import type { HeroActionsProps } from "@/common/hero-actions/types";
 
 /* hero band CTA pair: primary + ghost; stacked md–xl, where the showcase narrows the column */

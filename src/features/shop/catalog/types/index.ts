@@ -1,4 +1,4 @@
-import type { ProductCardItem } from "@/common/product-card-list/types";
+import type { ProductCardItem } from "@/common/product-card/types";
 import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 import type { shopCatalogData } from "@/data/features/shop/catalog";
 

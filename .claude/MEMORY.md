@@ -5,10 +5,9 @@ Project decisions, historical context, and pending work. Conventions live in
 
 ## Current Project State
 
-- The visual e2e suite covers the **dark theme only**: `src/app/[locale]/layout.tsx` sets
-  `defaultTheme: "dark"` with `enableSystem: false`, so Playwright's `colorScheme: "light"`
-  reaches the form controls but never the app. Light-theme changes need a browser pass.
-- Footer privacy and terms links are still placeholders until those pages exist.
+- The visual e2e suite covers the **light theme only**: `src/app/[locale]/layout.tsx` sets
+  `defaultTheme: "light"` with `enableSystem: false`, so Playwright's `colorScheme` reaches
+  the form controls but never the app. Dark-theme changes need a browser pass.
 - `ServiceAreas` ships both as the `/areas` page and as a section on service detail pages.
 - The contact `EmailForm` posts to `src/app/api/contact/route.ts` (Node.js runtime), which
   sends via Amazon SES and is bot-hardened (honeypot, time-trap, origin check, in-memory
@@ -38,9 +37,8 @@ Project decisions, historical context, and pending work. Conventions live in
   the site is live, every slug or route rename needs its own 308 in `next.config.ts`**, one
   entry per locale (`/x` and `/es/x`), because the App Router does not localize redirects.
 - Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
-  section (the source of truth) — MobileMenu dialog semantics, focus-visible rings,
-  ProjectViewer focus trap/restore, nav `aria-current`, skip-to-content link. Don't restate
-  the detail here; update the skill.
+  section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav
+  `aria-current`, skip-to-content link. Don't restate the detail here; update the skill.
 
 ## Important Decisions
 

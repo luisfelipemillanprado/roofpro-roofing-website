@@ -5,18 +5,18 @@ description: Use when adding, editing, translating, or reviewing EN/ES site copy
 
 # Updating Copy
 
-All translatable text lives in the split sources under `i118builder/messages/`; the
+All translatable text lives in the split sources under `i18n-builder/messages/`; the
 `messages/{en,es}.json` files are generated and gitignored — never edit them.
 
 ## Locating the right source file
 
 Namespaces map to folders; parenthesized group folders are stripped from the namespace:
 
-| Namespace   | Source folder                              |
-| ----------- | ------------------------------------------ |
-| `navbar`    | `i118builder/messages/(global)/navbar/`    |
-| `service`   | `i118builder/messages/(sections)/service/` |
-| `shop-page` | `i118builder/messages/(pages)/shop-page/`  |
+| Namespace  | Source folder                                       |
+| ---------- | --------------------------------------------------- |
+| `navbar`   | `i18n-builder/messages/(global)/navbar/`            |
+| `services` | `i18n-builder/messages/(shared-sections)/services/` |
+| `shop`     | `i18n-builder/messages/(features)/shop/`            |
 
 Each namespace folder holds one `en.json` and one `es.json`.
 
@@ -52,4 +52,4 @@ When asked to review copy rather than write it, sweep section by section and rep
 ## Adding a locale
 
 Add `<locale>.json` files mirroring the existing folder structure under
-`i118builder/messages/`, then register the locale in `src/i18n/routing.ts`.
+`i18n-builder/messages/`, then register the locale in `src/i18n/routing.ts`.

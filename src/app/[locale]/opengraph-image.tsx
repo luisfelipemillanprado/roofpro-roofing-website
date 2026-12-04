@@ -6,7 +6,7 @@ import sharp from "sharp";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { metadataFacts, shareImage } from "@/i18n/metadata";
+import { metadataFacts, shareImage } from "@/seo/metadata";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { company } from "@/data/site";
 

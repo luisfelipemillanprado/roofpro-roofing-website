@@ -22,7 +22,7 @@ The coding conventions Claude follows in this repo are documented in
   (flat config), **Prettier** (+ `prettier-plugin-tailwindcss`), **Husky** + **lint-staged**,
   **commitlint** (conventional commits).
 - **pnpm** (`packageManager: pnpm@10.33.0`) as the package manager; a custom i18n builder
-  (`i118builder`) runs on `tsx`.
+  (`i18n-builder`) runs on `tsx`.
 
 ## Architecture
 
@@ -33,22 +33,23 @@ tiers. A slice's **tier folder** (not an inner `organisms/` folder) determines t
 - `shared-sections/` — organisms reused by **two or more** routes.
 - `layout/` — app-shell chrome (navbar, footer, floating-contact).
 - `features/<route>/` — organisms specific to a **single** route.
-- `carousel/` — self-contained carousel engine (types).
 - `utils/` — non-component code that is not data: `utils/hooks/` (every custom hook, filed by
-  the slice its imports belong to) and `utils/helpers/` (pure functions).
+  the slice its imports belong to; `utils/hooks/carousel/` is the self-contained carousel
+  engine) and `utils/helpers/` (pure functions).
 - `data/` — non-translatable data and metadata (company facts, image paths, icons, keys).
-- `i18n/` — internationalization config and helpers.
+- `i18n/` — internationalization config (routing, request, navigation).
+- `seo/` — page metadata and schema.org JSON-LD builders.
 - `app/` — Next.js routing and page composition.
 
 ### Enforced boundaries
 
 Architectural boundaries are defined and verified by
 [`.dependency-cruiser.cjs`](.dependency-cruiser.cjs) and checked with `pnpm arch`
-(which cruises `src` and `i118builder`). The rules currently enforced are:
+(which cruises `src` and `i18n-builder`). The rules currently enforced are:
 
 - `common/` must not import from `shared-sections/`, `layout/`, `features/`, or `app/`.
-- `carousel/` must not import from any app tier (`common/`, `shared-sections/`,
-  `features/`, `layout/`, `app/`, `data/`, `i18n/`).
+- `utils/hooks/carousel/` must not import from any app tier (`common/`,
+  `shared-sections/`, `features/`, `layout/`, `app/`, `data/`, `i18n/`, `seo/`).
 - `shared-sections/` must not import from `features/` or `app/`.
 - `layout/` must not import from `features/` or `app/`.
 - A `features/<a>/` slice must not import from another `features/<b>/`.
@@ -73,16 +74,16 @@ that file and `pnpm arch` are the source of truth — do not infer a rule that i
   route consumes it. Do not create shared abstractions preemptively.
 
 ```
-i118builder/
+i18n-builder/
   index.ts                       # builder: compiles split sources → messages/{en,es}.json
   messages/
-    metadata/                    # per-route page metadata
-    (global)/                    # navbar, footer, floating-contact
+    (global)/                    # navbar, footer, floating-contact, contact-email,
+                                 #   metadata (per-route page metadata)
     (shared-sections)/           # about, contact, faq, marquee, page-header, pitch,
-                                 #   products, project, result, service, service-area,
-                                 #   testimonial
-    (features)/                  # service-detail, shop-page
-      shop-page/                 # split to mirror src/data/features/shop/:
+                                 #   products, projects, results, services, service-areas,
+                                 #   testimonials
+    (features)/                  # service-detail, shop
+      shop/                      # split to mirror src/data/features/shop/:
         (products)/              #   catalog, units, availability
         (catalog)/               #   categories, sort, search
         (product-detail)/        #   detail
@@ -119,9 +120,9 @@ src/
   shared-sections/<slice>/components/   # organisms reused by ≥2 routes (services, pitch, …)
   layout/<slice>/components/            # app-shell chrome (navbar, footer, floating-contact)
   features/<route>/components/          # route-only organisms (shop, service-detail, projects)
-  carousel/                      # self-contained carousel engine (types)
   utils/
     hooks/<slice>/useX.ts        # every custom hook, filed by the slice its imports belong to
+    hooks/carousel/              # self-contained carousel engine: hooks + types
     helpers/<file>.ts            # pure functions (price formatting)
   data/
     site.ts                      # company facts (company)
@@ -129,12 +130,13 @@ src/
     global/layout.ts             # navbar / footer / floating-contact shell data
     global/backdrops.ts          # backdrop masks: section textures tiled at a fixed scale, the footer roof
     shared-sections/<section>.ts # per-section metadata (icons, image paths, keys)
-    pages/<route>.ts             # route-specific section data (service-detail)
+    features/service-detail.ts   # service detail sections data
     features/shop/<file>.ts      # shop catalog + product-detail data
   i18n/
     routing.ts                   # locales, defaultLocale, localePrefix: "as-needed"
     request.ts                   # getRequestConfig (loads the generated messages)
     navigation.ts                # locale-aware Link / usePathname / useRouter
+  seo/
     metadata.ts                  # locale-aware page metadata helpers
     structured-data.ts           # schema.org JSON-LD: the business, the site, products, breadcrumbs
   proxy.ts                       # Next.js 16 middleware (next-intl routing)
@@ -143,7 +145,7 @@ src/
 
 ## Content model & i18n
 
-Non-translatable data lives in `src/data/`; translatable copy lives in `i118builder/`.
+Non-translatable data lives in `src/data/`; translatable copy lives in `i18n-builder/`.
 The two are linked by **semantic keys**, never by array index.
 
 - `key` and `slug` are data identity — they belong to `src/data/`.
@@ -159,20 +161,20 @@ The two are linked by **semantic keys**, never by array index.
 ### The i18n build pipeline
 
 ```
-i118builder/messages/  →  i118builder/index.ts  →  messages/{en,es}.json  →  next-intl
+i18n-builder/messages/  →  i18n-builder/index.ts  →  messages/{en,es}.json  →  next-intl
 ```
 
-- **Sources** are the split JSON under `i118builder/messages/`, one file per locale
+- **Sources** are the split JSON under `i18n-builder/messages/`, one file per locale
   (`en.json`, `es.json`) inside each namespace folder — these are what you edit.
-- [`i118builder/index.ts`](i118builder/index.ts) collects every `*.json`, **strips folder
+- [`i18n-builder/index.ts`](i18n-builder/index.ts) collects every `*.json`, **strips folder
   segments wrapped in parentheses** (`(global)`, `(shared-sections)`, `(features)` are
   organizational groups and do **not** appear in the namespace), nests the remaining
   segments, deep-merges per locale, and writes `messages/<locale>.json`. So
-  `(shared-sections)/service/en.json` → namespace `service`;
-  `(features)/shop-page/en.json` → namespace `shop-page`.
+  `(shared-sections)/services/en.json` → namespace `services`;
+  `(features)/shop/en.json` → namespace `shop`.
 - A namespace that outgrows one file splits into **parenthesized subfolders**, which merge
-  back into the same namespace: `shop-page/(products)/en.json` mirrors
-  `src/data/features/shop/products.ts` and still yields `shop-page.catalog.…`.
+  back into the same namespace: `shop/(products)/en.json` mirrors
+  `src/data/features/shop/products.ts` and still yields `shop.catalog.…`.
 - `messages/en.json` and `messages/es.json` are **generated and gitignored** (also in
   `.prettierignore`). **Do not edit them by hand** — edit the split sources and rebuild.
 - Rebuild with `pnpm i18n:build` (one-shot) or `pnpm dev` (watch mode). The builder is
@@ -183,10 +185,10 @@ i118builder/messages/  →  i118builder/index.ts  →  messages/{en,es}.json  �
   `NextIntlClientProvider` those two namespaces, since the theme and language toggles and the
   error page are the only client components that translate. `global-error.tsx` has no layout,
   so it imports the `error` sources itself. The shop catalog wraps its browser in its own
-  provider carrying only `shop-page.search.results`, the result count it announces. Server
+  provider carrying only `shop.search.results`, the result count it announces. Server
   components read every namespace; a new client component that translates must receive its
   messages the same way.
-- **To add a locale:** add the `<locale>.json` sources under `i118builder/messages/`
+- **To add a locale:** add the `<locale>.json` sources under `i18n-builder/messages/`
   (mirroring the existing folder structure) and register the locale in
   [`src/i18n/routing.ts`](src/i18n/routing.ts).
 
@@ -301,7 +303,7 @@ i18n builder first, so a clean clone works without a separate build step.
 ## Quality gates
 
 - **`pnpm knip`** flags unused files, dependencies and exports. Entry points (Next.js
-  pages, `src/proxy.ts`, `src/i18n/request.ts`, the `i118builder`) are auto-detected;
+  pages, `src/proxy.ts`, `src/i18n/request.ts`, the `i18n-builder`) are auto-detected;
   [`knip.json`](knip.json) adds a single ignore, `.claude/**` (Claude Code tooling).
 - **`pnpm arch`** ([`.dependency-cruiser.cjs`](.dependency-cruiser.cjs)) validates the tier
   boundaries listed above plus no-circular and no-unresolvable, resolving `@/*` through
@@ -331,12 +333,12 @@ If you invoke `tsc` directly, run `pnpm i18n:build` first so the generated `mess
 
 ## Customizing for the Client
 
-- **Copy / translations:** edit the split JSON in `i118builder/messages/`. Adding a locale:
+- **Copy / translations:** edit the split JSON in `i18n-builder/messages/`. Adding a locale:
   see [Content model & i18n](#content-model--i18n).
 - **Company details:** edit `company` in [`src/data/site.ts`](src/data/site.ts) (name,
   phone, WhatsApp, email, address, figures).
-- **Section content (icons / images / keys):** edit `src/data/shared-sections/*`,
-  `src/data/pages/*` and `src/data/features/shop/*`.
+- **Section content (icons / images / keys):** edit `src/data/shared-sections/*` and
+  `src/data/features/*`.
 - **Navigation & shell:** edit [`src/data/global/layout.ts`](src/data/global/layout.ts)
   (navbar links, footer columns, floating-contact actions).
 - **Brand colors / fonts:** edit the `@theme` block in
@@ -385,5 +387,5 @@ conventions live in [`.claude/rules/`](.claude/rules/) (architecture, code style
 components, styling, images, data & i18n, copy, accessibility) and repeatable workflows in
 [`.claude/skills/`](.claude/skills/) (verifying-changes, updating-copy, responsive-review,
 accessibility-review). Browser-facing checks use MCP servers as development-time tooling —
-Playwright for navigation, interaction and responsive checks, and Chrome DevTools for
-debugging, inspection and performance. These are not project dependencies.
+Chrome DevTools for navigation, responsive checks, debugging, inspection and performance,
+and Next DevTools for the dev server's own diagnostics. These are not project dependencies.

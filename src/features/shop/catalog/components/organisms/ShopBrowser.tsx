@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { SearchBar } from "@/features/shop/catalog/components/molecules/SearchBar";
 import { CategoryStrip } from "@/features/shop/catalog/components/molecules/CategoryStrip";
 import { SortDropdown } from "@/features/shop/catalog/components/molecules/SortDropdown";
-import { ProductCardList } from "@/common/product-card-list/components/ProductCardList";
+import { ProductCardList } from "@/common/product-card/components/ProductCardList";
 import { useShopResults } from "@/utils/hooks/shop/useShopResults";
 import type { ShopBrowserProps } from "@/features/shop/catalog/types";
 
@@ -19,7 +19,7 @@ export const ShopBrowser = ({
   sortLabel,
   sortOptions,
 }: ShopBrowserProps) => {
-  const t = useTranslations("shop-page.search");
+  const t = useTranslations("shop.search");
   const [category, setCategory] = useState(categories[0]!.key);
   /* query is what the box holds; search is what the list has been told to use */
   const [query, setQuery] = useState("");

@@ -13,8 +13,8 @@ const { categories, sortOrder } = shopCatalogData;
 
 /* shop catalog: search, sort and category chips over the product grid */
 export const ShopCatalog = async ({ tone = "base" }: ShopCatalogProps) => {
-  const t = await getTranslations("shop-page");
-  const { "shop-page": shop } = await getMessages();
+  const t = await getTranslations("shop");
+  const { shop } = await getMessages();
   /* resolve: data literals + i18n labels */
   const items = shopProductsData.items.map((product) => ({
     slug: product.slug,
@@ -47,7 +47,7 @@ export const ShopCatalog = async ({ tone = "base" }: ShopCatalogProps) => {
         {/* the hero h1 leads straight to the product h3s, so the outline gets the missing h2 */}
         <Title as="h2" text={t("catalogTitle")} visuallyHidden />
         {/* the result count is counted in the browser, so only its message travels there */}
-        <NextIntlClientProvider messages={{ "shop-page": { search: { results: shop.search.results } } }}>
+        <NextIntlClientProvider messages={{ shop: { search: { results: shop.search.results } } }}>
           <ShopBrowser
             items={items}
             categories={categoryItems}

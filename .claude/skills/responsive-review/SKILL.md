@@ -5,14 +5,13 @@ description: Use when Roofpro pages need on-screen review in the browser - respo
 
 # Responsive Review
 
-Browser-based visual review using the MCP tooling (Playwright MCP for navigation,
-interaction and screenshots; Chrome DevTools MCP for debugging and performance). These are
-development-time tools, never project dependencies.
+Browser-based visual review using the Chrome DevTools MCP (navigation, screenshots,
+debugging and performance). It is a development-time tool, never a project dependency.
 
 ## Setup
 
 - Review against the dev server on `http://localhost:3000` (`pnpm dev` if not running).
-- The site is EN at `/` and ES at `/es`; dark is the **default** theme, light is opt-in
+- The site is EN at `/` and ES at `/es`; light is the **default** theme, dark is opt-in
   via the navbar toggle.
 
 ## Review matrix
@@ -22,7 +21,7 @@ Cover every combination relevant to the change:
 | Axis     | Values                                         |
 | -------- | ---------------------------------------------- |
 | Viewport | 1280×800 (desktop) · 412×915 (Pixel 7, mobile) |
-| Theme    | dark (default) · light                         |
+| Theme    | light (default) · dark                         |
 | Locale   | `/` (EN) · `/es` (ES)                          |
 
 Scroll each reviewed page top to bottom so lazy `next/image` loads and reveal animations

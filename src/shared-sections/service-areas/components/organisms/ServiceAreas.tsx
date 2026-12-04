@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { Container } from "@/common/container/components/Container";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/components/ViewerProvider";
@@ -13,7 +13,7 @@ import type { ServiceAreasProps } from "@/shared-sections/service-areas/types";
 const { heading, ctaHref, viewer, offices, map } = serviceAreasData;
 
 export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
-  const t = await getTranslations("service-area");
+  const t = await getTranslations("service-areas");
   /* two sources joined by key: photo and pin here, name and address from company */
   const branches = offices.map((office) => ({ ...office, ...company.offices[office.key] }));
   /* the tile reads the same pair the pin does, as a title over its description */

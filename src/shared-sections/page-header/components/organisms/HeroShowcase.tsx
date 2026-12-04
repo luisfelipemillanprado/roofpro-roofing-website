@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { MailPen, ShoppingBag } from "lucide-react";
 import { Text } from "@/common/text/components/Text";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { HeroMaterialCards } from "@/shared-sections/page-header/components/molecules/HeroMaterialCards";
 import type { HeroShowcaseProps } from "@/shared-sections/page-header/types";

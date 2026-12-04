@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Container } from "@/common/container/components/Container";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/components/ViewerProvider";
 import { resultsData } from "@/data/shared-sections/results";
@@ -12,7 +12,7 @@ const { heading, ctaHref, items, viewer } = resultsData;
 
 /* finished jobs that show how one material looks once installed */
 export const Results = async ({ category, tone = "base", limit }: ResultsProps) => {
-  const t = await getTranslations("result");
+  const t = await getTranslations("results");
   const pool = items.filter((item) => item.categories.some((material) => material === category));
   /* data: order + image; text by key */
   const cards = pool.slice(0, limit).map((item) => ({

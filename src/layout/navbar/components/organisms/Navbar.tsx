@@ -1,7 +1,7 @@
 import { Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Logo } from "@/common/logo/components/Logo";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { Text } from "@/common/text/components/Text";
 import { ThemeToggle } from "@/layout/navbar/components/atoms/ThemeToggle";
 import { LanguageSwitch } from "@/layout/navbar/components/atoms/LanguageSwitch";

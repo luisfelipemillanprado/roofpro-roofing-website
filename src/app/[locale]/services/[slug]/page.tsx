@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { routeMetadata } from "@/i18n/metadata";
-import { breadcrumbJsonLd } from "@/i18n/structured-data";
+import { routeMetadata } from "@/seo/metadata";
+import { breadcrumbJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const service = items.find((item) => item.slug === slug);
   if (!service) return {};
-  const t = await getTranslations({ locale: locale as Locale, namespace: "service" });
+  const t = await getTranslations({ locale: locale as Locale, namespace: "services" });
   const tm = await getTranslations({ locale: locale as Locale, namespace: "metadata.pages.serviceDetail" });
   const td = await getTranslations({ locale: locale as Locale, namespace: "service-detail" });
   /* the service with its city for the title, the page intro for the description; both feed the share card */
@@ -50,7 +50,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   if (!service) notFound();
 
   /* title split from the shared section, detail copy from the page namespace */
-  const t = await getTranslations("service");
+  const t = await getTranslations("services");
   const td = await getTranslations("service-detail");
 
   return (

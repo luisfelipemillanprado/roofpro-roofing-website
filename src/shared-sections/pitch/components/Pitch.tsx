@@ -1,9 +1,9 @@
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { PitchWrapper } from "@/common/pitch-wrapper/components/PitchWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { StatList } from "@/common/stat-list/components/StatList";
-import { IconCardList } from "@/common/icon-card-list/components/IconCardList";
+import { IconCardList } from "@/common/icon-card/components/IconCardList";
 import { getTranslations } from "next-intl/server";
 import { pitchData } from "@/data/shared-sections/pitch";
 import type { PitchProps } from "@/shared-sections/pitch/types";
