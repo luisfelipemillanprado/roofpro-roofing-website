@@ -20,11 +20,12 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
   const cards = items.slice(0, limit).map((service) => ({
     key: service.key,
     image: service.image,
-    href: `/services/${service.slug}`,
+    /* home arrows lead to the services page; the services page opens each detail */
+    href: variant === "viewAll" ? ctaHref.viewAll.href : `/services/${service.slug}`,
     title: t(`items.${service.key}.title`),
     description: t(`items.${service.key}.description`),
   }));
-  const viewDetails = t("action.viewDetails");
+  const actionLabel = variant === "viewAll" ? t("action.viewServices") : t("action.viewDetails");
 
   return (
     <SectionWrapper id="services" tone={tone} backdrop="shingles">
@@ -42,12 +43,12 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
             </Button>
           </SectionHeader>
 
-          {/* the arrow opens the service detail, so the href comes from the card behind the index */}
+          {/* the mosaic item carries no href, so the arrow reads it from the card behind the index */}
           <MosaicList
             cards={cards}
             pattern="centered"
             renderAction={(card, index) => (
-              <ArrowLink href={cards[index]!.href} label={`${card.title} ${viewDetails}`} pulse />
+              <ArrowLink href={cards[index]!.href} label={`${card.title} ${actionLabel}`} pulse />
             )}
           />
         </div>
