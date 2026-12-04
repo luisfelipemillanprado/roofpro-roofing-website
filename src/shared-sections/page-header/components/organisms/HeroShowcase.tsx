@@ -8,7 +8,7 @@ import type { HeroShowcaseProps } from "@/shared-sections/page-header/types";
 
 const { showcase } = pageHeaderData;
 
-/* hero side panel: fanned cards + a banner, both keyed by variant (desktop only) */
+/* hero side panel: fanned cards + a banner, both keyed by variant (from md) */
 export const HeroShowcase = async ({ cta, variant }: HeroShowcaseProps) => {
   const t = await getTranslations("page-header");
   const items = showcase.materials[variant].map((material) => ({
@@ -31,10 +31,10 @@ export const HeroShowcase = async ({ cta, variant }: HeroShowcaseProps) => {
         ) : (
           <ShoppingBag aria-hidden className="size-7 text-primary" />
         )}
-        {/* divider stays from lg even while the label is hidden */}
+        {/* divider stays even while the label is hidden */}
         <div className="h-9 w-px bg-white/15" />
-        {/* label hides while the banner is too narrow, returns when it fits */}
-        <div className="hidden gap-1 xl:grid">
+        {/* label returns from lg, where the two-card fan leaves it room */}
+        <div className="hidden gap-1 lg:grid">
           <Text
             as="p"
             size="body"
