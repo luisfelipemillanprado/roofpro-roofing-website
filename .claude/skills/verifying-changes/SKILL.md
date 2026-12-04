@@ -15,8 +15,8 @@ is green.
    files, so `tsc`/`next build` fail without them.
 2. **`pnpm lint`** — ESLint flat config (`eslint-config-next` + `eslint-config-prettier`).
 3. **`pnpm check`** — Knip (dead files/exports/deps) + dependency-cruiser (tier
-   boundaries, no cycles, no unresolvable). Both must stay green. `knip.json` intentionally
-   ignores `src/carousel/**` and the embla dependencies.
+   boundaries, no cycles, no unresolvable). Both must stay green. `knip.json` only ignores
+   `.claude/**`.
 4. **`pnpm build`** — compiles messages, then the production build (this is also the
    TypeScript check; there is no standalone typecheck script).
 5. **Visual e2e** — only when UI/styling/copy changed:

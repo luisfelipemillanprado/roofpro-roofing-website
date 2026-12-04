@@ -1,6 +1,6 @@
 ---
 paths:
-  - "i118builder/messages/**"
+  - "i18n-builder/messages/**"
 ---
 
 # Copy

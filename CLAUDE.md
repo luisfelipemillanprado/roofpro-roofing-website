@@ -43,5 +43,6 @@ content-wiring model, theming, and scripts** — do not duplicate the README.
 Development uses external MCP servers as tooling — they are **not** Roofpro dependencies,
 so never add packages to `package.json` to represent them:
 
-- **Playwright MCP** — navigation, interaction, and responsive checks.
-- **Chrome DevTools MCP** — debugging, inspection, and performance.
+- **Chrome DevTools MCP** — navigation, responsive checks, debugging, inspection, and
+  performance.
+- **Next DevTools MCP** — the dev server's routes, errors and logs.
