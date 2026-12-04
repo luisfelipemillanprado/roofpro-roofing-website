@@ -58,6 +58,7 @@ export const Title = ({
             "block",
             accentInline && "sm:inline",
             accentInline === "until-lg" && "md:block lg:inline",
+            accentInline === "until-md" && "md:block",
             accentTones[accentTone],
           )}
         >

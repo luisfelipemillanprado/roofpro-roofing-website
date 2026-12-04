@@ -13,6 +13,9 @@ export interface TitleProps {
   text: string;
   accent?: string;
   accentTone?: TitleAccentTone;
-  accentInline?: boolean | "until-lg"; /* true: joins from sm; until-lg: joins only on tablet */
+  accentInline?:
+    | boolean
+    | "until-lg"
+    | "until-md"; /* true: joins from sm; until-lg: joins only on tablet; until-md: joins sm–md only */
   visuallyHidden?: boolean; /* outline only: read by screen readers, never drawn */
 }
