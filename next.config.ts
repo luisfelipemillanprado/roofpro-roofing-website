@@ -34,6 +34,8 @@ const nextConfig: NextConfig = {
   experimental: {
     /* root layout sits under [locale], so unmatched urls need app/global-not-found.tsx */
     globalNotFound: true,
+    /* since 16.5 next dev writes an upgrade block to AGENTS.md unless this is off */
+    agentUpgrade: false,
   },
   /* no X-Powered-By: the stack is nobody's business */
   poweredByHeader: false,
