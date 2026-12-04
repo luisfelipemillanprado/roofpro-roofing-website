@@ -1,8 +1,11 @@
-/* section and footer backdrops: the mask each pattern paints in the text color */
+/* section and footer backdrops: the mask each pattern paints, per theme (a dark twin is smoothed, grained, softer) */
 export const backdropsData = {
-  octagonal: "/images/backdrops/octagonal.webp",
-  interlocking: "/images/backdrops/interlocking.webp",
-  shingles: "/images/backdrops/shingles.webp",
-  pantiles: "/images/backdrops/pantiles.webp",
-  roof: "/images/backdrops/roof.webp",
+  octagonal: { light: "/images/backdrops/octagonal.webp", dark: "/images/backdrops/octagonal-dark.webp" },
+  interlocking: {
+    light: "/images/backdrops/interlocking.webp",
+    dark: "/images/backdrops/interlocking-dark.webp",
+  },
+  shingles: { light: "/images/backdrops/shingles.webp", dark: "/images/backdrops/shingles.webp" },
+  pantiles: { light: "/images/backdrops/pantiles.webp", dark: "/images/backdrops/pantiles.webp" },
+  roof: { light: "/images/backdrops/roof.webp", dark: "/images/backdrops/roof.webp" },
 } as const;
