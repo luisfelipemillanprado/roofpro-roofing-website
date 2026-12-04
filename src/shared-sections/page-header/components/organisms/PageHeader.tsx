@@ -41,9 +41,9 @@ export const PageHeader = async ({
 
   return (
     <HeroWrapper id={id} image={src} imageAlt={t(altKey)}>
-      <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto]">
+      <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_auto]">
         {/* grid-cols-1 (minmax(0,1fr)) keeps nowrap text from widening the column */}
-        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120 md:max-[1440px]:ml-5">
+        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120">
           <Reveal delay={0.05}>
             <AvailabilityBadge label={t(badgeKey, { city: badgeCity })} />
           </Reveal>
@@ -81,8 +81,8 @@ export const PageHeader = async ({
           </Reveal>
         </div>
 
-        {/* material teaser: lg and up, revealing more cards as the width grows */}
-        <div className="hidden lg:block">
+        {/* material teaser: md and up, revealing more cards as the width grows */}
+        <div className="hidden md:block">
           <HeroShowcase cta={showcaseCta} variant={image === "shop" ? "shop" : "default"} />
         </div>
       </div>

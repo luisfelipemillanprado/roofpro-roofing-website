@@ -16,7 +16,7 @@ export const ErrorView = ({ retry }: ErrorViewProps) => {
   return (
     /* decorative background: the copy carries the meaning */
     <HeroWrapper image={image.src} imageAlt="">
-      <div className="grid grid-cols-1 justify-items-start gap-6.5 sm:max-w-120 md:max-[1440px]:ml-5">
+      <div className="grid grid-cols-1 justify-items-start gap-6.5 sm:max-w-120">
         <Title
           as="h1"
           size="display"

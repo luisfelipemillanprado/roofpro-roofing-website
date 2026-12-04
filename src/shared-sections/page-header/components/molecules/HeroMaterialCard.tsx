@@ -6,9 +6,9 @@ import type { HeroMaterialCardProps } from "@/shared-sections/page-header/types"
 
 /* fan placement per card index: size, tilt, overlap and reveal breakpoint (central shows first) */
 const positions: Record<number, string> = {
-  0: "hidden xl:block h-68 w-64 -rotate-6 mt-6 -mr-14 z-10",
-  1: "h-72 w-68 -rotate-3 mt-12 z-30",
-  2: "hidden 2xl:block h-68 w-64 rotate-6 -ml-14 z-20",
+  0: "hidden lg:block h-68 w-64 -rotate-6 mt-6 -mr-14 z-10",
+  1: "h-72 w-68 xl:-rotate-3 mt-12 z-30" /* upright md–xl; tilts from xl */,
+  2: "hidden xl:block h-68 w-64 rotate-6 -ml-14 z-20",
 };
 
 /* full bleed image tile: badge on top, description on the bottom scrim; central card links out */

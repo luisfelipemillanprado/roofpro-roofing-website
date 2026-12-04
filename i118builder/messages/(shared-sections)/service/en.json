@@ -6,6 +6,7 @@
   "badge": "services.",
   "action": {
     "viewAll": "View All Services",
+    "viewServices": "View Services",
     "contact": "Contact Us Now",
     "viewDetails": "View More Details"
   },
