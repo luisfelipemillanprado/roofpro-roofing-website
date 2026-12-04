@@ -1,9 +1,9 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
-import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
+import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { servicesData } from "@/data/shared-sections/services";
 import { googleRatingData } from "@/data/shared-sections/google-rating";
@@ -14,7 +14,7 @@ const { heading, badge, ctaHref, items } = servicesData;
 const { logo } = googleRatingData;
 
 export const Services = async ({ variant, tone = "muted", limit }: ServicesProps) => {
-  const t = await getTranslations("service");
+  const t = await getTranslations("services");
   /* data: order + image; text by key */
   /* limit: home summary, full on /services */
   const cards = items.slice(0, limit).map((service) => ({

@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { websiteJsonLd } from "@/i18n/structured-data";
+import { websiteJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";

@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
-import { absoluteUrl } from "@/i18n/metadata";
+import { absoluteUrl } from "@/seo/metadata";
 import { layoutData } from "@/data/global/layout";
 import { servicesData } from "@/data/shared-sections/services";
 import { shopProductsData } from "@/data/features/shop/products";

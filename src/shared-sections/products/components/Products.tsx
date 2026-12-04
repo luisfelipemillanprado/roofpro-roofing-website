@@ -1,8 +1,8 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
-import { ProductCardList } from "@/common/product-card-list/components/ProductCardList";
+import { Button } from "@/common/call-to-action/components/Button";
+import { ProductCardList } from "@/common/product-card/components/ProductCardList";
 import { getTranslations } from "next-intl/server";
 import { productsData } from "@/data/shared-sections/products";
 import { shopProductsData } from "@/data/features/shop/products";
@@ -17,7 +17,7 @@ const { logo } = googleRatingData;
 
 export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }: ProductsProps) => {
   const t = await getTranslations("products");
-  const tShop = await getTranslations("shop-page");
+  const tShop = await getTranslations("shop");
   /* teaser of the shop catalog: product data and labels read from the shop on purpose */
   /* limit: how many of the picks a route shows; flatMap drops a slug the catalog no longer carries */
   const products = featured

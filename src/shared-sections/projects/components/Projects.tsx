@@ -1,10 +1,10 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/components/ViewerProvider";
-import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
+import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { projectsData } from "@/data/shared-sections/projects";
 import { googleRatingData } from "@/data/shared-sections/google-rating";
@@ -15,7 +15,7 @@ const { heading, badge, ctaHref, items, viewer } = projectsData;
 const { logo } = googleRatingData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
-  const t = await getTranslations("project");
+  const t = await getTranslations("projects");
   /* data: order + image; text by key */
   /* limit+offset: home first six, about next six, full on /projects */
   const cards = items.slice(offset, limit == null ? undefined : offset + limit).map((project) => ({

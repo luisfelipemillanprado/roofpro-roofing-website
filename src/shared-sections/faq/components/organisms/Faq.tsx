@@ -1,6 +1,6 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { FaqList } from "@/shared-sections/faq/components/molecules/FaqList";
 import { getTranslations } from "next-intl/server";
 import { faqData } from "@/data/shared-sections/faq";

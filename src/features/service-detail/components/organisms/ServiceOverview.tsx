@@ -17,7 +17,7 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
   if (!item) return null;
 
   const t = await getTranslations("service-detail");
-  const ts = await getTranslations("service");
+  const ts = await getTranslations("services");
   const ta = await getTranslations("about");
   /* per-service checklists */
   const included = t.raw(`items.${item.key}.included`) as string[];

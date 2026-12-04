@@ -2,7 +2,7 @@
 
 import { createContext, use, useState } from "react";
 import { Expand } from "lucide-react";
-import { IconButton } from "@/common/call-to-actions/components/IconButton";
+import { IconButton } from "@/common/call-to-action/components/IconButton";
 import { ImageViewer } from "@/common/image-viewer/components/ImageViewer";
 import type { ViewerProviderProps, ViewerExpandButtonProps } from "@/common/image-viewer/types";
 

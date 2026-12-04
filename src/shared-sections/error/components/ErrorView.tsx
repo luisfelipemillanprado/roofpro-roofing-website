@@ -2,8 +2,8 @@ import { useTranslations } from "next-intl";
 import { HeroWrapper } from "@/common/hero-wrapper/components/HeroWrapper";
 import { Title } from "@/common/title/components/Title";
 import { Text } from "@/common/text/components/Text";
-import { Button } from "@/common/call-to-actions/components/Button";
-import { ActionButton } from "@/common/call-to-actions/components/ActionButton";
+import { Button } from "@/common/call-to-action/components/Button";
+import { ActionButton } from "@/common/call-to-action/components/ActionButton";
 import { errorData } from "@/data/shared-sections/error";
 import type { ErrorViewProps } from "@/shared-sections/error/types";
 

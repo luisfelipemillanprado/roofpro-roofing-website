@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { Media } from "@/common/media/components/Media";

@@ -6,7 +6,7 @@ import { Media } from "@/common/media/components/Media";
 import { MediaVideo } from "@/common/media-video/components/MediaVideo";
 import { CarouselViewer } from "@/common/carousel-viewer/components/CarouselViewer";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
-import { IconButton } from "@/common/call-to-actions/components/IconButton";
+import { IconButton } from "@/common/call-to-action/components/IconButton";
 import type { ShowreelPlayerProps } from "@/shared-sections/showreel/types";
 
 /* the mosaic plus the viewer its discs open; a reel is heavy, so none mounts until asked */

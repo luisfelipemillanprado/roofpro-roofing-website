@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { routeMetadata } from "@/i18n/metadata";
-import { breadcrumbJsonLd, productJsonLd } from "@/i18n/structured-data";
+import { routeMetadata } from "@/seo/metadata";
+import { breadcrumbJsonLd, productJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
-import { ProductOverview } from "@/features/shop/detail/components/organisms/ProductOverview";
-import { ProductInfo } from "@/features/shop/detail/components/organisms/ProductInfo";
+import { ProductOverview } from "@/features/shop/product-detail/components/organisms/ProductOverview";
+import { ProductInfo } from "@/features/shop/product-detail/components/organisms/ProductInfo";
 import { Results } from "@/shared-sections/results/components/Results";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   const product = items.find((item) => item.slug === slug);
   if (!product) return {};
-  const t = await getTranslations({ locale: locale as Locale, namespace: "shop-page" });
+  const t = await getTranslations({ locale: locale as Locale, namespace: "shop" });
   /* the page copy feeds both the head and its share card */
   const copy = {
     title: t(`items.${product.slug}.title`),
@@ -48,7 +48,7 @@ export default async function ProductDetailPage({ params }: Props) {
   if (!product) notFound();
 
   const t = await getTranslations("page-header.pages.shop");
-  const tp = await getTranslations("shop-page");
+  const tp = await getTranslations("shop");
 
   return (
     <>

@@ -21,7 +21,7 @@ const atTime = (time: string) => new Date(`1970-01-01T${time}:00Z`);
 
 export const Footer = async () => {
   const t = await getTranslations("footer");
-  const tService = await getTranslations("service");
+  const tService = await getTranslations("services");
   const format = await getFormatter();
 
   /* top links: route from data, label by key */

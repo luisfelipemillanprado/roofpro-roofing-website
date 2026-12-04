@@ -1,2 +1,2 @@
-/* side-effect css plus svg and image asset imports */
+/* side-effect css imports */
 declare module "*.css";

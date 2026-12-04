@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { useSelectedSnap } from "@/utils/hooks/carousel/useSelectedSnap";
-import type { Carousel, CarouselOptions } from "@/carousel/types";
+import type { Carousel, CarouselOptions } from "@/utils/hooks/carousel/types";
 
 /* carousel state: a looping track stepped by hand */
 export const useCarousel = ({ startSnap = 0 }: CarouselOptions = {}): Carousel => {

@@ -1,6 +1,6 @@
 import { SectionHeader } from "@/common/section-header/components/SectionHeader";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { Button } from "@/common/call-to-actions/components/Button";
+import { Button } from "@/common/call-to-action/components/Button";
 import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { TestimonialList } from "@/shared-sections/testimonials/components/molecules/TestimonialList";
 import { getTranslations } from "next-intl/server";
@@ -18,7 +18,7 @@ export const Testimonials = async ({
   group,
   backdrop = "shingles",
 }: TestimonialsProps) => {
-  const t = await getTranslations("testimonial");
+  const t = await getTranslations("testimonials");
   /* data: the page's group set (avatar + order); text by key */
   const cards = items[group].map((testimonial) => ({
     key: testimonial.key,

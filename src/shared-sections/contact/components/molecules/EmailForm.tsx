@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, type SubmitEvent } from "react";
-import { ActionButton } from "@/common/call-to-actions/components/ActionButton";
+import { ActionButton } from "@/common/call-to-action/components/ActionButton";
 import type { EmailFormProps, EmailFormStatus } from "@/shared-sections/contact/types";
 
 /* client island: only the form needs state, keeping the section server-rendered */

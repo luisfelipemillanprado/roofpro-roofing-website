@@ -6,7 +6,7 @@ build/
 # Dependencies
 node_modules/
 
-# Generated i18n messages (produced by i118builder)
+# Generated i18n messages (produced by i18n-builder)
 messages/*.json
 
 # Lockfiles

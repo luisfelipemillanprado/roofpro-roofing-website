@@ -1,6 +1,6 @@
 import { Media } from "@/common/media/components/Media";
 import { Text } from "@/common/text/components/Text";
-import { ArrowLink } from "@/common/call-to-actions/components/ArrowLink";
+import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
 import { LiveDot } from "@/common/animations/components/LiveDot";
 import type { HeroMaterialCardProps } from "@/shared-sections/page-header/types";
 

@@ -6,14 +6,14 @@
     "node": ">=20.9.0"
   },
   "scripts": {
-    "dev": "concurrently \"tsx i118builder/index.ts --watch\" \"next dev\"",
-    "build": "tsx i118builder/index.ts && next build",
-    "i18n:build": "tsx i118builder/index.ts",
+    "dev": "concurrently \"tsx i18n-builder/index.ts --watch\" \"next dev\"",
+    "build": "tsx i18n-builder/index.ts && next build",
+    "i18n:build": "tsx i18n-builder/index.ts",
     "start": "next start",
     "lint": "eslint",
     "knip": "knip",
-    "arch": "depcruise src i118builder",
-    "check": "knip && depcruise src i118builder",
+    "arch": "depcruise src i18n-builder",
+    "check": "knip && depcruise src i18n-builder",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky"

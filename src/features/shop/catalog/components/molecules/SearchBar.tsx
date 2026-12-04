@@ -1,5 +1,5 @@
 import { TextSearch } from "lucide-react";
-import { SearchButton } from "@/common/call-to-actions/components/SearchButton";
+import { SearchButton } from "@/common/call-to-action/components/SearchButton";
 import type { SearchBarProps } from "@/features/shop/catalog/types";
 
 /* store bar: the field has no box of its own, so the border, the height and the ring live here */

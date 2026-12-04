@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import type { EmblaApi } from "@/carousel/types";
+import type { EmblaApi } from "@/utils/hooks/carousel/types";
 
 /* which slide is showing; the viewer reads it for the caption and to dim the neighbours */
 export const useSelectedSnap = (emblaApi: EmblaApi | undefined, startSnap = 0) => {

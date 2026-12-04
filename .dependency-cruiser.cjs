@@ -10,10 +10,10 @@ module.exports = {
     },
     {
       name: "carousel-stays-pure",
-      comment: "carousel/ is a self-contained engine; it must not import from any app tier",
+      comment: "the carousel hooks are a self-contained engine; they must not import from any app tier",
       severity: "error",
-      from: { path: "^src/(?:utils/hooks/)?carousel/" },
-      to: { path: "^src/(common|shared-sections|features|layout|app|data|i18n)/" },
+      from: { path: "^src/utils/hooks/carousel/" },
+      to: { path: "^src/(common|shared-sections|features|layout|app|data|i18n|seo)/" },
     },
     {
       name: "shared-sections-no-features",
@@ -39,10 +39,10 @@ module.exports = {
     {
       /* the nested halves share one feature name, so the cross-feature rule cannot see them */
       name: "shop-catalog-detail-split",
-      comment: "the shop catalog and detail halves must stay independent",
+      comment: "the shop catalog and product-detail halves must stay independent",
       severity: "error",
-      from: { path: "^src/features/shop/(catalog|detail)/" },
-      to: { path: "^src/features/shop/(catalog|detail)/", pathNot: "^src/features/shop/$1/" },
+      from: { path: "^src/features/shop/(catalog|product-detail)/" },
+      to: { path: "^src/features/shop/(catalog|product-detail)/", pathNot: "^src/features/shop/$1/" },
     },
     {
       name: "features-no-app",

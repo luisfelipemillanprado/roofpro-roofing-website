@@ -7,8 +7,8 @@ import { routing } from "@/i18n/routing";
 import { company } from "@/data/site";
 import { inter, jakarta } from "@/app/styles/fonts";
 import { ErrorView } from "@/shared-sections/error/components/ErrorView";
-import en from "../../i118builder/messages/(shared-sections)/error/en.json";
-import es from "../../i118builder/messages/(shared-sections)/error/es.json";
+import en from "../../i18n-builder/messages/(shared-sections)/error/en.json";
+import es from "../../i18n-builder/messages/(shared-sections)/error/es.json";
 import "./globals.css";
 
 /* only the error copy ships with this file, not the whole catalog */
