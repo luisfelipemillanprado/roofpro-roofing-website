@@ -28,5 +28,5 @@ paths:
   composition.
 - **No `backdrop-blur` / `backdrop-filter` on in-page content** — it flickers constantly on
   the animated pages. Use an opaque tint (e.g. `bg-white/10`) instead; layer hints
-  (`transform-gpu`, `will-change`) make it worse. (The fixed navbar bar and open mobile-menu
-  overlay keep theirs — approved exception.)
+  (`transform-gpu`, `will-change`) make it worse. (The fixed navbar bar, the open mobile-menu
+  overlay and the `Modal` scrim keep theirs — approved exceptions.)

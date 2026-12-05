@@ -20,21 +20,20 @@ Project decisions, historical context, and pending work. Conventions live in
 - Contact data is the real company's (designbuilderroofs.com) under the Roofpro brand: phone,
   WhatsApp (305) 206-9717, address and hours are real; the email `info@roofpro.com` and the
   four `roofpro` social handles are the brand's names and may not exist yet.
-- Company facts in `src/data/site.ts` (name, phone, email, address, figures) are template
-  sample values. See the README "Customizing for the Client" section for where to edit.
+- Kept by decision even where the real company differs: `/areas` keeps its six sample
+  offices, `yearsExperience` stays 25 and the footer shows no license number. See the README
+  "Customizing for the Client" section for where to edit.
 - `company.siteUrl` is the Vercel domain `https://roofpro-roofing-website.vercel.app` for
   now; it feeds `metadataBase`, so a custom domain only changes that one value.
 
 ## Pending work
 
-- 58 of the 71 shop products still show other products' photos in their gallery. Wire a
-  folder's own `-2` to `-5` as soon as it holds five shots, as metal and four shingles
-  already do.
-- `next.config.ts` kept redirects for seven renamed paths (`/gallery` and six shop slugs).
-  They were dropped because the site has never been published: no domain, sitemap, robots
-  or deployment, no internal link pointed at any old path, and a stale redirect shadows a
-  future route of the same name, since redirects are matched before the filesystem. **Once
-  the site is live, every slug or route rename needs its own 308 in `next.config.ts`**, one
+- 30 of the 71 shop products still show other products' photos in their gallery. Wire a
+  folder's own `-2` to `-5` as soon as it holds five shots, as the other 41 already do.
+- `next.config.ts` holds no redirects: the seven renamed paths (`/gallery` and six shop
+  slugs) were dropped before the site was published, since a stale redirect shadows a
+  future route of the same name (redirects are matched before the filesystem). **The site
+  is live now, so every slug or route rename needs its own 308 in `next.config.ts`**, one
   entry per locale (`/x` and `/es/x`), because the App Router does not localize redirects.
 - Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
   section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav

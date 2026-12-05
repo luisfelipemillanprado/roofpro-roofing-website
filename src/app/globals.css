@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Light theme variant (light:); dark is the default, so it needs none */
+/* Light theme variant (light:); dark is the CSS base, so it needs none */
 @custom-variant light (&:where(.light, .light *));
 
 @theme {
@@ -32,7 +32,6 @@
   --color-steel: oklch(0.2954 0.0237 246.15); /* → --surface-panel (dark) */
   --color-slate-deep: oklch(0.3262 0.024 243.72); /* → scrollbar thumb */
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
-
   /* Neutrals — light theme */
   --color-ash: oklch(0.6177 0.0066 239.88); /* #828689 → --surface-chip (light), a notch softer */
   --color-stone: oklch(0.4837 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
@@ -176,7 +175,7 @@
   --radius-pill: var(--radius-xl); /* label pills: too short for a badge radius to read flat */
 }
 
-/* Dark theme (default); .theme-dark pins it on a subtree (navbar) */
+/* Dark theme (CSS base); .theme-dark pins it on a subtree (navbar) */
 :root,
 .theme-dark {
   color-scheme: dark;
@@ -195,7 +194,7 @@
   --title-accent: var(--heading-accent); /* unchanged here: only the light theme darkens the title */
 }
 
-/* Light theme */
+/* Light theme (app default, set by next-themes) */
 .light {
   color-scheme: light;
   --surface-base: var(--color-linen); /* page + section background */

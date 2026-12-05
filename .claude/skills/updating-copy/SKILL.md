@@ -37,8 +37,8 @@ Each namespace folder holds one `en.json` and one `es.json`.
    node .claude/skills/updating-copy/scripts/check-parity.mjs
    ```
 
-6. `pnpm build` — message keys are type-checked against the generated `en.json` shape via
-   `src/global.d.ts`, so a missing/renamed key fails here.
+6. `pnpm exec tsc --noEmit` — message keys are type-checked against the generated `en.json`
+   shape via `src/global.d.ts`, so a missing/renamed key fails here.
 
 ## Reviewing existing copy
 
