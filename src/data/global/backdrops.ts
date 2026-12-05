@@ -5,7 +5,7 @@ export const backdropsData = {
     light: "/images/backdrops/interlocking.webp",
     dark: "/images/backdrops/interlocking-dark.webp",
   },
-  shingles: { light: "/images/backdrops/shingles.webp", dark: "/images/backdrops/shingles.webp" },
-  pantiles: { light: "/images/backdrops/pantiles.webp", dark: "/images/backdrops/pantiles.webp" },
+  shingles: { light: "/images/backdrops/shingles.webp", dark: "/images/backdrops/shingles-dark.webp" },
+  pantiles: { light: "/images/backdrops/pantiles.webp", dark: "/images/backdrops/pantiles-dark.webp" },
   roof: { light: "/images/backdrops/roof.webp", dark: "/images/backdrops/roof.webp" },
 } as const;
