@@ -6,7 +6,7 @@ export const company = {
   logo: "/images/logo/logo.webp",
   name: "Roofpro",
   phone: "(305) 628-9696",
-  /* hero: availability badge city + social-proof rating count */
+  /* hero: availability badge city + social-proof customers count */
   city: "MIAMI, FL" /* hand-cased uppercase for the badge */,
   customersServed: 1500,
   /* marquee: years-in-business figure */
@@ -46,8 +46,9 @@ export const company = {
   weekdayHours: { open: "07:00", close: "16:00" },
   saturdayHours: null,
   sundayHours: null,
-  /* footer credits: the site the builder credit links to */
+  /* footer credits: the builder the credit names and the site it links to */
+  builderName: "Remiux LLC",
   builderHref: "https://remiux.com",
   /* floating contact: whatsapp deep link */
   whatsappHref: "https://wa.me/13052069717",
-};
+} as const;

@@ -20,7 +20,7 @@
   "warranty": {
     "lifetime": "De Por Vida",
     "limitedYears": "Límite {years, plural, one {# Año} other {# Años}}",
-    "store": "Roofpro {years, plural, one {# Año} other {# Años}}"
+    "store": "{name} {years, plural, one {# Año} other {# Años}}"
   },
   "spec": {
     "size": "Medidas",

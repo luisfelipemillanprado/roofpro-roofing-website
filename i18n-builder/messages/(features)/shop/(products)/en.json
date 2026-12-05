@@ -20,7 +20,7 @@
   "warranty": {
     "lifetime": "Lifetime Limited",
     "limitedYears": "{years} Year Limited",
-    "store": "{years} Year Roofpro"
+    "store": "{years} Year {name}"
   },
   "spec": {
     "size": "Size",

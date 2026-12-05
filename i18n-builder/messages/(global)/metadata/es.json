@@ -1,24 +1,24 @@
 {
-  "title": "Roofpro — Techado de Calidad y Confiable en Miami, FL",
-  "titleTemplate": "%s | Roofpro",
-  "description": "Roofpro ofrece techado duradero y confiable en Miami, FL para hogares y negocios, con más de {years} años de experiencia y más de {projects} proyectos completados.",
-  "ogTitle": "Roofpro — Techado de Calidad y Confiable en Miami, FL",
+  "title": "{name} — Techado de Calidad y Confiable en Miami, FL",
+  "titleTemplate": "%s | {name}",
+  "description": "{name} ofrece techado duradero y confiable en Miami, FL para hogares y negocios, con más de {years} años de experiencia y más de {projects} proyectos completados.",
+  "ogTitle": "{name} — Techado de Calidad y Confiable en Miami, FL",
   "ogDescription": "Creamos techos con precisión y cuidado. Más de {years} años de experiencia protegiendo hogares y negocios.",
   "pages": {
     "about": {
       "title": "Nosotros",
-      "description": "Conoce Roofpro: más de {years} años de experiencia en techado confiable y duradero, un equipo de profesionales licenciados y valores que guían cada proyecto que realizamos."
+      "description": "Conoce {name}: más de {years} años de experiencia en techado confiable y duradero, un equipo de profesionales licenciados y valores que guían cada proyecto que realizamos."
     },
     "services": {
       "title": "Servicios de Techado en Miami, FL",
-      "description": "Descubre la gama completa de servicios de techado residencial y comercial de Roofpro: reparaciones, instalaciones, sistemas de alta eficiencia, canaletas y más, todos respaldados por garantía de mano de obra."
+      "description": "Descubre la gama completa de servicios de techado residencial y comercial de {name}: reparaciones, instalaciones, sistemas de alta eficiencia, canaletas y más, todos respaldados por garantía de mano de obra."
     },
     "serviceDetail": {
       "title": "{service} en Miami, FL"
     },
     "projects": {
       "title": "Nuestros Proyectos",
-      "description": "Explora los proyectos de techado residencial y comercial más recientes de Roofpro: retechados, sistemas de techo plano, reemplazos de tejas y techos metálicos en toda la región."
+      "description": "Explora los proyectos de techado residencial y comercial más recientes de {name}: retechados, sistemas de techo plano, reemplazos de tejas y techos metálicos en toda la región."
     },
     "shop": {
       "title": "Tienda",
@@ -26,19 +26,19 @@
     },
     "areas": {
       "title": "Áreas de Servicio",
-      "description": "Encuentra las oficinas de Roofpro en toda Miami en nuestro mapa interactivo, con equipos confiables de techado residencial y comercial siempre cerca de cada vecindario."
+      "description": "Encuentra las oficinas de {name} en toda Miami en nuestro mapa interactivo, con equipos confiables de techado residencial y comercial siempre cerca de cada vecindario."
     },
     "privacy": {
       "title": "Política de Privacidad",
-      "description": "Qué hace el sitio de Roofpro con tu información: el único campo que pide el formulario, por qué se lee tu IP, quién más ve una consulta y qué guarda el sitio en tu navegador."
+      "description": "Qué hace el sitio de {name} con tu información: el único campo que pide el formulario, por qué se lee tu IP, quién más ve una consulta y qué guarda el sitio en tu navegador."
     },
     "terms": {
       "title": "Términos de Uso",
-      "description": "Los términos de uso del sitio de Roofpro: aquí no hay presupuestos, la tienda es un catálogo y no una caja, y un presupuesto escrito manda sobre cualquier trabajo."
+      "description": "Los términos de uso del sitio de {name}: aquí no hay presupuestos, la tienda es un catálogo y no una caja, y un presupuesto escrito manda sobre cualquier trabajo."
     },
     "accessibility": {
       "title": "Declaración de Accesibilidad",
-      "description": "Cómo construye Roofpro este sitio para lectores de pantalla, teclado y movimiento reducido, dónde se queda corto y cómo avisarnos si algo te bloquea."
+      "description": "Cómo construye {name} este sitio para lectores de pantalla, teclado y movimiento reducido, dónde se queda corto y cómo avisarnos si algo te bloquea."
     }
   }
 }

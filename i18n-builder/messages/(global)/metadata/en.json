@@ -1,24 +1,24 @@
 {
-  "title": "Roofpro — Quality & Reliable Roofing Services in Miami, FL",
-  "titleTemplate": "%s | Roofpro",
-  "description": "Roofpro delivers durable, reliable roofing in Miami, FL for homes and businesses, backed by {years}+ years of experience and {projects}+ completed projects.",
-  "ogTitle": "Roofpro — Quality & Reliable Roofing Services in Miami, FL",
+  "title": "{name} — Quality & Reliable Roofing Services in Miami, FL",
+  "titleTemplate": "%s | {name}",
+  "description": "{name} delivers durable, reliable roofing in Miami, FL for homes and businesses, backed by {years}+ years of experience and {projects}+ completed projects.",
+  "ogTitle": "{name} — Quality & Reliable Roofing Services in Miami, FL",
   "ogDescription": "Crafting roofs with precision and care. {years}+ years of experience protecting homes and businesses.",
   "pages": {
     "about": {
       "title": "About Us",
-      "description": "Learn about Roofpro: {years}+ years of reliable roofing experience, a team of licensed professionals, and the values that guide every project we deliver."
+      "description": "Learn about {name}: {years}+ years of reliable roofing experience, a team of licensed professionals, and the values that guide every project we deliver."
     },
     "services": {
       "title": "Roofing Services in Miami, FL",
-      "description": "Explore Roofpro's full range of residential and commercial roofing services: repairs, installation, energy-efficient systems, gutters and more, backed by a workmanship warranty."
+      "description": "Explore {name}'s full range of residential and commercial roofing services: repairs, installation, energy-efficient systems, gutters and more, backed by a workmanship warranty."
     },
     "serviceDetail": {
       "title": "{service} in Miami, FL"
     },
     "projects": {
       "title": "Our Projects",
-      "description": "Browse Roofpro's recent residential and commercial roofing projects: re-roofs, flat-roof systems, shingle replacements and metal roofing across the region."
+      "description": "Browse {name}'s recent residential and commercial roofing projects: re-roofs, flat-roof systems, shingle replacements and metal roofing across the region."
     },
     "shop": {
       "title": "Shop",
@@ -26,19 +26,19 @@
     },
     "areas": {
       "title": "Service Areas",
-      "description": "Find Roofpro's branch offices across Miami on an interactive map, with reliable residential and commercial roofing crews close to every neighborhood."
+      "description": "Find {name}'s branch offices across Miami on an interactive map, with reliable residential and commercial roofing crews close to every neighborhood."
     },
     "privacy": {
       "title": "Privacy Policy",
-      "description": "What the Roofpro website does with your information: the one field the contact form asks for, why your IP is read, who else sees an enquiry, and what the site stores in your browser."
+      "description": "What the {name} website does with your information: the one field the contact form asks for, why your IP is read, who else sees an enquiry, and what the site stores in your browser."
     },
     "terms": {
       "title": "Terms of Use",
-      "description": "The terms for using the Roofpro website: nothing here is a quote, the shop is a catalogue rather than a checkout, and a written estimate governs any job."
+      "description": "The terms for using the {name} website: nothing here is a quote, the shop is a catalogue rather than a checkout, and a written estimate governs any job."
     },
     "accessibility": {
       "title": "Accessibility Statement",
-      "description": "How Roofpro builds this site for screen readers, keyboards and reduced motion, where it still falls short, and how to tell us when something blocks you."
+      "description": "How {name} builds this site for screen readers, keyboards and reduced motion, where it still falls short, and how to tell us when something blocks you."
     }
   }
 }
