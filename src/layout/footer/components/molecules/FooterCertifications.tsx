@@ -13,7 +13,7 @@ export const FooterCertifications = ({ items }: FooterCertificationsProps) => (
           fill
           sizes="60px"
           placeholder="blur"
-          blurDataURL={blurs.logo}
+          blurDataURL={blurs.mark}
           className="object-contain"
         />
       </span>

@@ -1,10 +1,12 @@
 /* Blur placeholders per image type (string src has no auto-blur) */
 export const blurs = {
-  /* brand badge — logo */
-  logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABZElEQVR4nAXBy07bQBQA0HvtO2N7PPYMODSJUSsBRVSwYFepi3484gO66EsCpY0QrdIQt4kTO7Yzj56DWutpURRXk8n4Y5rKD4h4AQCh9/5n0zT3i8XirqqqByqK4lIpdct4fAkYcg/Ygnc5gD/inL9WSp0BQEfTsnzPKHpHPE2QxBOA/wOuL8H1jnN0WutCCHFOUqpTRI4Rk4s4yl4cQND1u78Hs2UIwz8iCpIk0cRYWsUs2UwlsTLvhPXof21YvWxi6g8+8mBPAsSIVCJXExGMro+35Xlea+sRZqHYfQe2/70Nk9ZYYZ3Z05k0cJG15U1eXY2TJvMOUGaiZ0au0LDmeQfB9mCRlHlux9ixEbZKOnMCznMKjQ2ETW2X/tg3/rHu2if6Ops95gM7fsPYKyVRhB7i1A84DhBP0aw/t8O39bL+Qp/mq3kWyOitVnoU8SxEYIFFJGeXftjN1uv64WW1mf8HPNWcsfYkXPsAAAAASUVORK5CYII=",
-  /* dark blue-grey — content imagery */
+  /* brand badge — the current logo, downscaled */
+  logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgklEQVR42k3Bu0tbYRgH4N/7nS85l0jrBS9QOjWmkv9AELIUmoCDxkE50aVmt2C3Ug6ndHDyAm4iUkrUSZ1MDoWeVZwVNdgLBKx0KpLEJN8539u1z0PfDwv7KtbfNHCZMOh9p4MVw8Bwdql2hv9IBu6JSCUFfelF8VvHkR/7LKN4s593e4rbZoKyGbe2KZjxg4B3PaUWraRcHhsw3VizpZkPnqSMimbMA2BJgou9blxO2cmN56POZL3RPAKzGHpqznRVbBLxFQDQxef8lG3S3rMRO924b+2Ou0EZAG4PC7spW75pdyJWkT4RiSS+DvWb6Z93rbVxNyhzmJNhmJPphepy8zFacyxJjiVn6e5kmh9aanWiFKxfV17/AfMOCeOXFNh+sVA165XCimWJTfG3qeYmSsE6e55gxicCBxDxeazxoX6aNzOl6tZjOy6K7GJwxJ4nyPe1IMowGaM6wiAIWQBg9sTLpdqx9LycJN+PAACEV8T4TQQbjMJDQxpEfjcMc/IfW6KkZYOT/H0AAAAASUVORK5CYII=",
+  /* transparent — third-party marks (brands, certifications, Google) */
+  mark: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNgYGBgAAAABQABeqhXUAAAAABJRU5ErkJggg==",
+  /* neutral mid grey, the photos' average tone — content imagery */
   image:
-    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAEUlEQVR4nGPQMrTCihiGlgQAipolQQ9xxUMAAAAASUVORK5CYII=",
+    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAFUlEQVR42mNsqK1nwAaYGHCAwSkBAC0AAYwPcRQgAAAAAElFTkSuQmCC",
   /* mid grey — avatars */
   avatar:
     "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAEUlEQVR4nGOoqGnCihiGlgQAhmRdgbNoafUAAAAASUVORK5CYII=",
