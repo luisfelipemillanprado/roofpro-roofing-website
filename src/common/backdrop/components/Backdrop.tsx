@@ -2,16 +2,20 @@ import type { CSSProperties } from "react";
 import { backdropsData } from "@/data/global/backdrops";
 import type { BackdropPattern, BackdropProps } from "@/common/backdrop/types";
 
-/* per artwork: mask size and repeat; fixed pixel sizes, so a tall section never zooms the art */
+/* per artwork: mask size and repeat; fixed pixel sizes, ~9% up per breakpoint to a 2xl cap, so a tall section never zooms the art */
 const masks: Record<BackdropPattern, string> = {
   /* one exact period: two octagonal tabs by two courses */
-  octagonal: "mask-repeat mask-size-[132px_138px] lg:mask-size-[207px_216px]",
+  octagonal:
+    "mask-repeat mask-size-[132px_138px] sm:mask-size-[144px_150px] md:mask-size-[158px_165px] lg:mask-size-[173px_181px] xl:mask-size-[189px_197px] 2xl:mask-size-[207px_216px]",
   /* one exact period: two interlocking tiles by two courses */
-  interlocking: "mask-repeat mask-size-[156px_138px] lg:mask-size-[244px_216px]",
+  interlocking:
+    "mask-repeat mask-size-[156px_138px] sm:mask-size-[171px_151px] md:mask-size-[187px_166px] lg:mask-size-[204px_181px] xl:mask-size-[223px_197px] 2xl:mask-size-[244px_216px]",
   /* two tabs across, six courses down */
-  shingles: "mask-repeat mask-size-[214px_auto] lg:mask-size-[333px_auto]",
+  shingles:
+    "mask-repeat mask-size-[214px_auto] sm:mask-size-[234px_auto] md:mask-size-[255px_auto] lg:mask-size-[279px_auto] xl:mask-size-[305px_auto] 2xl:mask-size-[333px_auto]",
   /* one exact period: two tiles across (the tile pitch falls between pixels), one course down */
-  pantiles: "mask-repeat mask-size-[253px_auto] lg:mask-size-[401px_auto]",
+  pantiles:
+    "mask-repeat mask-size-[253px_auto] sm:mask-size-[277px_auto] md:mask-size-[304px_auto] lg:mask-size-[334px_auto] xl:mask-size-[366px_auto] 2xl:mask-size-[401px_auto]",
   /* a single roof cut-out on the footer's bottom-left corner, 20% taller than drawn so it climbs higher */
   roof: "mask-bottom-left mask-no-repeat mask-size-[430px_360px] lg:mask-size-[810px_678px]",
 };
