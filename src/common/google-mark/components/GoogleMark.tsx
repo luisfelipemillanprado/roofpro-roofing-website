@@ -11,7 +11,7 @@ export const GoogleMark = ({ src }: GoogleMarkProps) => (
       fill
       sizes="26px"
       placeholder="blur"
-      blurDataURL={blurs.logo}
+      blurDataURL={blurs.mark}
       className="object-contain"
     />
   </span>

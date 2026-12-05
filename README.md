@@ -18,6 +18,8 @@ The coding conventions Claude follows in this repo are documented in
 - **next-themes** — class-based light/dark with **light as the default** (`enableSystem: false`).
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
   (Plus Jakarta Sans + Inter), **next/image** (WebP), **clsx** for class composition.
+- **embla-carousel-react** (carousels), **maplibre-gl** (offices map),
+  **@aws-sdk/client-sesv2** (contact form email), **sharp** (share card images).
 - **Tooling** — **Knip** (dead code), **dependency-cruiser** (architecture), **ESLint**
   (flat config), **Prettier** (+ `prettier-plugin-tailwindcss`), **Husky** + **lint-staged**,
   **commitlint** (conventional commits).
@@ -79,12 +81,12 @@ i18n-builder/
   messages/
     (global)/                    # navbar, footer, floating-contact, contact-email,
                                  #   metadata (per-route page metadata)
-    (shared-sections)/           # about, contact, faq, marquee, page-header, pitch,
-                                 #   products, projects, results, services, service-areas,
-                                 #   testimonials
+    (shared-sections)/           # about, contact, error, faq, legal, marquee, not-found,
+                                 #   page-header, pitch, products, projects, results,
+                                 #   service-areas, services, showreel, testimonials
     (features)/                  # service-detail, shop
       shop/                      # split to mirror src/data/features/shop/:
-        (products)/              #   catalog, units, availability
+        (products)/              #   items, units, availability, warranty, specs
         (catalog)/               #   categories, sort, search
         (product-detail)/        #   detail
 messages/{en,es}.json            # GENERATED (gitignored) — never edit by hand
@@ -99,6 +101,7 @@ src/
     globals.css                  # design tokens + base layer + custom utilities
     styles/fonts.ts              # font definitions, shared by the root layout and the global 404
     styles/og-fonts/             # Jakarta + Inter as ttf (and their OFL) for the share card
+    api/contact/route.ts         # contact form endpoint: SES email, bot hardening, rate limit
     robots.ts                    # robots.txt: all but /api/, points at the sitemap
     sitemap.ts                   # localized sitemap from the nav, legal, service and product data
     [locale]/
@@ -139,6 +142,7 @@ src/
   seo/
     metadata.ts                  # locale-aware page metadata helpers
     structured-data.ts           # schema.org JSON-LD: the business, the site, products, breadcrumbs
+  types/assets.d.ts              # side-effect css imports
   proxy.ts                       # Next.js 16 middleware (next-intl routing)
   global.d.ts                    # augments next-intl with the generated en.json shape
 ```
@@ -154,7 +158,8 @@ The two are linked by **semantic keys**, never by array index.
 - Components resolve copy with ``t(`${item.key}.title`)``.
 - `t.raw(...)` is reserved for translation entries that are genuinely structured (arrays /
   nested objects consumed as data), not for plain strings.
-- ICU placeholders are passed as arguments: `t("key", { name, years })`.
+- ICU placeholders are passed as arguments: `t("key", { name, years })`. Company facts the
+  copy names (the brand name included) come from `src/data/site.ts` this way.
 - [`src/global.d.ts`](src/global.d.ts) augments next-intl with the generated `en.json`
   shape, so message keys are type-checked at build time.
 
@@ -174,7 +179,7 @@ i18n-builder/messages/  →  i18n-builder/index.ts  →  messages/{en,es}.json  
   `(features)/shop/en.json` → namespace `shop`.
 - A namespace that outgrows one file splits into **parenthesized subfolders**, which merge
   back into the same namespace: `shop/(products)/en.json` mirrors
-  `src/data/features/shop/products.ts` and still yields `shop.catalog.…`.
+  `src/data/features/shop/products.ts` and still yields `shop.items.…`.
 - `messages/en.json` and `messages/es.json` are **generated and gitignored** (also in
   `.prettierignore`). **Do not edit them by hand** — edit the split sources and rebuild.
 - Rebuild with `pnpm i18n:build` (one-shot) or `pnpm dev` (watch mode). The builder is
@@ -273,8 +278,8 @@ link) are tracked in the `accessibility-review` skill and in `.claude/MEMORY.md`
 
 ## Getting Started
 
-Requires Node.js 20.9 or later (`engines` in `package.json`, which Vercel also uses to pick
-its Node version) and pnpm (`corepack enable` picks up the pinned `pnpm@10.33.0`). Manage
+Requires Node.js 20.9 or later (`engines` in `package.json`, which the deploy builders
+also read to pick their Node version) and pnpm (`corepack enable` picks up the pinned `pnpm@10.33.0`). Manage
 dependencies with **pnpm**, not npm or yarn.
 
 ```bash
@@ -336,7 +341,8 @@ If you invoke `tsc` directly, run `pnpm i18n:build` first so the generated `mess
 - **Copy / translations:** edit the split JSON in `i18n-builder/messages/`. Adding a locale:
   see [Content model & i18n](#content-model--i18n).
 - **Company details:** edit `company` in [`src/data/site.ts`](src/data/site.ts) (name,
-  phone, WhatsApp, email, address, figures).
+  phone, WhatsApp, email, address, hours, offices, figures, social profiles, builder credit).
+  The name reaches every page title and description through `{name}`.
 - **Section content (icons / images / keys):** edit `src/data/shared-sections/*` and
   `src/data/features/*`.
 - **Navigation & shell:** edit [`src/data/global/layout.ts`](src/data/global/layout.ts)
@@ -348,29 +354,30 @@ If you invoke `tsc` directly, run `pnpm i18n:build` first so the generated `mess
   `src/data/`. Next serves them as WebP, its default output format, so
   [`next.config.ts`](next.config.ts) sets none.
 
-### Before launch
+### Open client items
 
-The template ships with placeholder data that must be replaced with the client's real
-values:
+Phone, WhatsApp, address and hours are the company's real ones. Still to settle:
 
-- **Placeholder links (`#`) in [`src/data/site.ts`](src/data/site.ts):** social profiles and
-  the WhatsApp number (`whatsappHref`).
-- **Sample company facts** (name, phone, email, address, figures) in the same file.
-- **Builder credit (`#`)** in [`src/data/global/layout.ts`](src/data/global/layout.ts)
-  (`footer.builder`).
+- **Brand accounts in [`src/data/site.ts`](src/data/site.ts):** the four social profiles and
+  `info@roofpro.com` are the brand's reserved names and may not exist yet.
+- **Domain:** `company.siteUrl` is the current `vercel.app` address; a custom domain changes
+  that one value (it feeds `metadataBase`, canonicals, the sitemap and structured data).
 - **Contact form email:** the form posts to `src/app/api/contact/route.ts` (Node.js
   runtime) which sends through Amazon SES. Set `AWS_REGION`, `SES_FROM`, `CONTACT_TO` and
   the AWS credentials (see [`.env.example`](.env.example)) and verify an SES identity;
-  without them the API answers 502 and the form shows its error message. Hardening: honeypot, time-trap, origin check, and an
-  in-memory rate limit (swap for Upstash/Vercel KV in production).
-- **Shop product detail** is scaffolding: `src/data/features/shop/product-detail.ts` shares one set
-  of placeholder values across every product, and `ProductTabs` renders placeholder bodies.
+  without them the API answers 502 and the form shows its error message. Hardening:
+  honeypot, time-trap, origin check, and an in-memory rate limit (the server runs as one
+  process, so one map sees every request).
+- **Shop galleries:** some products still borrow other products' photos until their own
+  shots arrive (tracked in `.claude/MEMORY.md`).
 
 ## Deployment
 
-Optimized for Vercel (zero-config); any Node host works via `pnpm build` + `pnpm start`.
-The known routes and every slug enumerated by `generateStaticParams` are statically
-prerendered for the supported locales (`en`, `es`).
+Production runs on a VPS (Dokploy) as one long-running `pnpm start` process behind a
+reverse proxy; the SES and AWS variables live in that environment. Pull requests also get a
+Vercel preview build, which works as the build check before merging. The known routes and
+every slug enumerated by `generateStaticParams` are statically prerendered for the
+supported locales (`en`, `es`).
 
 [`next.config.ts`](next.config.ts) sends security headers on every response: the Next.js
 docs' "Without Nonces" Content Security Policy (nonces would end static rendering), plus the
@@ -386,6 +393,6 @@ Development is assisted by Claude Code. [`CLAUDE.md`](CLAUDE.md) is the entry po
 conventions live in [`.claude/rules/`](.claude/rules/) (architecture, code style,
 components, styling, images, data & i18n, copy, accessibility) and repeatable workflows in
 [`.claude/skills/`](.claude/skills/) (verifying-changes, updating-copy, responsive-review,
-accessibility-review). Browser-facing checks use MCP servers as development-time tooling —
+accessibility-review, reviewing-comments). Browser-facing checks use MCP servers as development-time tooling —
 Chrome DevTools for navigation, responsive checks, debugging, inspection and performance,
 and Next DevTools for the dev server's own diagnostics. These are not project dependencies.

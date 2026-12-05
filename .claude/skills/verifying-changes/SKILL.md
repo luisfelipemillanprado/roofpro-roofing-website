@@ -17,8 +17,9 @@ is green.
 3. **`pnpm check`** — Knip (dead files/exports/deps) + dependency-cruiser (tier
    boundaries, no cycles, no unresolvable). Both must stay green. `knip.json` only ignores
    `.claude/**`.
-4. **`pnpm build`** — compiles messages, then the production build (this is also the
-   TypeScript check; there is no standalone typecheck script).
+4. **`pnpm exec tsc --noEmit`** — the TypeScript check (there is no standalone typecheck
+   script). Never run `pnpm build` while `pnpm dev` is running (see the race below); the
+   pull request's Vercel preview build covers the full production build.
 5. **Visual e2e** — only when UI/styling/copy changed:
 
    ```bash

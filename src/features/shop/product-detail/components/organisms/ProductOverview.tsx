@@ -10,6 +10,7 @@ import { ProductPrice } from "@/features/shop/product-detail/components/molecule
 import { ProductSpecStrip } from "@/features/shop/product-detail/components/molecules/ProductSpecStrip";
 import { ProductAssuranceStrip } from "@/features/shop/product-detail/components/molecules/ProductAssuranceStrip";
 import { productDetailData } from "@/data/features/shop/product-detail";
+import { company } from "@/data/site";
 import { formatPrice } from "@/utils/helpers/price";
 import type { ProductOverviewProps, ProductSpecStripKey } from "@/features/shop/product-detail/types";
 
@@ -28,10 +29,10 @@ export const ProductOverview = async ({ product, tone = "base" }: ProductOvervie
         category: t(`categories.${product.category}`),
         unit: t(product.unitKey),
         sku: product.sku,
-        /* a warranty measured in years feeds its number into the label; lifetime has none */
+        /* a warranty in years feeds its number (and the store cover its brand) into the label */
         warranty: t(
           product.warrantyKey,
-          "warrantyYears" in product ? { years: product.warrantyYears } : undefined,
+          "warrantyYears" in product ? { years: product.warrantyYears, name: company.name } : undefined,
         ),
       } satisfies Record<ProductSpecStripKey, string>
     )[key],

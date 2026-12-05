@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { routeMetadata } from "@/seo/metadata";
+import { metadataFacts, routeMetadata } from "@/seo/metadata";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     namespace: "metadata.pages.services",
   });
   /* the page copy feeds both the head and its share card */
-  const copy = { title: t("title"), description: t("description") };
+  const copy = { title: t("title"), description: t("description", metadataFacts) };
   return { ...copy, ...(await routeMetadata(locale as Locale, "/services", copy)) };
 }
 

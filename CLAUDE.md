@@ -20,7 +20,8 @@ content-wiring model, theming, and scripts** — do not duplicate the README.
 ## Key commands
 
 - `pnpm dev` — i18n builder (watch) + Next dev server on :3000.
-- `pnpm build` — compile messages, then production build (this is also the type check).
+- `pnpm build` — compile messages, then production build. Never while `pnpm dev` runs: they
+  race on `messages/*.json`; type-check with `pnpm exec tsc --noEmit` instead.
 - `pnpm i18n:build` — regenerate the gitignored `messages/{en,es}.json`; required before
   running `tsc` directly.
 - `pnpm check` — Knip + dependency-cruiser; `pnpm lint` — ESLint; `pnpm format` — Prettier.

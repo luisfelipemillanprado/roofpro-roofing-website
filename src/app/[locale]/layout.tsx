@@ -44,8 +44,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     metadataBase: new URL(company.siteUrl),
     title: {
-      default: t("title"),
-      template: t("titleTemplate"),
+      default: t("title", metadataFacts),
+      template: t("titleTemplate", metadataFacts),
     },
     description: t("description", metadataFacts),
     authors: [{ name: company.name }],

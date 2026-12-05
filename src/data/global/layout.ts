@@ -11,7 +11,7 @@ export const layoutData = {
     src: company.logo,
     name: company.name,
   },
-  /* brand social profiles (footer + shop): icon key + aria label, href from company */
+  /* brand social profiles (footer brand): icon key + aria label, href from company */
   socials: [
     { key: "facebook", label: "Facebook", href: company.facebookHref },
     { key: "x", label: "X", href: company.xHref },
@@ -92,8 +92,8 @@ export const layoutData = {
       { key: "terms", href: "/terms" },
       { key: "accessibility", href: "/accessibility" },
     ],
-    /* site credit: key labels it, href from company like every other link here */
-    builder: { key: "builtBy", name: "Remiux LLC", href: company.builderHref },
+    /* site credit: key labels it, name and href from company */
+    builder: { key: "builtBy", name: company.builderName, href: company.builderHref },
   },
   floatingContact: {
     name: company.name,

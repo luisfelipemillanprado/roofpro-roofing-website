@@ -17,7 +17,7 @@ export const BrandsList = ({ items }: BrandsListProps) => (
           /* low: the logos sit far below, so they wait behind the hero photo */
           fetchPriority="low"
           placeholder="blur"
-          blurDataURL={blurs.logo}
+          blurDataURL={blurs.mark}
           className="object-contain"
         />
       </span>

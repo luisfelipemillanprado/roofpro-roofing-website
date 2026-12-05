@@ -4,8 +4,9 @@ import { routing, type Locale } from "@/i18n/routing";
 import { getPathname } from "@/i18n/navigation";
 import { company } from "@/data/site";
 
-/* figures the metadata copy names, fed as ICU args */
+/* company facts the metadata copy names, fed as ICU args */
 export const metadataFacts = {
+  name: company.name,
   years: company.yearsExperience,
   projects: company.projectsCompleted.toLocaleString("en-US"),
 };
@@ -28,7 +29,9 @@ export const routeMetadata = async (locale: Locale, href: string, copy?: RouteCo
   const t = await getTranslations({ locale, namespace: "metadata" });
   const url = getPathname({ href, locale });
   /* openGraph and twitter merge shallowly, so every route sets them whole */
-  const title = copy ? t("titleTemplate").replace("%s", copy.title) : t("ogTitle");
+  const title = copy
+    ? t("titleTemplate", metadataFacts).replace("%s", copy.title)
+    : t("ogTitle", metadataFacts);
   const description = copy ? copy.description : t("ogDescription", metadataFacts);
   /* the locale's card, repeated per route: a page's own openGraph would otherwise drop it */
   const images = [
