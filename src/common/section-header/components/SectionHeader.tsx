@@ -23,7 +23,7 @@ export const SectionHeader = ({
     <div className="mt-2 md:max-xl:mt-0">
       {badge ? (
         /* badge above the CTA below sm; CTA first from sm, in a row or stacked beside the heading md–xl */
-        <div className="grid justify-items-center gap-8 max-sm:*:last:order-first sm:grid-flow-col sm:items-center sm:justify-center md:max-xl:grid-flow-row md:max-xl:justify-items-start">
+        <div className="grid justify-items-center gap-9 max-sm:*:last:order-first sm:grid-flow-col sm:items-center sm:justify-center md:max-xl:grid-flow-row md:max-xl:justify-items-start">
           {children}
           {badge}
         </div>
