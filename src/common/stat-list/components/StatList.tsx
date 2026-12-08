@@ -8,7 +8,7 @@ import type { StatListProps } from "@/common/stat-list/types";
 export const StatList = ({ stats }: StatListProps) => (
   <div
     className={clsx(
-      "grid grid-cols-2 gap-x-6 gap-y-7 sm:w-fit md:grid-cols-1 lg:grid-cols-[auto_auto]",
+      "grid grid-cols-2 gap-x-3 gap-y-8 sm:w-fit sm:gap-x-6 md:grid-cols-1 lg:grid-cols-[auto_auto]",
       stats.length === 4
         ? "[&>*:first-child]:col-span-2 sm:[&>*:first-child]:col-span-1 [&>*:last-child]:hidden sm:[&>*:last-child]:grid"
         : "[&>*:first-child]:col-span-2 sm:max-md:[&>*:first-child]:justify-center md:[&>*:first-child]:col-span-1 lg:[&>*:last-child]:col-span-2",
