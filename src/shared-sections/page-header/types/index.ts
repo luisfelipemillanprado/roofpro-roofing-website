@@ -1,6 +1,8 @@
 export interface HeroShowcaseProps {
   /* route aware CTA, already resolved to its label + destination */
   cta: { label: string; href: string };
+  /* the central card's arrow, resolved the same way */
+  cardCta: { label: string; href: string };
   /* shop heroes swap the product shots for finished projects */
   variant: "default" | "shop";
 }
