@@ -32,6 +32,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
           <SectionHeader
             eyebrow={t(heading.eyebrow)}
             title={t(heading.titleLead)}
+            rise={t(heading.titleRise)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
             badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}

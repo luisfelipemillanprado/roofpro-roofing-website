@@ -59,11 +59,12 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
           contact={<ContactCard label={t(call.key)} phone={call.number} href={call.href} />}
           heading={
             <SectionHeading
+              layout="profile"
               eyebrow={t(heading.eyebrow)}
               title={t(heading.titleLead)}
+              rise={t(heading.titleRise)}
               accent={t(heading.titleAccent)}
               description={t(heading.description, { name })}
-              accentWrap="first-word-up"
             />
           }
           points={<SellingPoints items={pointItems} />}

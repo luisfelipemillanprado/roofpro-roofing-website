@@ -1,5 +1,12 @@
 import clsx from "clsx";
-import type { TitleProps, TitleSize, TitleTone, TitleWeight, TitleAccentTone } from "@/common/title/types";
+import type {
+  TitleProps,
+  TitleSize,
+  TitleTone,
+  TitleWeight,
+  TitleAccentTone,
+  TitleLines,
+} from "@/common/title/types";
 
 const sizes: Record<TitleSize, string> = {
   display: "text-display sm:text-display-sm leading-none" /* hero h1 */,
@@ -26,6 +33,20 @@ const accentTones: Record<TitleAccentTone, string> = {
   faint: "text-white/35" /* hero accent */,
 };
 
+/* break after the lead: shown where the title runs as two plain lines */
+const leadBreaks: Record<TitleLines, string> = {
+  "rise-sm": "sm:max-md:hidden",
+  "rise-sm-md-xl": "sm:max-lg:hidden xl:hidden",
+  "rise-lg-flow-sm-xl": "sm:max-md:hidden lg:hidden",
+};
+
+/* break after the rise word: shown where that word ends line 1 */
+const riseBreaks: Record<TitleLines, string> = {
+  "rise-sm": "hidden sm:max-md:inline",
+  "rise-sm-md-xl": "hidden sm:max-lg:inline xl:inline",
+  "rise-lg-flow-sm-xl": "hidden lg:max-xl:inline",
+};
+
 export const Title = ({
   as: Tag = "h2",
   size = "section",
@@ -36,7 +57,8 @@ export const Title = ({
   text,
   accent,
   accentTone = "primary",
-  accentInline = false,
+  rise,
+  lines,
   visuallyHidden = false,
 }: TitleProps) => (
   <Tag
@@ -50,21 +72,21 @@ export const Title = ({
     )}
   >
     <span>{text}</span>
-    {accent && (
-      <>
-        {/* space between lead and accent when they share a line */}{" "}
-        <span
-          className={clsx(
-            "block",
-            accentInline && "sm:inline",
-            accentInline === "until-lg" && "md:block lg:inline",
-            accentInline === "until-md" && "md:block",
-            accentTones[accentTone],
-          )}
-        >
-          {accent}
-        </span>
-      </>
-    )}
+    {accent &&
+      (lines ? (
+        /* the two breaks never show together, so an empty rise leaves plain two lines */
+        <>
+          {" "}
+          <br className={leadBreaks[lines]} />
+          {rise && <span className={accentTones[accentTone]}>{rise}</span>}{" "}
+          <br className={riseBreaks[lines]} />
+          <span className={accentTones[accentTone]}>{accent}</span>
+        </>
+      ) : (
+        <>
+          {/* keeps the words apart for screen readers and copy */}{" "}
+          <span className={clsx("block", accentTones[accentTone])}>{accent}</span>
+        </>
+      ))}
   </Tag>
 );
