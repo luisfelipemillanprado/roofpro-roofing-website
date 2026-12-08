@@ -36,7 +36,7 @@ export const ServiceProcess = async ({ serviceKey, tone = "base" }: ServiceProce
         <PitchWrapper
           heading={
             <SectionHeading
-              align="center-until-md"
+              layout="pitch"
               eyebrow={t("processEyebrow")}
               title={t("processTitleLead")}
               accent={t("processTitleAccent")}

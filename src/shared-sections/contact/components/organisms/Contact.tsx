@@ -35,8 +35,7 @@ export const Contact = async ({ tone = "base" }: ContactProps) => {
 
           <div className="theme-dark grid max-w-2xl gap-8">
             <SectionHeading
-              size="banner"
-              align="left"
+              layout="banner"
               eyebrow={t(heading.eyebrow)}
               title={t(heading.titleLead)}
               accent={t(heading.titleAccent)}

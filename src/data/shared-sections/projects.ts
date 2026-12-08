@@ -5,6 +5,7 @@ export const projectsData = {
   heading: {
     eyebrow: "eyebrow",
     titleLead: "titleLead",
+    titleRise: "titleRise",
     titleAccent: "titleAccent",
     description: "description",
   },

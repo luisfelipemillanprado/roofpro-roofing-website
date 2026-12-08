@@ -2,6 +2,7 @@
   "why-choose": {
     "eyebrow": "POR QUÉ NOSOTROS.",
     "titleLead": "Estructura A Medida",
+    "titleRise": "",
     "titleAccent": "Para Techos Únicos",
     "description": "Adaptamos cada solución de techado a tu propiedad, brindando trabajo profesional, protección duradera y calidad confiable desde el principio.",
     "stats": {
@@ -59,7 +60,8 @@
   "process": {
     "eyebrow": "ASÍ TRABAJAMOS",
     "titleLead": "Proceso Respaldado",
-    "titleAccent": "Y Diseñado Para Ti",
+    "titleRise": "Y",
+    "titleAccent": "Diseñado Para Ti",
     "description": "Seguimos un proceso de techado simple con comunicación clara, cotizaciones precisas e instalación profesional para resultados confiables en cada trabajo.",
     "action": {
       "contact": "Contáctanos Ahora"
@@ -116,7 +118,8 @@
   "values": {
     "eyebrow": "VALORES.",
     "titleLead": "Valores Perdurables",
-    "titleAccent": "En Cada Estructura",
+    "titleRise": "En",
+    "titleAccent": "Cada Estructura",
     "description": "Creemos en principios firmes para lograr grandes resultados, construyendo techos confiables con integridad, trabajo sólido y atención cercana a cada cliente.",
     "action": {
       "contact": "Contactar Ahora"

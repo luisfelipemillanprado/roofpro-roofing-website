@@ -5,6 +5,7 @@ export const servicesData = {
   heading: {
     eyebrow: "eyebrow",
     titleLead: "titleLead",
+    titleRise: "titleRise",
     titleAccent: "titleAccent",
     description: "description",
   },

@@ -2,6 +2,7 @@
   "why-choose": {
     "eyebrow": "WHY CHOOSE US.",
     "titleLead": "Our Roofing Fits You",
+    "titleRise": "",
     "titleAccent": "Every Shingle Time",
     "description": "We tailor every roofing solution to your property, delivering expert craftsmanship, lasting protection, and dependable quality from the beginning always.",
     "stats": {
@@ -59,6 +60,7 @@
   "process": {
     "eyebrow": "HOW WE WORK",
     "titleLead": "Our Trusted Process",
+    "titleRise": "",
     "titleAccent": "Engineered For You",
     "description": "We follow a simple roofing process with clear communication, accurate estimates, and professional installation for your dependable results every time.",
     "action": {
@@ -116,7 +118,8 @@
   "values": {
     "eyebrow": "OUR VALUES.",
     "titleLead": "Our Enduring Values",
-    "titleAccent": "On Every Roof Built",
+    "titleRise": "On",
+    "titleAccent": "Every Roof Built",
     "description": "Our shared values inspire excellent results, offering secure roofing solutions through true integrity, flawless execution, and attentive customer care daily.",
     "action": {
       "contact": "Contact Us Now"
