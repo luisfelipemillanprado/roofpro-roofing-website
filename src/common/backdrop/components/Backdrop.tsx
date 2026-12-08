@@ -16,8 +16,8 @@ const masks: Record<BackdropPattern, string> = {
   /* one exact period: two tiles across (the tile pitch falls between pixels), one course down */
   pantiles:
     "mask-repeat mask-size-[253px_auto] sm:mask-size-[277px_auto] md:mask-size-[304px_auto] lg:mask-size-[334px_auto] xl:mask-size-[366px_auto] 2xl:mask-size-[401px_auto]",
-  /* a single roof cut-out on the footer's bottom-left corner, 20% taller than drawn so it climbs higher */
-  roof: "mask-bottom-left mask-no-repeat mask-size-[430px_360px] lg:mask-size-[810px_678px]",
+  /* one roof cut-out, bottom-left, 20% taller than drawn; 560 keeps the chimneys inside 320px */
+  roof: "mask-bottom-left mask-no-repeat mask-size-[560px_469px] sm:mask-size-[810px_678px]",
 };
 
 /* artwork on every other section (page css); each theme takes its own mask, so only that file downloads */
