@@ -10,7 +10,7 @@ export const FooterCredits = ({ copyright, builtByLabel, builder, legal }: Foote
       <Text as="span" size="body" tone="muted" text={copyright} />
       <div className="grid grid-flow-col items-center justify-start gap-1.5">
         <Text as="span" size="body" tone="muted" text={builtByLabel} />
-        <a href={builder.href}>
+        <a href={builder.href} target="_blank" rel="noopener noreferrer">
           <Text as="span" size="body" tone="muted" weight="medium" text={builder.label} />
         </a>
       </div>
