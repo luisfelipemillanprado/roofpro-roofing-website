@@ -14,4 +14,5 @@ interface IconCardItem extends Pick<IconCardProps, "icon" | "title" | "descripti
 
 export interface IconCardListProps {
   cards: IconCardItem[];
+  stackAtLg?: boolean /* one card per row 1024–1279, where a side column leaves two too narrow */;
 }
