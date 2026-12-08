@@ -22,6 +22,8 @@ export const Socials = () => (
         <a
           key={key}
           href={href}
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label={label}
           className="group grid size-9 place-items-center rounded-full bg-foreground/10 transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary"
         >

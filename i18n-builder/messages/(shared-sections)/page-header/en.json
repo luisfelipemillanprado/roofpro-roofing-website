@@ -51,13 +51,13 @@
   },
   "action": {
     "upgrade": "Upgrade Your Roof",
-    "home": "Back to Home",
+    "home": "Back To Home",
     "viewServices": "View Our Services",
     "viewProjects": "View Our Projects",
-    "viewShop": "Browse the Shop",
+    "viewShop": "Browse The Shop",
     "viewWork": "View Our Work",
     "shopNow": "Shop Now",
-    "getQuote": "Get a Quote"
+    "getQuote": "Get A Quote"
   },
   "showcase": {
     "shingles": {

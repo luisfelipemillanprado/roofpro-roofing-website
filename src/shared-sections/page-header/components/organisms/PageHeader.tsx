@@ -38,6 +38,9 @@ export const PageHeader = async ({
   /* shop hero funnels the showcase to contact; every other hero to the shop */
   const showcaseSource = image === "shop" ? showcase.contactCta : showcase.shopCta;
   const showcaseCta = { label: t(showcaseSource.key), href: showcaseSource.href };
+  /* the card arrow: services on shop heroes (their cards show service work), the banner's elsewhere */
+  const cardSource = image === "shop" ? secondaryCtaHref.services : showcaseSource;
+  const cardCta = { label: t(cardSource.key), href: cardSource.href };
 
   return (
     <HeroWrapper id={id} image={src} imageAlt={t(altKey)}>
@@ -83,7 +86,7 @@ export const PageHeader = async ({
 
         {/* material teaser: md and up, revealing more cards as the width grows */}
         <div className="hidden md:block">
-          <HeroShowcase cta={showcaseCta} variant={image === "shop" ? "shop" : "default"} />
+          <HeroShowcase cta={showcaseCta} cardCta={cardCta} variant={image === "shop" ? "shop" : "default"} />
         </div>
       </div>
     </HeroWrapper>

@@ -25,7 +25,8 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
     .flatMap((slug) => items.filter((item) => item.slug === slug))
     .map((product) => ({
       slug: product.slug,
-      href: `/shop/${product.slug}`,
+      /* every arrow leads to the shop; only the shop opens each detail */
+      href: ctaHref.href,
       title: tShop(`items.${product.slug}.title`),
       cardTitle: tShop(`items.${product.slug}.cardTitle`),
       brand: product.brand,
@@ -56,7 +57,7 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
 
           <ProductCardList
             cards={products}
-            viewLabel={tShop("action.view")}
+            viewLabel={t("action.viewShop")}
             trimLastOnMobile={products.length === 6}
           />
         </div>
