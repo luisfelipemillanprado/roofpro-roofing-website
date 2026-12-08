@@ -5,6 +5,7 @@
   "description": "Explora productos de techado premium como las tejas asfálticas fabricadas para soportar clima severo, garantizar calidad perdurable y proteger inversiones.",
   "badge": "productos.",
   "action": {
-    "viewAll": "Ver Más Productos"
+    "viewAll": "Ver Más Productos",
+    "viewShop": "Ver Tienda"
   }
 }
