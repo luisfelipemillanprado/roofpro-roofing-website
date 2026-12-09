@@ -29,6 +29,8 @@ import {
   FileCheck,
   CreditCardCheck,
   TruckElectric,
+  Headset,
+  MapPinHouse,
   type LucideIcon,
 } from "lucide-react";
 import type { IconBadgeKey, IconBadgeProps, IconBadgeSize, IconBadgeTone } from "@/common/icon-badge/types";
@@ -65,6 +67,8 @@ const ICONS: Record<IconBadgeKey, LucideIcon> = {
   fileCheck: FileCheck,
   creditCardCheck: CreditCardCheck,
   truckElectric: TruckElectric,
+  headset: Headset,
+  mapPinHouse: MapPinHouse,
 };
 
 /* chip box size per tier */

@@ -33,7 +33,7 @@ export const pitchData = {
       { key: "process.items.inspection", icon: "notebookPen" },
       { key: "process.items.quote", icon: "listTodo" },
       { key: "process.items.installation", icon: "hammer" },
-      { key: "process.items.warranty", icon: "shield" },
+      { key: "process.items.warranty", icon: "headset" },
     ],
   },
   values: {
@@ -50,7 +50,7 @@ export const pitchData = {
       { key: "values.items.quality", icon: "gem" },
       { key: "values.items.safety", icon: "hardhat" },
       { key: "values.items.integrity", icon: "handshake" },
-      { key: "values.items.community", icon: "target" },
+      { key: "values.items.community", icon: "mapPinHouse" },
     ],
   },
 } as const;

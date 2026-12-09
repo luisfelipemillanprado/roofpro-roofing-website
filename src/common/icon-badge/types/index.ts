@@ -28,7 +28,9 @@ export type IconBadgeKey =
   | "drill"
   | "fileCheck"
   | "creditCardCheck"
-  | "truckElectric";
+  | "truckElectric"
+  | "headset"
+  | "mapPinHouse";
 
 export type IconBadgeSize = "stat" | "feature";
 export type IconBadgeTone = "card" | "muted" | "panel";
