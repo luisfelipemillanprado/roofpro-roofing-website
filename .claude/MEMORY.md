@@ -17,12 +17,13 @@ Project decisions, historical context, and pending work. Conventions live in
 
 ## Placeholder client data (needs real values before launch)
 
-- Contact data is the real company's (designbuilderroofs.com) under the Roofpro brand: phone,
-  WhatsApp (305) 206-9717, address and hours are real; the email `info@roofpro.com` and the
-  four `roofpro` social handles are the brand's names and may not exist yet.
+- Contact data is the real company's (designbuilderroofs.com) under the Roofpro brand: the
+  phone and WhatsApp (both (305) 206-9717), address, hours and the footer license
+  `CCC1332783` are real; the email `info@roofpro.com` and the four `roofpro` social handles
+  are the brand's names and may not exist yet.
 - Kept by decision even where the real company differs: `/areas` keeps its six sample
-  offices, `yearsExperience` stays 25 and the footer shows no license number. See the README
-  "Customizing for the Client" section for where to edit.
+  offices and `yearsExperience` stays 25. See the README "Customizing for the Client"
+  section for where to edit.
 - `company.siteUrl` is the Vercel domain `https://roofpro-roofing-website.vercel.app` for
   now; it feeds `metadataBase`, so a custom domain only changes that one value.
 
@@ -35,6 +36,15 @@ Project decisions, historical context, and pending work. Conventions live in
   future route of the same name (redirects are matched before the filesystem). **The site
   is live now, so every slug or route rename needs its own 308 in `next.config.ts`**, one
   entry per locale (`/x` and `/es/x`), because the App Router does not localize redirects.
+- **Section backdrops vanish on an offline theme switch** (parked by the user, 2026-12-09).
+  Each theme has its own mask file and only the active theme's files download, so the
+  first switch fetches the other set. Offline that fetch fails, the art drops out, and it
+  stays out until the next switch (no retry on reconnect). Fix tested in the browser:
+  after load, when idle, warm the inactive theme's masks of the visible backdrops with
+  `new Image()` and `crossOrigin = "anonymous"` (CSS fetches masks in CORS mode, so a plain
+  preload is never reused). Run it from a hook used by `ThemeToggle`, again on each route.
+  Cost: ~430 KB more on Home for light visitors, ~120 KB for dark ones. A
+  `<link rel="preload" crossorigin>` works too but logs an unused-preload warning per file.
 - Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
   section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav
   `aria-current`, skip-to-content link. Don't restate the detail here; update the skill.
