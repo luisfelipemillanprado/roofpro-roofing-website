@@ -11,7 +11,7 @@ export const company = {
   customersServed: 1500,
   /* marquee: years-in-business figure */
   yearsExperience: 25,
-  /* about: stat figures */
+  /* about: stat figures (satisfaction also on the services pitch) */
   projectsCompleted: 1500,
   homesProtected: 1000,
   satisfaction: 98,

@@ -17,7 +17,6 @@ export type IconBadgeKey =
   | "target"
   | "calendar"
   | "clockRotate"
-  | "check"
   | "badgeCheck"
   | "banknote"
   | "layers"
@@ -28,7 +27,13 @@ export type IconBadgeKey =
   | "drill"
   | "fileCheck"
   | "creditCardCheck"
-  | "truckElectric";
+  | "truckElectric"
+  | "headset"
+  | "mapPinHouse"
+  | "housePlus"
+  | "userCheck"
+  | "hourglass"
+  | "smile";
 
 export type IconBadgeSize = "stat" | "feature";
 export type IconBadgeTone = "card" | "muted" | "panel";

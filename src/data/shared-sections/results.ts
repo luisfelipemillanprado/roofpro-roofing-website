@@ -1,3 +1,5 @@
+import { company } from "@/data/site";
+
 /* Results section: finished jobs by the material they show; shop category keys, project photos, text by key */
 export const resultsData = {
   heading: {
@@ -6,6 +8,8 @@ export const resultsData = {
     titleAccent: "titleAccent",
     description: "description",
   },
+  /* rating badge: the projects one, Google score and completed projects with a + suffix, label by key */
+  badge: { score: company.googleScore, key: "badge", count: `${company.projectsCompleted}+` },
   /* single CTA: the contact form, same wording as every other section */
   ctaHref: { key: "action.contact", href: "#contact" },
   /* image viewer controls: labels by key */

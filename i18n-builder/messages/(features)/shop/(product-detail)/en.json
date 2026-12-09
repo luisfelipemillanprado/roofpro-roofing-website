@@ -9,7 +9,7 @@
     "trust": {
       "materials": {
         "title": "Professional Materials",
-        "description": "Every single item is selected for its proven performance on real, demanding roofs.",
+        "description": "Every single product is selected for its proven performance on real, demanding rooftops.",
         "highlights": {
           "label": "PICKED",
           "accent": "CAREFULLY"
@@ -17,23 +17,23 @@
       },
       "brands": {
         "title": "Trusted Brands",
-        "description": "We stock makers like GAF, CertainTeed, Owens Corning, IKO and Malarkey, all recognized.",
+        "description": "We stock makers like GAF, CertainTeed, Owens Corning, IKO, and Malarkey, among others.",
         "highlights": {
           "label": "MANY",
           "accent": "MAKERS"
         }
       },
       "installation": {
-        "title": "Expert Installation",
-        "description": "Certified crews install what you buy, following the manufacturer instructions to the letter.",
+        "title": "Installation Service",
+        "description": "Certified crews install what you buy, following the manufacturer's instructions to the letter.",
         "highlights": {
-          "label": "CREWS",
-          "accent": "CERTIFIED"
+          "label": "CERTIFIED",
+          "accent": "CREWS"
         }
       },
       "warranty": {
         "title": "Factory Warranty",
-        "description": "Each product carries the coverage its own manufacturer publishes, and we explain it.",
+        "description": "Each product carries the coverage its manufacturer publishes, and we explain it clearly.",
         "highlights": {
           "label": "FACTORY",
           "accent": "BACKED"
