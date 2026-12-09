@@ -25,7 +25,7 @@
     "items": {
       "emergency": {
         "title": "Servicio de Emergencia",
-        "description": "Atendemos daños por tormentas, goteras y reparaciones de urgencia a toda hora.",
+        "description": "Atendemos a cualquier hora daños por tormentas, filtraciones y reparaciones de urgencia.",
         "highlights": {
           "label": "LISTOS",
           "accent": "SIEMPRE"
@@ -49,7 +49,7 @@
       },
       "licensed": {
         "title": "Licencia y Seguro",
-        "description": "Cada trabajo cuenta con licencia, seguro de responsabilidad civil y accidentes laborales.",
+        "description": "Nuestro equipo tiene licencia, seguro de responsabilidad civil y de accidentes laborales.",
         "highlights": {
           "label": "RESPALDO",
           "accent": "COBERTURA"
@@ -83,7 +83,7 @@
     "items": {
       "inspection": {
         "title": "Inspección Gratuita",
-        "description": "Evaluamos tu techo en sitio, documentamos su condición y necesidades de atención.",
+        "description": "Inspeccionamos tu techo en sitio, documentando su estado y cada reparación necesaria.",
         "highlights": {
           "label": "GRATIS",
           "accent": "EN SITIO"
@@ -91,7 +91,7 @@
       },
       "quote": {
         "title": "Cotización Transparente",
-        "description": "Recibes una cotización clara y detallada, sin costos ocultos, antes del trabajo.",
+        "description": "Recibes una cotización completa y desglosada, sin costos ocultos, antes de comenzar.",
         "highlights": {
           "label": "CERO",
           "accent": "SORPRESAS"
@@ -99,7 +99,7 @@
       },
       "installation": {
         "title": "Instalación Experta",
-        "description": "Techadores certificados instalan materiales premium a tiempo, dejando todo limpio y ordenado.",
+        "description": "Nuestros techeros certificados instalan materiales premium a tiempo, dejando la obra limpia.",
         "highlights": {
           "label": "ACABADO",
           "accent": "LIMPIO"
@@ -107,7 +107,7 @@
       },
       "warranty": {
         "title": "Garantía y Postventa",
-        "description": "Cada trabajo incluye garantía de obra, una revisión final y soporte continuo.",
+        "description": "Cada trabajo incluye garantía de instalación, una revisión final y acompañamiento continuo.",
         "highlights": {
           "label": "SOPORTE",
           "accent": "CONTINUO"
@@ -141,7 +141,7 @@
     "items": {
       "quality": {
         "title": "Oficio de Calidad",
-        "description": "Expertos dedicados entregan mano de obra meticulosa en cada proyecto, sin atajos.",
+        "description": "Profesionales dedicados entregan mano de obra meticulosa en cada trabajo, sin escatimar.",
         "highlights": {
           "label": "OFICIO",
           "accent": "MAESTRO"
@@ -149,7 +149,7 @@
       },
       "safety": {
         "title": "Seguridad Primero",
-        "description": "Ponemos primero a las personas, con hábitos de seguridad que protegen familias.",
+        "description": "Rigurosos protocolos de seguridad resguardan a tu familia, propiedad y nuestro equipo.",
         "highlights": {
           "label": "PERSONAS",
           "accent": "PRIMERO"
@@ -165,7 +165,7 @@
       },
       "community": {
         "title": "Enfoque Comunitario",
-        "description": "Protegemos los hogares y negocios de los vecindarios donde vivimos y trabajamos.",
+        "description": "Protegemos hogares y negocios en los mismos vecindarios donde vivimos y trabajamos.",
         "highlights": {
           "label": "RAÍCES",
           "accent": "LOCALES"

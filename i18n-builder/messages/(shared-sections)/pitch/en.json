@@ -25,7 +25,7 @@
     "items": {
       "emergency": {
         "title": "Emergency Service",
-        "description": "Our crews respond around the clock to storm damage, leaks, and urgent repairs.",
+        "description": "Our crews handle storm damage, unexpected leaks, and urgent repairs around the clock.",
         "highlights": {
           "label": "READY",
           "accent": "ANYTIME"
@@ -33,7 +33,7 @@
       },
       "materials": {
         "title": "Premium Materials",
-        "description": "We install premium materials from trusted brands, backed by warranties for lasting protection.",
+        "description": "We install premium materials from top brands, backed by warranties for lasting protection.",
         "highlights": {
           "label": "TRUSTED",
           "accent": "QUALITY"
@@ -41,7 +41,7 @@
       },
       "pricing": {
         "title": "Transparent Pricing",
-        "description": "You get a clear, detailed estimate upfront, with no hidden fees or surprises.",
+        "description": "You receive a clear, detailed estimate beforehand, with no hidden charges or surprises.",
         "highlights": {
           "label": "DETAILED",
           "accent": "UPFRONT"
@@ -83,7 +83,7 @@
     "items": {
       "inspection": {
         "title": "Free Inspection",
-        "description": "We assess your roof on site, documenting its condition and what needs attention.",
+        "description": "We thoroughly assess your roof on site, documenting its condition and needed repairs.",
         "highlights": {
           "label": "FREE",
           "accent": "ONSITE"
@@ -91,7 +91,7 @@
       },
       "quote": {
         "title": "Transparent Quote",
-        "description": "You receive a clear itemized quote with zero hidden fees before work begins.",
+        "description": "You receive a complete, itemized quote with zero hidden charges before work commences.",
         "highlights": {
           "label": "ZERO",
           "accent": "SURPRISES"
@@ -99,7 +99,7 @@
       },
       "installation": {
         "title": "Expert Installation",
-        "description": "Our certified roofers install premium materials on schedule, leaving a tidy job site.",
+        "description": "Our certified roofers install premium materials on schedule, leaving a tidy worksite behind.",
         "highlights": {
           "label": "CLEAN",
           "accent": "FINISH"
@@ -107,10 +107,10 @@
       },
       "warranty": {
         "title": "Warranty & Aftercare",
-        "description": "Every job includes our full workmanship warranty, a final walkthrough and ongoing support.",
+        "description": "Each job includes a full workmanship warranty, a final review, and ongoing support.",
         "highlights": {
-          "label": "SUPPORT",
-          "accent": "ONGOING"
+          "label": "ONGOING",
+          "accent": "SUPPORT"
         }
       }
     }
@@ -141,7 +141,7 @@
     "items": {
       "quality": {
         "title": "Quality Craftsmanship",
-        "description": "Our experts deliver careful workmanship on every roofing job, with no shortcuts taken.",
+        "description": "Our dedicated experts deliver careful workmanship on every roofing job, with no shortcuts.",
         "highlights": {
           "label": "MASTER",
           "accent": "CRAFT"
@@ -149,7 +149,7 @@
       },
       "safety": {
         "title": "Safety First",
-        "description": "We put people first, with strict safety habits protecting your family and crew.",
+        "description": "Rigorous safety protocols on every project protect your family, property, and our roofers.",
         "highlights": {
           "label": "PEOPLE",
           "accent": "FIRST"
@@ -157,7 +157,7 @@
       },
       "integrity": {
         "title": "Unwavering Integrity",
-        "description": "We uphold the highest ethical standards, treating your home with respect and care.",
+        "description": "We uphold the highest ethical standards, treating your home with respect and attention.",
         "highlights": {
           "label": "SOLID",
           "accent": "ETHICS"
