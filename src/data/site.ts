@@ -37,11 +37,12 @@ export const company = {
   xHref: "https://x.com/roofpro",
   instagramHref: "https://www.instagram.com/roofpro/",
   youtubeHref: "https://www.youtube.com/@roofpro",
-  /* footer contact: address (in parts, as structured data reads it) + linked phone + linked email */
+  /* footer contact: address (in parts, as structured data reads it) + linked phone + linked email + license */
   address: { street: "300 NW 127 Ave", city: "Miami", region: "FL", postalCode: "33182", country: "US" },
   phoneHref: "tel:+13052069717",
   email: "info@roofpro.com",
   emailHref: "mailto:info@roofpro.com",
+  license: "CCC1332783" /* florida roofing contractor */,
   /* footer hours: 24h opening and closing times, formatted per locale; null means closed */
   weekdayHours: { open: "07:00", close: "16:00" },
   saturdayHours: null,

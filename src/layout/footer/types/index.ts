@@ -47,6 +47,7 @@ export interface FooterContactProps {
   phoneHref: string;
   email: string;
   emailHref: string;
+  license: string;
 }
 
 /* resolved opening-hours row */
