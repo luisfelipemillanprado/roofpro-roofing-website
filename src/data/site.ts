@@ -5,7 +5,7 @@ export const company = {
   /* navbar: brand badge, name, contact phone */
   logo: "/images/logo/logo.webp",
   name: "Roofpro",
-  phone: "(305) 628-9696",
+  phone: "(305) 206-9717",
   /* hero: availability badge city + social-proof customers count */
   city: "MIAMI, FL" /* hand-cased uppercase for the badge */,
   customersServed: 1500,
@@ -39,7 +39,7 @@ export const company = {
   youtubeHref: "https://www.youtube.com/@roofpro",
   /* footer contact: address (in parts, as structured data reads it) + linked phone + linked email */
   address: { street: "300 NW 127 Ave", city: "Miami", region: "FL", postalCode: "33182", country: "US" },
-  phoneHref: "tel:+13056289696",
+  phoneHref: "tel:+13052069717",
   email: "info@roofpro.com",
   emailHref: "mailto:info@roofpro.com",
   /* footer hours: 24h opening and closing times, formatted per locale; null means closed */
