@@ -7,7 +7,7 @@
     "description": "We tailor every roofing solution to your property, delivering expert craftsmanship, lasting protection, and dependable quality from the beginning always.",
     "stats": {
       "years": {
-        "label": "Years of Experience."
+        "label": "Years Experience."
       },
       "projects": {
         "label": "Roofs Completed."
@@ -67,17 +67,17 @@
       "contact": "Contact Us Now"
     },
     "stats": {
+      "estimate": {
+        "label": "Written Estimate."
+      },
+      "licensed": {
+        "label": "Licensed & Insured."
+      },
+      "satisfaction": {
+        "label": "Satisfied Clients."
+      },
       "inspection": {
-        "label": "Free Inspection"
-      },
-      "scheduling": {
-        "label": "Scheduling"
-      },
-      "warranty": {
-        "label": "Years Warranty"
-      },
-      "completion": {
-        "label": "Timely Completion"
+        "label": "Inspection Cost."
       }
     },
     "items": {
@@ -129,7 +129,7 @@
         "label": "Years Experience."
       },
       "bbb": {
-        "label": "BBB Accredited."
+        "label": "Accredited Firm."
       },
       "reviews": {
         "label": "Verified Reviews."

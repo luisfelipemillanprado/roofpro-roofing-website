@@ -17,7 +17,6 @@ import {
   Target,
   CalendarPlus,
   RotateCwFadingClock,
-  CircleCheck,
   BadgeCheck,
   BanknoteCheck,
   Layers,
@@ -31,6 +30,10 @@ import {
   TruckElectric,
   Headset,
   MapPinHouse,
+  HousePlus,
+  UserRoundCheck,
+  Hourglass,
+  Smile,
   type LucideIcon,
 } from "lucide-react";
 import type { IconBadgeKey, IconBadgeProps, IconBadgeSize, IconBadgeTone } from "@/common/icon-badge/types";
@@ -55,7 +58,6 @@ const ICONS: Record<IconBadgeKey, LucideIcon> = {
   target: Target,
   calendar: CalendarPlus,
   clockRotate: RotateCwFadingClock,
-  check: CircleCheck,
   badgeCheck: BadgeCheck,
   banknote: BanknoteCheck,
   layers: Layers,
@@ -69,6 +71,10 @@ const ICONS: Record<IconBadgeKey, LucideIcon> = {
   truckElectric: TruckElectric,
   headset: Headset,
   mapPinHouse: MapPinHouse,
+  housePlus: HousePlus,
+  userCheck: UserRoundCheck,
+  hourglass: Hourglass,
+  smile: Smile,
 };
 
 /* chip box size per tier */

@@ -7,16 +7,16 @@
     "description": "Adaptamos cada solución de techado a tu propiedad, brindando trabajo profesional, protección duradera y calidad confiable desde el principio.",
     "stats": {
       "years": {
-        "label": "Años de Experiencia."
+        "label": "Años en el Oficio."
       },
       "projects": {
-        "label": "Techos Completados."
+        "label": "Techos Instalados."
       },
       "roofers": {
-        "label": "Techeros Certificados."
+        "label": "Techeros Avalados."
       },
       "rating": {
-        "label": "Calificación de Clientes."
+        "label": "Calificación Media."
       }
     },
     "action": {
@@ -67,17 +67,17 @@
       "contact": "Contáctanos Ahora"
     },
     "stats": {
+      "estimate": {
+        "label": "Cotización Escrita."
+      },
+      "licensed": {
+        "label": "Licencia y Seguro."
+      },
+      "satisfaction": {
+        "label": "Clientes Contentos."
+      },
       "inspection": {
-        "label": "Inspección Gratuita"
-      },
-      "scheduling": {
-        "label": "Programación"
-      },
-      "warranty": {
-        "label": "Años de Garantía"
-      },
-      "completion": {
-        "label": "Entrega Puntual"
+        "label": "Costo de Revisión."
       }
     },
     "items": {
@@ -126,16 +126,16 @@
     },
     "stats": {
       "years": {
-        "label": "Años de Experiencia."
+        "label": "Años en el Oficio."
       },
       "bbb": {
-        "label": "Acreditados BBB."
+        "label": "Firma Acreditada."
       },
       "reviews": {
-        "label": "Reseñas Verificadas."
+        "label": "Reseñas Validadas."
       },
       "referrals": {
-        "label": "Por Recomendación."
+        "label": "Vienen Referidos."
       }
     },
     "items": {
