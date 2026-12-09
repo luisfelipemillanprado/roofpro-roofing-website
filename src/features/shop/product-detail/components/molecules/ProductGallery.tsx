@@ -29,7 +29,7 @@ export const ProductGallery = ({
     >
       <div className="grid gap-4">
         {/* frame owns the form as in about: square, 4:3 on tablet, square again from lg */}
-        <div className="group relative aspect-square overflow-hidden rounded-media shadow-lg sm:aspect-4/3 lg:aspect-square">
+        <div className="group relative aspect-square overflow-hidden rounded-media border border-line shadow-lg sm:aspect-4/3 lg:aspect-square">
           <Media src={images[active]!.src} alt={title} shape="fill" sizes="(max-width: 1024px) 100vw, 45vw" />
           <div className="absolute top-4 right-4">
             <ViewerExpandButton index={active} label={expandLabel} />

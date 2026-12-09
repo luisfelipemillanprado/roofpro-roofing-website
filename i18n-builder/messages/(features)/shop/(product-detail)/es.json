@@ -9,7 +9,7 @@
     "trust": {
       "materials": {
         "title": "Materiales Profesionales",
-        "description": "Elegimos cada artículo por cómo aguanta en un techo real y exigente.",
+        "description": "Elegimos cada artículo por su rendimiento comprobado en techos reales y exigentes.",
         "highlights": {
           "label": "ELEGIDOS",
           "accent": "UNO A UNO"
@@ -17,7 +17,7 @@
       },
       "brands": {
         "title": "Marcas Confiables",
-        "description": "Trabajamos fabricantes como GAF, CertainTeed, Owens Corning, IKO y Malarkey, todos reconocidos.",
+        "description": "Manejamos marcas como GAF, CertainTeed, Owens Corning, IKO y Malarkey, todas reconocidas.",
         "highlights": {
           "label": "VARIOS",
           "accent": "FABRICANTES"
@@ -25,7 +25,7 @@
       },
       "installation": {
         "title": "Instalación Experta",
-        "description": "Equipos certificados instalan lo que compras siguiendo las instrucciones exactas del fabricante.",
+        "description": "Equipos certificados instalan lo que compras, tal como lo indica su fabricante.",
         "highlights": {
           "label": "EQUIPOS",
           "accent": "CERTIFICADOS"
@@ -33,7 +33,7 @@
       },
       "warranty": {
         "title": "Garantía De Fábrica",
-        "description": "Cada producto lleva la cobertura que publica su fabricante, y la explicamos.",
+        "description": "Cada producto mantiene la cobertura publicada por su fabricante, y la explicamos.",
         "highlights": {
           "label": "RESPALDO",
           "accent": "FÁBRICA"

@@ -50,9 +50,9 @@ export const Tabs = ({ label, tabs }: TabsProps) => {
               setActive(key);
               event.currentTarget.scrollIntoView({ inline: "nearest", block: "nearest" });
             }}
-            /* the chip tone the cards use for their icons, so the chosen one sinks into the track */
+            /* the About pills' check tone, carrying a white label like their white check */
             className={`relative rounded-full px-5 py-3 transition-colors *:transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light ${
-              active === key ? "bg-surface-muted" : ""
+              active === key ? "bg-pill-chip" : ""
             }`}
           >
             {/* hairline between two unchosen segments; next to the chosen one the pill divides them */}
@@ -63,7 +63,7 @@ export const Tabs = ({ label, tabs }: TabsProps) => {
               as="span"
               size="subhead"
               weight="semibold"
-              tone={active === key ? "default" : "muted"}
+              tone={active === key ? "white" : "muted"}
               text={label}
             />
           </button>
