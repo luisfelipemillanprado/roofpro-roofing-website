@@ -25,7 +25,7 @@ export const pitchData = {
       { key: "process.stats.licensed", icon: "badgeCheck", value: "100%" },
       { key: "process.stats.satisfaction", icon: "smile", value: `${company.satisfaction}%` },
       /* 4th stat: fills the 2x2 on desktop, hidden on mobile */
-      { key: "process.stats.inspection", icon: "banknote", value: "$0" },
+      { key: "process.stats.inspection", icon: "banknote", value: "$0.00" },
     ],
     /* section CTA: i18n key (text) + href (destination) */
     ctaHref: { key: "process.action.contact", href: "#contact" },
