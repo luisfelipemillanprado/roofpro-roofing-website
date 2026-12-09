@@ -14,7 +14,7 @@ import { servicesData } from "@/data/shared-sections/services";
 
 const { certifications } = layoutData;
 const { topLinks, services, contact, hours, legal, builder } = layoutData.footer;
-const { name, address, phone, phoneHref, email, emailHref } = company;
+const { name, address, phone, phoneHref, email, emailHref, license } = company;
 
 /* a 24h "HH:MM" as a utc instant, so only the clock time reaches the formatter */
 const atTime = (time: string) => new Date(`1970-01-01T${time}:00Z`);
@@ -74,6 +74,7 @@ export const Footer = async () => {
               phoneHref={phoneHref}
               email={email}
               emailHref={emailHref}
+              license={t("license", { number: license })}
             />
             <div className="mt-1 w-full border-t border-line pt-5">
               <FooterHours rows={hourItems} />

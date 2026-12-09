@@ -15,10 +15,10 @@ export const productDetailData = {
   features: ["install", "coverage"],
   /* trust cards: icon by key, never reusing a pitch icon */
   trust: [
-    { key: "materials", icon: "package" },
-    { key: "brands", icon: "stamp" },
-    { key: "installation", icon: "drill" },
-    { key: "warranty", icon: "fileCheck" },
+    { key: "materials", icon: "brickWallShield" },
+    { key: "brands", icon: "tags" },
+    { key: "installation", icon: "toolbox" },
+    { key: "warranty", icon: "certificate" },
   ],
   /* gallery and viewer labels by key; expand and thumb sit on the gallery's own controls */
   viewer: {
