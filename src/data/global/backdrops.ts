@@ -1,11 +1,15 @@
 /* section and footer backdrops: the mask each pattern paints, per theme (a dark twin is smoothed, grained, softer) */
 export const backdropsData = {
-  octagonal: { light: "/images/backdrops/octagonal.webp", dark: "/images/backdrops/octagonal-dark.webp" },
-  interlocking: {
-    light: "/images/backdrops/interlocking.webp",
-    dark: "/images/backdrops/interlocking-dark.webp",
+  octagonal: {
+    light: "/images/backdrops/light/octagonal.webp",
+    dark: "/images/backdrops/dark/octagonal.webp",
   },
-  shingles: { light: "/images/backdrops/shingles.webp", dark: "/images/backdrops/shingles-dark.webp" },
-  pantiles: { light: "/images/backdrops/pantiles.webp", dark: "/images/backdrops/pantiles-dark.webp" },
-  roof: { light: "/images/backdrops/roof.webp", dark: "/images/backdrops/roof.webp" },
+  interlocking: {
+    light: "/images/backdrops/light/interlocking.webp",
+    dark: "/images/backdrops/dark/interlocking.webp",
+  },
+  shingles: { light: "/images/backdrops/light/shingles.webp", dark: "/images/backdrops/dark/shingles.webp" },
+  pantiles: { light: "/images/backdrops/light/pantiles.webp", dark: "/images/backdrops/dark/pantiles.webp" },
+  /* the footer stays dark in both themes, so one dark file serves both */
+  roof: { light: "/images/backdrops/dark/roof.webp", dark: "/images/backdrops/dark/roof.webp" },
 } as const;
