@@ -11,7 +11,8 @@ export const BrandsList = ({ items }: BrandsListProps) => (
           alt={label}
           shape="fill"
           kind="mark"
-          sizes="128px"
+          /* the 8rem box under the fluid root: 128px up to 1280, 140.8px from 1920 */
+          sizes="clamp(128px, 102.4px + 2vw, 140.8px)"
           /* eager: a clipped track moved by transform never intersects; low: after the hero photo */
           eager="low"
         />
