@@ -3,10 +3,12 @@
 import { Moon, Sun } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
+import { usePreloadOtherThemeBackdrops } from "@/utils/hooks/theme/usePreloadOtherThemeBackdrops";
 
 export const ThemeToggle = () => {
   const { resolvedTheme, setTheme } = useTheme();
   const t = useTranslations("navbar");
+  usePreloadOtherThemeBackdrops(resolvedTheme);
 
   return (
     <button
