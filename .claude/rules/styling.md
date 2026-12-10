@@ -14,6 +14,11 @@ paths:
   `vw`/`svh`/`%` where it must flex. `px` only for 1px hairlines and APIs that demand
   pixels: IntersectionObserver `rootMargin`, `next/image` `sizes`, MapLibre padding, the
   OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
+- **The root font size is fluid on large screens:** 16px up to 1280, growing to 17.6px at
+  1920 (the look of a 110% zoom), so everything in `rem` scales with it and `px` does not.
+  A fixed-px `sizes` whose box is in `rem` follows the same curve
+  (`clamp(128px, 102.4px + 2vw, 140.8px)` for an 8rem box) when 10% more would cross an
+  image candidate.
 - **Palette colors are primitives:** every color is `--color-<name>` under `@theme`; theme
   blocks and semantic roles **reference** it with `var(--color-x)` — never hardcode an
   `oklch(…)`/hex literal inline.

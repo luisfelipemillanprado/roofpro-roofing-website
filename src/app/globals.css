@@ -224,6 +224,7 @@
 /* Base element styles (cascade layer so utilities can override) */
 @layer base {
   html {
+    font-size: clamp(1rem, 0.8rem + 0.25vw, 1.1rem); /* 16px up to 1280, 17.6px (a 110% zoom) from 1920 */
     scroll-behavior: smooth;
     interpolate-size: allow-keywords; /* enables height transitions to/from auto */
   }
