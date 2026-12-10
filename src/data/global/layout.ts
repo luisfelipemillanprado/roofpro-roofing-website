@@ -49,6 +49,8 @@ export const layoutData = {
     phone: company.phone,
     phoneHref: company.phoneHref,
     ctaHref: { key: "action.contact", href: "#contact" },
+    /* first tab stop: jumps past the chrome to the layout's main */
+    skipHref: { key: "action.skipToContent", href: "#main" },
     menuId: "mobile-menu",
   },
   /* footer columns: every label/title by key in the footer namespace */
