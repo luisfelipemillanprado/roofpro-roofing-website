@@ -250,7 +250,7 @@
   }
   ::-webkit-scrollbar-thumb {
     background: var(--color-slate-deep);
-    border-radius: 999px;
+    border-radius: 999rem;
   }
   ::-webkit-scrollbar-thumb:hover {
     background: var(--color-primary);
@@ -359,7 +359,7 @@ html:has([data-mobile-menu]) {
   background-color: var(--surface-panel);
   color: var(--foreground);
   font-size: 0.9375rem;
-  box-shadow: 0 12px 28px -12px --alpha(var(--shade) / 55%);
+  box-shadow: 0 0.75rem 1.75rem -0.75rem --alpha(var(--shade) / 55%);
 }
 .office-popup .maplibregl-popup-close-button {
   width: 2.25rem;
