@@ -23,7 +23,7 @@ The coding conventions Claude follows in this repo are documented in
 - **Tooling** — **Knip** (dead code), **dependency-cruiser** (architecture), **ESLint**
   (flat config), **Prettier** (+ `prettier-plugin-tailwindcss`), **Husky** + **lint-staged**,
   **commitlint** (conventional commits).
-- **pnpm** (`packageManager: pnpm@10.33.0`) as the package manager; a custom i18n builder
+- **pnpm** (`packageManager: pnpm@10.34.9`) as the package manager; a custom i18n builder
   (`i18n-builder`) runs on `tsx`.
 
 ## Architecture
@@ -278,9 +278,10 @@ link) are tracked in the `accessibility-review` skill and in `.claude/MEMORY.md`
 
 ## Getting Started
 
-Requires Node.js 20.9 or later (`engines` in `package.json`, which the deploy builders
-also read to pick their Node version) and pnpm (`corepack enable` picks up the pinned `pnpm@10.33.0`). Manage
-dependencies with **pnpm**, not npm or yarn.
+Requires Node.js 26 (`engines` in `package.json` pins `26.x`, which the deploy builders also
+read to pick their Node version) and pnpm. Node 25+ no longer bundles corepack, so run
+`npm install -g corepack && corepack enable pnpm` once; it picks up the pinned `pnpm@10.34.9`.
+Manage dependencies with **pnpm**, not npm or yarn.
 
 ```bash
 pnpm install
