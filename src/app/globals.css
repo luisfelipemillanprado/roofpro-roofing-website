@@ -3,6 +3,9 @@
 /* Light theme variant (light:); dark is the CSS base, so it needs none */
 @custom-variant light (&:where(.light, .light *));
 
+/* Short-screen variant (short:): under 688px tall the hero's full top air stops fitting */
+@custom-variant short (@media (height < 43rem));
+
 @theme {
   /* Project palette only: the default Tailwind colors are off */
   --color-*: initial;
