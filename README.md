@@ -129,7 +129,7 @@ src/
     helpers/<file>.ts            # pure functions (price formatting)
   data/
     site.ts                      # company facts (company)
-    blurs.ts                     # blur placeholders for next/image
+    blurs.ts                     # blur placeholders, read by Media (the only next/image user)
     global/layout.ts             # navbar / footer / floating-contact shell data
     global/backdrops.ts          # backdrop masks: section textures tiled at a fixed scale, the footer roof
     shared-sections/<section>.ts # per-section metadata (icons, image paths, keys)

@@ -1,24 +1,19 @@
-import Image from "next/image";
-import { blurs } from "@/data/blurs";
 import type { HeroWrapperProps } from "@/common/hero-wrapper/types";
 import { Container } from "@/common/container/components/Container";
+import { Media } from "@/common/media/components/Media";
 
 /* full-viewport dark intro band — image + scrims behind, content centered */
 export const HeroWrapper = ({ children, image, imageAlt, id }: HeroWrapperProps) => (
   <section id={id} className="theme-dark relative isolate overflow-hidden">
     {/* Background */}
     <div className="absolute inset-0 z-behind">
-      <Image
+      <Media
         src={image}
         alt={imageAlt}
-        fill
-        /* the page's largest paint: fetched at once and ahead of everything else */
-        loading="eager"
-        fetchPriority="high"
+        shape="fill"
         sizes="100vw"
-        placeholder="blur"
-        blurDataURL={blurs.image}
-        className="object-cover"
+        /* the page's largest paint: fetched at once and ahead of everything else */
+        eager="high"
       />
       <div className="absolute inset-0 overlay-hero-side" />
       <div className="absolute inset-0 overlay-hero-bottom" />
