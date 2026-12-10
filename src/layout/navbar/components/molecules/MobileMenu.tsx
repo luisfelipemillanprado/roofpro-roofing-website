@@ -7,6 +7,7 @@ import clsx from "clsx";
 import { Link, usePathname } from "@/i18n/navigation";
 import { Text } from "@/common/text/components/Text";
 import { useEnterExit } from "@/utils/hooks/transition/useEnterExit";
+import { navCurrent } from "@/utils/helpers/nav";
 import type { MobileMenuProps, NavLinkKey } from "@/layout/navbar/types";
 
 /* exit transition duration — drives animation + unmount delay */
@@ -101,7 +102,7 @@ export const MobileMenu = ({ navLinks, menuId, toggleMenuLabel }: MobileMenuProp
                   <Link
                     key={link.key}
                     href={link.href}
-                    aria-current={pathname === link.href ? "page" : undefined}
+                    aria-current={navCurrent(pathname, link.href)}
                     onClick={handleCloseOptions}
                     className="group grid justify-items-center gap-2 rounded-panel border border-line bg-surface-muted px-2 py-5 text-center transition-colors hover:bg-primary sm:gap-3 sm:py-6"
                   >

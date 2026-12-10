@@ -51,9 +51,10 @@ These are not yet consistent in the codebase — always verify them on interacti
   close and reopen). Before shipping menu changes, test both keyboard and a tap on the X.
 - **Overlay close targets:** backdrop close handlers are `div` + `onClick`; confirm a
   keyboard path to close exists (`Escape` or a focusable button).
-- **`aria-current`:** `DesktopNav` and `MobileMenu` mark the active link with
-  `aria-current="page"` (compared with next-intl's `usePathname`); any new navigation must
-  do the same.
+- **`aria-current`:** `DesktopNav` and `MobileMenu` mark the active link through
+  `navCurrent` (`src/utils/helpers/nav.ts`, fed next-intl's `usePathname`): `"page"` on the
+  link's own page, `"true"` on a page below it (Shop on a product page). Any new navigation
+  must use it.
 - **Skip link:** the navbar's first tab stop is a skip link to `#main` (the layout's
   `<main id="main">`); keep it first and keep that `id`.
 
