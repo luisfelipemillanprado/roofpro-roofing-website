@@ -36,15 +36,6 @@ Project decisions, historical context, and pending work. Conventions live in
   future route of the same name (redirects are matched before the filesystem). **The site
   is live now, so every slug or route rename needs its own 308 in `next.config.ts`**, one
   entry per locale (`/x` and `/es/x`), because the App Router does not localize redirects.
-- **Section backdrops vanish on an offline theme switch** (parked by the user, 2026-12-09).
-  Each theme has its own mask file and only the active theme's files download, so the
-  first switch fetches the other set. Offline that fetch fails, the art drops out, and it
-  stays out until the next switch (no retry on reconnect). Fix tested in the browser:
-  after load, when idle, warm the inactive theme's masks of the visible backdrops with
-  `new Image()` and `crossOrigin = "anonymous"` (CSS fetches masks in CORS mode, so a plain
-  preload is never reused). Run it from a hook used by `ThemeToggle`, again on each route.
-  Cost: ~150 KB more on Home for light visitors, ~120 KB for dark ones. A
-  `<link rel="preload" crossorigin>` works too but logs an unused-preload warning per file.
 - Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
   section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav
   `aria-current`, skip-to-content link. Don't restate the detail here; update the skill.
@@ -82,3 +73,12 @@ Project decisions, historical context, and pending work. Conventions live in
 
 - The previous Pitch i18n exception is obsolete. Pitch chip values were moved to
   `src/data`; only genuinely translatable content remains in i18n.
+- **Section backdrops no longer vanish on an offline theme switch** (fixed 2026-12-09).
+  Each theme has its own mask file and only the active theme's download, so an offline
+  switch used to drop the art until the next switch. `usePreloadOtherThemeBackdrops`
+  (`utils/hooks/theme/`, called by `ThemeToggle`) warms the other theme's masks of the
+  visible backdrops after load, when idle, on every route, and skips under Save-Data. It
+  uses `new Image()` with `crossOrigin = "anonymous"`: CSS fetches masks in CORS mode, so a
+  plain preload is never reused, and `<link rel="preload" crossorigin>` logs an
+  unused-preload warning per file. Cost: ~146 KiB more on Home for light visitors, ~115 KiB
+  for dark ones, ~300 B per mask on later pages.
