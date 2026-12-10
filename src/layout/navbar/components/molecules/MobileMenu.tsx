@@ -4,7 +4,7 @@ import { useEffect, useRef, type MouseEvent } from "react";
 import { Menu, X, Home, Info, Wrench, Images, Package, MapPin } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import clsx from "clsx";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { Text } from "@/common/text/components/Text";
 import { useEnterExit } from "@/utils/hooks/transition/useEnterExit";
 import type { MobileMenuProps, NavLinkKey } from "@/layout/navbar/types";
@@ -31,6 +31,13 @@ export const MobileMenu = ({ navLinks, menuId, toggleMenuLabel }: MobileMenuProp
     close: handleCloseOptions,
   } = useEnterExit(ANIMATION_MS);
   const triggerRef = useRef<HTMLButtonElement>(null);
+  const navRef = useRef<HTMLElement>(null);
+  const pathname = usePathname();
+
+  /* on open, focus lands on the first link instead of staying on the trigger */
+  useEffect(() => {
+    if (isOpen) navRef.current?.querySelector("a")?.focus();
+  }, [isOpen]);
 
   /* keep clicks inside the panel from closing via the overlay */
   const handlePropagateOptions = (e: MouseEvent) => e.stopPropagation();
@@ -74,9 +81,10 @@ export const MobileMenu = ({ navLinks, menuId, toggleMenuLabel }: MobileMenuProp
           <div
             id={menuId}
             onClick={handlePropagateOptions}
-            /* a real relatedTarget means focus moved on; a null one is a click, which the overlay handles */
+            /* focus moving out closes, except onto the trigger (its click toggles); null is a click, the overlay's job */
             onBlur={(event) =>
               event.relatedTarget &&
+              event.relatedTarget !== triggerRef.current &&
               !event.currentTarget.contains(event.relatedTarget) &&
               handleCloseOptions()
             }
@@ -86,13 +94,14 @@ export const MobileMenu = ({ navLinks, menuId, toggleMenuLabel }: MobileMenuProp
               isOpen ? "translate-y-0 opacity-100" : "-translate-y-3 opacity-0",
             )}
           >
-            <nav className="grid grid-cols-3 gap-2.5 px-4 py-6 sm:grid-cols-4 md:grid-cols-5">
+            <nav ref={navRef} className="grid grid-cols-3 gap-2.5 px-4 py-6 sm:grid-cols-4 md:grid-cols-5">
               {navLinks.map((link) => {
                 const Icon = ICONS[link.icon];
                 return (
                   <Link
                     key={link.key}
                     href={link.href}
+                    aria-current={pathname === link.href ? "page" : undefined}
                     onClick={handleCloseOptions}
                     className="group grid justify-items-center gap-2 rounded-panel border border-line bg-surface-muted px-2 py-5 text-center transition-colors hover:bg-primary sm:gap-3 sm:py-6"
                   >

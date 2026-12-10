@@ -24,6 +24,14 @@ export const Navbar = async () => {
 
   return (
     <header className="theme-dark fixed inset-x-0 top-0 z-overlay shadow-sm">
+      {/* skip link: parked above the viewport until focus brings it in; a plain anchor moves the tab start */}
+      <a
+        href={navbar.skipHref.href}
+        className="absolute top-0 left-3 z-overlay -translate-y-full rounded-full bg-primary px-6 py-3 focus:translate-y-3"
+      >
+        <Text as="span" size="body" weight="semibold" tone="white" text={t(navbar.skipHref.key)} />
+      </a>
+
       {/* blur as a sibling layer so the menu's own backdrop-blur isn't trapped */}
       <div className="absolute inset-0 z-behind bg-surface-panel/90 backdrop-blur-md" />
       <Container>

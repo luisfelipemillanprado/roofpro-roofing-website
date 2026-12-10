@@ -1,6 +1,7 @@
 {
   "action": {
-    "contact": "Contact Us"
+    "contact": "Contact Us",
+    "skipToContent": "Skip to content"
   },
   "toggleMenu": "Open menu",
   "selectLanguage": "{current}, Select language",

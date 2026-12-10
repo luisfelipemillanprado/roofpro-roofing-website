@@ -45,13 +45,17 @@ These are not yet consistent in the codebase — always verify them on interacti
   reference: focus moves to its close button, the page behind goes `inert`, `Escape` closes
   it and focus returns to the opener. The one `Tab` step through the browser chrome is a
   permanent won't-fix; don't flag it. `MobileMenu` is a
-  disclosure (trigger with `aria-expanded`/`aria-controls`, no dialog role): `Escape` closes it
-  and returns focus to the trigger, but focus does not move into the panel on open — verify
-  before shipping menu changes.
+  disclosure (trigger with `aria-expanded`/`aria-controls`, no dialog role): focus moves to
+  the first link on open, `Escape` closes it and returns focus to the trigger, and focus
+  leaving the panel closes it unless it lands on the trigger (that tap must toggle, not
+  close and reopen). Before shipping menu changes, test both keyboard and a tap on the X.
 - **Overlay close targets:** backdrop close handlers are `div` + `onClick`; confirm a
   keyboard path to close exists (`Escape` or a focusable button).
-- **`aria-current`:** navigation links do not mark the active page; check when touching nav.
-- **Skip link:** there is no skip-to-content link in the layout; note if in scope.
+- **`aria-current`:** `DesktopNav` and `MobileMenu` mark the active link with
+  `aria-current="page"` (compared with next-intl's `usePathname`); any new navigation must
+  do the same.
+- **Skip link:** the navbar's first tab stop is a skip link to `#main` (the layout's
+  `<main id="main">`); keep it first and keep that `id`.
 
 ## Runtime checks (browser MCP)
 

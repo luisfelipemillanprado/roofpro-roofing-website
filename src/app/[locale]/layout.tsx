@@ -86,7 +86,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <NextIntlClientProvider messages={{ navbar, error }}>
             {/* Site-wide chrome: shared across every locale route */}
             <Navbar />
-            <main>{children}</main>
+            <main id="main">{children}</main>
             <Footer />
             {/* Site-wide quick-contact */}
             <FloatingContact />
