@@ -1,6 +1,5 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { blurs } from "@/data/blurs";
+import { Media } from "@/common/media/components/Media";
 import { layoutData } from "@/data/global/layout";
 import { Link } from "@/i18n/navigation";
 
@@ -16,16 +15,8 @@ export const Logo = async () => {
       className="inline-grid grid-flow-col items-center gap-2.5 font-display text-xl font-extrabold text-foreground"
       aria-label={t("logoLabel", { name: logo.name })}
     >
-      <span className="relative size-10">
-        <Image
-          src={logo.src}
-          alt=""
-          fill
-          sizes="40px"
-          placeholder="blur"
-          blurDataURL={blurs.logo}
-          className="object-contain"
-        />
+      <span className="size-10">
+        <Media src={logo.src} alt="" shape="fill" kind="logo" sizes="40px" />
       </span>
       <span>{logo.name}</span>
     </Link>

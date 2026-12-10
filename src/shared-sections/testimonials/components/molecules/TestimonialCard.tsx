@@ -1,9 +1,8 @@
-import Image from "next/image";
 import { Quote } from "lucide-react";
+import { Avatar } from "@/common/avatar/components/Avatar";
 import { GoogleMark } from "@/common/google-mark/components/GoogleMark";
 import { Stars } from "@/common/stars/components/Stars";
 import { Text } from "@/common/text/components/Text";
-import { blurs } from "@/data/blurs";
 import type { TestimonialCardProps } from "@/shared-sections/testimonials/types";
 
 export const TestimonialCard = ({ avatar, quote, name, location, logo }: TestimonialCardProps) => (
@@ -16,17 +15,7 @@ export const TestimonialCard = ({ avatar, quote, name, location, logo }: Testimo
       <Text size="body" tone="muted" text={`“${quote}”`} />
     </blockquote>
     <figcaption className="grid grid-cols-[auto_1fr_auto] items-center gap-3 border-t border-line pt-5">
-      <span className="relative size-11 overflow-hidden rounded-full">
-        <Image
-          src={avatar}
-          alt={name}
-          placeholder="blur"
-          blurDataURL={blurs.avatar}
-          fill
-          sizes="44px"
-          className="object-cover"
-        />
-      </span>
+      <Avatar src={avatar} alt={name} />
       <div className="grid min-w-0">
         <Text size="body" weight="bold" truncate text={name} />
         <Text size="body" tone="muted" truncate text={location} />

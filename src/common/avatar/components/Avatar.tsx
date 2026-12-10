@@ -1,20 +1,11 @@
-import Image from "next/image";
-import { blurs } from "@/data/blurs";
+import { Media } from "@/common/media/components/Media";
 import type { AvatarProps } from "@/common/avatar/types";
 
-/* circular 44px avatar with blur (rating stack) */
+/* circular 44px avatar: rating stack (bordered) and testimonial cards */
 export const Avatar = ({ src, alt, bordered = false }: AvatarProps) => (
   <span
-    className={`relative size-11 shrink-0 overflow-hidden rounded-full ${bordered ? "border border-primary" : ""}`}
+    className={`size-11 shrink-0 overflow-hidden rounded-full ${bordered ? "border border-primary" : ""}`}
   >
-    <Image
-      src={src}
-      alt={alt}
-      fill
-      sizes="44px"
-      placeholder="blur"
-      blurDataURL={blurs.avatar}
-      className="object-cover"
-    />
+    <Media src={src} alt={alt} shape="fill" kind="avatar" sizes="44px" />
   </span>
 );

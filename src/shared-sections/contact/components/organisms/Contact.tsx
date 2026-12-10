@@ -1,10 +1,9 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { EmailForm } from "@/shared-sections/contact/components/molecules/EmailForm";
+import { Media } from "@/common/media/components/Media";
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { contactData } from "@/data/shared-sections/contact";
-import { blurs } from "@/data/blurs";
 import type { ContactProps } from "@/shared-sections/contact/types";
 import { Container } from "@/common/container/components/Container";
 
@@ -20,14 +19,12 @@ export const Contact = async ({ tone = "base" }: ContactProps) => {
         <div className="relative isolate overflow-hidden rounded-card border border-line px-5 py-12 sm:p-10">
           {/* background: image + contact scrims (side + bottom) */}
           <div className="absolute inset-0 z-behind">
-            <Image
+            <Media
               src={image}
               alt={t("imageAlt")}
-              fill
-              sizes="100vw"
-              placeholder="blur"
-              blurDataURL={blurs.image}
-              className="object-cover"
+              shape="fill"
+              /* the panel spans the container, capped at 1280px */
+              sizes="(max-width: 1280px) 100vw, 1280px"
             />
             <div className="absolute inset-0 overlay-contact-side" />
             <div className="absolute inset-0 overlay-contact-bottom" />
