@@ -10,6 +10,10 @@ paths:
   `text-foreground`, `border-line`, `bg-primary`, `rounded-card`), **not** arbitrary
   `bg-[var(--…)]`. Spacing too: prefer a generated scale unit (`h-104`, not `h-[26rem]`;
   conversion `rem ÷ 0.25 = unit`); reach for `[…]` only when the value is off-scale.
+- **Every length is `rem`** (classes, arbitrary values, `globals.css`), mixed with
+  `vw`/`svh`/`%` where it must flex. `px` only for 1px hairlines and APIs that demand
+  pixels: IntersectionObserver `rootMargin`, `next/image` `sizes`, MapLibre padding, the
+  OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
 - **Palette colors are primitives:** every color is `--color-<name>` under `@theme`; theme
   blocks and semantic roles **reference** it with `var(--color-x)` — never hardcode an
   `oklch(…)`/hex literal inline.

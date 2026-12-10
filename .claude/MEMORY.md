@@ -43,7 +43,7 @@ Project decisions, historical context, and pending work. Conventions live in
   after load, when idle, warm the inactive theme's masks of the visible backdrops with
   `new Image()` and `crossOrigin = "anonymous"` (CSS fetches masks in CORS mode, so a plain
   preload is never reused). Run it from a hook used by `ThemeToggle`, again on each route.
-  Cost: ~430 KB more on Home for light visitors, ~120 KB for dark ones. A
+  Cost: ~150 KB more on Home for light visitors, ~120 KB for dark ones. A
   `<link rel="preload" crossorigin>` works too but logs an unused-preload warning per file.
 - Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
   section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav
