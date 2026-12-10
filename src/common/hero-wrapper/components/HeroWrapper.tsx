@@ -21,7 +21,7 @@ export const HeroWrapper = ({ children, image, imageAlt, id }: HeroWrapperProps)
 
     {/* lg height = viewport minus the marquee, so both fit one screen */}
     <Container>
-      <div className="grid min-h-svh content-center pt-35 pb-19 lg:min-h-[calc(100svh-3.5rem)]">
+      <div className="grid min-h-svh content-center pt-35 pb-19 lg:min-h-[calc(100svh-3.5rem)] lg:short:pt-24">
         {children}
       </div>
     </Container>
