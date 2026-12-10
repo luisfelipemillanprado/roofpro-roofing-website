@@ -21,12 +21,12 @@ const masks: Record<BackdropPattern, string> = {
 };
 
 /* artwork on every other section (page css); each theme takes its own mask, so only that file downloads */
-/* sections: text color in light, the muted surface in dark (a subtle shape); the footer roof keeps its white */
+/* sections: text color in light, a notch below the muted surface in dark (closer to light); the footer roof keeps its white */
 export const Backdrop = ({ pattern }: BackdropProps) => (
   <div
     aria-hidden="true"
     data-backdrop-layer
-    className={`pointer-events-none absolute inset-0 z-behind mask-(--backdrop-dark) light:mask-(--backdrop-light) ${pattern === "roof" ? "bg-foreground opacity-6" : "bg-surface-muted light:bg-foreground light:opacity-7"} ${masks[pattern]}`}
+    className={`pointer-events-none absolute inset-0 z-behind mask-(--backdrop-dark) light:mask-(--backdrop-light) ${pattern === "roof" ? "bg-foreground opacity-6" : "bg-coal light:bg-foreground light:opacity-7"} ${masks[pattern]}`}
     style={
       {
         "--backdrop-light": `url(${backdropsData[pattern].light})`,
