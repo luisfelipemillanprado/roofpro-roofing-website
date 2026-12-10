@@ -43,7 +43,7 @@ export const ShowreelPlayer = ({ items, closeLabel, previousLabel, nextLabel }: 
 
             return (
               /* 9:16 frame capped by the viewport; the viewer's track doubles this same 72svh */
-              <div className="relative aspect-9/16 h-[72svh] max-w-[88vw] overflow-hidden rounded-media border border-line shadow-md">
+              <div className="aspect-9/16 h-[72svh] max-w-[88vw] overflow-hidden rounded-media border border-line shadow-md">
                 {/* only the slide in view holds a player; the rest stay on their poster */}
                 {selected ? (
                   <MediaVideo
