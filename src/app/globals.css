@@ -53,6 +53,7 @@
   --color-line-glass: --alpha(var(--color-white) / 10%); /* wide translucent panels */
   --color-line-chip: --alpha(var(--color-white) / 20%); /* chips, raised pieces */
   --color-line-control: --alpha(var(--color-white) / 30%); /* interactive controls */
+  --color-line-gold: --alpha(var(--color-amber-vivid) / 30%); /* light theme's line; viewer media frames */
 
   /* Header height — navbar + mobile-menu offset */
   --spacing-header: 4.5rem;
@@ -209,7 +210,7 @@
   --quote-mark: var(--color-pewter); /* the pills' slate, so the glyph stops disappearing */
   --foreground: var(--color-eclipse); /* main text */
   --foreground-muted: var(--color-stone); /* secondary text */
-  --line: --alpha(var(--color-amber-vivid) / 30%); /* borders & dividers */
+  --line: var(--color-line-gold); /* borders & dividers */
   /* a tint of the text: the gold line would read as a highlight on a bare panel or a pill */
   --line-neutral: --alpha(var(--color-eclipse) / 14%);
   --shade: var(--color-onyx); /* shadows */
