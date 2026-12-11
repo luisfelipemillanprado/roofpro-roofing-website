@@ -14,8 +14,13 @@ const figureWidths: Record<ViewerFit, string> = {
   wide: "max-w-[min(64rem,100vh)]",
   tall: "max-w-[calc(72svh*9/8)]",
 };
-/* 70% leaves a peek at both edges; a portrait slide sizes itself from its own height */
-const slideWidths: Record<ViewerFit, string> = { wide: "flex-[0_0_70%]", tall: "flex-none" };
+/* a peek at both edges, slimmer on phones; a portrait slide sizes itself from its own height */
+const slideWidths: Record<ViewerFit, string> = {
+  wide: "shrink-0 basis-5/6 pl-4 sm:basis-7/10 sm:pl-6",
+  tall: "flex-none pl-6",
+};
+/* the track pulls back by the slide gap */
+const trackGaps: Record<ViewerFit, string> = { wide: "-ml-4 sm:-ml-6", tall: "-ml-6" };
 
 /* swipeable track and its caption, inside the shared dialog shell */
 export const CarouselViewer = ({
@@ -44,14 +49,14 @@ export const CarouselViewer = ({
         <div className="relative grid w-full gap-6">
           <div ref={emblaRef} className="w-full overflow-hidden">
             {/* embla's required shape; the gap is slide padding, which its resize observer can measure */}
-            <div className="-ml-6 flex [touch-action:pan-y_pinch-zoom]">
+            <div className={clsx("flex [touch-action:pan-y_pinch-zoom]", trackGaps[fit])}>
               {slides.map((_, index) => (
                 <div
                   key={index}
                   /* the neighbours only peek, so they are decoration until they are stepped to */
                   aria-hidden={index !== selectedIndex}
                   className={clsx(
-                    "min-w-0 pl-6 transition-opacity duration-200",
+                    "min-w-0 transition-opacity duration-200",
                     slideWidths[fit],
                     index !== selectedIndex && "opacity-60",
                   )}
