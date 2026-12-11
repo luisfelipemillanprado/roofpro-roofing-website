@@ -6,7 +6,7 @@ import { brandsData } from "@/data/shared-sections/brands";
 import type { BrandsProps } from "@/shared-sections/brands/types";
 
 const { items, trackCopies } = brandsData;
-/* halved so the two tracks never share a logo; ceil keeps an odd count from landing in both */
+/* halved so the two tracks never share a logo; an odd one goes to the top track */
 const half = Math.ceil(items.length / 2);
 
 /* bare brand strip: no heading on purpose, the logos carry the section */

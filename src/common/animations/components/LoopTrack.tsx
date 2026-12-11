@@ -11,14 +11,14 @@ const speeds: Record<LoopSpeed, string> = {
 export const LoopTrack = ({ children, copies, speed, direction = "left" }: LoopTrackProps) => (
   <div
     className={clsx(
-      "grid w-max grid-flow-col items-center justify-start",
+      "grid w-max grid-flow-col",
       speeds[speed],
       /* the same loop played backwards travels the other way */
       direction === "right" && "[animation-direction:reverse]",
     )}
   >
     {Array.from({ length: copies }, (_, copy) => (
-      <div key={copy} aria-hidden={copy > 0} className="grid grid-flow-col items-center justify-start">
+      <div key={copy} aria-hidden={copy > 0} className="grid grid-flow-col">
         {children}
       </div>
     ))}
