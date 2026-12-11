@@ -300,8 +300,65 @@ html:has([data-mobile-menu]) {
       opacity: 1;
     }
   }
+  /* cards: a rise with a slight grow */
+  @keyframes reveal-rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem) scale(0.965);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
   [data-reveal].is-visible {
-    animation: reveal-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-name: reveal-fade-up;
+    animation-duration: var(--reveal-duration, 0.6s);
+    animation-timing-function: var(--reveal-ease, cubic-bezier(0.16, 1, 0.3, 1));
+    animation-fill-mode: both;
+    /* content waits its lead behind the heading, then staggers; order capped at 6 */
+    animation-delay: calc(
+      var(--reveal-lead, 0s) + min(var(--reveal-order, 0), 6) * var(--reveal-stagger, 0.07s)
+    );
+  }
+  [data-reveal="rise"].is-visible {
+    animation-name: reveal-rise;
+  }
+  /* tempos: pace by the content's role (duration, stagger, lead behind the heading) */
+  [data-tempo="hero"] {
+    --reveal-stagger: 0.12s;
+  }
+  [data-tempo="walk"] {
+    --reveal-duration: 0.45s;
+    --reveal-stagger: 0.13s;
+    --reveal-lead: 0.11s;
+  }
+  [data-tempo="immersive"] {
+    --reveal-duration: 0.9s;
+    --reveal-stagger: 0.11s;
+    --reveal-lead: 0.22s;
+    --reveal-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+  [data-tempo="alive"] {
+    --reveal-stagger: 0.1s;
+    --reveal-lead: 0.16s;
+    --reveal-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  }
+  [data-tempo="gravity"] {
+    --reveal-duration: 0.76s;
+    --reveal-stagger: 0.09s;
+    --reveal-lead: 0.2s;
+  }
+  [data-tempo="crescendo"] {
+    --reveal-duration: 0.72s;
+    --reveal-stagger: 0.064s;
+    --reveal-lead: 0.18s;
+  }
+  [data-tempo="resolution"] {
+    --reveal-duration: 0.82s;
+    --reveal-stagger: 0.04s;
+    --reveal-lead: 0.12s;
+    --reveal-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   }
 
   /* FAQ accordion — interpolate native details height for a fluid open/close */

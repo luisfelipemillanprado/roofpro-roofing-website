@@ -1,5 +1,6 @@
 import clsx from "clsx";
 import { ProductCard } from "@/common/product-card/components/ProductCard";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import type { ProductCardListProps } from "@/common/product-card/types";
 
 /* product card grid: two columns from sm, three from xl */
@@ -11,8 +12,11 @@ export const ProductCardList = ({ cards, viewLabel, trimLastOnMobile = false }: 
       trimLastOnMobile && "[&>*:last-child]:hidden sm:[&>*:last-child]:grid",
     )}
   >
-    {cards.map(({ slug, ...card }) => (
-      <ProductCard key={slug} {...card} viewLabel={viewLabel} />
+    {/* the reveal is the grid item now, so the last-child rule hides it; staggered per row of three */}
+    {cards.map(({ slug, ...card }, index) => (
+      <Reveal key={slug} motion="rise" order={index % 3} fill>
+        <ProductCard {...card} viewLabel={viewLabel} />
+      </Reveal>
     ))}
   </div>
 );

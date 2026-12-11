@@ -47,11 +47,11 @@ export const PageHeader = async ({
       <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_auto]">
         {/* grid-cols-1 (minmax(0,1fr)) keeps nowrap text from widening the column */}
         <div className="grid grid-cols-1 gap-6.5 sm:max-w-120">
-          <Reveal delay={0.05}>
+          <Reveal tempo="hero">
             <AvailabilityBadge label={t(badgeKey, { city: badgeCity })} />
           </Reveal>
 
-          <Reveal delay={0.1}>
+          <Reveal tempo="hero" order={1}>
             <Title
               as="h1"
               size="display"
@@ -62,11 +62,11 @@ export const PageHeader = async ({
             />
           </Reveal>
 
-          <Reveal delay={0.15}>
+          <Reveal tempo="hero" order={2}>
             <Text size="lead" tone="muted" text={description} />
           </Reveal>
 
-          <Reveal delay={0.2}>
+          <Reveal tempo="hero" order={3}>
             <div className="mt-1">
               <HeroActions
                 primaryHref={ctaHref[primaryCta].href}
@@ -77,7 +77,7 @@ export const PageHeader = async ({
             </div>
           </Reveal>
 
-          <Reveal delay={0.25}>
+          <Reveal tempo="hero" order={4}>
             <div className="mt-2.5">
               <CustomerRating avatars={avatars} label={t(customersKey, { count: customersCount })} />
             </div>

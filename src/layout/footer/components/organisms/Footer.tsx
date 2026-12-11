@@ -2,6 +2,7 @@ import { getFormatter, getTranslations } from "next-intl/server";
 import { Title } from "@/common/title/components/Title";
 import { Container } from "@/common/container/components/Container";
 import { Backdrop } from "@/common/backdrop/components/Backdrop";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import { FooterBrand } from "@/layout/footer/components/molecules/FooterBrand";
 import { FooterLinks } from "@/layout/footer/components/molecules/FooterLinks";
 import { FooterContact } from "@/layout/footer/components/molecules/FooterContact";
@@ -59,26 +60,37 @@ export const Footer = async () => {
         <div className="grid grid-cols-2 gap-x-8 gap-y-12 py-16 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr] lg:gap-12 lg:py-20">
           {/* brand full-width on mobile; shares the first row with links from sm */}
           <div className="col-span-2 sm:col-span-1">
-            <FooterBrand description={t("description", { name })} certifications={certifications} />
+            <Reveal tempo="resolution">
+              <FooterBrand description={t("description", { name })} certifications={certifications} />
+            </Reveal>
           </div>
 
-          <FooterLinks title={t(topLinks.titleKey)} links={topLinkItems} />
-          <FooterLinks title={t(services.titleKey)} links={serviceItems} />
+          {/* columns settle left to right on the slow closing pace */}
+          <Reveal tempo="resolution" order={1}>
+            <FooterLinks title={t(topLinks.titleKey)} links={topLinkItems} />
+          </Reveal>
+          <Reveal tempo="resolution" order={2}>
+            <FooterLinks title={t(services.titleKey)} links={serviceItems} />
+          </Reveal>
 
           {/* Contact + hours: full-width under the two link cols until sm */}
-          <div className="col-span-2 grid content-start justify-items-center gap-5 sm:col-span-1 sm:justify-items-start">
-            <Title as="h2" size="micro" weight="bold" tracking text={t(contact.titleKey)} />
-            <FooterContact
-              address={`${address.street}, ${address.city}, ${address.region} ${address.postalCode}`}
-              phone={phone}
-              phoneHref={phoneHref}
-              email={email}
-              emailHref={emailHref}
-              license={t("license", { number: license })}
-            />
-            <div className="mt-1 w-full border-t border-line pt-5">
-              <FooterHours rows={hourItems} />
-            </div>
+          <div className="col-span-2 sm:col-span-1">
+            <Reveal tempo="resolution" order={3}>
+              <div className="grid content-start justify-items-center gap-5 sm:justify-items-start">
+                <Title as="h2" size="micro" weight="bold" tracking text={t(contact.titleKey)} />
+                <FooterContact
+                  address={`${address.street}, ${address.city}, ${address.region} ${address.postalCode}`}
+                  phone={phone}
+                  phoneHref={phoneHref}
+                  email={email}
+                  emailHref={emailHref}
+                  license={t("license", { number: license })}
+                />
+                <div className="mt-1 w-full border-t border-line pt-5">
+                  <FooterHours rows={hourItems} />
+                </div>
+              </div>
+            </Reveal>
           </div>
         </div>
       </Container>
