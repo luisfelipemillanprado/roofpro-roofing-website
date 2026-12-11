@@ -11,19 +11,21 @@ function getObserver(): IntersectionObserver {
   observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
-        if (entry.isIntersecting) {
+        /* or already scrolled past (restored scroll, deep link), so nothing above stays hidden */
+        if (entry.isIntersecting || entry.boundingClientRect.top < 0) {
           callbacks.get(entry.target)?.();
           observer?.unobserve(entry.target);
           callbacks.delete(entry.target);
         }
       }
     },
-    { threshold: 0.2 },
+    /* starts once the top clears the bottom 10% of the viewport, so tall cards show their whole rise */
+    { rootMargin: "0px 0px -10% 0px" },
   );
   return observer;
 }
 
-/* true once the element has been 20% in view; visibility in state to survive re-renders */
+/* true once the element has entered the reveal zone; visibility in state to survive re-renders */
 export const useRevealOnScroll = () => {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(false);

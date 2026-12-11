@@ -4,6 +4,7 @@ import { PitchWrapper } from "@/common/pitch-wrapper/components/PitchWrapper";
 import { Button } from "@/common/call-to-action/components/Button";
 import { StatList } from "@/common/stat-list/components/StatList";
 import { IconCardList } from "@/common/icon-card/components/IconCardList";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import { getTranslations } from "next-intl/server";
 import { pitchData } from "@/data/shared-sections/pitch";
 import type { PitchProps } from "@/shared-sections/pitch/types";
@@ -35,20 +36,25 @@ export const Pitch = async ({ variant, tone = "base" }: PitchProps) => {
       <Container>
         <PitchWrapper
           heading={
-            <SectionHeading
-              layout="pitch"
-              eyebrow={t(`${variant}.eyebrow`)}
-              title={t(`${variant}.titleLead`)}
-              rise={t(`${variant}.titleRise`)}
-              accent={t(`${variant}.titleAccent`)}
-              description={t(`${variant}.description`)}
-            />
+            <Reveal>
+              <SectionHeading
+                layout="pitch"
+                eyebrow={t(`${variant}.eyebrow`)}
+                title={t(`${variant}.titleLead`)}
+                rise={t(`${variant}.titleRise`)}
+                accent={t(`${variant}.titleAccent`)}
+                description={t(`${variant}.description`)}
+              />
+            </Reveal>
           }
           stats={<StatList stats={statItems} />}
           action={
-            <Button href={ctaHref.href} variant="secondary" pulse>
-              {t(ctaHref.key)}
-            </Button>
+            /* fill: the button stays a grid item of the centering slot */
+            <Reveal order={1} fill>
+              <Button href={ctaHref.href} variant="secondary" pulse>
+                {t(ctaHref.key)}
+              </Button>
+            </Reveal>
           }
         >
           <IconCardList cards={cardItems} stackAtLg />

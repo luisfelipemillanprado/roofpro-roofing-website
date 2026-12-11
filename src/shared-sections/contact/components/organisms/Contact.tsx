@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { EmailForm } from "@/shared-sections/contact/components/molecules/EmailForm";
 import { Media } from "@/common/media/components/Media";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { contactData } from "@/data/shared-sections/contact";
@@ -31,21 +32,26 @@ export const Contact = async ({ tone = "base" }: ContactProps) => {
           </div>
 
           <div className="theme-dark grid max-w-2xl gap-8">
-            <SectionHeading
-              layout="banner"
-              eyebrow={t(heading.eyebrow)}
-              title={t(heading.titleLead)}
-              accent={t(heading.titleAccent)}
-              description={t(heading.description)}
-            />
-            <EmailForm
-              emailLabel={t(input.label)}
-              emailPlaceholder={t(input.placeholder)}
-              submitLabel={t(cta.key)}
-              sendingLabel={t(cta.sendingKey)}
-              sentLabel={t(cta.sentKey)}
-              errorLabel={t(cta.errorKey)}
-            />
+            <Reveal>
+              <SectionHeading
+                layout="banner"
+                eyebrow={t(heading.eyebrow)}
+                title={t(heading.titleLead)}
+                accent={t(heading.titleAccent)}
+                description={t(heading.description)}
+              />
+            </Reveal>
+            {/* the closing form arrives last, on the slower crescendo pace */}
+            <Reveal tempo="crescendo" order={1}>
+              <EmailForm
+                emailLabel={t(input.label)}
+                emailPlaceholder={t(input.placeholder)}
+                submitLabel={t(cta.key)}
+                sendingLabel={t(cta.sendingKey)}
+                sentLabel={t(cta.sentKey)}
+                errorLabel={t(cta.errorKey)}
+              />
+            </Reveal>
           </div>
         </div>
       </Container>

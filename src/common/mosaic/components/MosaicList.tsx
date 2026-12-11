@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import { Fragment } from "react";
 import { MosaicCard } from "@/common/mosaic/components/MosaicCard";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import type { MosaicListProps } from "@/common/mosaic/types";
 
 /* lg bento cycle of six: the large tile opens on the left, the next one closes on the right */
@@ -48,17 +49,20 @@ export const MosaicList = ({ cards, renderAction, pattern = "leading", insert }:
                       cards.length === 6 && index === 5 && "hidden sm:block",
                     )}
                   >
-                    <MosaicCard
-                      image={card.image}
-                      title={card.title}
-                      description={card.description}
-                      action={renderAction(card, index)}
-                      sizes={
-                        featured
-                          ? "(max-width: 1024px) 100vw, 66vw"
-                          : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      }
-                    />
+                    {/* inside the slot, so the placement stays put; photo tiles take the slow gallery pace */}
+                    <Reveal motion="rise" tempo="immersive" order={slot} fill>
+                      <MosaicCard
+                        image={card.image}
+                        title={card.title}
+                        description={card.description}
+                        action={renderAction(card, index)}
+                        sizes={
+                          featured
+                            ? "(max-width: 1024px) 100vw, 66vw"
+                            : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        }
+                      />
+                    </Reveal>
                   </div>
                 );
               })}

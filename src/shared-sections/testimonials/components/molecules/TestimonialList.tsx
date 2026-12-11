@@ -1,4 +1,5 @@
 import clsx from "clsx";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import { TestimonialCard } from "@/shared-sections/testimonials/components/molecules/TestimonialCard";
 import type { TestimonialListProps } from "@/shared-sections/testimonials/types";
 
@@ -11,8 +12,11 @@ export const TestimonialList = ({ cards, logo }: TestimonialListProps) => (
       cards.length === 6 && "[&>*:last-child]:hidden sm:[&>*:last-child]:grid",
     )}
   >
-    {cards.map(({ key, ...card }) => (
-      <TestimonialCard key={key} {...card} logo={logo} />
+    {/* the reveal is the grid item now, so the last-child rule hides it; staggered per row of three */}
+    {cards.map(({ key, ...card }, index) => (
+      <Reveal key={key} motion="rise" tempo="alive" order={index % 3} fill>
+        <TestimonialCard {...card} logo={logo} />
+      </Reveal>
     ))}
   </div>
 );

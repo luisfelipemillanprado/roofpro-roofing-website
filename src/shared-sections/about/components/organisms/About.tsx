@@ -5,6 +5,7 @@ import { SectionHeading } from "@/common/section-header/components/SectionHeadin
 import { Media } from "@/common/media/components/Media";
 import { MediaVideo } from "@/common/media-video/components/MediaVideo";
 import { ProfileSplit } from "@/common/profile-split/components/ProfileSplit";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import { YearsBadge } from "@/shared-sections/about/components/molecules/YearsBadge";
 import { ContactCard } from "@/shared-sections/about/components/molecules/ContactCard";
 import { StatsRow } from "@/shared-sections/about/components/molecules/StatsRow";
@@ -58,21 +59,30 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
           }
           contact={<ContactCard label={t(call.key)} phone={call.number} href={call.href} />}
           heading={
-            <SectionHeading
-              layout="profile"
-              eyebrow={t(heading.eyebrow)}
-              title={t(heading.titleLead)}
-              rise={t(heading.titleRise)}
-              accent={t(heading.titleAccent)}
-              description={t(heading.description, { name })}
-            />
+            <Reveal>
+              <SectionHeading
+                layout="profile"
+                eyebrow={t(heading.eyebrow)}
+                title={t(heading.titleLead)}
+                rise={t(heading.titleRise)}
+                accent={t(heading.titleAccent)}
+                description={t(heading.description, { name })}
+              />
+            </Reveal>
           }
           points={<SellingPoints items={pointItems} />}
-          stats={<StatsRow items={statItems} />}
+          /* the stats box lands as one piece, its dividers stay put */
+          stats={
+            <Reveal tempo="gravity">
+              <StatsRow items={statItems} />
+            </Reveal>
+          }
           action={
-            <Button href={ctaHref[variant].href} variant="secondary" pulse>
-              {t(ctaHref[variant].key)}
-            </Button>
+            <Reveal order={1}>
+              <Button href={ctaHref[variant].href} variant="secondary" pulse>
+                {t(ctaHref[variant].key)}
+              </Button>
+            </Reveal>
           }
         />
       </Container>
