@@ -326,7 +326,7 @@ html:has([data-mobile-menu]) {
 @utility overlay-hero-side {
   background-image: linear-gradient(
     to right,
-    --alpha(var(--color-contrast) / 86%),
+    --alpha(var(--color-contrast) / 76%),
     --alpha(var(--color-contrast) / 72%) 50%,
     --alpha(var(--color-contrast) / 28%)
   );
@@ -338,7 +338,7 @@ html:has([data-mobile-menu]) {
 @utility overlay-contact-side {
   background-image: linear-gradient(
     to right,
-    --alpha(var(--color-contrast) / 80%),
+    --alpha(var(--color-contrast) / 74%),
     --alpha(var(--color-contrast) / 48%) 50%,
     --alpha(var(--color-contrast) / 4%)
   );
