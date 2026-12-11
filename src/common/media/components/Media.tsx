@@ -9,8 +9,8 @@ const shapes: Record<MediaShape, string> = {
   /* service detail image: full container width */
   feature:
     "h-[clamp(24rem,calc(3.5rem_+_87vw),28rem)] md:h-[clamp(42rem,calc(-5rem_+_97vw),46rem)] lg:h-[clamp(28rem,calc(-20rem_+_75vw),40rem)]",
-  /* viewer image: square framed slide, sized by the viewer's track */
-  showcase: "aspect-square rounded-media border border-line shadow-md",
+  /* viewer image: square framed slide, sized by the viewer's track; gold frame in both themes */
+  showcase: "aspect-square rounded-media border border-line-gold shadow-md",
   /* square thumbnail: category chips, gallery thumbs (parent sets the width) */
   thumb: "aspect-square",
   /* parent sizes the box */

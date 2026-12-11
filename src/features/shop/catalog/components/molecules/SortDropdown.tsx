@@ -1,12 +1,27 @@
 import { useEffect, useId, useRef } from "react";
-import { ArrowDownWideNarrow, ChevronDown } from "lucide-react";
+import {
+  ArrowDownWideNarrow,
+  BanknoteArrowDown,
+  BanknoteArrowUp,
+  ChevronDown,
+  MessageSquareText,
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import clsx from "clsx";
 import { Text } from "@/common/text/components/Text";
 import { useEnterExit } from "@/utils/hooks/transition/useEnterExit";
-import type { SortDropdownProps } from "@/features/shop/catalog/types";
+import type { ShopSort, SortDropdownProps } from "@/features/shop/catalog/types";
 
 /* transition duration — drives the panel, the chevron and the unmount delay */
 const ANIMATION_MS = 400;
+
+/* sort key → icon component */
+const ICONS: Record<ShopSort, LucideIcon> = {
+  topRated: ArrowDownWideNarrow,
+  mostReviewed: MessageSquareText,
+  priceAsc: BanknoteArrowUp,
+  priceDesc: BanknoteArrowDown,
+};
 
 /* results sort: a dropdown of our own, so the panel's size and layer are ours to set */
 export const SortDropdown = ({ label, value, options, onChange }: SortDropdownProps) => {
@@ -20,6 +35,8 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
   const trigger = useRef<HTMLButtonElement>(null);
   const id = useId();
   const current = options.find((option) => option.value === value)!;
+  /* the trigger wears the chosen sort's icon, as its row does */
+  const CurrentIcon = ICONS[value];
 
   /* a document listener, not a scrim: a dropdown must not swallow the next click on the page */
   useEffect(() => {
@@ -68,7 +85,7 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
           /* a floor, not a height: 58px, but a wrapped label still needs the room */
           className="grid min-h-14.5 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-badge border border-line bg-surface-panel py-2 pr-4 pl-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light"
         >
-          <ArrowDownWideNarrow className="size-5 text-foreground" aria-hidden />
+          <CurrentIcon className="size-5 text-foreground" aria-hidden />
           <Text as="span" size="body" text={current.label} />
           {/* the trigger says it is open, the way the faq chevron and the menu glyph do */}
           <ChevronDown
@@ -88,28 +105,32 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
               isOpen ? "translate-y-0 opacity-100" : "pointer-events-none -translate-y-1 opacity-0",
             )}
           >
-            {options.map((option) => (
-              <button
-                key={option.value}
-                type="button"
-                aria-pressed={option.value === value}
-                onClick={() => {
-                  onChange(option.value);
-                  handleCloseOptions();
-                }}
-                /* the row the pointer or the keyboard is on lifts to primary, as the menu's links do */
-                className="rounded-control px-3 py-2.5 text-left transition-colors hover:bg-primary focus-visible:bg-primary"
-              >
-                {/* weight carries the choice: a muted tone would sink into the primary row */}
-                <Text
-                  as="span"
-                  size="body"
-                  tone="default"
-                  weight={option.value === value ? "semibold" : "medium"}
-                  text={option.label}
-                />
-              </button>
-            ))}
+            {options.map((option) => {
+              const Icon = ICONS[option.value];
+              return (
+                <button
+                  key={option.value}
+                  type="button"
+                  aria-pressed={option.value === value}
+                  onClick={() => {
+                    onChange(option.value);
+                    handleCloseOptions();
+                  }}
+                  /* the row the pointer or the keyboard is on lifts to primary, as the menu's links do */
+                  className="grid grid-flow-col items-center justify-start gap-3 rounded-control px-3 py-2.5 text-left transition-colors hover:bg-primary focus-visible:bg-primary"
+                >
+                  <Icon className="size-5 text-foreground" aria-hidden />
+                  {/* weight carries the choice: a muted tone would sink into the primary row */}
+                  <Text
+                    as="span"
+                    size="body"
+                    tone="default"
+                    weight={option.value === value ? "semibold" : "medium"}
+                    text={option.label}
+                  />
+                </button>
+              );
+            })}
           </div>
         )}
       </div>

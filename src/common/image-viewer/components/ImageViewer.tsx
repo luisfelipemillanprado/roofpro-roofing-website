@@ -23,7 +23,7 @@ export const ImageViewer = ({
         src={cards[index]!.image}
         alt={cards[index]!.title}
         shape="showcase"
-        sizes="min(70vw, 70vh, 717px)"
+        sizes="(max-width: 639px) calc(83.33vw - 31px), min(70vw, 70vh, 717px)"
       />
     )}
   />
