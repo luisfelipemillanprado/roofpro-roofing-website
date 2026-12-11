@@ -12,9 +12,8 @@ const sizes: Record<TextSize, string> = {
 };
 
 const tones: Record<TextTone, string> = {
-  default:
-    "text-foreground" /* navy/white per theme — phone, mobile menu, shop sort label and chosen option */,
-  muted: "text-foreground-muted" /* slate/stone — descriptions (most common), unchosen sort options */,
+  default: "text-foreground" /* navy/white per theme — phone, mobile menu, shop sort label and options */,
+  muted: "text-foreground-muted" /* slate/stone — descriptions (most common) */,
   white: "text-white" /* badges over dark imagery (hero, marquee), the chosen product tab */,
   primary: "text-primary" /* accent labels — icon card highlights */,
   accent: "text-heading-accent" /* section eyebrows — darker gold in light */,
