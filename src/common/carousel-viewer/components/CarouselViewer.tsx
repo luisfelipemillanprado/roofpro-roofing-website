@@ -34,12 +34,11 @@ export const CarouselViewer = ({
   renderSlide,
 }: CarouselViewerProps) => {
   /* opens on the tile that was clicked */
-  const { emblaRef, selectedIndex, goToPrev, goToNext } = useCarousel({ startSnap: startIndex });
+  const { emblaRef, selectedIndex, goToPrev, goToNext } = useCarousel(startIndex);
 
   useArrowKeys({ onPrev: goToPrev, onNext: goToNext });
 
-  const slide = slides[selectedIndex];
-  if (!slide) return null;
+  const slide = slides[selectedIndex]!;
 
   return (
     <Modal label={slide.title} closeLabel={closeLabel} onClose={onClose}>
@@ -49,7 +48,7 @@ export const CarouselViewer = ({
         <div className="relative grid w-full gap-6">
           <div ref={emblaRef} className="w-full overflow-hidden">
             {/* embla's required shape; the gap is slide padding, which its resize observer can measure */}
-            <div className={clsx("flex [touch-action:pan-y_pinch-zoom]", trackGaps[fit])}>
+            <div className={clsx("flex touch-pan-y touch-pinch-zoom", trackGaps[fit])}>
               {slides.map((_, index) => (
                 <div
                   key={index}
