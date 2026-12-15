@@ -15,7 +15,8 @@ export const Marquee = async () => {
   }));
 
   return (
-    <div className="overflow-hidden bg-primary py-4">
+    /* an exact height from lg: the hero above subtracts the same token, so both fill one screen */
+    <div className="overflow-hidden bg-primary py-4 lg:grid lg:h-marquee lg:items-center lg:py-0">
       <LoopTrack copies={trackCopies} speed="base">
         <MarqueeList items={badges} />
       </LoopTrack>

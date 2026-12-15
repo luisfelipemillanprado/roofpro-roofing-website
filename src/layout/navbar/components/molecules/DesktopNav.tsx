@@ -5,7 +5,7 @@ import { Text } from "@/common/text/components/Text";
 import { navCurrent } from "@/utils/helpers/nav";
 import type { DesktopNavProps } from "@/layout/navbar/types";
 
-/* desktop navigation: plain links; the current page's (or section's) link says so to screen readers */
+/* desktop navigation: pill links; the current page's (or section's) link is lit and says so to screen readers */
 export const DesktopNav = ({ navLinks }: DesktopNavProps) => {
   const pathname = usePathname();
 
@@ -16,9 +16,15 @@ export const DesktopNav = ({ navLinks }: DesktopNavProps) => {
           key={link.key}
           href={link.href}
           aria-current={navCurrent(pathname, link.href)}
-          className="rounded-full px-3.5 py-2"
+          className="rounded-full px-3.5 py-2 transition-colors hover:bg-white/5 aria-[current]:bg-white/10"
         >
-          <Text as="span" size="body" tone="muted" weight="medium" text={link.label} />
+          <Text
+            as="span"
+            size="body"
+            tone={navCurrent(pathname, link.href) ? "default" : "muted"}
+            weight="medium"
+            text={link.label}
+          />
         </Link>
       ))}
     </nav>
