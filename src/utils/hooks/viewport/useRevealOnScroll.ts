@@ -19,8 +19,8 @@ function getObserver(): IntersectionObserver {
         }
       }
     },
-    /* starts once the top clears the bottom 10% of the viewport, so tall cards show their whole rise */
-    { rootMargin: "0px 0px -10% 0px" },
+    /* starts as the top touches the viewport's bottom edge, so a fast scroll never meets an empty slot */
+    { rootMargin: "0px" },
   );
   return observer;
 }

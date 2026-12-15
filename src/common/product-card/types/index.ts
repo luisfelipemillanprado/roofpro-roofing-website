@@ -28,4 +28,5 @@ export interface ProductCardListProps {
   cards: ProductCardItem[];
   viewLabel: string;
   trimLastOnMobile?: boolean /* teaser (6): hide the last card on mobile, show from sm */;
+  instant?: boolean /* cards show at once, with no entrance (a re-filtered shop grid) */;
 }

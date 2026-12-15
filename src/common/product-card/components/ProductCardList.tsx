@@ -4,7 +4,12 @@ import { Reveal } from "@/common/reveal/components/Reveal";
 import type { ProductCardListProps } from "@/common/product-card/types";
 
 /* product card grid: two columns from sm, three from xl */
-export const ProductCardList = ({ cards, viewLabel, trimLastOnMobile = false }: ProductCardListProps) => (
+export const ProductCardList = ({
+  cards,
+  viewLabel,
+  trimLastOnMobile = false,
+  instant = false,
+}: ProductCardListProps) => (
   <div
     className={clsx(
       "grid gap-7 sm:grid-cols-2 sm:gap-x-6 lg:gap-6 xl:grid-cols-3",
@@ -14,7 +19,7 @@ export const ProductCardList = ({ cards, viewLabel, trimLastOnMobile = false }: 
   >
     {/* the reveal is the grid item now, so the last-child rule hides it; staggered per row of three */}
     {cards.map(({ slug, ...card }, index) => (
-      <Reveal key={slug} motion="rise" order={index % 3} fill>
+      <Reveal key={slug} order={index % 3} fill skip={instant}>
         <ProductCard {...card} viewLabel={viewLabel} />
       </Reveal>
     ))}

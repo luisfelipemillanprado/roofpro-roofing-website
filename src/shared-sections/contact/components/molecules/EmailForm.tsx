@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type SubmitEvent } from "react";
 import { ActionButton } from "@/common/call-to-action/components/ActionButton";
+import { Reveal } from "@/common/reveal/components/Reveal";
 import type { EmailFormProps, EmailFormStatus } from "@/shared-sections/contact/types";
 
 /* client island: only the form needs state, keeping the section server-rendered */
@@ -54,16 +55,19 @@ export const EmailForm = ({
       <label htmlFor="contact-email" className="sr-only">
         {emailLabel}
       </label>
-      <input
-        id="contact-email"
-        type="email"
-        autoComplete="email"
-        required
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-        placeholder={emailPlaceholder}
-        className="rounded-full border border-line-control bg-white/5 px-6 py-4 text-base text-white outline-none placeholder:text-white/50 focus-visible:border-primary-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light"
-      />
+      {/* the field rises after the copy; the submit button stays put */}
+      <Reveal order={1} fill>
+        <input
+          id="contact-email"
+          type="email"
+          autoComplete="email"
+          required
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          placeholder={emailPlaceholder}
+          className="rounded-full border border-line-control bg-white/5 px-6 py-4 text-base text-white outline-none placeholder:text-white/50 focus-visible:border-primary-light focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light"
+        />
+      </Reveal>
       {/* honeypot: hidden from users and assistive tech, a lure for bots */}
       <input
         type="text"
