@@ -9,7 +9,8 @@ import type {
 } from "@/common/title/types";
 
 const sizes: Record<TitleSize, string> = {
-  display: "text-display sm:text-display-sm leading-none" /* hero h1 */,
+  display:
+    "text-display sm:text-display-sm desk:text-[length:min(var(--text-display-sm),11.18svh)] leading-none" /* hero h1; desk follows short screens */,
   banner: "text-banner lg:text-5xl leading-heading" /* 48px from lg — CTA banner h2 */,
   section: "text-section sm:text-section-sm leading-heading" /* section headings */,
   feature: "text-feature leading-heading" /* service detail included panel, legal page section headings */,

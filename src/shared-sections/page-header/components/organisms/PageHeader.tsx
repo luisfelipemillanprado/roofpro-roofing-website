@@ -46,7 +46,7 @@ export const PageHeader = async ({
     <HeroWrapper id={id} image={src} imageAlt={t(altKey)}>
       <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_auto]">
         {/* grid-cols-1 (minmax(0,1fr)) keeps nowrap text from widening the column */}
-        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120">
+        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120 desk:gap-[clamp(0.75rem,8svh_-_2.67rem,1.625rem)]">
           <Reveal tempo="hero">
             <AvailabilityBadge label={t(badgeKey, { city: badgeCity })} />
           </Reveal>

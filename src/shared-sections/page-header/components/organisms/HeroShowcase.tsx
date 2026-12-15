@@ -21,7 +21,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
   }));
 
   return (
-    <div className="grid gap-11 justify-self-end">
+    <div className="grid gap-11 justify-self-end desk:gap-[min(2.75rem,5.13svh)]">
       {/* the card arrow keeps its own destination and label, apart from the banner CTA */}
       <HeroMaterialCards items={items} href={cardCta.href} linkAria={cardCta.label} />
       <div className="grid grid-cols-[auto_auto_auto_auto] items-center gap-5 justify-self-center rounded-badge border border-line-glass bg-white/5 px-6 py-5">

@@ -4,11 +4,11 @@ import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
 import { LiveDot } from "@/common/animations/components/LiveDot";
 import type { HeroMaterialCardProps } from "@/shared-sections/page-header/types";
 
-/* fan placement per card index: size, tilt, overlap and reveal breakpoint (central shows first) */
+/* fan placement per card index: size, tilt, overlap and reveal breakpoint (central shows first); desk heights follow short screens */
 const positions: Record<number, string> = {
-  0: "hidden lg:block h-68 w-64 -rotate-6 mt-6 -mr-14 z-10",
-  1: "h-72 w-68 xl:-rotate-3 mt-12 z-30" /* upright md–xl; tilts from xl */,
-  2: "hidden xl:block h-68 w-64 rotate-6 -ml-14 z-20",
+  0: "hidden lg:block h-68 w-64 -rotate-6 mt-6 -mr-14 z-10 desk:h-[min(17rem,31.67svh)] desk:mt-[min(1.5rem,2.8svh)]",
+  1: "h-72 w-68 xl:-rotate-3 mt-12 z-30 desk:h-[min(18rem,33.53svh)] desk:mt-[min(3rem,5.59svh)]" /* upright md–xl; tilts from xl */,
+  2: "hidden xl:block h-68 w-64 rotate-6 -ml-14 z-20 desk:h-[min(17rem,31.67svh)]",
 };
 
 /* full bleed image tile: badge on top, description on the bottom scrim; central card links out */
