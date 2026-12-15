@@ -16,6 +16,12 @@ paths:
   OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
 - **The root font size is fluid on large screens:** 16px up to 1280, growing to 17.6px at
   1920 (the look of a 110% zoom), so everything in `rem` scales with it and `px` does not.
+  On desktop (`desk:`, lg width with a mouse) it also follows the height, `1.8625svh`
+  (17.6px at 945px tall), floored at 13px: a short window such as Windows at 125%
+  (1536×730) keeps the 1920×945 look instead of overflowing. Proportional, so Ctrl+ never
+  shrinks text. A hero length that must keep fitting under the floor adds
+  `desk:…-[min(Lrem, L×1.8625svh)]`, or `clamp(min, a·svh − b·rem, Lrem)` with
+  `b = a ÷ 1.8625% − L` to squeeze faster; both are no-ops wherever the root is not floored.
   A fixed-px `sizes` whose box is in `rem` follows the same curve
   (`clamp(128px, 102.4px + 2vw, 140.8px)` for an 8rem box) when 10% more would cross an
   image candidate.

@@ -3,8 +3,8 @@
 /* Light theme variant (light:); dark is the CSS base, so it needs none */
 @custom-variant light (&:where(.light, .light *));
 
-/* Short-screen variant (short:): under 688px tall the hero's full top air stops fitting */
-@custom-variant short (@media (height < 43rem));
+/* Desktop variant (desk:): lg width with a mouse, so landscape tablets keep their own sizes */
+@custom-variant desk (@media (width >= 64rem) and (hover: hover) and (pointer: fine));
 
 @theme {
   /* Project palette only: the default Tailwind colors are off */
@@ -57,6 +57,8 @@
 
   /* Header height — navbar + mobile-menu offset */
   --spacing-header: 4.5rem;
+  /* Marquee height from lg — the hero leaves exactly this much of the first screen */
+  --spacing-marquee: 3.5rem;
 
   /* Type scale — fluid sizes for Title, Text and TextNumber; the line height stays with each variant */
   --text-label: clamp(0.7625rem, 0.6125rem + 0.6667vw, 0.79375rem); /* 12.2→12.7px, 360→435vw */
@@ -229,6 +231,10 @@
 @layer base {
   html {
     font-size: clamp(1rem, 0.8rem + 0.25vw, 1.1rem); /* 16px up to 1280, 17.6px (a 110% zoom) from 1920 */
+    /* desktop: also follows the height (17.6px at 945px, 1.8625svh), so a short screen keeps the 1920x945 look; 13px floor */
+    @variant desk {
+      font-size: clamp(0.8125rem, min(0.8rem + 0.25vw, 1.8625svh), 1.1rem);
+    }
     scroll-behavior: smooth;
     interpolate-size: allow-keywords; /* enables height transitions to/from auto */
   }

@@ -246,8 +246,9 @@ Theming is CSS-first in [`src/app/globals.css`](src/app/globals.css):
 - **Dark is the CSS base, light the default theme** — the roles are defined dark on `:root`
   (and `.theme-dark`, which pins dark on a subtree such as the navbar); `.light`, which
   next-themes applies by default, overrides the runtime variables. The `light:` variant is
-  defined with `@custom-variant` (dark needs none), as is `short:` (viewports under 43rem
-  tall, where the hero gives up some top air).
+  defined with `@custom-variant` (dark needs none), as is `desk:` (lg width with a mouse),
+  under which the root font size also follows the viewport height so short desktop
+  windows keep the 1920×945 look.
 - The layering scale is `--z-index-*` under `@theme`, used as `z-behind`, `z-dropdown`,
   `z-overlay` and `z-modal`.
 - The type scale is `@theme` too: fluid `--text-*` sizes, `--leading-heading` and
