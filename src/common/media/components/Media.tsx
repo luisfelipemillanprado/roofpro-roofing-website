@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { blurs } from "@/data/blurs";
+import { blurs, photoBlurs } from "@/data/blurs";
 import type { MediaKind, MediaProps, MediaShape } from "@/common/media/types";
 
 /* full-bleed width + per-shape size; fill lets the parent own the box */
@@ -35,7 +35,8 @@ export const Media = ({ src, alt, sizes, shape, kind = "photo", eager }: MediaPr
       loading={eager ? "eager" : undefined}
       fetchPriority={eager}
       placeholder="blur"
-      blurDataURL={kinds[kind].blur}
+      /* the photo's own blur when it has one, else its kind's flat tone */
+      blurDataURL={photoBlurs[src] ?? kinds[kind].blur}
       sizes={sizes}
       className={kinds[kind].fit}
     />
