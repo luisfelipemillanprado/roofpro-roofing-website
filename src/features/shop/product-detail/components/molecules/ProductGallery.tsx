@@ -17,6 +17,10 @@ export const ProductGallery = ({
   nextLabel,
 }: ProductGalleryProps) => {
   const [active, setActive] = useState(0);
+  /* shots mounted so far: the first, then each one a thumb is hovered, focused or chosen for */
+  const [wanted, setWanted] = useState<ReadonlySet<number>>(() => new Set([0]));
+  const want = (index: number) =>
+    setWanted((previous) => (previous.has(index) ? previous : new Set(previous).add(index)));
   /* every shot carries the same caption: the viewer only swaps the image */
   const viewerCards = images.map(({ src }) => ({ image: src, title, description }));
 
@@ -31,17 +35,25 @@ export const ProductGallery = ({
       <div className="grid gap-4">
         {/* frame owns the form as in about: square, 4:3 on tablet, square again from lg */}
         <div className="group relative isolate aspect-square overflow-hidden rounded-media border border-line shadow-lg sm:aspect-4/3 lg:aspect-square">
-          {/* all five stacked, so a thumb swaps to a shot already loaded; the marked one on top */}
-          {images.map(({ src }, index) => (
-            <div
-              key={src}
-              aria-hidden={index !== active}
-              className={clsx("absolute inset-0", index !== active && "z-behind opacity-0")}
-            >
-              {/* two columns from lg, where the column tops out near 640px */}
-              <Media src={src} alt={title} shape="fill" sizes="(max-width: 1023px) 100vw, min(45vw, 640px)" />
-            </div>
-          ))}
+          {/* wanted shots stay stacked, so a thumb swaps to one already loaded; the marked one on top */}
+          {images.map(
+            ({ src }, index) =>
+              wanted.has(index) && (
+                <div
+                  key={src}
+                  aria-hidden={index !== active}
+                  className={clsx("absolute inset-0", index !== active && "z-behind opacity-0")}
+                >
+                  {/* two columns from lg, where the column tops out near 640px */}
+                  <Media
+                    src={src}
+                    alt={title}
+                    shape="fill"
+                    sizes="(max-width: 1023px) 100vw, min(45vw, 640px)"
+                  />
+                </div>
+              ),
+          )}
           <div className="absolute top-4 right-4">
             <ViewerExpandButton index={active} label={expandLabel} />
           </div>
@@ -54,7 +66,13 @@ export const ProductGallery = ({
               key={src}
               type="button"
               aria-pressed={index === active}
-              onClick={() => setActive(index)}
+              /* intent fetches the full shot ahead of the click */
+              onPointerEnter={() => want(index)}
+              onFocus={() => want(index)}
+              onClick={() => {
+                want(index);
+                setActive(index);
+              }}
               aria-label={label}
               className={`overflow-hidden rounded-media border-2 transition-colors ${
                 index === active ? "border-primary" : "border-line hover:border-primary"
