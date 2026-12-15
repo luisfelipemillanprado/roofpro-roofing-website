@@ -1,10 +1,13 @@
 "use client";
 
 import { ThemeProvider as NextThemesProvider } from "next-themes";
+import { useSmoothScroll } from "@/utils/hooks/scroll/useSmoothScroll";
 import type { ProvidersProps } from "@/app/types";
 
-/* theme provider; the choice persists in localStorage across locales */
+/* theme provider (the choice persists in localStorage across locales) and the page's smooth wheel */
 export const Providers = ({ children, themeProps }: ProvidersProps) => {
+  useSmoothScroll();
+
   return (
     <NextThemesProvider
       {...themeProps}

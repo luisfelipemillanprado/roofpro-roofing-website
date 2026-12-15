@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Lenis smooth wheel: page height, the auto-toggle hook and nested-scroll containment */
+@import "lenis/dist/lenis.css";
 
 /* Light theme variant (light:); dark is the CSS base, so it needs none */
 @custom-variant light (&:where(.light, .light *));

@@ -22,6 +22,8 @@ export const OfficeMap = (props: OfficeMapProps) => {
     <div
       ref={ref}
       data-office-map
+      /* the wheel zooms the map, natively, instead of gliding the page */
+      data-lenis-prevent
       className="relative h-[clamp(17.375rem,48vw,19.375rem)] w-full overflow-hidden rounded-card border border-line bg-surface-muted shadow-md sm:h-[clamp(23.75rem,10rem+34.375vw,32rem)] lg:h-full"
     >
       {near && <OfficeMapCanvas {...props} />}
