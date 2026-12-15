@@ -15,7 +15,8 @@ export const TestimonialCard = ({ avatar, quote, name, location, logo }: Testimo
       <Text size="body" tone="muted" text={`“${quote}”`} />
     </blockquote>
     <figcaption className="grid grid-cols-[auto_1fr_auto] items-center gap-3 border-t border-line pt-5">
-      <Avatar src={avatar} alt={name} />
+      {/* the name sits beside it, so the photo stays silent */}
+      <Avatar src={avatar} alt="" />
       <div className="grid min-w-0">
         <Text size="body" weight="bold" truncate text={name} />
         <Text size="body" tone="muted" truncate text={location} />
