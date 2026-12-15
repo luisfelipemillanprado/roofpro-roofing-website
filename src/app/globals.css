@@ -230,10 +230,10 @@
 /* Base element styles (cascade layer so utilities can override) */
 @layer base {
   html {
-    font-size: clamp(1rem, 0.8rem + 0.25vw, 1.1rem); /* 16px up to 1280, 17.6px (a 110% zoom) from 1920 */
-    /* desktop: also follows the height (17.6px at 945px, 1.8625svh), so a short screen keeps the 1920x945 look; 13px floor */
+    font-size: clamp(1rem, 0.8rem + 0.25vw, 1.08rem); /* 16px up to 1280, 17.28px (a 108% zoom) from 1792 */
+    /* desktop: also follows the height (1.8625svh, the 17.28px cap from 928px tall), so a short screen keeps the 1920x945 proportions; 13px floor */
     @variant desk {
-      font-size: clamp(0.8125rem, min(0.8rem + 0.25vw, 1.8625svh), 1.1rem);
+      font-size: clamp(0.8125rem, min(0.8rem + 0.25vw, 1.8625svh), 1.08rem);
     }
     scroll-behavior: smooth;
     interpolate-size: allow-keywords; /* enables height transitions to/from auto */
