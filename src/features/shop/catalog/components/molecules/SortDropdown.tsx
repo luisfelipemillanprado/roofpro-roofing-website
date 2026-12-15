@@ -33,6 +33,9 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
   } = useEnterExit(ANIMATION_MS);
   const root = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
+  const panel = useRef<HTMLDivElement>(null);
+  /* set when an arrow key opened the panel, so focus lands on the chosen row once it is open */
+  const focusChosen = useRef(false);
   const id = useId();
   const current = options.find((option) => option.value === value)!;
   /* the trigger wears the chosen sort's icon, as its row does */
@@ -58,6 +61,13 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
     };
   }, [isOpen, handleCloseOptions]);
 
+  /* an arrow-key open hands focus to the chosen row, as a native select does */
+  useEffect(() => {
+    if (!isOpen || !focusChosen.current) return;
+    focusChosen.current = false;
+    panel.current?.querySelector<HTMLButtonElement>('[aria-pressed="true"]')?.focus();
+  }, [isOpen]);
+
   return (
     <div className="grid grid-flow-col items-center justify-start gap-3">
       <span id={`${id}-label`}>
@@ -82,6 +92,17 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
           /* the trigger names itself too, so the value it carries reaches the name */
           aria-labelledby={`${id}-label ${id}-trigger`}
           onClick={isOpen ? handleCloseOptions : handleOpenOptions}
+          /* down or up opens the panel, or steps into it when it is already open */
+          onKeyDown={(event) => {
+            if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+            event.preventDefault();
+            if (isOpen) {
+              panel.current?.querySelector<HTMLButtonElement>('[aria-pressed="true"]')?.focus();
+            } else {
+              focusChosen.current = true;
+              handleOpenOptions();
+            }
+          }}
           /* a floor, not a height: 58px, but a wrapped label still needs the room */
           className="grid min-h-14.5 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 rounded-badge border border-line bg-surface-panel py-2 pr-4 pl-5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-light"
         >
@@ -97,7 +118,23 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
 
         {isVisible && (
           <div
+            ref={panel}
             id={`${id}-panel`}
+            /* arrows walk the rows and wrap at the ends, home and end jump; tab still moves on */
+            onKeyDown={(event) => {
+              const rows = [...event.currentTarget.querySelectorAll<HTMLButtonElement>("button")];
+              const index = rows.indexOf(document.activeElement as HTMLButtonElement);
+              const targets: Record<string, number> = {
+                ArrowDown: (index + 1) % rows.length,
+                ArrowUp: (index - 1 + rows.length) % rows.length,
+                Home: 0,
+                End: rows.length - 1,
+              };
+              const next = rows[targets[event.key] ?? -1];
+              if (!next) return;
+              event.preventDefault();
+              next.focus();
+            }}
             style={{ transitionDuration: `${ANIMATION_MS}ms` }}
             className={clsx(
               "absolute top-full right-0 z-dropdown mt-2 grid w-max min-w-full gap-1 rounded-badge border border-line bg-surface-panel p-2 shadow-lg shadow-shade/40 transition-all ease-in-out",
