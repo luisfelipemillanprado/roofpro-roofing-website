@@ -56,10 +56,11 @@ export const MosaicList = ({ cards, renderAction, pattern = "leading", insert }:
                         title={card.title}
                         description={card.description}
                         action={renderAction(card, index)}
+                        /* lg cells top out near 862px (featured) and 520px (side), so a 125% screen picks one candidate up, not two */
                         sizes={
                           featured
-                            ? "(max-width: 1024px) 100vw, 66vw"
-                            : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                            ? "(max-width: 1023px) 100vw, min(57vw, 862px)"
+                            : "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, min(34vw, 512px)"
                         }
                       />
                     </Reveal>
