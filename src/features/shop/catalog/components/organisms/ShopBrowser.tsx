@@ -25,6 +25,8 @@ export const ShopBrowser = ({
   const [query, setQuery] = useState("");
   const [search, setSearch] = useState("");
   const [sort, setSort] = useState(sortOptions[0]!.value);
+  /* once the shopper filters, searches or sorts, the grid swaps cards at once instead of replaying the entrance */
+  const [browsed, setBrowsed] = useState(false);
 
   const results = useShopResults({
     items,
@@ -43,16 +45,30 @@ export const ShopBrowser = ({
           onChange={(next) => {
             setQuery(next);
             /* an empty box drops the search, however it was emptied */
-            if (next === "") setSearch("");
+            if (next === "") {
+              setSearch("");
+              setBrowsed(true);
+            }
           }}
-          onSubmit={() => setSearch(query)}
+          onSubmit={() => {
+            setSearch(query);
+            setBrowsed(true);
+          }}
           label={searchLabel}
           placeholder={searchPlaceholder}
           submitLabel={searchSubmitLabel}
         />
         {/* centred while it owns the line; on a phone the control nearly fills the row anyway */}
         <div className="grid sm:justify-center">
-          <SortDropdown label={sortLabel} value={sort} options={sortOptions} onChange={setSort} />
+          <SortDropdown
+            label={sortLabel}
+            value={sort}
+            options={sortOptions}
+            onChange={(next) => {
+              setSort(next);
+              setBrowsed(true);
+            }}
+          />
         </div>
       </div>
       <CategoryStrip
@@ -62,9 +78,10 @@ export const ShopBrowser = ({
         onSelect={(key) => {
           setCategory(key);
           setSearch("");
+          setBrowsed(true);
         }}
       />
-      <ProductCardList cards={results.items} viewLabel={viewLabel} />
+      <ProductCardList cards={results.items} viewLabel={viewLabel} instant={browsed} />
       {/* screen readers hear what the grid now holds; a missed search falls back silently, as on screen */}
       <p role="status" className="sr-only">
         {search.trim() !== "" && results.category !== null

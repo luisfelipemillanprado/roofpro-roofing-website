@@ -14,7 +14,7 @@ export const TestimonialList = ({ cards, logo }: TestimonialListProps) => (
   >
     {/* the reveal is the grid item now, so the last-child rule hides it; staggered per row of three */}
     {cards.map(({ key, ...card }, index) => (
-      <Reveal key={key} motion="rise" tempo="alive" order={index % 3} fill>
+      <Reveal key={key} order={index % 3} fill>
         <TestimonialCard {...card} logo={logo} />
       </Reveal>
     ))}

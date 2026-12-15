@@ -49,8 +49,8 @@ export const MosaicList = ({ cards, renderAction, pattern = "leading", insert }:
                       cards.length === 6 && index === 5 && "hidden sm:block",
                     )}
                   >
-                    {/* inside the slot, so the placement stays put; photo tiles take the slow gallery pace */}
-                    <Reveal motion="rise" tempo="immersive" order={slot} fill>
+                    {/* inside the slot, so the placement stays put */}
+                    <Reveal order={slot} fill>
                       <MosaicCard
                         image={card.image}
                         title={card.title}

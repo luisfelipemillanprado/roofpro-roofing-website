@@ -8,7 +8,7 @@ export const SellingPoints = ({ items }: SellingPointsProps) => (
   <ul className="flex flex-wrap gap-6 max-lg:gap-y-7">
     {items.map((item, index) => (
       <li key={item.key}>
-        <Reveal order={index}>
+        <Reveal motion="fromRight" order={index}>
           <IconPill text={item.label} />
         </Reveal>
       </li>

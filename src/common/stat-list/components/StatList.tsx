@@ -17,7 +17,7 @@ export const StatList = ({ stats }: StatListProps) => (
   >
     {/* the reveal is the grid item now, so the first/last-child placement rules land on it */}
     {stats.map(({ key, icon, value, label }, index) => (
-      <Reveal key={key} tempo="gravity" order={index} fill>
+      <Reveal key={key} order={index} fill>
         <div className="grid grid-cols-[auto_auto] items-center justify-center gap-3 sm:justify-start">
           <IconBadge icon={icon} size="stat" tone="panel" />
           <div className="grid min-w-0">

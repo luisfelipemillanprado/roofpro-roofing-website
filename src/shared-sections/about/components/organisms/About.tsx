@@ -59,30 +59,26 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
           }
           contact={<ContactCard label={t(call.key)} phone={call.number} href={call.href} />}
           heading={
-            <Reveal>
-              <SectionHeading
-                layout="profile"
-                eyebrow={t(heading.eyebrow)}
-                title={t(heading.titleLead)}
-                rise={t(heading.titleRise)}
-                accent={t(heading.titleAccent)}
-                description={t(heading.description, { name })}
-              />
-            </Reveal>
+            <SectionHeading
+              layout="profile"
+              eyebrow={t(heading.eyebrow)}
+              title={t(heading.titleLead)}
+              rise={t(heading.titleRise)}
+              accent={t(heading.titleAccent)}
+              description={t(heading.description, { name })}
+            />
           }
           points={<SellingPoints items={pointItems} />}
-          /* the stats box lands as one piece, its dividers stay put */
+          /* the stats box slides in as one piece after the pills, its dividers stay put */
           stats={
-            <Reveal tempo="gravity">
+            <Reveal motion="fromRight" order={pointItems.length}>
               <StatsRow items={statItems} />
             </Reveal>
           }
           action={
-            <Reveal order={1}>
-              <Button href={ctaHref[variant].href} variant="secondary" pulse>
-                {t(ctaHref[variant].key)}
-              </Button>
-            </Reveal>
+            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+              {t(ctaHref[variant].key)}
+            </Button>
           }
         />
       </Container>

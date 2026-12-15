@@ -32,6 +32,7 @@ export const Contact = async ({ tone = "base" }: ContactProps) => {
           </div>
 
           <div className="theme-dark grid max-w-2xl gap-8">
+            {/* the copy and the email field rise over the photo, which stays put */}
             <Reveal>
               <SectionHeading
                 layout="banner"
@@ -41,17 +42,14 @@ export const Contact = async ({ tone = "base" }: ContactProps) => {
                 description={t(heading.description)}
               />
             </Reveal>
-            {/* the closing form arrives last, on the slower crescendo pace */}
-            <Reveal tempo="crescendo" order={1}>
-              <EmailForm
-                emailLabel={t(input.label)}
-                emailPlaceholder={t(input.placeholder)}
-                submitLabel={t(cta.key)}
-                sendingLabel={t(cta.sendingKey)}
-                sentLabel={t(cta.sentKey)}
-                errorLabel={t(cta.errorKey)}
-              />
-            </Reveal>
+            <EmailForm
+              emailLabel={t(input.label)}
+              emailPlaceholder={t(input.placeholder)}
+              submitLabel={t(cta.key)}
+              sendingLabel={t(cta.sendingKey)}
+              sentLabel={t(cta.sentKey)}
+              errorLabel={t(cta.errorKey)}
+            />
           </div>
         </div>
       </Container>
