@@ -91,7 +91,7 @@ export const MobileMenu = ({ navLinks, menuId, toggleMenuLabel }: MobileMenuProp
             }
             style={{ transitionDuration: `${ANIMATION_MS}ms` }}
             className={clsx(
-              "bg-surface-panel/95 shadow-lg shadow-shade/40 transition-all ease-in-out",
+              "bg-surface-panel/95 shadow-float shadow-shade/40 transition-all ease-in-out",
               isOpen ? "translate-y-0 opacity-100" : "-translate-y-3 opacity-0",
             )}
           >

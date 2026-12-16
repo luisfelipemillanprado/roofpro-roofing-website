@@ -14,7 +14,7 @@ const positions: Record<number, string> = {
 /* full bleed image tile: badge on top, description on the bottom scrim; central card links out */
 export const HeroMaterialCard = ({ item, position, href, linkAria }: HeroMaterialCardProps) => (
   <article
-    className={`group relative shrink-0 overflow-hidden rounded-card border border-line shadow-md ${positions[position]}`}
+    className={`group relative shrink-0 overflow-hidden rounded-card border border-line shadow-card ${positions[position]}`}
   >
     <Media src={item.image} alt={item.imageAlt} shape="fill" sizes="272px" />
     <div className="pointer-events-none absolute inset-0 overlay-card-bottom" />

@@ -20,7 +20,7 @@ export const CategoryStrip = ({ categories, active, onSelect }: CategoryStripPro
       >
         <span
           className={clsx(
-            "size-18.5 overflow-hidden rounded-full border-2 shadow-sm transition-colors sm:size-19.5 lg:size-20.5",
+            "size-18.5 overflow-hidden rounded-full border-2 shadow-raise transition-colors sm:size-19.5 lg:size-20.5",
             key === active ? "border-primary" : "border-line group-hover:border-primary",
           )}
         >

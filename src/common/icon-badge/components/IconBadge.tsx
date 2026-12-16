@@ -93,7 +93,7 @@ const iconSizes: Record<IconBadgeSize, string> = {
 const tones: Record<IconBadgeTone, string> = {
   card: "bg-card-chip" /* content cards: the dark chip, the About pills' slate in light */,
   muted: "bg-surface-chip" /* the included checklist panel */,
-  panel: "border border-line bg-surface-panel shadow-sm" /* stat rows on a section, a lift below a card */,
+  panel: "border border-line bg-surface-panel shadow-raise" /* stat rows on a section, a lift below a card */,
 };
 
 export const IconBadge = ({ icon, size, tone }: IconBadgeProps) => {

@@ -29,7 +29,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
       </Reveal>
       {/* fill: the banner keeps centering itself in the column */}
       <Reveal hero order={3} fill>
-        <div className="grid grid-cols-[auto_auto_auto_auto] items-center gap-5 justify-self-center rounded-badge border border-line-glass bg-white/5 px-6 py-5">
+        <div className="grid grid-cols-[auto_auto_auto_auto] items-center gap-5 justify-self-center rounded-badge border border-line-glass bg-glass-faint px-6 py-5">
           {/* shop heroes invite a message; every other hero still points at the catalog */}
           {variant === "shop" ? (
             <MailPen aria-hidden className="size-7 text-primary" />

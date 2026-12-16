@@ -16,7 +16,7 @@ export const ModalControl = ({ ref, placement, label, icon, onClick }: ModalCont
     aria-label={label}
     onClick={onClick}
     className={clsx(
-      "grid size-11 place-items-center rounded-full border bg-white/10 transition-colors hover:bg-white/20",
+      "grid size-11 place-items-center rounded-full border bg-glass-soft transition-colors hover:bg-glass-strong",
       /* close sits quieter than the steps it flanks */
       placement === "close" ? "border-line-glass" : "border-line-chip",
       placementClass[placement],
