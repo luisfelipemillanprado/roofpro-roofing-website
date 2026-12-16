@@ -16,7 +16,7 @@ export const DesktopNav = ({ navLinks }: DesktopNavProps) => {
           key={link.key}
           href={link.href}
           aria-current={navCurrent(pathname, link.href)}
-          className="rounded-full px-3.5 py-2 transition-colors hover:bg-white/5 aria-[current]:bg-white/10"
+          className="rounded-2xl px-3.5 py-2 transition-colors hover:bg-white/5 aria-[current]:bg-white/10"
         >
           <Text
             as="span"
