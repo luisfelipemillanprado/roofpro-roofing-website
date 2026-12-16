@@ -36,7 +36,7 @@ export default async function AreasPage() {
       <Marquee />
       <ServiceAreas tone="base" />
       <Products tone="muted" limit={6} />
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }

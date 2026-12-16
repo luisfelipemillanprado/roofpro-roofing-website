@@ -36,7 +36,7 @@ export default async function AccessibilityPage() {
       <Marquee />
       <Legal variant="accessibility" tone="base" />
       <Products tone="muted" limit={6} />
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }

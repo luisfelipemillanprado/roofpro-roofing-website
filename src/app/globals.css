@@ -373,8 +373,8 @@ html:has([data-mobile-menu]) {
     block-size: auto;
   }
 
-  /* Section backdrops alternate down the page: odd ones carry their art, the even ones between stay plain */
-  main > :nth-child(even of [data-backdrop]) > [data-backdrop-layer] {
+  /* Section backdrops alternate down the page: odd ones carry their art, the even ones between stay plain; the contact's pantiles always show */
+  main > :nth-child(even of [data-backdrop]) > [data-backdrop-layer]:not([data-backdrop-layer="pantiles"]) {
     display: none;
   }
   /* the art alternates on every page: shingles on the 1st, 5th… shown section, interlocking on the 3rd, 7th… */

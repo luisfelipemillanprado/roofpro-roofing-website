@@ -36,7 +36,7 @@ export default async function PrivacyPage() {
       <Marquee />
       <Legal variant="privacy" tone="base" />
       <Products tone="muted" limit={6} />
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }

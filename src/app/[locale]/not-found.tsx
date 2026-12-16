@@ -13,7 +13,7 @@ export default function LocaleNotFound() {
       <Products tone="base" limit={6} />
       <Brands tone="muted" />
       {/* the navbar quote cta targets #contact */}
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }

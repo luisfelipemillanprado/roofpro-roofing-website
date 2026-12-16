@@ -44,7 +44,7 @@ export default async function ServicesPage() {
       <Faq variant="services" />
       <Showreel />
       <Products tone="muted" limit={6} />
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }
