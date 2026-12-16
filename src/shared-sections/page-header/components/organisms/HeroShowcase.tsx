@@ -22,7 +22,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
   }));
 
   return (
-    <div className="grid gap-11 justify-self-end desk:gap-[min(2.75rem,5.13svh)]">
+    <div className="grid gap-14 justify-self-end desk:gap-[min(3.5rem,6.52svh)]">
       {/* the card arrow keeps its own destination and label, apart from the banner CTA */}
       <Reveal hero order={1}>
         <HeroMaterialCards items={items} href={cardCta.href} linkAria={cardCta.label} />
@@ -39,15 +39,16 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
           {/* divider stays even while the label is hidden */}
           <div className="h-9 w-px bg-white/15" />
           {/* label returns from lg, where the two-card fan leaves it room */}
+          {/* the pitch reads at the hero description's size, its title a step above */}
           <div className="hidden gap-1 lg:grid">
             <Text
               as="p"
-              size="body"
+              size="subhead"
               weight="semibold"
               tone="white"
               text={t(`${showcase.bannerKey[variant]}.title`)}
             />
-            <Text as="p" size="caption" tone="muted" text={t(`${showcase.bannerKey[variant]}.description`)} />
+            <Text as="p" size="lead" tone="muted" text={t(`${showcase.bannerKey[variant]}.description`)} />
           </div>
           <Button href={cta.href} variant="secondary" pulse>
             {cta.label}
