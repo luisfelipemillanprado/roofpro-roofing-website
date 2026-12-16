@@ -92,7 +92,6 @@ const iconSizes: Record<IconBadgeSize, string> = {
 /* chip background per tone; only the loose one carries an edge, a card lends its own */
 const tones: Record<IconBadgeTone, string> = {
   card: "bg-card-chip" /* content cards: the dark chip, the About pills' slate in light */,
-  muted: "bg-surface-chip" /* the included checklist panel */,
   panel: "border border-line bg-surface-panel shadow-raise" /* stat rows on a section, a lift below a card */,
 };
 

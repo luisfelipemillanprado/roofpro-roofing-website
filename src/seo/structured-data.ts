@@ -92,6 +92,22 @@ export const breadcrumbJsonLd = async (
   };
 };
 
+/* a service page: what the service is, offered by the business across its office areas */
+export const serviceJsonLd = (
+  locale: Locale,
+  service: { name: string; description: string; href: string; image: string },
+) => ({
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: service.name,
+  serviceType: service.name,
+  description: service.description,
+  url: absoluteUrl(service.href, locale),
+  image: `${company.siteUrl}${service.image}`,
+  provider: { "@id": businessId },
+  areaServed: Object.values(company.offices).map((office) => office.name),
+});
+
 /* a shop item, its offer and the rating its page shows */
 export const productJsonLd = (
   locale: Locale,

@@ -1,17 +1,25 @@
 import { getTranslations } from "next-intl/server";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
+import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { Media } from "@/common/media/components/Media";
+import { ProfileSplit } from "@/common/profile-split/components/ProfileSplit";
+import { Button } from "@/common/call-to-action/components/Button";
+import { Reveal } from "@/common/reveal/components/Reveal";
+import { Container } from "@/common/container/components/Container";
 import { YearsBadge } from "@/shared-sections/about/components/molecules/YearsBadge";
 import { ContactCard } from "@/shared-sections/about/components/molecules/ContactCard";
-import { IncludedPanel } from "@/features/service-detail/components/molecules/IncludedPanel";
+import { StatsRow } from "@/shared-sections/about/components/molecules/StatsRow";
+import { SellingPoints } from "@/shared-sections/about/components/molecules/SellingPoints";
 import { aboutData } from "@/data/shared-sections/about";
 import { servicesData } from "@/data/shared-sections/services";
-import { Container } from "@/common/container/components/Container";
+import { serviceDetailData } from "@/data/features/service-detail";
 import type { ServiceOverviewProps } from "@/features/service-detail/types";
 
 /* brand chrome borrowed from about (single source) */
-const { years, call } = aboutData;
+const { years, call, stats } = aboutData;
+const { ctaHref } = serviceDetailData;
 
+/* the about band for one service: its photo, name and intro, its selling points, stats and call to action */
 export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOverviewProps) => {
   const item = servicesData.items.find((entry) => entry.key === serviceKey);
   if (!item) return null;
@@ -19,57 +27,59 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
   const t = await getTranslations("service-detail");
   const ts = await getTranslations("services");
   const ta = await getTranslations("about");
-  /* per-service checklists */
-  const included = t.raw(`items.${item.key}.included`) as string[];
-  const ideal = t.raw(`items.${item.key}.ideal`) as string[];
+  /* the service's four pills, most important first: a real i18n array, each label its own key */
+  const pointItems = (t.raw(`items.${item.key}.points`) as string[]).map((label) => ({ key: label, label }));
+  /* stats: value from about's data, label by key */
+  const statItems = stats.map((stat) => ({
+    key: stat.key,
+    value: stat.value,
+    label: ta(`stats.${stat.key}`),
+  }));
 
   return (
     <SectionWrapper id="service-detail" tone={tone} backdrop="alternate">
       <Container>
-        <div className="grid gap-19">
-          {/* Image side with badge + contact overlays */}
-          <div className="relative">
-            <div className="overflow-hidden rounded-media shadow-float">
-              <Media
-                src={item.image}
-                alt={ts(`items.${item.key}.title`)}
-                shape="feature"
-                /* full container width at every breakpoint, capped at 1280px */
-                sizes="(max-width: 1280px) 100vw, 1280px"
-              />
-            </div>
-
-            {/* badge overhangs the top-right corner */}
-            <div className="absolute top-7 -right-3">
-              <YearsBadge
-                value={years.value}
-                line1={ta(`years.${years.key}.line1`)}
-                line2={ta(`years.${years.key}.line2`)}
-              />
-            </div>
-
-            {/* card straddles the image's bottom edge */}
-            <div className="absolute bottom-0 left-6 translate-y-1/2">
-              <ContactCard label={ta(call.key)} phone={call.number} href={call.href} />
-            </div>
-          </div>
-
-          {/* Two panels side by side: what's included, then ideal for */}
-          <div className="grid gap-6 lg:grid-cols-2">
-            <IncludedPanel
-              icon="hammer"
-              title={t("includedTitle")}
-              description={t("includedDescription")}
-              items={included}
+        <ProfileSplit
+          media={
+            <Media
+              src={item.image}
+              alt={ts(`items.${item.key}.title`)}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              shape="fill"
             />
-            <IncludedPanel
-              icon="target"
-              title={t("idealTitle")}
-              description={t("idealDescription")}
-              items={ideal}
+          }
+          badge={
+            <YearsBadge
+              value={years.value}
+              line1={ta(`years.${years.key}.line1`)}
+              line2={ta(`years.${years.key}.line2`)}
             />
-          </div>
-        </div>
+          }
+          contact={<ContactCard label={ta(call.key)} phone={call.number} href={call.href} />}
+          heading={
+            <SectionHeading
+              layout="profile"
+              eyebrow={t("overviewEyebrow")}
+              /* about's two line title: the service's name, then its promise in gold */
+              title={t(`items.${item.key}.titleLead`)}
+              rise={t(`items.${item.key}.titleRise`)}
+              accent={t(`items.${item.key}.titleAccent`)}
+              description={t(`items.${item.key}.intro`)}
+            />
+          }
+          points={<SellingPoints items={pointItems} />}
+          /* the stats box slides in as one piece after the pills, as in about */
+          stats={
+            <Reveal motion="fromRight" order={pointItems.length}>
+              <StatsRow items={statItems} />
+            </Reveal>
+          }
+          action={
+            <Button href={ctaHref.href} variant="secondary" pulse>
+              {t(ctaHref.key)}
+            </Button>
+          }
+        />
       </Container>
     </SectionWrapper>
   );

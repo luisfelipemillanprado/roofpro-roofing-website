@@ -209,8 +209,9 @@ every route, and `Pitch` renders three variants (`why-choose`, `process`, `value
   Projects → Testimonials → Products → Contact.
 - **Services (`/services`):** PageHeader → Marquee → Services → Process (Pitch) →
   Testimonials → FAQ → Showreel → Products → Contact.
-- **Service detail (`/services/[slug]`):** PageHeader → Marquee → ServiceOverview →
-  ServiceProcess → FAQ → ServiceAreas → Products → Contact.
+- **Service detail (`/services/[slug]`):** PageHeader (the `/services` hero) → Marquee →
+  ServiceOverview (the About split for the service) → FAQ → ServiceAreas (no map) → Products
+  (the service's shop category) → Contact.
 - **Shop (`/shop`):** PageHeader → Marquee → ShopCatalog (search / category / sort) →
   Brands → Contact.
 - **Product detail (`/shop/[slug]`):** PageHeader → Marquee → ProductOverview → ProductInfo

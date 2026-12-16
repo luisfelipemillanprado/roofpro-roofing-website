@@ -36,7 +36,6 @@
   --color-slate-deep: oklch(0.3262 0.024 243.72); /* → scrollbar thumb */
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
   /* Neutrals — light theme, the site's only theme */
-  --color-ash: oklch(0.6177 0.0066 239.88); /* #828689 → --surface-chip (light), a notch softer */
   --color-stone: oklch(0.4837 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
   --color-mist: oklch(0.9816 0.0017 247.84); /* #f8f9fa → --surface-muted (light), the alternating sections */
 
@@ -178,7 +177,6 @@
   --color-surface-base: var(--surface-base); /* page + section base background */
   --color-surface-panel: var(--surface-panel); /* cards/panels: testimonials, navbar, form controls */
   --color-surface-muted: var(--surface-muted); /* alternating sections, footer */
-  --color-surface-chip: var(--surface-chip); /* icon chip inside a filled panel */
   --color-card-chip: var(--card-chip); /* icon chip on a content card */
   --color-quote-mark: var(--quote-mark); /* the decorative quote glyph on a testimonial */
   --color-foreground: var(--foreground); /* main text */
@@ -204,7 +202,6 @@
   --surface-base: var(--color-white); /* page + base sections: white, the mist ones alternate */
   --surface-panel: var(--color-white); /* cards & panels */
   --surface-muted: var(--color-mist); /* alternating sections */
-  --surface-chip: var(--color-ash); /* past the gold's own lightness, so the icon reads again */
   --card-chip: var(--color-pill-chip); /* the About pills' slate, so the gold icon reads */
   --quote-mark: var(--color-pewter); /* the pills' slate, so the glyph stops disappearing */
   --foreground: var(--color-eclipse); /* main text */
@@ -223,8 +220,7 @@
   --surface-base: var(--color-night); /* page + section background */
   --surface-panel: var(--color-steel); /* cards & panels */
   --surface-muted: var(--color-charcoal); /* alternating sections, footer */
-  --surface-chip: var(--surface-muted); /* icon chips: the muted surface carries them here */
-  --card-chip: var(--surface-chip); /* the muted surface carries it here too */
+  --card-chip: var(--surface-muted); /* icon chips: the muted surface carries them here */
   --quote-mark: var(--surface-muted); /* quiet on a dark surface */
   --foreground: var(--color-white); /* main text */
   --foreground-muted: var(--color-slate); /* secondary text */

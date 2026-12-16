@@ -1,29 +1,20 @@
 {
-  "overviewEyebrow": "WHAT'S INCLUDED",
-  "overviewTitleLead": "Complete Care",
-  "overviewTitleAccent": "In Every Project",
-  "overviewDescription": "Every service includes expert workmanship, premium materials, and careful attention to detail, so your roof performs reliably for many years.",
-  "processEyebrow": "OUR WORKFLOW",
-  "processTitleLead": "Fast Proven Process",
-  "processTitleAccent": "Fair From The Start",
-  "processDescription": "From the initial inspection to the final walkthrough, every single step is carefully designed to guarantee outstanding quality without unexpected surprises.",
+  "overviewEyebrow": "SERVICE DETAILS.",
   "action": {
-    "contact": "Contact Us Now"
-  },
-  "stats": {
-    "years": {
-      "label": "Years Experience"
-    },
-    "projects": {
-      "label": "Roofs Completed"
-    },
-    "licensed": {
-      "label": "Licensed & Insured"
-    }
+    "quote": "Get a Free Quote"
   },
   "items": {
     "residential": {
-      "intro": "Complete residential roofing solutions combining expert installation, durable roofing systems, and reliable protection backed by written workmanship and manufacturer warranties.",
+      "titleLead": "Residential Roofing",
+      "titleRise": "",
+      "titleAccent": "For Florida Homeowners",
+      "intro": "Residential roofing with expert installation, durable systems, and reliable protection for your whole home, backed by full written workmanship warranties.",
+      "points": [
+        "Free inspection with photos",
+        "24h estimate",
+        "Materials rated for Florida",
+        "In house crew"
+      ],
       "included": [
         "Free roof inspection with documented photos",
         "Detailed written estimate within 24 hours",
@@ -33,26 +24,6 @@
         "Wind mitigation documentation for insurance",
         "Final walkthrough with workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Estimate",
-            "description": "We document every slope and flashing detail with photos, then send a written estimate within 24 hours."
-          },
-          "quote": {
-            "title": "Material & Color",
-            "description": "You review real material samples on site and choose colors, with HOA approved matching handled where needed."
-          },
-          "work": {
-            "title": "Schedule & Permit",
-            "description": "We pull every required permit, schedule the crew, and confirm your exact project start date in writing."
-          },
-          "warranty": {
-            "title": "Install & Walkthrough",
-            "description": "Most installs finish in one to two days, with photo updates, final walkthrough, and written workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Aging shingle or tile roofs",
         "Storm or hurricane damage",
@@ -63,7 +34,16 @@
       ]
     },
     "metal": {
-      "intro": "Metal roofing delivers exceptional durability, energy efficiency, and long term performance, with a sleek modern appearance and expert professional installation.",
+      "titleLead": "Metal Roofing",
+      "titleRise": "For",
+      "titleAccent": "Lasting Durability",
+      "intro": "Metal roofing delivers lasting durability, energy efficiency, and a sleek modern look, with expert installation built for harsh Florida weather.",
+      "points": [
+        "Seam or panel guidance",
+        "Rust proof flashing",
+        "Expert panel installation",
+        "Nail sweep cleanup"
+      ],
       "included": [
         "Complete metal roof system inspection",
         "Standing seam or metal panel selection guidance",
@@ -73,26 +53,6 @@
         "Jobsite protection and magnetic nail sweep",
         "Final walkthrough with workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Structure Evaluation",
-            "description": "We assess the deck, structure, and fastener layout to confirm your home can support a metal system."
-          },
-          "quote": {
-            "title": "Panel Selection",
-            "description": "You choose the panel profile, color, and finish, and we detail everything in one clear written estimate."
-          },
-          "work": {
-            "title": "System Preparation",
-            "description": "We lay high temperature underlayment and corrosion resistant flashing, prepping every edge and penetration for the panels."
-          },
-          "warranty": {
-            "title": "Installation & Review",
-            "description": "Crews lock each panel with concealed fasteners allowing thermal movement, then review the finished roof and warranty."
-          }
-        }
-      },
       "ideal": [
         "Homeowners seeking long term roof durability",
         "Coastal properties exposed to salt air",
@@ -103,7 +63,16 @@
       ]
     },
     "tile": {
+      "titleLead": "Tile Roofing",
+      "titleRise": "",
+      "titleAccent": "In Clay And Concrete",
       "intro": "Expert tile roofing combining premium concrete and clay systems with professional installation for lasting durability, weather resistance, and curb appeal.",
+      "points": [
+        "Concrete or clay tile options",
+        "Synthetic underlayment",
+        "Fastened for Florida winds",
+        "Daily cleanup"
+      ],
       "included": [
         "Complete tile roof inspection and evaluation",
         "Premium concrete or clay roof tiles",
@@ -113,26 +82,6 @@
         "Daily cleanup and magnetic nail sweep",
         "Final walkthrough and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Evaluate",
-            "description": "We inspect the existing roof, evaluate the deck, and determine the best tile roofing solution for you."
-          },
-          "quote": {
-            "title": "Select & Prepare",
-            "description": "Choose your tile profile and color while we prepare the roof with proper underlayment and waterproofing components."
-          },
-          "work": {
-            "title": "Install & Secure",
-            "description": "Concrete or clay tiles are professionally installed with fastening that meets Florida building code and wind requirements."
-          },
-          "warranty": {
-            "title": "Review & Protect",
-            "description": "We inspect quality, verify the flashing and tile work, clean the jobsite, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Aging concrete or clay tile roofs",
         "New residential tile roof installations",
@@ -143,7 +92,16 @@
       ]
     },
     "flat": {
-      "intro": "Professional flat roofing for both residential and commercial properties, delivering dependable waterproof protection, efficient drainage, and lasting low slope performance.",
+      "titleLead": "Flat Roofing",
+      "titleRise": "For",
+      "titleAccent": "Low Slope Roofs",
+      "intro": "Flat roofing for homes and businesses, with waterproof protection, efficient drainage, and sealed details that keep low slope roofs dry.",
+      "points": [
+        "Low slope system assessment",
+        "Waterproof materials",
+        "Drainage and flashing upgrades",
+        "Sealed penetrations"
+      ],
       "included": [
         "Comprehensive flat roof inspection and evaluation",
         "Low slope roofing system assessment",
@@ -153,26 +111,6 @@
         "Daily jobsite cleanup and debris removal",
         "Final inspection and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Evaluate",
-            "description": "We inspect the roofing system, drainage performance, flashing, and surface condition to identify any existing problems clearly."
-          },
-          "quote": {
-            "title": "Plan & Prepare",
-            "description": "We determine the appropriate flat roofing solution and prepare the surface for a proper waterproof system installation."
-          },
-          "work": {
-            "title": "Install & Seal",
-            "description": "The roofing system is professionally installed with carefully sealed seams, flashing, and penetrations to maximize weather protection."
-          },
-          "warranty": {
-            "title": "Review & Finish",
-            "description": "We verify drainage performance, inspect all completed work, clean the project area, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Residential low slope roofs",
         "Commercial flat roof buildings",
@@ -183,7 +121,16 @@
       ]
     },
     "gutters": {
+      "titleLead": "Gutters & Flashing",
+      "titleRise": "",
+      "titleAccent": "For Proper Drainage",
       "intro": "Professional gutter and flashing systems that manage water and protect your home's most vulnerable areas, fitted for lasting reliable performance.",
+      "points": [
+        "Gutter and drainage evaluation",
+        "Proper slope",
+        "Downspout and flow adjustments",
+        "Sealed joints"
+      ],
       "included": [
         "Gutter inspection and drainage evaluation",
         "Gutter installation with proper slope alignment",
@@ -193,26 +140,6 @@
         "Storm damage repair for gutters and flashing",
         "Final water flow check and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Assess",
-            "description": "We carefully evaluate your gutters, downspouts, and flashing areas to identify drainage issues and water intrusion risks."
-          },
-          "quote": {
-            "title": "Plan & Prepare",
-            "description": "We determine the right gutter and flashing solutions based on your home's layout and water management needs."
-          },
-          "work": {
-            "title": "Install & Seal",
-            "description": "We install or replace gutters and flashing components with proper alignment, secure connections, and sealed vulnerable areas."
-          },
-          "warranty": {
-            "title": "Test & Complete",
-            "description": "We verify water flow, remove all jobsite debris, complete a final review, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Homes with overflowing or damaged gutters",
         "Leaks or stains around roof edges",
@@ -223,7 +150,16 @@
       ]
     },
     "replacement": {
-      "intro": "From full roof replacements to targeted repairs, we deliver lasting protection with premium materials, expert craftsmanship, and complete warranty coverage.",
+      "titleLead": "Roof Replacement",
+      "titleRise": "",
+      "titleAccent": "With Quality Shingles",
+      "intro": "Complete roof replacements with a full tear off, new underlayment, and premium materials, installed by our crew with solid warranties.",
+      "points": [
+        "Full tear off and deck inspection",
+        "New underlayment",
+        "Premium shingles or tiles",
+        "Dual warranty"
+      ],
       "included": [
         "Full tear off and deck inspection",
         "Rotted deck replacement (priced separately, never hidden)",
@@ -233,26 +169,6 @@
         "Full debris haul off and magnetic nail sweep",
         "Written workmanship guarantee plus manufacturer warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Estimate",
-            "description": "We photo document every slope and detail, then send a written line item estimate within 24 hours."
-          },
-          "quote": {
-            "title": "Schedule & Permit",
-            "description": "We pull permits, order your materials, schedule the crew, and confirm your exact start date in writing."
-          },
-          "work": {
-            "title": "Tear Off & Install",
-            "description": "We tear off the existing roof, inspect and prepare the deck, then install your new roofing system."
-          },
-          "warranty": {
-            "title": "Cleanup & Walkthrough",
-            "description": "We clear all debris, run a magnetic nail sweep, final inspection, then provide your written workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Roofs over 18 years (shingle) or 25 years (tile)",
         "Widespread hurricane or hail damage",
@@ -263,7 +179,16 @@
       ]
     },
     "repair": {
+      "titleLead": "Roof Repair",
+      "titleRise": "",
+      "titleAccent": "And Leak Detection",
       "intro": "Professional roof repairs address leaks, damaged materials, and vulnerable areas to restore your home's protection and extend your roof's life.",
+      "points": [
+        "Leak detection and diagnosis",
+        "Flashing repairs",
+        "Storm and emergency repairs",
+        "Workmanship warranty"
+      ],
       "included": [
         "Comprehensive roof damage inspection",
         "Leak detection and problem area diagnosis",
@@ -273,26 +198,6 @@
         "Storm damage and emergency repair solutions",
         "Final repair inspection with workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Diagnose",
-            "description": "We locate the source of the damage, identify affected areas, and determine the most effective repair solution."
-          },
-          "quote": {
-            "title": "Repair & Replace",
-            "description": "Damaged shingles, tiles, flashing, or any other affected roofing components are carefully repaired or replaced as needed."
-          },
-          "work": {
-            "title": "Seal & Protect",
-            "description": "We restore vulnerable areas with proper sealing and weatherproofing to help prevent future leaks and water intrusion."
-          },
-          "warranty": {
-            "title": "Review & Warranty",
-            "description": "We complete a final inspection, verify the repair, clean the work area, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Active roof leaks and water intrusion",
         "Missing, cracked, or lifted roofing materials",
@@ -303,7 +208,16 @@
       ]
     },
     "skylights": {
+      "titleLead": "Skylight Installation",
+      "titleRise": "",
+      "titleAccent": "For Natural Daylight",
       "intro": "Professionally installed skylights bring natural light into your home while keeping a watertight roof, with proper flashing and weatherproof sealing.",
+      "points": [
+        "Placement and size planning",
+        "Framed openings",
+        "Manufacturer approved flashing",
+        "Watertight seal"
+      ],
       "included": [
         "Roof evaluation for skylight placement",
         "Skylight size and location planning",
@@ -313,26 +227,6 @@
         "Interior and exterior installation cleanup",
         "Final water tightness inspection and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Plan",
-            "description": "We evaluate your roofing system and determine the best skylight location for maximum daylight and proper installation."
-          },
-          "quote": {
-            "title": "Prepare & Frame",
-            "description": "We prepare the opening, reinforce the framing when required, and ensure the structure is ready for installation."
-          },
-          "work": {
-            "title": "Install & Flash",
-            "description": "Your skylight is installed with manufacturer approved flashing and weatherproof sealing to help prevent any water intrusion."
-          },
-          "warranty": {
-            "title": "Finish & Warranty",
-            "description": "We verify the installation, inspect all sealed areas, clean the worksite, and provide your written workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Dark interior rooms needing natural light",
         "Hallways and bathrooms without windows",
@@ -343,7 +237,16 @@
       ]
     },
     "storm": {
+      "titleLead": "Storm Damage Repair",
+      "titleRise": "",
+      "titleAccent": "And Insurance Support",
       "intro": "Fast professional storm damage repairs restore your roof after hurricanes, high winds, and hail while preventing further leaks and damage.",
+      "points": [
+        "Full storm damage inspection",
+        "Photo records",
+        "Emergency leak mitigation",
+        "Insurance claim help"
+      ],
       "included": [
         "Comprehensive storm damage inspection",
         "Photo documentation of affected areas",
@@ -353,26 +256,6 @@
         "Insurance claim documentation support",
         "Final inspection and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Document",
-            "description": "We inspect all storm related damage, identify the affected areas, and document the condition with detailed photos."
-          },
-          "quote": {
-            "title": "Assess & Plan",
-            "description": "We determine the required repairs and prepare a detailed scope based on the damage and roofing system."
-          },
-          "work": {
-            "title": "Repair & Restore",
-            "description": "Storm damaged roofing materials, flashing, and vulnerable areas are professionally repaired or replaced as the damage requires."
-          },
-          "warranty": {
-            "title": "Review & Protect",
-            "description": "We complete a final inspection, verify the repairs, clean the work area, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Hurricane and tropical storm damage",
         "High wind roof damage",
@@ -383,7 +266,16 @@
       ]
     },
     "commercial": {
-      "intro": "Professional commercial roofing that protects office buildings, retail spaces, warehouses, and multi family properties with durable systems and minimal disruption.",
+      "titleLead": "Commercial Roofing",
+      "titleRise": "",
+      "titleAccent": "With Minimal Downtime",
+      "intro": "Commercial roofing that protects offices, retail spaces, warehouses, and multi family buildings with durable systems and minimal disruption to business.",
+      "points": [
+        "Commercial roof assessment",
+        "Written proposal",
+        "Commercial grade materials",
+        "Daily site safety"
+      ],
       "included": [
         "Comprehensive commercial roof assessment",
         "Detailed project planning and written proposal",
@@ -393,26 +285,6 @@
         "Daily jobsite safety and debris removal",
         "Final inspection and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Evaluate",
-            "description": "We assess the existing roofing system, identify problem areas, and determine the best solution for your property."
-          },
-          "quote": {
-            "title": "Plan & Schedule",
-            "description": "We develop the project scope, coordinate scheduling, and organize the work to minimize disruption to daily operations."
-          },
-          "work": {
-            "title": "Install & Protect",
-            "description": "Our crew installs or restores your commercial roofing system while maintaining jobsite safety and protecting surrounding property."
-          },
-          "warranty": {
-            "title": "Review & Deliver",
-            "description": "We complete a final inspection, verify installation quality, clean the project area, and provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Office buildings and business facilities",
         "Retail and shopping centers",
@@ -423,7 +295,16 @@
       ]
     },
     "inspections": {
-      "intro": "Professional roof inspections identify existing damage and evaluate your roofing system, with detailed documentation guiding repair, replacement, or insurance decisions.",
+      "titleLead": "Roof Inspections",
+      "titleRise": "With",
+      "titleAccent": "Detailed Reports",
+      "intro": "Professional roof inspections find hidden damage and evaluate your system, with photo reports that guide repair, replacement, or insurance decisions.",
+      "points": [
+        "Full roof condition assessment",
+        "Leak checks",
+        "Photo documented findings",
+        "Written report"
+      ],
       "included": [
         "Comprehensive roof condition assessment",
         "Inspection of shingles, tiles, flashing, and penetrations",
@@ -433,26 +314,6 @@
         "Repair and maintenance recommendations",
         "Professional consultation with inspection results"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Document",
-            "description": "We perform a thorough evaluation of your roofing system and document all visible conditions with detailed photos."
-          },
-          "quote": {
-            "title": "Assess & Identify",
-            "description": "We identify damaged materials, potential leak sources, flashing issues, and any other conditions affecting overall roof performance."
-          },
-          "work": {
-            "title": "Report & Explain",
-            "description": "You receive a detailed inspection report with photos, findings, and clear recommendations based on your roof's condition."
-          },
-          "warranty": {
-            "title": "Review & Recommend",
-            "description": "We review the results with you, answer your questions, and recommend the most appropriate next steps forward."
-          }
-        }
-      },
       "ideal": [
         "Homeowners buying or selling a property",
         "Annual roof maintenance evaluations",
@@ -463,7 +324,16 @@
       ]
     },
     "solar": {
-      "intro": "Prepare your roof for solar with a durable system built to support long term panel performance and avoid costly work.",
+      "titleLead": "Solar Roofing",
+      "titleRise": "And",
+      "titleAccent": "Panel Preparation",
+      "intro": "Solar ready roofing with a complete evaluation, necessary repairs, and sealed flashing at every mount, built to outlast your panels.",
+      "points": [
+        "Roof check before solar",
+        "Service life review",
+        "Flashing at mount points",
+        "Schedule coordination"
+      ],
       "included": [
         "Roof condition evaluation before solar installation",
         "Assessment of remaining roof service life",
@@ -473,26 +343,6 @@
         "Coordination with your solar installation schedule",
         "Final inspection and workmanship warranty"
       ],
-      "process": {
-        "steps": {
-          "inspect": {
-            "title": "Inspect & Evaluate",
-            "description": "We assess your roof's condition, its remaining lifespan, and overall suitability before any solar panels are installed."
-          },
-          "quote": {
-            "title": "Plan & Prepare",
-            "description": "We identify any roofing work needed to create a reliable foundation for your future solar panel system."
-          },
-          "work": {
-            "title": "Repair & Upgrade",
-            "description": "Any required roofing repairs, replacements, and flashing improvements are completed before your solar panel installation ever begins."
-          },
-          "warranty": {
-            "title": "Review & Ready",
-            "description": "We perform a final inspection to confirm your roof is solar ready, then provide your workmanship warranty."
-          }
-        }
-      },
       "ideal": [
         "Homes planning a future solar installation",
         "Older roofs before installing solar panels",
@@ -504,7 +354,5 @@
     }
   },
   "includedTitle": "What's Included",
-  "includedDescription": "What's covered with every professional roofing service.",
-  "idealTitle": "Ideal For",
-  "idealDescription": "Recommended situations where this service delivers best."
+  "idealTitle": "Ideal For"
 }

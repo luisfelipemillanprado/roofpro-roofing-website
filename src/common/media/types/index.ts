@@ -1,4 +1,4 @@
-export type MediaShape = "wide" | "feature" | "showcase" | "thumb" | "fill";
+export type MediaShape = "wide" | "showcase" | "thumb" | "fill";
 
 /* what the picture is: sets its fit, its blur and whether it zooms */
 export type MediaKind = "photo" | "avatar" | "mark" | "logo";
