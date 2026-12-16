@@ -4,7 +4,7 @@ import type { IconPillProps } from "@/common/icon-pill/types";
 
 /* two welded segments: the parent rounds and clips, so the seam between them stays straight */
 export const IconPill = ({ text }: IconPillProps) => (
-  <span className="grid grid-cols-[auto_1fr] overflow-hidden rounded-pill border border-line-neutral">
+  <span className="grid grid-cols-[auto_1fr] overflow-hidden rounded-pill border border-line-neutral shadow-sm">
     {/* chip squares to the pill's height; its own token, deep enough to carry the white check */}
     <span className="grid w-9.5 place-items-center bg-pill-chip">
       <Check className="size-4 text-white" strokeWidth={3} />

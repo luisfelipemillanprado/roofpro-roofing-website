@@ -74,7 +74,7 @@ export const ProductGallery = ({
                 setActive(index);
               }}
               aria-label={label}
-              className={`overflow-hidden rounded-media border-2 transition-colors ${
+              className={`overflow-hidden rounded-media border-2 shadow-sm transition-colors ${
                 index === active ? "border-primary" : "border-line hover:border-primary"
               }`}
             >
