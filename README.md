@@ -3,7 +3,7 @@
 A marketing website for a roofing company, built on the Next.js 16 App Router. It is a
 multi-page, multi-slug experience (Home, Services, Shop, Projects, Areas, About, plus
 per-service and per-product detail pages), fully localized (English at
-`/`, Spanish at `/es`), light/dark themed, statically prerendered, and responsive.
+`/`, Spanish at `/es`), light themed, statically prerendered, and responsive.
 
 The coding conventions Claude follows in this repo are documented in
 [`CLAUDE.md`](CLAUDE.md).
@@ -15,9 +15,11 @@ The coding conventions Claude follows in this repo are documented in
   (`@theme`, `@theme inline`, `@layer base`, `@utility`, `@custom-variant`).
 - **next-intl v4** — locale routing (`localePrefix: "as-needed"`), server/client
   translations, message keys type-checked via [`src/global.d.ts`](src/global.d.ts).
-- **next-themes** — class-based light/dark with **light as the default** (`enableSystem: false`).
+- **Lenis** — smooth wheel, trackpad and touch scrolling (`useSmoothScroll`, off under
+  reduced motion).
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
-  (Plus Jakarta Sans + Inter), **next/image** (WebP), **clsx** for class composition.
+  (Plus Jakarta Sans + Inter), **next/image** (WebP sources, served as AVIF with a WebP
+  fallback), **clsx** for class composition.
 - **embla-carousel-react** (carousels), **maplibre-gl** (offices map),
   **@aws-sdk/client-sesv2** (contact form email), **sharp** (share card images).
 - **Tooling** — **Knip** (dead code), **dependency-cruiser** (architecture), **ESLint**
@@ -96,8 +98,7 @@ src/
     global-not-found.tsx         # 404 for unmatched urls (experimental.globalNotFound)
     global-error.tsx             # root error boundary: its own html, fonts and copy
     apple-icon.png               # iOS home-screen icon (180px, the logo on #1a2126)
-    Providers.tsx                # next-themes provider
-    types/index.ts               # ProvidersProps
+    SmoothScroll.tsx             # mounts the Lenis smooth scroll
     globals.css                  # design tokens + base layer + custom utilities
     styles/fonts.ts              # font definitions, shared by the root layout and the global 404
     styles/og-fonts/             # Jakarta + Inter as ttf (and their OFL) for the share card
@@ -105,7 +106,7 @@ src/
     robots.ts                    # robots.txt: all but /api/, points at the sitemap
     sitemap.ts                   # localized sitemap from the nav, legal, service and product data
     [locale]/
-      layout.tsx                 # root layout: <html lang>, fonts, viewport, theme, metadata, shell
+      layout.tsx                 # root layout: <html lang>, fonts, viewport, metadata, shell
       not-found.tsx              # localized 404 inside the shell
       error.tsx                  # page error boundary: retry + way home, shell kept
       opengraph-image.tsx        # per-locale share card (1200x630 jpeg), bypassed by the proxy
@@ -187,7 +188,7 @@ i18n-builder/messages/  →  i18n-builder/index.ts  →  messages/{en,es}.json  
   via [`src/i18n/request.ts`](src/i18n/request.ts), which reads that locale from the
   `[locale]` root param (`next/root-params`), so pages need no `setRequestLocale`.
 - **Only the `navbar` and `error` messages reach the browser:** the root layout hands
-  `NextIntlClientProvider` those two namespaces, since the theme and language toggles and the
+  `NextIntlClientProvider` those two namespaces, since the account and language buttons and the
   error page are the only client components that translate. `global-error.tsx` has no layout,
   so it imports the `error` sources itself. The shop catalog wraps its browser in its own
   provider carrying only `shop.search.results`, the result count it announces. Server
@@ -243,12 +244,11 @@ Theming is CSS-first in [`src/app/globals.css`](src/app/globals.css):
   `--foreground`, `--foreground-muted`, `--line`) reference those primitives; `@theme inline`
   aliases them to generated color utilities (`bg-surface-panel`, `text-foreground`,
   `text-foreground-muted`, `border-line`, `bg-primary`…).
-- **Dark is the CSS base, light the default theme** — the roles are defined dark on `:root`
-  (and `.theme-dark`, which pins dark on a subtree such as the navbar); `.light`, which
-  next-themes applies by default, overrides the runtime variables. The `light:` variant is
-  defined with `@custom-variant` (dark needs none), as is `desk:` (lg width with a mouse),
-  under which the root font size also follows the viewport height so short desktop
-  windows keep the 1920×945 look.
+- **One theme, light** — the roles are defined light on `:root`; `.theme-dark` pins the
+  dark roles on a subtree that sits on a dark surface or a photo (navbar, hero, contact
+  panel, footer, viewer). `desk:` (lg width with a mouse) is defined with
+  `@custom-variant`; under it the root font size also follows the viewport height so short
+  desktop windows keep the 1920×945 look.
 - The layering scale is `--z-index-*` under `@theme`, used as `z-behind`, `z-dropdown`,
   `z-overlay` and `z-modal`.
 - The type scale is `@theme` too: fluid `--text-*` sizes, `--leading-heading` and

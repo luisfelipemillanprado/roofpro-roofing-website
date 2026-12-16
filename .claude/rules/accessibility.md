@@ -11,8 +11,8 @@ codebase. New or edited components must keep them; auditing existing ones is the
 `accessibility-review` skill.
 
 - **Icon-only interactive controls carry an `aria-label`** sourced from i18n (never a
-  hardcoded string). Applies to every button/link without visible text — theme and language
-  toggles, mobile-menu trigger, viewer controls, floating contact actions, arrow links,
+  hardcoded string). Applies to every button/link without visible text — account and language
+  buttons, mobile-menu trigger, viewer controls, floating contact actions, arrow links,
   quantity steppers, search box, gallery thumbnails, product swatches, logo (`"… home"`),
   socials.
 - **Decorative graphics are `aria-hidden`.** Every lucide icon inside an already-labeled

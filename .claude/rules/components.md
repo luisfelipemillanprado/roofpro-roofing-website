@@ -22,7 +22,7 @@ paths:
   classes) stay in the component, never in the data layer.
 - **CTAs:** link-style CTAs use the shared server `Button` (link-only, requires `href`); a
   real action/submit button uses `ActionButton` (`"use client"`). The navbar toggles
-  (theme, language, mobile menu, dropdown) stay as their own native `<button>`s — never
+  (account, language, mobile menu, dropdown) stay as their own native `<button>`s — never
   unified.
 - **Page composition:** `PageHeader`'s primary CTA targets the `#contact` anchor (the 404
   sets `primaryCta="home"` to lead back home instead), and the
