@@ -10,9 +10,9 @@ import { serviceAreasData } from "@/data/shared-sections/service-areas";
 import { company } from "@/data/site";
 import type { ServiceAreasProps } from "@/shared-sections/service-areas/types";
 
-const { heading, ctaHref, viewer, offices, map } = serviceAreasData;
+const { heading, ctaHref, viewer, offices, map: mapData } = serviceAreasData;
 
-export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
+export const ServiceAreas = async ({ tone = "base", map = true }: ServiceAreasProps) => {
   const t = await getTranslations("service-areas");
   /* two sources joined by key: photo and pin here, name and address from company */
   const branches = offices.map((office) => ({ ...office, ...company.offices[office.key] }));
@@ -39,7 +39,7 @@ export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
             </Button>
           </SectionHeader>
 
-          {/* branch offices bento with the interactive Miami map between its two groups */}
+          {/* branch offices bento, with the interactive Miami map between its two groups when asked */}
           <ViewerProvider
             cards={officeCards}
             closeLabel={t(viewer.close)}
@@ -50,20 +50,22 @@ export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
               cards={officeCards}
               pattern="centered"
               insert={
-                <OfficeMap
-                  styleUrl={map.styleUrl}
-                  view={map.view}
-                  limit={map.limit}
-                  offices={branches}
-                  labels={{
-                    region: t(map.labels.region, { name: company.name }),
-                    zoomIn: t(map.labels.zoomIn),
-                    zoomOut: t(map.labels.zoomOut),
-                    closePopup: t(map.labels.closePopup),
-                    toggleAttribution: t(map.labels.toggleAttribution),
-                    unavailable: t(map.labels.unavailable),
-                  }}
-                />
+                map && (
+                  <OfficeMap
+                    styleUrl={mapData.styleUrl}
+                    view={mapData.view}
+                    limit={mapData.limit}
+                    offices={branches}
+                    labels={{
+                      region: t(mapData.labels.region, { name: company.name }),
+                      zoomIn: t(mapData.labels.zoomIn),
+                      zoomOut: t(mapData.labels.zoomOut),
+                      closePopup: t(mapData.labels.closePopup),
+                      toggleAttribution: t(mapData.labels.toggleAttribution),
+                      unavailable: t(mapData.labels.unavailable),
+                    }}
+                  />
+                )
               }
               renderAction={(card, index) => (
                 <ViewerExpandButton index={index} label={`${card.description} ${t("action.viewImage")}`} />

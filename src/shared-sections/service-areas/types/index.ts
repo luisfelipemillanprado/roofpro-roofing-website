@@ -3,6 +3,7 @@ import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 /* branch offices over an interactive Miami map */
 export interface ServiceAreasProps {
   tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
+  map?: boolean /* the Miami map between the two office groups; off, the offices stand as a plain bento */;
 }
 
 /* one office pin: [latitude, longitude]; null until real coordinates are approved (no pin drawn) */
