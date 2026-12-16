@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Logo } from "@/common/logo/components/Logo";
 import { Button } from "@/common/call-to-action/components/Button";
 import { Text } from "@/common/text/components/Text";
-import { ThemeToggle } from "@/layout/navbar/components/atoms/ThemeToggle";
+import { AccountButton } from "@/layout/navbar/components/atoms/AccountButton";
 import { LanguageSwitch } from "@/layout/navbar/components/atoms/LanguageSwitch";
 import { DesktopNav } from "@/layout/navbar/components/molecules/DesktopNav";
 import { MobileMenu } from "@/layout/navbar/components/molecules/MobileMenu";
@@ -49,9 +49,9 @@ export const Navbar = async () => {
               <Text as="span" size="body" tone="default" weight="semibold" text={navbar.phone} />
             </a>
 
-            {/* lang + theme — shared, always visible */}
+            {/* lang + account — shared, always visible */}
             <LanguageSwitch />
-            <ThemeToggle />
+            <AccountButton />
 
             {/* hamburger — mobile only (lg:hidden lives on its trigger) */}
             <MobileMenu navLinks={navLinks} menuId={navbar.menuId} toggleMenuLabel={t("toggleMenu")} />

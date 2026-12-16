@@ -4,9 +4,6 @@ import type { BackdropPattern, BackdropProps } from "@/common/backdrop/types";
 
 /* per artwork: mask size and repeat; fixed rem sizes, ~9% up per breakpoint to a 2xl cap, so a tall section never zooms the art */
 const masks: Record<BackdropPattern, string> = {
-  /* one exact period: two octagonal tabs by two courses, 12% shorter than drawn like about's tiles */
-  octagonal:
-    "mask-repeat mask-size-[8.25rem_7.5625rem] sm:mask-size-[9rem_8.25rem] md:mask-size-[9.875rem_9.0625rem] lg:mask-size-[10.8125rem_9.9375rem] xl:mask-size-[11.8125rem_10.8125rem] 2xl:mask-size-[12.9375rem_11.875rem]",
   /* one exact period: two interlocking tiles by two courses, 12% shorter than drawn so the tile reads near square */
   interlocking:
     "mask-repeat mask-size-[9.75rem_7.5625rem] sm:mask-size-[10.6875rem_8.3125rem] md:mask-size-[11.6875rem_9.125rem] lg:mask-size-[12.75rem_9.9375rem] xl:mask-size-[13.9375rem_10.8125rem] 2xl:mask-size-[15.25rem_11.875rem]",
@@ -20,18 +17,12 @@ const masks: Record<BackdropPattern, string> = {
   roof: "mask-bottom-left mask-no-repeat mask-size-[40rem_49.3125rem] sm:mask-size-[65rem_54.375rem] lg:mask-size-[50.625rem_42.375rem]",
 };
 
-/* artwork on every other section (page css); each theme takes its own mask, so only that file downloads */
-/* sections: text color in light, a notch below the muted surface in dark (closer to light); the footer roof keeps its white */
+/* artwork on every other section (page css); the text color at a faint opacity, the footer roof in its white */
 export const Backdrop = ({ pattern }: BackdropProps) => (
   <div
     aria-hidden="true"
-    data-backdrop-layer
-    className={`pointer-events-none absolute inset-0 z-behind mask-(--backdrop-dark) light:mask-(--backdrop-light) ${pattern === "roof" ? "bg-foreground opacity-6" : "bg-coal light:bg-foreground light:opacity-7"} ${masks[pattern]}`}
-    style={
-      {
-        "--backdrop-light": `url(${backdropsData[pattern].light})`,
-        "--backdrop-dark": `url(${backdropsData[pattern].dark})`,
-      } as CSSProperties
-    }
+    data-backdrop-layer={pattern}
+    className={`pointer-events-none absolute inset-0 z-behind bg-foreground mask-(--backdrop) ${pattern === "roof" ? "opacity-6" : "opacity-7"} ${masks[pattern]}`}
+    style={{ "--backdrop": `url(${backdropsData[pattern]})` } as CSSProperties}
   />
 );

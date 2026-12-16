@@ -73,7 +73,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       <ServiceProcess serviceKey={service.key} tone="muted" />
       <Faq variant={service.key} tone="base" />
       <ServiceAreas tone="muted" />
-      <Products tone="base" limit={6} backdrop="interlocking" />
+      <Products tone="base" limit={6} />
       <Contact tone="muted" />
     </>
   );

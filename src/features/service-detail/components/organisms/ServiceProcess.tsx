@@ -31,7 +31,7 @@ export const ServiceProcess = async ({ serviceKey, tone = "base" }: ServiceProce
   }));
 
   return (
-    <SectionWrapper tone={tone} backdrop="octagonal">
+    <SectionWrapper tone={tone} backdrop="alternate">
       <Container>
         <PitchWrapper
           heading={

@@ -26,7 +26,7 @@ export const Results = async ({ category, tone = "base", limit }: ResultsProps) 
   }));
 
   return (
-    <SectionWrapper id="results" tone={tone} backdrop="octagonal">
+    <SectionWrapper id="results" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

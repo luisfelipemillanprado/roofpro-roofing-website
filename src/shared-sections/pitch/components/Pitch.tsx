@@ -31,7 +31,7 @@ export const Pitch = async ({ variant, tone = "base" }: PitchProps) => {
   }));
 
   return (
-    <SectionWrapper tone={tone} backdrop="octagonal">
+    <SectionWrapper tone={tone} backdrop="alternate">
       <Container>
         <PitchWrapper
           heading={

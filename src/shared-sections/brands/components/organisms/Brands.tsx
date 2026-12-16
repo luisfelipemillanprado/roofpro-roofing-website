@@ -11,10 +11,10 @@ const half = Math.ceil(items.length / 2);
 
 /* bare brand strip: no heading on purpose, the logos carry the section */
 export const Brands = ({ tone = "base" }: BrandsProps) => (
-  <SectionWrapper tone={tone} backdrop="shingles">
+  <SectionWrapper tone={tone} backdrop="alternate">
     <Container>
-      {/* logos ship light for the dark default; one flip here beats one per logo */}
-      <div className="grid gap-12 light:invert">
+      {/* logos ship light; one flip here turns them dark for the light surface, instead of one per logo */}
+      <div className="grid gap-12 invert">
         {/* clipped track, both edges faded so logos arrive and leave without a hard cut */}
         <div className="overflow-hidden mask-x-from-95% mask-x-to-100%">
           <LoopTrack copies={trackCopies} speed="slow">
