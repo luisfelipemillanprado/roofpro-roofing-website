@@ -4,8 +4,8 @@ import type { SectionWrapperProps, SectionWrapperTone } from "@/common/section-w
 
 /* section wrapper — the surface tone and an optional backdrop vary */
 const tones: Record<SectionWrapperTone, string> = {
-  base: "bg-surface-base" /* white in light, night in dark */,
-  muted: "bg-surface-muted" /* cream in light, charcoal in dark */,
+  base: "bg-surface-base" /* white */,
+  muted: "bg-surface-muted" /* mist, a near-white grey */,
 };
 
 /* clip, not hidden: a hidden overflow would turn the section into a scroller and break sticky columns */
@@ -15,7 +15,15 @@ export const SectionWrapper = ({ children, tone = "base", id, backdrop }: Sectio
     data-backdrop={backdrop}
     className={clsx(tones[tone], "py-18 lg:py-28", backdrop && "relative isolate overflow-clip")}
   >
-    {backdrop && <Backdrop pattern={backdrop} />}
+    {/* alternate mounts both artworks; the page css keeps the one its position calls for */}
+    {backdrop === "alternate" ? (
+      <>
+        <Backdrop pattern="shingles" />
+        <Backdrop pattern="interlocking" />
+      </>
+    ) : (
+      backdrop && <Backdrop pattern={backdrop} />
+    )}
     {children}
   </section>
 );

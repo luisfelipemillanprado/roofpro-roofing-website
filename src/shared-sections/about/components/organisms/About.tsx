@@ -29,7 +29,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
   const pointItems = points[variant].map((point) => ({ key: point.key, label: t(`points.${point.key}`) }));
 
   return (
-    <SectionWrapper id="about" tone={tone} backdrop="interlocking">
+    <SectionWrapper id="about" tone={tone} backdrop="alternate">
       <Container>
         <ProfileSplit
           media={

@@ -19,7 +19,7 @@ export const Faq = async ({ variant, tone = "muted" }: FaqProps) => {
   }));
 
   return (
-    <SectionWrapper id="faq" tone={tone} backdrop="octagonal">
+    <SectionWrapper id="faq" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

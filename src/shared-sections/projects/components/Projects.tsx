@@ -26,7 +26,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: P
   }));
 
   return (
-    <SectionWrapper id="projects" tone={tone} backdrop="shingles">
+    <SectionWrapper id="projects" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

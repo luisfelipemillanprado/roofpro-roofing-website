@@ -42,7 +42,7 @@ export const ShopCatalog = async ({ tone = "base" }: ShopCatalogProps) => {
   const sortItems = sortOrder.map((value) => ({ value, label: t(`sort.${value}`) }));
 
   return (
-    <SectionWrapper id="catalog" tone={tone} backdrop="octagonal">
+    <SectionWrapper id="catalog" tone={tone} backdrop="alternate">
       <Container>
         {/* the hero h1 leads straight to the product h3s, so the outline gets the missing h2 */}
         <Title as="h2" text={t("catalogTitle")} visuallyHidden />

@@ -54,7 +54,7 @@ export const ProductOverview = async ({ product, tone = "base" }: ProductOvervie
   }));
 
   return (
-    <SectionWrapper id="product" tone={tone} backdrop="shingles">
+    <SectionWrapper id="product" tone={tone} backdrop="alternate">
       <Container>
         <ProductSplit
           media={

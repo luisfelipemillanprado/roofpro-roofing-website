@@ -1,6 +1,6 @@
 /* Brands strip: logos only, non-interactive; label is the alt. Placeholders until the client's own arrive */
 export const brandsData = {
-  /* loop track copies; keep even for the -50% restart */
+  /* loop track copies; the loop steps one copy, so the rest must span the strip */
   trackCopies: 2,
   /* the organism splits these in two: keep each half wider than the 80rem container or the loop shows its seam */
   items: [

@@ -12,12 +12,7 @@ import { Container } from "@/common/container/components/Container";
 const { heading, ctaHref, badge, items } = testimonialsData;
 const { logo } = googleRatingData;
 
-export const Testimonials = async ({
-  variant,
-  tone = "muted",
-  group,
-  backdrop = "shingles",
-}: TestimonialsProps) => {
+export const Testimonials = async ({ variant, tone = "muted", group }: TestimonialsProps) => {
   const t = await getTranslations("testimonials");
   /* data: the page's group set (avatar + order); text by key */
   const cards = items[group].map((testimonial) => ({
@@ -29,7 +24,7 @@ export const Testimonials = async ({
   }));
 
   return (
-    <SectionWrapper id="testimonials" tone={tone} backdrop={backdrop}>
+    <SectionWrapper id="testimonials" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

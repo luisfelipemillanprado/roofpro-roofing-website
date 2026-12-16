@@ -62,7 +62,7 @@ update baselines to silence a diff you have not explained.
   the tell — and run **`pnpm i18n:build`** to recover. The committed source and the
   production build are unaffected, since `pnpm build` regenerates first.
 - **A React "Encountered a script tag while rendering React component" error is a symptom,
-  not the bug.** next-themes renders an inline theme `<script>`; React hydrates it normally,
+  not the bug.** `InlineScript` (the footer year) renders an inline `<script>`; React hydrates it normally,
   and only _creates_ it client side when the server render failed and Next fell back to a
   client render. The real error is the one logged right after it, and the request is a 500.
 - Commit/push only when explicitly asked; commitlint enforces Conventional Commits.

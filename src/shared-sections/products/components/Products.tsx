@@ -15,7 +15,7 @@ const { heading, badge, ctaHref, featured } = productsData;
 const { items } = shopProductsData;
 const { logo } = googleRatingData;
 
-export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }: ProductsProps) => {
+export const Products = async ({ tone = "muted", limit }: ProductsProps) => {
   const t = await getTranslations("products");
   const tShop = await getTranslations("shop");
   /* teaser of the shop catalog: product data and labels read from the shop on purpose */
@@ -40,7 +40,7 @@ export const Products = async ({ tone = "muted", limit, backdrop = "shingles" }:
     }));
 
   return (
-    <SectionWrapper id="products" tone={tone} backdrop={backdrop}>
+    <SectionWrapper id="products" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

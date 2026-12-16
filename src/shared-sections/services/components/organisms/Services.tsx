@@ -28,7 +28,7 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
   const actionLabel = variant === "viewAll" ? t("action.viewServices") : t("action.viewDetails");
 
   return (
-    <SectionWrapper id="services" tone={tone} backdrop="shingles">
+    <SectionWrapper id="services" tone={tone} backdrop="alternate">
       <Container>
         <div className="grid gap-13">
           <SectionHeader

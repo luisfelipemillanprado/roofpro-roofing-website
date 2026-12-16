@@ -1,11 +1,13 @@
 import type { ReactNode } from "react";
-import type { BackdropPattern } from "@/common/backdrop/types";
 
 export type SectionWrapperTone = "base" | "muted";
+
+/* alternate: shingles or interlocking by position (page css); pantiles: the contact's own */
+type SectionWrapperBackdrop = "alternate" | "pantiles";
 
 export interface SectionWrapperProps {
   children: ReactNode;
   tone?: SectionWrapperTone;
   id?: string;
-  backdrop?: BackdropPattern /* texture behind the content; the page shows it on every other section */;
+  backdrop?: SectionWrapperBackdrop /* texture behind the content; the page shows it on every other section */;
 }

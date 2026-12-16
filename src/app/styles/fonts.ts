@@ -6,7 +6,9 @@ export const inter = Inter({
   variable: "--font-inter",
 });
 
+/* headings only: not preloaded, so on a slow link Inter and the css arrive first; it swaps in when ready */
 export const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-jakarta",
+  preload: false,
 });

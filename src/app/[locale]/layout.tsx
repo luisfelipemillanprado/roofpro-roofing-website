@@ -6,7 +6,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { metadataFacts, routeMetadata } from "@/seo/metadata";
 import { businessJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
-import { Providers } from "@/app/Providers";
+import { SmoothScroll } from "@/app/SmoothScroll";
 import { Navbar } from "@/layout/navbar/components/organisms/Navbar";
 import { Footer } from "@/layout/footer/components/organisms/Footer";
 import { FloatingContact } from "@/layout/floating-contact/components/organisms/FloatingContact";
@@ -67,31 +67,18 @@ export default async function LocaleLayout({ children, params }: Props) {
   const { navbar, error } = await getMessages();
 
   return (
-    <html
-      lang={locale}
-      suppressHydrationWarning
-      data-scroll-behavior="smooth"
-      className={`${inter.variable} ${jakarta.variable}`}
-    >
+    <html lang={locale} data-scroll-behavior="smooth" className={`${inter.variable} ${jakarta.variable}`}>
       <body className="antialiased">
         <JsonLd data={await businessJsonLd(locale)} />
-        <Providers
-          themeProps={{
-            attribute: "class",
-            defaultTheme: "light",
-            enableSystem: false,
-            disableTransitionOnChange: true,
-          }}
-        >
-          <NextIntlClientProvider messages={{ navbar, error }}>
-            {/* Site-wide chrome: shared across every locale route */}
-            <Navbar />
-            <main id="main">{children}</main>
-            <Footer />
-            {/* Site-wide quick-contact */}
-            <FloatingContact />
-          </NextIntlClientProvider>
-        </Providers>
+        <SmoothScroll />
+        <NextIntlClientProvider messages={{ navbar, error }}>
+          {/* Site-wide chrome: shared across every locale route */}
+          <Navbar />
+          <main id="main">{children}</main>
+          <Footer />
+          {/* Site-wide quick-contact */}
+          <FloatingContact />
+        </NextIntlClientProvider>
       </body>
     </html>
   );

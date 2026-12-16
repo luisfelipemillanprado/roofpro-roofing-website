@@ -2,9 +2,6 @@
 /* Lenis smooth wheel: page height, the auto-toggle hook and nested-scroll containment */
 @import "lenis/dist/lenis.css";
 
-/* Light theme variant (light:); dark is the CSS base, so it needs none */
-@custom-variant light (&:where(.light, .light *));
-
 /* Desktop variant (desk:): lg width with a mouse, so landscape tablets keep their own sizes */
 @custom-variant desk (@media (width >= 64rem) and (hover: hover) and (pointer: fine));
 
@@ -15,7 +12,7 @@
   /* Brand — the amber family and its soft tint */
   --color-amber-vivid: oklch(0.7552 0.1253 80.01); /* → --amber at ≥1024px (desktop) */
   --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile base) */
-  --color-amber-deep: oklch(0.6864 0.0941 67.81); /* → --secondary (section button bg) */
+  --color-amber-gold: oklch(0.7311 0.12 82.5); /* #cda045, vivid amber toward gold, muted → --secondary */
   --color-amber-ochre: oklch(0.5845 0.1205 81.85); /* #9f7300 → --heading-accent (light), at the 3.0 floor */
   --color-amber-umber: oklch(0.555 0.1205 81.85); /* #966a00 → --title-accent (light), under the ochre */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
@@ -25,30 +22,28 @@
   --color-citrine: oklch(0.85 0.2015 100); /* limited-stock dot (bg-citrine) */
   --color-cinnabar: oklch(0.7 0.2015 25.331); /* out-of-stock dot (bg-cinnabar) */
 
-  /* Neutrals — shared (dark & light theme) */
+  /* Neutrals — shared (the light theme and the dark pieces) */
   --color-onyx: oklch(0.2047 0.0121 237.38); /* → --shade (shadows) + --contrast (dark fills) */
   --color-eclipse: oklch(0.221 0.0015 197.05); /* neutral black: light-theme text + dark chrome */
   --color-pewter: oklch(0.4865 0.007 239.94); /* #5c6063 → --color-pill-chip, carries the white check */
-  --color-white: oklch(1 0 0); /* → --foreground/--line (dark), --surface-panel (light), text on fills */
+  --color-white: oklch(1 0 0); /* → base + panel surfaces, dark-piece text/lines, text on fills */
 
-  /* Neutrals — dark theme */
+  /* Neutrals — dark pieces (.theme-dark: navbar, hero, contact panel, footer, viewer) */
   --color-night: oklch(0.243 0.014 239.25); /* → --surface-base (dark) */
   --color-charcoal: oklch(0.2183 0.0133 243.53); /* → --surface-muted (dark) + scrollbar track */
-  --color-coal: oklch(0.2113 0.0133 243.53); /* → section art (dark), a notch below charcoal */
   --color-steel: oklch(0.2954 0.0237 246.15); /* → --surface-panel (dark) */
   --color-slate-deep: oklch(0.3262 0.024 243.72); /* → scrollbar thumb */
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
-  /* Neutrals — light theme */
+  /* Neutrals — light theme, the site's only theme */
   --color-ash: oklch(0.6177 0.0066 239.88); /* #828689 → --surface-chip (light), a notch softer */
   --color-stone: oklch(0.4837 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
-  --color-linen: oklch(0.94 0.0022 255); /* → --surface-base (light) */
-  --color-cream: oklch(0.8838 0.0053 247.88); /* #d6d9dc → --surface-muted (light), as low as AA allows */
+  --color-mist: oklch(0.9816 0.0017 247.84); /* #f8f9fa → --surface-muted (light), the alternating sections */
 
   /* Static semantic roles — theme-switching ones in @theme inline */
   --color-primary: var(--color-amber); /* accent: buttons, links, eyebrow, icons */
   --color-primary-light: var(--color-peach); /* CTA input focus (EmailForm) */
   --color-primary-foreground: var(--color-white); /* text on primary/accent fills */
-  --color-secondary: var(--color-amber-deep); /* secondary button fill (section CTAs) */
+  --color-secondary: var(--color-amber-gold); /* secondary button fill (section CTAs) */
   --color-contrast: var(--color-onyx); /* dark fills: CTA, viewer, gradient scrims */
   --color-pill-chip: var(--color-pewter); /* the label pill's check square, same in both themes */
   /* Edges on imagery or a dark fill — theme-independent; --line is the surface separator */
@@ -89,16 +84,17 @@
   --z-index-overlay: 50; /* fixed chrome: navbar, mobile menu, floating contact */
   --z-index-modal: 60; /* dialogs above everything (image viewer) */
 
-  /* Marquee (utility: animate-marquee): 42s over 6 copies, one copy every 14s */
-  --animate-marquee: marquee 42s linear infinite;
+  /* Marquee (utility: animate-marquee): one copy every 14s */
+  --animate-marquee: marquee 14s linear infinite;
   /* Brands strip (utility: animate-marquee-slow): a longer loop, so the logos drift gently */
   --animate-marquee-slow: marquee 48s linear infinite;
+  /* each cycle travels exactly one copy (LoopTrack sets --loop-copies), so the seam never shows */
   @keyframes marquee {
     from {
       transform: translateX(0);
     }
     to {
-      transform: translateX(-50%);
+      transform: translateX(calc(-100% / var(--loop-copies)));
     }
   }
 
@@ -184,31 +180,12 @@
   --radius-pill: var(--radius-xl); /* label pills: too short for a badge radius to read flat */
 }
 
-/* Dark theme (CSS base); .theme-dark pins it on a subtree (navbar) */
-:root,
-.theme-dark {
-  color-scheme: dark;
-  --surface-base: var(--color-night); /* page + section background */
-  --surface-panel: var(--color-steel); /* cards & panels */
-  --surface-muted: var(--color-charcoal); /* alternating sections, footer */
-  --surface-chip: var(--surface-muted); /* icon chips: the muted surface carries them here */
-  --card-chip: var(--surface-chip); /* unchanged here: only the light theme takes the pills' slate */
-  --quote-mark: var(--surface-muted); /* unchanged here: only the light theme wanted it louder */
-  --foreground: var(--color-white); /* main text */
-  --foreground-muted: var(--color-slate); /* secondary text */
-  --line: --alpha(var(--color-white) / 9%); /* borders & dividers */
-  --line-neutral: var(--line); /* untinted here already; only light needs its own */
-  --shade: var(--color-onyx); /* shadows */
-  --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
-  --title-accent: var(--heading-accent); /* unchanged here: only the light theme darkens the title */
-}
-
-/* Light theme (app default, set by next-themes) */
-.light {
+/* Light theme — the site's only theme */
+:root {
   color-scheme: light;
-  --surface-base: var(--color-linen); /* page + section background */
+  --surface-base: var(--color-white); /* page + base sections: white, the mist ones alternate */
   --surface-panel: var(--color-white); /* cards & panels */
-  --surface-muted: var(--color-cream); /* alternating sections, footer */
+  --surface-muted: var(--color-mist); /* alternating sections */
   --surface-chip: var(--color-ash); /* past the gold's own lightness, so the icon reads again */
   --card-chip: var(--color-pill-chip); /* the About pills' slate, so the gold icon reads */
   --quote-mark: var(--color-pewter); /* the pills' slate, so the glyph stops disappearing */
@@ -220,6 +197,24 @@
   --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber-ochre); /* darker gold: the vivid one washes out here */
   --title-accent: var(--color-amber-umber); /* the title a touch darker than the eyebrow */
+}
+
+/* Dark pieces — .theme-dark pins these roles on a subtree (navbar, hero, contact panel, footer, viewer) */
+.theme-dark {
+  color-scheme: dark;
+  --surface-base: var(--color-night); /* page + section background */
+  --surface-panel: var(--color-steel); /* cards & panels */
+  --surface-muted: var(--color-charcoal); /* alternating sections, footer */
+  --surface-chip: var(--surface-muted); /* icon chips: the muted surface carries them here */
+  --card-chip: var(--surface-chip); /* the muted surface carries it here too */
+  --quote-mark: var(--surface-muted); /* quiet on a dark surface */
+  --foreground: var(--color-white); /* main text */
+  --foreground-muted: var(--color-slate); /* secondary text */
+  --line: --alpha(var(--color-white) / 9%); /* borders & dividers */
+  --line-neutral: var(--line); /* the white line is untinted already */
+  --shade: var(--color-onyx); /* shadows */
+  --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
+  --title-accent: var(--heading-accent); /* the vivid gold reads on dark, no darker title */
 }
 
 /* Mobile amber; the desktop amber from lg+ */
@@ -254,7 +249,7 @@
     letter-spacing: 0.025rem;
   }
 
-  /* Custom scrollbar (single dark style for both themes) */
+  /* Custom scrollbar (dark, like the chrome) */
   ::-webkit-scrollbar {
     width: 0.625rem;
   }
@@ -301,6 +296,17 @@ html:has([data-mobile-menu]) {
       transform: none;
     }
   }
+  /* the hero's rise starts at 1% opacity, not 0: invisible all the same, but the browser counts it painted from the first frame (LCP) */
+  @keyframes reveal-hero {
+    from {
+      opacity: 0.01;
+      transform: translateY(3.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
   @keyframes reveal-from-right {
     from {
       opacity: 0;
@@ -322,6 +328,9 @@ html:has([data-mobile-menu]) {
   [data-reveal]:is(.is-visible, [data-hero]) {
     animation: reveal-fade-up 0.7s cubic-bezier(0.25, 1, 0.5, 1) both;
     animation-delay: calc(min(var(--reveal-order, 0), 6) * 0.07s);
+  }
+  [data-reveal][data-hero] {
+    animation-name: reveal-hero;
   }
   [data-reveal="fromRight"].is-visible {
     animation-name: reveal-from-right;
@@ -347,6 +356,11 @@ html:has([data-mobile-menu]) {
 
   /* Section backdrops alternate down the page: odd ones carry their art, the even ones between stay plain */
   main > :nth-child(even of [data-backdrop]) > [data-backdrop-layer] {
+    display: none;
+  }
+  /* the art alternates on every page: shingles on the 1st, 5th… shown section, interlocking on the 3rd, 7th… */
+  main > :nth-child(4n + 1 of [data-backdrop]) > [data-backdrop-layer="interlocking"],
+  main > :nth-child(4n + 3 of [data-backdrop]) > [data-backdrop-layer="shingles"] {
     display: none;
   }
 }
@@ -383,6 +397,19 @@ html:has([data-mobile-menu]) {
     --alpha(var(--color-contrast) / 44%) 36%,
     transparent 60%
   );
+}
+
+/* Rating stars as masks: lucide's star plus its 0.25rem gap per 1.25rem tile; the background is the color */
+@utility mask-star {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 24'%3E%3Cpath d='M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E");
+  mask-size: 1.25rem 1rem;
+  mask-repeat: repeat-x;
+}
+/* the empty star: the same outline, no fill */
+@utility mask-star-outline {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 24'%3E%3Cpath d='M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  mask-size: 1.25rem 1rem;
+  mask-repeat: repeat-x;
 }
 
 /* Offices map (MapLibre DOM): branded popup; two-class selectors beat the library CSS */

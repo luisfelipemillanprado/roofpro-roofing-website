@@ -33,7 +33,7 @@ export const Tabs = ({ label, tabs }: TabsProps) => {
         role="tablist"
         aria-label={label}
         onKeyDown={onKeyDown}
-        className="grid w-fit max-w-full scroll-p-1 scrollbar-none grid-flow-col justify-start overflow-x-auto rounded-full border border-line bg-surface-panel p-1"
+        className="grid w-fit max-w-full scroll-p-1 scrollbar-none grid-flow-col justify-start overflow-x-auto rounded-full border border-line bg-surface-panel p-1 shadow-md"
       >
         {tabs.map(({ key, label }, index) => (
           <button

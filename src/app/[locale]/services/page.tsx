@@ -40,9 +40,9 @@ export default async function ServicesPage() {
       <Marquee />
       <Services variant="contact" tone="base" />
       <Pitch variant="process" tone="muted" />
-      <Testimonials variant="contact" tone="base" group="services" backdrop="octagonal" />
+      <Testimonials variant="contact" tone="base" group="services" />
       <Faq variant="services" />
-      <Showreel backdrop="interlocking" />
+      <Showreel />
       <Products tone="muted" limit={6} />
       <Contact tone="base" />
     </>

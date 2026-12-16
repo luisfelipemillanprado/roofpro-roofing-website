@@ -17,28 +17,32 @@ const shapes: Record<MediaShape, string> = {
   fill: "h-full",
 };
 
-/* per kind: fit and blur; only photos zoom under a hovered group */
-const kinds: Record<MediaKind, { fit: string; blur: string }> = {
+/* per kind: fit, and a blur for photos only (the small kinds would not show one); photos zoom under a hovered group */
+const kinds: Record<MediaKind, { fit: string; blur?: string }> = {
   photo: { fit: "object-cover transition-transform duration-500 group-hover:scale-105", blur: blurs.image },
-  avatar: { fit: "object-cover", blur: blurs.avatar },
-  mark: { fit: "object-contain", blur: blurs.mark },
-  logo: { fit: "object-contain", blur: blurs.logo },
+  avatar: { fit: "object-cover" },
+  mark: { fit: "object-contain" },
+  logo: { fit: "object-contain" },
 };
 
 /* a span, so it is valid inside buttons; block, so it takes the shape's height */
-export const Media = ({ src, alt, sizes, shape, kind = "photo", eager }: MediaProps) => (
-  <span className={`relative block w-full overflow-hidden ${shapes[shape]}`}>
-    <Image
-      src={src}
-      alt={alt}
-      fill
-      loading={eager ? "eager" : undefined}
-      fetchPriority={eager}
-      placeholder="blur"
-      /* the photo's own blur when it has one, else its kind's flat tone */
-      blurDataURL={photoBlurs[src] ?? kinds[kind].blur}
-      sizes={sizes}
-      className={kinds[kind].fit}
-    />
-  </span>
-);
+export const Media = ({ src, alt, sizes, shape, kind = "photo", eager }: MediaProps) => {
+  /* a photo's own blur when it has one, else its flat tone; the small kinds load bare */
+  const blur = kinds[kind].blur && (photoBlurs[src] ?? kinds[kind].blur);
+
+  return (
+    <span className={`relative block w-full overflow-hidden ${shapes[shape]}`}>
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        loading={eager ? "eager" : undefined}
+        fetchPriority={eager}
+        placeholder={blur ? "blur" : "empty"}
+        blurDataURL={blur}
+        sizes={sizes}
+        className={kinds[kind].fit}
+      />
+    </span>
+  );
+};

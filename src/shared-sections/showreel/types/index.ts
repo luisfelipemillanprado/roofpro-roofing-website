@@ -1,4 +1,3 @@
-import type { BackdropPattern } from "@/common/backdrop/types";
 import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 
 /* one resolved reel: the card face plus the clip its disc opens, every label server side */
@@ -21,5 +20,4 @@ export interface ShowreelPlayerProps {
 
 export interface ShowreelProps {
   tone?: SectionWrapperTone; /* section surface; keeps page section alternation correct */
-  backdrop?: BackdropPattern; /* section art; a page sets it to keep its backdrop order */
 }

@@ -5,7 +5,7 @@
   },
   "toggleMenu": "Open menu",
   "selectLanguage": "{current}, Select language",
-  "toggleTheme": "Change theme",
+  "account": "Account",
   "logoLabel": "{name} home",
   "links": {
     "home": "Home",
