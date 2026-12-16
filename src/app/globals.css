@@ -12,7 +12,7 @@
   /* Brand — the amber family and its soft tint */
   --color-amber-vivid: oklch(0.7552 0.1253 80.01); /* → --amber at ≥1024px (desktop) */
   --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile base) */
-  --color-amber-deep: oklch(0.6864 0.0941 67.81); /* → --secondary (section button bg) */
+  --color-amber-gold: oklch(0.7311 0.12 82.5); /* #cda045, vivid amber toward gold, muted → --secondary */
   --color-amber-ochre: oklch(0.5845 0.1205 81.85); /* #9f7300 → --heading-accent (light), at the 3.0 floor */
   --color-amber-umber: oklch(0.555 0.1205 81.85); /* #966a00 → --title-accent (light), under the ochre */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
@@ -43,7 +43,7 @@
   --color-primary: var(--color-amber); /* accent: buttons, links, eyebrow, icons */
   --color-primary-light: var(--color-peach); /* CTA input focus (EmailForm) */
   --color-primary-foreground: var(--color-white); /* text on primary/accent fills */
-  --color-secondary: var(--color-amber-deep); /* secondary button fill (section CTAs) */
+  --color-secondary: var(--color-amber-gold); /* secondary button fill (section CTAs) */
   --color-contrast: var(--color-onyx); /* dark fills: CTA, viewer, gradient scrims */
   --color-pill-chip: var(--color-pewter); /* the label pill's check square, same in both themes */
   /* Edges on imagery or a dark fill — theme-independent; --line is the surface separator */
