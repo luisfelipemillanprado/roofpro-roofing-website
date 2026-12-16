@@ -5,9 +5,8 @@
   },
   "items": {
     "residential": {
-      "titleLead": "Techado Residencial",
-      "titleRise": "",
-      "titleAccent": "Para Hogares De Florida",
+      "titleLead": "Techado De Casas",
+      "titleAccent": "Hecho Para Durar",
       "intro": "Techado residencial completo con instalación experta, sistemas duraderos y protección respaldada por garantías de mano de obra y fabricante.",
       "points": [
         "Inspección gratis con fotos",
@@ -35,8 +34,7 @@
     },
     "metal": {
       "titleLead": "Techado Metálico",
-      "titleRise": "",
-      "titleAccent": "De Máxima Durabilidad",
+      "titleAccent": "Alta Durabilidad",
       "intro": "El techo metálico ofrece durabilidad, eficiencia energética y apariencia moderna, con instalación experta pensada para el clima de Florida.",
       "points": [
         "Asesoría de junta o panel",
@@ -64,8 +62,7 @@
     },
     "tile": {
       "titleLead": "Techado De Tejas",
-      "titleRise": "",
-      "titleAccent": "En Barro Y Concreto",
+      "titleAccent": "Estilo Duradero",
       "intro": "Techado de teja que combina sistemas premium de concreto y barro con instalación profesional para durabilidad, resistencia y belleza.",
       "points": [
         "Tejas de concreto o barro",
@@ -92,9 +89,8 @@
       ]
     },
     "flat": {
-      "titleLead": "Techado Plano",
-      "titleRise": "",
-      "titleAccent": "Para Baja Pendiente",
+      "titleLead": "Cubiertas Planas",
+      "titleAccent": "Sin Filtraciones",
       "intro": "Techado plano para hogares y negocios, con protección impermeable, drenaje eficiente y detalles sellados que mantienen seco tu techo.",
       "points": [
         "Evaluación de baja pendiente",
@@ -121,9 +117,8 @@
       ]
     },
     "gutters": {
-      "titleLead": "Canaletas Y Tapajuntas",
-      "titleRise": "",
-      "titleAccent": "Para Un Buen Drenaje",
+      "titleLead": "Canaletas Sólidas",
+      "titleAccent": "Y Drenaje Seguro",
       "intro": "Sistemas profesionales de canaletas y tapajuntas que alejan el agua de tu vivienda y protegen durablemente sus zonas vulnerables.",
       "points": [
         "Canaletas y drenaje evaluados",
@@ -150,9 +145,8 @@
       ]
     },
     "replacement": {
-      "titleLead": "Reemplazo De Techo",
-      "titleRise": "",
-      "titleAccent": "Con Materiales Premium",
+      "titleLead": "Cambio De Tejado",
+      "titleAccent": "Y Garantía Total",
       "intro": "Reemplazo completo de techo con retiro total, subcapa nueva y materiales premium, instalado por nuestro equipo con garantías sólidas.",
       "points": [
         "Retiro total del techo viejo",
@@ -179,9 +173,8 @@
       ]
     },
     "repair": {
-      "titleLead": "Reparación De Techos",
-      "titleRise": "",
-      "titleAccent": "Y Detección De Fugas",
+      "titleLead": "Arreglo De Techos",
+      "titleAccent": "Y Fugas Selladas",
       "intro": "Reparamos filtraciones, materiales dañados y zonas vulnerables de tu techo para devolverle su protección y alargar su vida útil.",
       "points": [
         "Diagnóstico de goteras y daños",
@@ -208,9 +201,8 @@
       ]
     },
     "skylights": {
-      "titleLead": "Instalación De Tragaluz",
-      "titleRise": "",
-      "titleAccent": "Para Más Luz Natural",
+      "titleLead": "Tragaluces Nuevos",
+      "titleAccent": "Más Luz Natural",
       "intro": "Claraboyas instaladas profesionalmente que traen luz natural a tu hogar manteniendo un techo hermético, con tapajuntas y sellado adecuados.",
       "points": [
         "Ubicación y tamaño planificados",
@@ -237,9 +229,8 @@
       ]
     },
     "storm": {
-      "titleLead": "Reparación Por Tormenta",
-      "titleRise": "",
-      "titleAccent": "Con Apoyo Al Seguro",
+      "titleLead": "Daño Por Tormenta",
+      "titleAccent": "Apoyo Al Seguro",
       "intro": "Reparaciones rápidas y profesionales de daños por tormenta que restauran tu techo tras huracanes, vientos y granizo, evitando filtraciones.",
       "points": [
         "Inspección tras la tormenta",
@@ -267,8 +258,7 @@
     },
     "commercial": {
       "titleLead": "Techado Comercial",
-      "titleRise": "",
-      "titleAccent": "Con Mínima Interrupción",
+      "titleAccent": "Sin Interrupción",
       "intro": "Techado comercial que protege oficinas, locales, bodegas y edificios multifamiliares con sistemas duraderos y la mínima interrupción del negocio.",
       "points": [
         "Evaluación comercial completa",
@@ -295,9 +285,8 @@
       ]
     },
     "inspections": {
-      "titleLead": "Inspección De Techos",
-      "titleRise": "",
-      "titleAccent": "Con Reporte Detallado",
+      "titleLead": "Revisión De Techo",
+      "titleAccent": "Y Reporte Claro",
       "intro": "Inspecciones que detectan daños ocultos y evalúan tu techo, con informes fotográficos para decidir entre reparación, reemplazo o seguro.",
       "points": [
         "Evaluación completa del techo",
@@ -324,9 +313,8 @@
       ]
     },
     "solar": {
-      "titleLead": "Techado Solar",
-      "titleRise": "",
-      "titleAccent": "Listo Para Paneles",
+      "titleLead": "Techos Para Solar",
+      "titleAccent": "Anclajes Seguros",
       "intro": "Techo listo para solar con evaluación completa, reparaciones necesarias y tapajuntas sellados en cada anclaje, preparado para tus paneles.",
       "points": [
         "Revisión previa a los paneles",

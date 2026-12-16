@@ -58,11 +58,10 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
           contact={<ContactCard label={ta(call.key)} phone={call.number} href={call.href} />}
           heading={
             <SectionHeading
-              layout="profile"
+              /* product: about's heading with a copy width floor, so a short title keeps a 3 line intro */
+              layout="product"
               eyebrow={t("overviewEyebrow")}
-              /* about's two line title: the service's name, then its promise in gold */
               title={t(`items.${item.key}.titleLead`)}
-              rise={t(`items.${item.key}.titleRise`)}
               accent={t(`items.${item.key}.titleAccent`)}
               description={t(`items.${item.key}.intro`)}
             />

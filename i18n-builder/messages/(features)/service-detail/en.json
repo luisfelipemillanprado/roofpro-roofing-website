@@ -5,9 +5,8 @@
   },
   "items": {
     "residential": {
-      "titleLead": "Residential Roofing",
-      "titleRise": "",
-      "titleAccent": "For Florida Homeowners",
+      "titleLead": "Residential Roofs",
+      "titleAccent": "For Miami Homes",
       "intro": "Residential roofing with expert installation, durable systems, and reliable protection for your whole home, backed by full written workmanship warranties.",
       "points": [
         "Free inspection with photos",
@@ -34,9 +33,8 @@
       ]
     },
     "metal": {
-      "titleLead": "Metal Roofing",
-      "titleRise": "For",
-      "titleAccent": "Lasting Durability",
+      "titleLead": "Metal Roof Panels",
+      "titleAccent": "Lasting Strength",
       "intro": "Metal roofing delivers lasting durability, energy efficiency, and a sleek modern look, with expert installation built for harsh Florida weather.",
       "points": [
         "Seam or panel guidance",
@@ -63,9 +61,8 @@
       ]
     },
     "tile": {
-      "titleLead": "Tile Roofing",
-      "titleRise": "",
-      "titleAccent": "In Clay And Concrete",
+      "titleLead": "Tile Roof Systems",
+      "titleAccent": "Clay Or Concrete",
       "intro": "Expert tile roofing combining premium concrete and clay systems with professional installation for lasting durability, weather resistance, and curb appeal.",
       "points": [
         "Concrete or clay tile options",
@@ -92,9 +89,8 @@
       ]
     },
     "flat": {
-      "titleLead": "Flat Roofing",
-      "titleRise": "For",
-      "titleAccent": "Low Slope Roofs",
+      "titleLead": "Flat Roof Systems",
+      "titleAccent": "Watertight Seals",
       "intro": "Flat roofing for homes and businesses, with waterproof protection, efficient drainage, and sealed details that keep low slope roofs dry.",
       "points": [
         "Low slope system assessment",
@@ -121,9 +117,8 @@
       ]
     },
     "gutters": {
-      "titleLead": "Gutters & Flashing",
-      "titleRise": "",
-      "titleAccent": "For Proper Drainage",
+      "titleLead": "Gutter & Flashing",
+      "titleAccent": "For Rain Control",
       "intro": "Professional gutter and flashing systems that manage water and protect your home's most vulnerable areas, fitted for lasting reliable performance.",
       "points": [
         "Gutter and drainage evaluation",
@@ -151,8 +146,7 @@
     },
     "replacement": {
       "titleLead": "Roof Replacement",
-      "titleRise": "",
-      "titleAccent": "With Quality Shingles",
+      "titleAccent": "Fully Warrantied",
       "intro": "Complete roof replacements with a full tear off, new underlayment, and premium materials, installed by our crew with solid warranties.",
       "points": [
         "Full tear off and deck inspection",
@@ -179,9 +173,8 @@
       ]
     },
     "repair": {
-      "titleLead": "Roof Repair",
-      "titleRise": "",
-      "titleAccent": "And Leak Detection",
+      "titleLead": "Roof Leak Repairs",
+      "titleAccent": "And Leak Control",
       "intro": "Professional roof repairs address leaks, damaged materials, and vulnerable areas to restore your home's protection and extend your roof's life.",
       "points": [
         "Leak detection and diagnosis",
@@ -208,9 +201,8 @@
       ]
     },
     "skylights": {
-      "titleLead": "Skylight Installation",
-      "titleRise": "",
-      "titleAccent": "For Natural Daylight",
+      "titleLead": "Skylight Installs",
+      "titleAccent": "Bright Interiors",
       "intro": "Professionally installed skylights bring natural light into your home while keeping a watertight roof, with proper flashing and weatherproof sealing.",
       "points": [
         "Placement and size planning",
@@ -237,9 +229,8 @@
       ]
     },
     "storm": {
-      "titleLead": "Storm Damage Repair",
-      "titleRise": "",
-      "titleAccent": "And Insurance Support",
+      "titleLead": "Storm Roof Repair",
+      "titleAccent": "With Claims Help",
       "intro": "Fast professional storm damage repairs restore your roof after hurricanes, high winds, and hail while preventing further leaks and damage.",
       "points": [
         "Full storm damage inspection",
@@ -266,9 +257,8 @@
       ]
     },
     "commercial": {
-      "titleLead": "Commercial Roofing",
-      "titleRise": "",
-      "titleAccent": "With Minimal Downtime",
+      "titleLead": "Commercial Roofs",
+      "titleAccent": "Zero Disruption",
       "intro": "Commercial roofing that protects offices, retail spaces, warehouses, and multi family buildings with durable systems and minimal disruption to business.",
       "points": [
         "Commercial roof assessment",
@@ -296,8 +286,7 @@
     },
     "inspections": {
       "titleLead": "Roof Inspections",
-      "titleRise": "With",
-      "titleAccent": "Detailed Reports",
+      "titleAccent": "Honest Findings",
       "intro": "Professional roof inspections find hidden damage and evaluate your system, with photo reports that guide repair, replacement, or insurance decisions.",
       "points": [
         "Full roof condition assessment",
@@ -324,9 +313,8 @@
       ]
     },
     "solar": {
-      "titleLead": "Solar Roofing",
-      "titleRise": "And",
-      "titleAccent": "Panel Preparation",
+      "titleLead": "Solar Ready Roofs",
+      "titleAccent": "For Panel Mounts",
       "intro": "Solar ready roofing with a complete evaluation, necessary repairs, and sealed flashing at every mount, built to outlast your panels.",
       "points": [
         "Roof check before solar",
