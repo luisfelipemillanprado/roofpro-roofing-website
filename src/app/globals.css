@@ -10,9 +10,10 @@
   --color-*: initial;
 
   /* Brand — the amber family and its soft tint */
-  --color-amber-vivid: oklch(0.7552 0.1253 80.01); /* → --amber at ≥1024px (desktop) */
-  --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile base) */
-  --color-amber-gold: oklch(0.7311 0.12 82.5); /* #cda045, vivid amber toward gold, muted → --secondary */
+  --color-amber-vivid: oklch(0.7552 0.1253 80.01); /* → --amber on desk (lg width + mouse) */
+  --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile + tablet base) */
+  --color-amber-gold-vivid: oklch(0.7311 0.12 82.5); /* #cda045 → --amber-gold on desk */
+  --color-amber-gold: oklch(0.7559 0.0958 82.5); /* #ceaa67 → --secondary (mobile + tablet base) */
   --color-amber-ochre: oklch(0.5845 0.1205 81.85); /* #9f7300 → --heading-accent (light), at the 3.0 floor */
   --color-amber-umber: oklch(0.555 0.1205 81.85); /* #966a00 → --title-accent (light), under the ochre */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
@@ -217,10 +218,11 @@
   --title-accent: var(--heading-accent); /* the vivid gold reads on dark, no darker title */
 }
 
-/* Mobile amber; the desktop amber from lg+ */
+/* Mobile amber and gold; the vivid ones on desk only, so AMOLED tablets in landscape keep the soft pair */
 :root {
-  @variant lg {
+  @variant desk {
     --color-amber: var(--color-amber-vivid);
+    --color-amber-gold: var(--color-amber-gold-vivid);
   }
 }
 
