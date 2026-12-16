@@ -37,6 +37,13 @@ const nextConfig: NextConfig = {
     /* since 16.5 next dev writes an upgrade block to AGENTS.md unless this is off */
     agentUpgrade: false,
   },
+  /* AVIF first (about 45% lighter than WebP at the same look), WebP for browsers without it */
+  images: {
+    formats: ["image/avif", "image/webp"],
+    /* 10 srcset widths instead of 15: a px `sizes` lists them all, so a 26px logo carried 15 urls */
+    deviceSizes: [640, 828, 1200, 1920, 2048, 3840],
+    imageSizes: [64, 128, 256, 384],
+  },
   /* no X-Powered-By: the stack is nobody's business */
   poweredByHeader: false,
   /* hardening on every response; nonces would end static rendering, so scripts keep 'unsafe-inline' */

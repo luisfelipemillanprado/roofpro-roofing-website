@@ -27,7 +27,7 @@ type LoopDirection = "left" | "right";
 export interface LoopTrackProps {
   /* one copy of the track content, repeated to close the loop */
   children: ReactNode;
-  /* repeated copies; keep even for the -50% restart */
+  /* repeated copies; the loop steps one, so the rest must span the strip */
   copies: number;
   /* loop duration key (resolved to a utility in LoopTrack) */
   speed: LoopSpeed;
