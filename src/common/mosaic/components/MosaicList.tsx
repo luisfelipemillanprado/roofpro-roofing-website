@@ -40,7 +40,7 @@ export const MosaicList = ({ cards, renderAction, pattern = "leading", insert }:
                   <div
                     key={card.key}
                     className={clsx(
-                      "h-[clamp(17.375rem,48vw,19.375rem)] min-h-0 w-full lg:h-full",
+                      "h-tile min-h-0 w-full lg:h-full",
                       featured && "sm:col-span-2",
                       largeLastInGroup &&
                         (featured ? "sm:row-start-1 lg:row-start-auto" : "sm:row-start-2 lg:row-start-auto"),

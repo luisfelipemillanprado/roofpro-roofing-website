@@ -52,11 +52,28 @@
   --color-line-chip: --alpha(var(--color-white) / 20%); /* chips, raised pieces */
   --color-line-control: --alpha(var(--color-white) / 30%); /* interactive controls */
   --color-line-gold: --alpha(var(--color-amber-vivid) / 30%); /* light theme's line; viewer media frames */
+  /* Fills on a dark piece — translucent white by strength (bg-glass-*), the lines' companions */
+  --color-glass-faint: --alpha(var(--color-white) / 5%); /* glass panels, chips, inputs, ghost, nav hover */
+  --color-glass-soft: --alpha(var(--color-white) / 10%); /* the current nav link, viewer controls */
+  --color-glass-medium: --alpha(var(--color-white) / 15%); /* ghost button hover */
+  --color-glass-strong: --alpha(var(--color-white) / 20%); /* viewer control hover */
 
   /* Header height — navbar + mobile-menu offset */
   --spacing-header: 4.5rem;
   /* Marquee height from lg — the hero leaves exactly this much of the first screen */
   --spacing-marquee: 3.5rem;
+  /* Mobile tile height — a mosaic card and the offices map share it (h-tile) */
+  --spacing-tile: clamp(17.375rem, 48vw, 19.375rem);
+
+  /* Elevation by role — Tailwind's sm, md and lg in rem, so one line retunes every piece of a level */
+  /* shadow-raise: small pieces on a section (badges, pills, tabs, shop controls), the navbar, the FABs */
+  --shadow-raise: 0 0.0625rem 0.1875rem 0 rgb(0 0 0 / 0.1), 0 0.0625rem 0.125rem -0.0625rem rgb(0 0 0 / 0.1);
+  /* shadow-card: cards, media, panels and the controls that sit on them */
+  --shadow-card:
+    0 0.25rem 0.375rem -0.0625rem rgb(0 0 0 / 0.1), 0 0.125rem 0.25rem -0.125rem rgb(0 0 0 / 0.1);
+  /* shadow-float: pieces over others (menus, overlapping badges) and hovered cards */
+  --shadow-float:
+    0 0.625rem 0.9375rem -0.1875rem rgb(0 0 0 / 0.1), 0 0.25rem 0.375rem -0.25rem rgb(0 0 0 / 0.1);
 
   /* Type scale — fluid sizes for Title, Text and TextNumber; the line height stays with each variant */
   --text-label: clamp(0.7625rem, 0.6125rem + 0.6667vw, 0.79375rem); /* 12.2→12.7px, 360→435vw */

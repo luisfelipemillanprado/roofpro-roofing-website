@@ -6,7 +6,7 @@ import type { ContactCardProps } from "@/shared-sections/about/types";
 export const ContactCard = ({ label, phone, href }: ContactCardProps) => (
   <a
     href={href}
-    className="theme-dark grid grid-flow-col items-center justify-start gap-3 rounded-badge bg-eclipse px-5 py-4 shadow-lg"
+    className="theme-dark grid grid-flow-col items-center justify-start gap-3 rounded-badge bg-eclipse px-5 py-4 shadow-float"
   >
     <span className="grid size-11 place-items-center rounded-full bg-primary">
       <Phone className="size-5 text-white" aria-hidden />

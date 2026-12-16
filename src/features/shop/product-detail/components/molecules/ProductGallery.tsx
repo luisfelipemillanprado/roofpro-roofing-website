@@ -34,7 +34,7 @@ export const ProductGallery = ({
     >
       <div className="grid gap-4">
         {/* frame owns the form as in about: square, 4:3 on tablet, square again from lg */}
-        <div className="group relative isolate aspect-square overflow-hidden rounded-media border border-line shadow-lg sm:aspect-4/3 lg:aspect-square">
+        <div className="group relative isolate aspect-square overflow-hidden rounded-media border border-line shadow-float sm:aspect-4/3 lg:aspect-square">
           {/* wanted shots stay stacked, so a thumb swaps to one already loaded; the marked one on top */}
           {images.map(
             ({ src }, index) =>
@@ -74,7 +74,7 @@ export const ProductGallery = ({
                 setActive(index);
               }}
               aria-label={label}
-              className={`overflow-hidden rounded-media border-2 shadow-sm transition-colors ${
+              className={`overflow-hidden rounded-media border-2 shadow-raise transition-colors ${
                 index === active ? "border-primary" : "border-line hover:border-primary"
               }`}
             >

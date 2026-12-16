@@ -25,6 +25,10 @@ paths:
   A fixed-px `sizes` whose box is in `rem` follows the same curve
   (`clamp(128px, 102.4px + 2vw, 140.8px)` for an 8rem box) when 10% more would cross an
   image candidate.
+- **Shadows and dark-piece fills go by role, never the raw scale:** `shadow-raise` (small pieces,
+  navbar, FABs), `shadow-card` (cards, media, panels and their controls), `shadow-float` (menus,
+  overlapping badges, hovered cards); translucent white on a dark piece is `bg-glass-faint|soft|medium|strong`
+  (5/10/15/20%), never `bg-white/5`. Retune a level in its `@theme` token, not per component.
 - **Palette colors are primitives:** every color is `--color-<name>` under `@theme`; theme
   blocks and semantic roles **reference** it with `var(--color-x)` — never hardcode an
   `oklch(…)`/hex literal inline.

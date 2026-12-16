@@ -21,7 +21,7 @@ export const ProductCard = ({
   viewLabel,
   href,
 }: ProductCardProps) => (
-  <article className="group grid h-full overflow-hidden rounded-card border border-line bg-surface-panel shadow-md transition-all duration-300 hover:-translate-y-1.5 hover:shadow-lg">
+  <article className="group grid h-full overflow-hidden rounded-card border border-line bg-surface-panel shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-float">
     <Media
       src={image}
       alt={title}
