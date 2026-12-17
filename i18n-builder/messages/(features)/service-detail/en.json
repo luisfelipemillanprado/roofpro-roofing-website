@@ -7,7 +7,7 @@
     "residential": {
       "titleLead": "Residential Roofs",
       "titleAccent": "Built For Florida",
-      "intro": "Roofing for your whole home, with expert work, durable systems, and solid protection, backed by a full warranty in writing.",
+      "intro": "Roofing for your whole home, with expert work, durable systems, and real care, all backed by a full written warranty.",
       "included": [
         "Free inspection",
         "Estimate in 24 hours",
@@ -22,7 +22,7 @@
     "metal": {
       "titleLead": "Metal Roof Installs",
       "titleAccent": "Lasting For Years",
-      "intro": "Metal roofing delivers lasting durability, energy efficiency, and a sleek modern look, with expert installation built for harsh Florida weather.",
+      "intro": "Metal roofing brings lasting strength, energy savings, and a sleek modern look, with expert installation built for tough Florida weather.",
       "included": [
         "Full roof inspection",
         "Panel selection help",
@@ -67,7 +67,7 @@
     "gutters": {
       "titleLead": "Gutter And Flashing",
       "titleAccent": "For Clean Drainage",
-      "intro": "Professional gutter and flashing systems that manage water and protect your home's most vulnerable areas, fitted for lasting reliable performance.",
+      "intro": "Expert gutter and flashing systems that manage water and protect the most exposed areas of your home, built to last.",
       "included": [
         "Drainage evaluation",
         "Proper gutter slope",
@@ -91,7 +91,7 @@
         "Premium shingle or tile",
         "Written warranties"
       ],
-      "steps": ["Inspect & Estimate", "Schedule & Permit", "Tear Off & Install", "Cleanup & Walkthrough"],
+      "steps": ["Inspect & Estimate", "Schedule & Permit", "Tear Off & Install", "Cleanup & Review"],
       "ideal": ["Shingles 18+ years", "Hurricane or hail", "Insurance claims", "Homes for sale"]
     },
     "repair": {
@@ -112,7 +112,7 @@
     "skylights": {
       "titleLead": "Skylight Solutions",
       "titleAccent": "Filled With Light",
-      "intro": "Expertly installed skylights bring natural light into your home while keeping the roof watertight, with proper flashing and weather seals.",
+      "intro": "Expert skylights that bring natural light into your home and keep the roof watertight, with proper flashing and weather seals.",
       "included": [
         "Placement evaluation",
         "Size and layout plan",
@@ -142,7 +142,7 @@
     "commercial": {
       "titleLead": "Commercial Roofing",
       "titleAccent": "Built For Business",
-      "intro": "Commercial roofing that protects offices, retail spaces, warehouses, and multi family buildings with durable systems and minimal disruption to business.",
+      "intro": "Commercial roofing that protects offices, stores, warehouses, and multi family buildings with durable systems and little downtime for your business.",
       "included": [
         "Full roof assessment",
         "Written proposal",
@@ -157,7 +157,7 @@
     "inspections": {
       "titleLead": "Pro Roof Inspection",
       "titleAccent": "With Clear Reports",
-      "intro": "Professional roof inspections find hidden damage and evaluate your system, with photo reports that guide repair, replacement, or insurance decisions.",
+      "intro": "Professional roof inspections find hidden damage and evaluate your system, with clear photo reports that guide repairs, replacement, or claims.",
       "included": [
         "Full roof assessment",
         "Tile and flashing check",
@@ -166,7 +166,7 @@
         "Written report",
         "Expert consultation"
       ],
-      "steps": ["Inspect & Document", "Assess & Identify", "Report & Explain", "Review & Recommend"],
+      "steps": ["Inspect & Document", "Assess & Identify", "Report & Explain", "Review & Advise"],
       "ideal": ["Buying or selling", "Annual maintenance", "Insurance checks", "Post storm checks"]
     },
     "solar": {
