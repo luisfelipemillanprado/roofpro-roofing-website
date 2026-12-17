@@ -152,6 +152,8 @@ export const SortDropdown = ({ label, value, options, onChange }: SortDropdownPr
                   onClick={() => {
                     onChange(option.value);
                     handleCloseOptions();
+                    /* the row unmounts: without this the focus falls back to the top of the page */
+                    trigger.current?.focus();
                   }}
                   /* the row the pointer or the keyboard is on lifts to primary, as the menu's links do */
                   className="grid grid-flow-col items-center justify-start gap-3 rounded-control px-3 py-2.5 text-left transition-colors hover:bg-primary focus-visible:bg-primary"
