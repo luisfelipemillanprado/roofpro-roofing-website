@@ -1,346 +1,231 @@
 {
   "overviewEyebrow": "DETALLES DEL SERVICIO.",
   "action": {
-    "quote": "Pide Tu Cotización"
+    "contact": "Contactar Ahora"
   },
   "items": {
     "residential": {
-      "titleLead": "Techado De Casas",
-      "titleAccent": "Hecho Para Durar",
+      "titleLead": "Techos Para Hogares",
+      "titleAccent": "Para Toda Florida",
       "intro": "Techado residencial completo con instalación experta, sistemas duraderos y protección respaldada por garantías de mano de obra y fabricante.",
-      "points": [
-        "Inspección gratis con fotos",
-        "Presupuesto en 24 h",
-        "Materiales aptos para Florida",
-        "Equipo propio"
-      ],
       "included": [
-        "Inspección gratuita del techo con fotos",
-        "Estimado detallado por escrito en 24 horas",
-        "Materiales premium certificados para Florida",
-        "Cuadrilla de instalación propia y dedicada",
-        "Limpieza diaria con barrido magnético de clavos",
-        "Documentación de mitigación de viento para seguro",
-        "Recorrido final con garantía de mano de obra"
+        "Inspección gratuita",
+        "Estimado en 24 horas",
+        "Materiales certificados",
+        "Cuadrilla propia",
+        "Barrido magnético",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Techos de asfalto o teja envejecidos",
-        "Daño por tormenta o huracán",
-        "Inspecciones de cuatro puntos reprobadas",
-        "Reemplazos relacionados con el seguro",
-        "Mejoras de eficiencia energética del techo",
-        "Casas que se preparan para huracanes"
-      ]
+      "steps": ["Inspección & Estimado", "Material & Color", "Agenda & Permiso", "Instalación & Recorrido"],
+      "ideal": ["Techos envejecidos", "Daño por huracán", "Inspección fallida", "Reclamos al seguro"]
     },
     "metal": {
-      "titleLead": "Techado Metálico",
-      "titleAccent": "Alta Durabilidad",
+      "titleLead": "Techados Metálicos",
+      "titleAccent": "Firme Por Décadas",
       "intro": "El techo metálico ofrece durabilidad, eficiencia energética y apariencia moderna, con instalación experta pensada para el clima de Florida.",
-      "points": [
-        "Asesoría de junta o panel",
-        "Tapajuntas sin óxido",
-        "Paneles bien instalados",
-        "Limpieza con imán"
-      ],
       "included": [
-        "Inspección completa del sistema de techo metálico",
-        "Asesoría para elegir paneles o junta alzada",
-        "Membrana premium y tapajuntas anticorrosivo",
-        "Instalación y fijación profesional de paneles",
-        "Consideraciones de expansión térmica y ventilación",
-        "Protección del sitio y barrido magnético",
-        "Recorrido final con garantía de obra"
+        "Inspección completa",
+        "Asesoría de paneles",
+        "Tapajuntas sin óxido",
+        "Instalación experta",
+        "Ventilación adecuada",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Dueños que buscan durabilidad a largo plazo",
-        "Propiedades costeras expuestas al salitre",
-        "Casas que necesitan techo resistente a huracanes",
-        "Diseños de casas modernas y arquitectónicas",
-        "Mejoras de techado energéticamente eficientes",
-        "Reemplazar techos viejos de asfalto o teja"
-      ]
+      "steps": [
+        "Evaluación Estructural",
+        "Selección de Paneles",
+        "Preparación del Sistema",
+        "Instalación & Revisión"
+      ],
+      "ideal": ["Larga duración", "Casas costeras", "Zonas de huracanes", "Diseños modernos"]
     },
     "tile": {
-      "titleLead": "Techado De Tejas",
-      "titleAccent": "Estilo Duradero",
+      "titleLead": "Cubiertas De Tejas",
+      "titleAccent": "Clásicas Y Firmes",
       "intro": "Techado de teja que combina sistemas premium de concreto y barro con instalación profesional para durabilidad, resistencia y belleza.",
-      "points": [
-        "Tejas de concreto o barro",
-        "Subcapa sintética",
-        "Fijación para vientos de Florida",
-        "Limpieza diaria"
-      ],
       "included": [
-        "Inspección completa del techo de teja",
-        "Teja premium de concreto o arcilla",
-        "Membrana sintética de alta temperatura",
-        "Tapajuntas nuevo y penetraciones impermeables",
-        "Fijación reforzada para el viento de Florida",
-        "Limpieza diaria y barrido magnético de clavos",
-        "Recorrido final y garantía de obra"
+        "Inspección completa",
+        "Concreto o arcilla",
+        "Membrana sintética",
+        "Tapajuntas nuevos",
+        "Fijación para viento",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Techos viejos de concreto o arcilla",
-        "Nuevas instalaciones de teja residencial",
-        "Mejoras de techo resistentes a huracanes",
-        "Casas que requieren protección duradera",
-        "Propiedades que buscan atractivo premium",
-        "Casas de Florida expuestas a clima severo"
-      ]
+      "steps": [
+        "Inspección & Evaluación",
+        "Selección & Preparación",
+        "Instalación & Fijación",
+        "Revisión & Protección"
+      ],
+      "ideal": ["Tejas envejecidas", "Instalaciones nuevas", "Zonas de huracanes", "Protección duradera"]
     },
     "flat": {
-      "titleLead": "Cubiertas Planas",
-      "titleAccent": "Sin Filtraciones",
+      "titleLead": "Techado Plano Firme",
+      "titleAccent": "De Baja Pendiente",
       "intro": "Techado plano para hogares y negocios, con protección impermeable, drenaje eficiente y detalles sellados que mantienen seco tu techo.",
-      "points": [
-        "Evaluación de baja pendiente",
-        "Materiales impermeables",
-        "Mejoras de drenaje y tapajuntas",
-        "Pasos sellados"
-      ],
       "included": [
-        "Inspección y evaluación completa del techo plano",
-        "Evaluación del sistema de baja pendiente",
-        "Materiales impermeables de alto desempeño",
-        "Mejoras de tapajuntas y sistema de drenaje",
-        "Penetraciones y transiciones del techo selladas",
-        "Limpieza diaria y retiro de escombros",
-        "Inspección final y garantía de obra"
+        "Inspección completa",
+        "Pendiente evaluada",
+        "Material impermeable",
+        "Mejoras de drenaje",
+        "Penetraciones selladas",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Techos residenciales de baja pendiente",
-        "Edificios comerciales de techo plano",
-        "Problemas recurrentes de agua estancada",
-        "Sistemas de techo plano envejecidos",
-        "Techos de baja pendiente dañados por tormenta",
-        "Dueños que buscan protección impermeable duradera"
-      ]
+      "steps": [
+        "Inspección & Evaluación",
+        "Plan & Preparación",
+        "Instalación & Sellado",
+        "Revisión & Cierre"
+      ],
+      "ideal": ["Casas familiares", "Negocios y locales", "Agua estancada", "Techos envejecidos"]
     },
     "gutters": {
-      "titleLead": "Canaletas Sólidas",
-      "titleAccent": "Y Drenaje Seguro",
+      "titleLead": "Canaletas Y Drenaje",
+      "titleAccent": "Que Alejan El Agua",
       "intro": "Sistemas profesionales de canaletas y tapajuntas que alejan el agua de tu vivienda y protegen durablemente sus zonas vulnerables.",
-      "points": [
-        "Canaletas y drenaje evaluados",
-        "Pendiente correcta",
-        "Bajantes y flujo ajustados",
-        "Uniones selladas"
-      ],
       "included": [
-        "Inspección de canaletas y evaluación de drenaje",
-        "Instalación de canaletas con pendiente adecuada",
-        "Colocación de bajantes y ajuste de flujo",
-        "Reemplazo de tapajuntas en penetraciones del techo",
-        "Uniones y bordes sellados contra filtraciones",
-        "Reparación de canaletas y tapajuntas por tormenta",
-        "Verificación final del flujo y garantía escrita"
+        "Evaluación de drenaje",
+        "Pendiente correcta",
+        "Bajantes ajustados",
+        "Tapajuntas nuevos",
+        "Uniones selladas",
+        "Prueba final de flujo"
       ],
-      "ideal": [
-        "Casas con canaletas desbordadas o dañadas",
-        "Filtraciones o manchas en bordes del techo",
-        "Canaletas viejas con mal drenaje",
-        "Canaletas y tapajuntas dañados por tormenta",
-        "Casas que necesitan mejor manejo de lluvia",
-        "Zonas del techo que necesitan más protección"
-      ]
+      "steps": ["Inspección & Evaluación", "Plan & Preparación", "Instalación & Sellado", "Prueba & Entrega"],
+      "ideal": ["Canaletas dañadas", "Manchas en bordes", "Canaletas viejas", "Daño por tormenta"]
     },
     "replacement": {
-      "titleLead": "Cambio De Tejado",
-      "titleAccent": "Y Garantía Total",
+      "titleLead": "Reemplazo De Techos",
+      "titleAccent": "Con Garantía Total",
       "intro": "Reemplazo completo de techo con retiro total, subcapa nueva y materiales premium, instalado por nuestro equipo con garantías sólidas.",
-      "points": [
-        "Retiro total del techo viejo",
-        "Subcapa nueva",
-        "Tejas premium a tu elección",
-        "Doble garantía"
-      ],
       "included": [
-        "Retiro total del techo e inspección de la base",
-        "Reemplazo de base podrida (cotizado aparte, nunca oculto)",
-        "Membrana sintética nueva de alta temperatura",
-        "Metal de valle, respiraderos de cumbrera y tapajuntas escalonado nuevos",
-        "Tejas asfálticas o de arcilla premium",
-        "Retiro total de escombros y barrido magnético de clavos",
-        "Garantía de mano de obra por escrito más garantía del fabricante"
+        "Retiro total del techo",
+        "Inspección de la base",
+        "Membrana nueva",
+        "Tapajuntas nuevos",
+        "Tejas premium",
+        "Garantía por escrito"
       ],
-      "ideal": [
-        "Techos de más de 18 años (asfáltico) o 25 años (teja)",
-        "Daño extenso por huracán o granizo",
-        "Reemplazos por reclamo al seguro",
-        "Remediación de techo antes de la venta",
-        "Goteras visibles, tejas faltantes o zonas hundidas",
-        "Casas que preparan una instalación solar"
-      ]
+      "steps": ["Inspección & Estimado", "Agenda & Permiso", "Retiro & Instalación", "Limpieza & Recorrido"],
+      "ideal": ["Asfalto con 18 años", "Huracán o granizo", "Reclamos al seguro", "Casas en venta"]
     },
     "repair": {
-      "titleLead": "Arreglo De Techos",
-      "titleAccent": "Y Fugas Selladas",
+      "titleLead": "Reparación De Techo",
+      "titleAccent": "Con Fugas Selladas",
       "intro": "Reparamos filtraciones, materiales dañados y zonas vulnerables de tu techo para devolverle su protección y alargar su vida útil.",
-      "points": [
-        "Diagnóstico de goteras y daños",
-        "Tapajuntas reparados",
-        "Reparaciones de urgencia",
-        "Garantía de mano de obra"
-      ],
       "included": [
-        "Inspección completa de daños del techo",
-        "Detección de fugas y diagnóstico de problemas",
-        "Reemplazo de tejas o materiales dañados",
-        "Reparación de tapajuntas en zonas vulnerables",
-        "Sellado de ductos, botas y penetraciones",
-        "Soluciones para daño de tormenta y emergencias",
-        "Inspección final con garantía de obra"
+        "Inspección completa",
+        "Detección de fugas",
+        "Tejas reemplazadas",
+        "Tapajuntas reparados",
+        "Sellado de ductos",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Fugas activas e intrusión de agua",
-        "Materiales faltantes, agrietados o levantados",
-        "Daño de techo por tormenta o viento",
-        "Tapajuntas dañado en ductos o chimeneas",
-        "Problemas menores antes de volverse mayores",
-        "Extender la vida de un techo existente"
-      ]
+      "steps": [
+        "Inspección & Diagnóstico",
+        "Reparación & Reemplazo",
+        "Sellado & Protección",
+        "Revisión & Garantía"
+      ],
+      "ideal": ["Fugas activas", "Tejas levantadas", "Daño por tormenta", "Tapajuntas dañados"]
     },
     "skylights": {
-      "titleLead": "Tragaluces Nuevos",
-      "titleAccent": "Más Luz Natural",
+      "titleLead": "Montaje De Tragaluz",
+      "titleAccent": "Para Más Claridad",
       "intro": "Claraboyas instaladas profesionalmente que traen luz natural a tu hogar manteniendo un techo hermético, con tapajuntas y sellado adecuados.",
-      "points": [
-        "Ubicación y tamaño planificados",
-        "Aberturas enmarcadas",
-        "Tapajuntas aprobado por fábrica",
-        "Sellado hermético"
-      ],
       "included": [
-        "Evaluación del techo para ubicar la claraboya",
-        "Planeación de tamaño y ubicación de claraboya",
-        "Apertura y enmarcado profesional del techo",
-        "Instalación de tapajuntas aprobado por el fabricante",
-        "Sellado impermeable en todas las conexiones",
-        "Limpieza interior y exterior de la instalación",
-        "Inspección de hermeticidad y garantía de obra"
+        "Evaluación del lugar",
+        "Diseño de ubicación",
+        "Enmarcado profesional",
+        "Tapajuntas aprobados",
+        "Sellado impermeable",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Cuartos interiores oscuros que necesitan luz",
-        "Pasillos y baños sin ventanas",
-        "Más luz en cocina y sala",
-        "Conversiones de ático o buhardilla",
-        "Dueños que mejoran la eficiencia energética",
-        "Reemplazos de techo con claraboyas nuevas"
-      ]
+      "steps": [
+        "Inspección & Planeación",
+        "Apertura & Enmarcado",
+        "Instalación & Sellado",
+        "Entrega & Garantía"
+      ],
+      "ideal": ["Cuartos oscuros", "Baños sin ventanas", "Cocinas y salas", "Áticos y buhardillas"]
     },
     "storm": {
-      "titleLead": "Daño Por Tormenta",
-      "titleAccent": "Apoyo Al Seguro",
+      "titleLead": "Daños Por Tormentas",
+      "titleAccent": "Y Trámite De Seguro",
       "intro": "Reparaciones rápidas y profesionales de daños por tormenta que restauran tu techo tras huracanes, vientos y granizo, evitando filtraciones.",
-      "points": [
-        "Inspección tras la tormenta",
-        "Registro fotográfico",
-        "Contención urgente de goteras",
-        "Apoyo con el seguro"
-      ],
       "included": [
-        "Inspección completa de daños por tormenta",
-        "Documentación con fotos de las áreas afectadas",
-        "Mitigación de fugas de emergencia cuando aplica",
-        "Reemplazo de materiales dañados por la tormenta",
-        "Reparación de tapajuntas y penetraciones del techo",
-        "Apoyo con documentación del reclamo de seguro",
-        "Inspección final y garantía de obra"
+        "Inspección de daños",
+        "Registro fotográfico",
+        "Control de fugas",
+        "Materiales nuevos",
+        "Apoyo con el seguro",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Daño por huracán o tormenta tropical",
-        "Daño de techo por viento fuerte",
-        "Materiales dañados por granizo",
-        "Fugas tras clima severo",
-        "Tejas faltantes o rotas",
-        "Reclamos de seguro por daño de tormenta"
-      ]
+      "steps": [
+        "Inspección & Registro",
+        "Evaluación & Planeación",
+        "Obra & Restauración",
+        "Revisión & Protección"
+      ],
+      "ideal": ["Daño por huracán", "Daño por viento", "Daño por granizo", "Fugas tras lluvias"]
     },
     "commercial": {
-      "titleLead": "Techado Comercial",
+      "titleLead": "Techos Comerciales",
       "titleAccent": "Sin Interrupción",
       "intro": "Techado comercial que protege oficinas, locales, bodegas y edificios multifamiliares con sistemas duraderos y la mínima interrupción del negocio.",
-      "points": [
-        "Evaluación comercial completa",
-        "Propuesta escrita",
-        "Materiales de grado comercial",
-        "Obra segura a diario"
-      ],
       "included": [
-        "Evaluación completa del techo comercial",
-        "Planeación detallada y propuesta por escrito",
-        "Materiales de techado de grado comercial",
-        "Instalación o reemplazo profesional",
-        "Mejoras de tapajuntas y sistema de drenaje",
-        "Seguridad diaria y retiro de escombros",
-        "Inspección final y garantía de obra"
+        "Evaluación completa",
+        "Propuesta por escrito",
+        "Materiales comerciales",
+        "Instalación experta",
+        "Mejoras de drenaje",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Edificios de oficinas e instalaciones comerciales",
-        "Centros comerciales y tiendas",
-        "Bodegas y edificios industriales",
-        "Propiedades de apartamentos y condominios",
-        "Proyectos de HOA y administración de propiedades",
-        "Reemplazos y mejoras de techo comercial"
-      ]
+      "steps": [
+        "Inspección & Evaluación",
+        "Planeación & Agenda",
+        "Instalación & Protección",
+        "Revisión & Entrega"
+      ],
+      "ideal": ["Edificios de oficinas", "Centros comerciales", "Bodegas industriales", "Condominios"]
     },
     "inspections": {
-      "titleLead": "Revisión De Techo",
-      "titleAccent": "Y Reporte Claro",
+      "titleLead": "Inspección De Techo",
+      "titleAccent": "Con Reporte Visual",
       "intro": "Inspecciones que detectan daños ocultos y evalúan tu techo, con informes fotográficos para decidir entre reparación, reemplazo o seguro.",
-      "points": [
-        "Evaluación completa del techo",
-        "Revisión de goteras",
-        "Hallazgos con fotos",
-        "Informe por escrito"
-      ],
       "included": [
-        "Evaluación completa del estado del techo",
-        "Inspección de tejas, tapajuntas y penetraciones",
-        "Evaluación de fugas e intrusión de humedad",
-        "Documentación con fotos de todos los hallazgos",
-        "Informe de inspección escrito y detallado",
-        "Recomendaciones de reparación y mantenimiento",
-        "Consulta profesional con los resultados"
+        "Evaluación completa",
+        "Revisión de tapajuntas",
+        "Revisión de humedad",
+        "Fotos de hallazgos",
+        "Informe por escrito",
+        "Consulta profesional"
       ],
-      "ideal": [
-        "Dueños que compran o venden una propiedad",
-        "Evaluaciones anuales de mantenimiento del techo",
-        "Requisitos de seguro y mitigación de viento",
-        "Evaluación del techo después de una tormenta",
-        "Fugas recurrentes o problemas de humedad",
-        "Techos viejos que necesitan evaluación profesional"
-      ]
+      "steps": [
+        "Inspección & Registro",
+        "Evaluación & Detalle",
+        "Informe & Explicación",
+        "Revisión & Consejos"
+      ],
+      "ideal": ["Compra o venta", "Mantenimiento anual", "Requisitos de seguro", "Tras una tormenta"]
     },
     "solar": {
-      "titleLead": "Techos Para Solar",
-      "titleAccent": "Anclajes Seguros",
+      "titleLead": "Techado Para Solar",
+      "titleAccent": "Y Soportes Firmes",
       "intro": "Techo listo para solar con evaluación completa, reparaciones necesarias y tapajuntas sellados en cada anclaje, preparado para tus paneles.",
-      "points": [
-        "Revisión previa a los paneles",
-        "Vida útil evaluada",
-        "Tapajuntas en los anclajes",
-        "Agenda coordinada"
-      ],
       "included": [
-        "Evaluación del techo antes de instalar solar",
-        "Evaluación de la vida útil restante",
-        "Reemplazo de materiales dañados cuando se necesita",
-        "Mejoras de tapajuntas en anclajes solares",
-        "Preparación del techo para sistemas de montaje",
-        "Coordinación con tu cronograma de instalación solar",
-        "Inspección final y garantía de obra"
+        "Evaluación previa",
+        "Vida útil del techo",
+        "Reparación de daños",
+        "Tapajuntas mejorados",
+        "Base para paneles",
+        "Garantía de obra"
       ],
-      "ideal": [
-        "Casas que planean instalar solar a futuro",
-        "Techos viejos antes de instalar paneles solares",
-        "Reemplazos de techo previos a instalar solar",
-        "Casas que requieren mejoras estructurales del techo",
-        "Preparación para inversiones de energía duraderas",
-        "Evitar retirar paneles durante un reemplazo futuro"
-      ]
+      "steps": ["Inspección & Evaluación", "Plan & Preparación", "Reparación & Mejora", "Revisión & Listo"],
+      "ideal": ["Futuros paneles", "Techos viejos", "Reemplazos previos", "Refuerzo de techo"]
     }
   },
   "includedTitle": "Qué Incluye",
+  "expectTitle": "Qué Esperar",
   "idealTitle": "Ideal Para"
 }

@@ -8,9 +8,9 @@ import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ServiceOverview } from "@/features/service-detail/components/organisms/ServiceOverview";
+import { Projects } from "@/shared-sections/projects/components/Projects";
 import { Faq } from "@/shared-sections/faq/components/organisms/Faq";
 import { Products } from "@/shared-sections/products/components/Products";
-import { ServiceAreas } from "@/shared-sections/service-areas/components/organisms/ServiceAreas";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 import { servicesData } from "@/data/shared-sections/services";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
@@ -70,18 +70,18 @@ export default async function ServiceDetailPage({ params }: Props) {
           image: service.image,
         })}
       />
-      {/* the /services hero as is; the service names itself in the overview below */}
+      {/* the /services hero with a way back to every service; the service names itself in the overview below */}
       <PageHeader
         titleLead={th(pageHeaderData.titleLeadKey)}
         titleAccent={th(pageHeaderData.titleAccentKey)}
         description={th(pageHeaderData.descriptionKey)}
-        secondaryCta="projects"
+        secondaryCta="services"
       />
       <Marquee />
       <ServiceOverview serviceKey={service.key} />
-      <Faq variant={service.key} tone="muted" />
-      {/* the offices without the map, then the service's own shop shelf */}
-      <ServiceAreas tone="base" map={false} />
+      {/* the closest finished jobs, its questions, then the service's own shop shelf */}
+      <Projects variant="contact" tone="muted" service={service.key} />
+      <Faq variant={service.key} tone="base" />
       <Products tone="muted" limit={6} category={service.productCategory} />
       <Contact />
     </>
