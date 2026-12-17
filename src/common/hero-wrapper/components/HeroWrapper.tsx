@@ -4,7 +4,7 @@ import { Media } from "@/common/media/components/Media";
 
 /* full-viewport dark intro band — image + scrims behind, content centered */
 export const HeroWrapper = ({ children, image, imageAlt, id }: HeroWrapperProps) => (
-  <section id={id} className="theme-dark relative isolate overflow-hidden">
+  <section id={id} className="relative isolate overflow-hidden theme-dark">
     {/* Background */}
     <div className="absolute inset-0 z-behind">
       <Media
