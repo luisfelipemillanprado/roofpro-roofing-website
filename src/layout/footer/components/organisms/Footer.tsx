@@ -54,7 +54,7 @@ export const Footer = async () => {
   const legalItems = legal.map((link) => ({ key: link.key, href: link.href, label: t(link.key) }));
 
   return (
-    <footer className="theme-dark relative isolate overflow-clip bg-surface-muted text-foreground">
+    <footer className="relative isolate overflow-clip bg-surface-muted text-foreground theme-dark">
       <Backdrop pattern="roof" />
       <Container>
         {/* the columns rise in together, as one block */}

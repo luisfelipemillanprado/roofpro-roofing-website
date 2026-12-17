@@ -214,8 +214,8 @@
   --title-accent: var(--color-amber-umber); /* the title a touch darker than the eyebrow */
 }
 
-/* Dark pieces — .theme-dark pins these roles on a subtree (navbar, hero, contact panel, footer, viewer) */
-.theme-dark {
+/* Dark pieces — theme-dark pins these roles on a subtree (navbar, hero, contact panel, footer, viewer); a utility, so a breakpoint can gate it */
+@utility theme-dark {
   color-scheme: dark;
   --surface-base: var(--color-night); /* page + section background */
   --surface-panel: var(--color-steel); /* cards & panels */

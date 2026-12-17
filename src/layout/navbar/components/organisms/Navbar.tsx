@@ -23,7 +23,7 @@ export const Navbar = async () => {
   }));
 
   return (
-    <header className="theme-dark fixed inset-x-0 top-0 z-overlay shadow-raise">
+    <header className="fixed inset-x-0 top-0 z-overlay theme-dark shadow-raise">
       {/* skip link: parked above the viewport until focus brings it in; a plain anchor moves the tab start */}
       <a
         href={navbar.skipHref.href}

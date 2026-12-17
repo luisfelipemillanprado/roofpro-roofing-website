@@ -31,7 +31,7 @@ export const Contact = async () => {
             <div className="absolute inset-0 overlay-contact-bottom" />
           </div>
 
-          <div className="theme-dark grid max-w-2xl gap-8">
+          <div className="grid max-w-2xl gap-8 theme-dark">
             {/* the copy and the email field rise over the photo, which stays put */}
             <Reveal>
               <SectionHeading
