@@ -64,6 +64,10 @@ Project decisions, historical context, and pending work. Conventions live in
 - An opaque `background-color` hides a translucent border: `background-clip` defaults to
   `border-box`, so the element's own fill composites under its border instead of the
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
+- **The page scrolls through `useSmoothScroll`, not the browser.** A fast native fling on phones
+  and tablets outran the paint and showed blank bands. Lenis fixed it by moving the page from
+  the main thread; its own hook replaced it on 2026-12-17, with the same feel, a ceiling on the
+  fling (`FLING_MAX_SCREENS`) and pinch zoom free. Do not go back to native touch scrolling.
 - `PageHeader` is the shared hero band used across routes.
 - Detail routes use fixed slugs from `src/data/` with `generateStaticParams` and
   `dynamicParams = false`.
