@@ -11,14 +11,17 @@ import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, badge, ctaHref, items, viewer } = projectsData;
+const { heading, badge, ctaHref, items, byService, viewer } = projectsData;
 const { logo } = googleRatingData;
 
-export const Projects = async ({ variant, tone = "muted", limit, offset = 0 }: ProjectsProps) => {
+export const Projects = async ({ variant, tone = "muted", limit, offset = 0, service }: ProjectsProps) => {
   const t = await getTranslations("projects");
   /* data: order + image; text by key */
-  /* limit+offset: home first six, about next six, full on /projects */
-  const cards = items.slice(offset, limit == null ? undefined : offset + limit).map((project) => ({
+  /* service: its curated six in their order; else limit+offset: home first six, about next six, full on /projects */
+  const picked = service
+    ? byService[service].flatMap((key) => items.filter((project) => project.key === key))
+    : items.slice(offset, limit == null ? undefined : offset + limit);
+  const cards = picked.map((project) => ({
     key: project.key,
     image: project.image,
     title: t(`items.${project.key}.title`),
