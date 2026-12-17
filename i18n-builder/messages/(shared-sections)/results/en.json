@@ -2,7 +2,7 @@
   "eyebrow": "IT'S PROVEN.",
   "titleLead": "View Store Products",
   "titleAccent": "Used On Real Builds",
-  "description": "Explore this gallery of roofing materials installed on real homes showcasing many different styles beautiful finishes and real world applications.",
+  "description": "Explore this gallery of roofing materials installed on real homes, showcasing many different styles, beautiful finishes, and real world applications.",
   "badge": "projects.",
   "action": {
     "contact": "Contact Us Now",
@@ -14,19 +14,19 @@
   "items": {
     "silverSeam": {
       "title": "Silver Finish",
-      "description": "Silver standing seam laid straight."
+      "description": "Silver seam roof laid straight."
     },
     "slateConcrete": {
       "title": "Slate Look",
-      "description": "Concrete tile with slate texture."
+      "description": "Concrete tile with slate look."
     },
     "greyAsphalt": {
       "title": "Grey Shingle",
-      "description": "Grey asphalt shingle across estate."
+      "description": "Grey shingle roof on home."
     },
     "metalMansard": {
       "title": "Metal Mansard",
-      "description": "Grey metal mansard over flat."
+      "description": "Metal mansard over flat roof."
     },
     "solarPanels": {
       "title": "Solar Array",
@@ -34,31 +34,31 @@
     },
     "flatSkylights": {
       "title": "Glass Skylights",
-      "description": "Glass skylights on grey flat."
+      "description": "Glass skylights on flat roof."
     },
     "steelSeam": {
       "title": "Steel Finish",
-      "description": "Steel blue standing seam roof."
+      "description": "Steel blue seam metal roof."
     },
     "terracottaSeam": {
       "title": "Terracotta Finish",
-      "description": "Terracotta standing seam on gables."
+      "description": "Metal roof in terracotta tone."
     },
     "brightSeam": {
       "title": "Bright Silver",
-      "description": "Bright silver seam catching light."
+      "description": "Bright silver seam metal roof."
     },
     "charcoalSeam": {
       "title": "Charcoal Finish",
-      "description": "Charcoal standing seam over eaves."
+      "description": "Metal roof in charcoal tone."
     },
     "blackSeam": {
       "title": "Black Finish",
-      "description": "Black standing seam above courtyard."
+      "description": "Black seam roof over patio."
     },
     "navySeam": {
       "title": "Navy Finish",
-      "description": "Navy standing seam across ridges."
+      "description": "Navy blue seam metal roof."
     },
     "graphiteSeam": {
       "title": "Graphite Finish",
@@ -66,15 +66,15 @@
     },
     "maroonSeam": {
       "title": "Maroon Finish",
-      "description": "Maroon standing seam on hips."
+      "description": "Maroon seam roof with hips."
     },
     "greySeam": {
       "title": "Grey Finish",
-      "description": "Deep grey standing seam roof."
+      "description": "Deep grey seam metal roof."
     },
     "pewterSeam": {
       "title": "Pewter Finish",
-      "description": "Pewter standing seam over ranch."
+      "description": "Pewter seam roof over ranch."
     },
     "clayBarrel": {
       "title": "Clay Barrel",
@@ -90,7 +90,7 @@
     },
     "shingleSkylight": {
       "title": "Shingle Skylight",
-      "description": "Skylight framed into grey shingle."
+      "description": "Skylight set in grey shingle."
     },
     "roofLantern": {
       "title": "Roof Lantern",

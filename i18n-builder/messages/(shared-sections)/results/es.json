@@ -1,8 +1,8 @@
 {
   "eyebrow": "COMPROBADOS.",
-  "titleLead": "Productos De Tienda En",
-  "titleAccent": "Techados Reales",
-  "description": "Explora nuestra galería de materiales para techos aplicados en viviendas reales mostrando muchos estilos arquitectónicos acabados y aplicaciones reales.",
+  "titleLead": "Productos De Tienda",
+  "titleAccent": "En Techos De Verdad",
+  "description": "Explora nuestra galería de materiales instalados en viviendas reales, con distintos estilos arquitectónicos, acabados y aplicaciones para cada techo.",
   "badge": "proyectos.",
   "action": {
     "contact": "Contactar Ahora",
@@ -14,27 +14,27 @@
   "items": {
     "silverSeam": {
       "title": "Acabado Plateado",
-      "description": "Junta alzada plateada bien alineada."
+      "description": "Junta alzada en tono plata."
     },
     "slateConcrete": {
       "title": "Aspecto Pizarra",
-      "description": "Teja de hormigón imitando pizarra."
+      "description": "Teja de concreto tipo pizarra."
     },
     "greyAsphalt": {
       "title": "Shingle Gris",
-      "description": "Shingle asfáltico gris en finca."
+      "description": "Shingle asfáltico gris en casa."
     },
     "metalMansard": {
       "title": "Mansarda Metálica",
-      "description": "Mansarda metálica gris sobre plana."
+      "description": "Mansarda de metal color gris."
     },
     "solarPanels": {
       "title": "Paneles Solares",
-      "description": "Paneles solares sobre metal azul."
+      "description": "Paneles sobre un techo azul."
     },
     "flatSkylights": {
-      "title": "Tragaluces Acristalados",
-      "description": "Tragaluces de vidrio en plana."
+      "title": "Tragaluces Modernos",
+      "description": "Vidrio sobre un techo plano."
     },
     "steelSeam": {
       "title": "Acabado Acero",
@@ -42,23 +42,23 @@
     },
     "terracottaSeam": {
       "title": "Acabado Terracota",
-      "description": "Junta alzada terracota en hastiales."
+      "description": "Metal en un tono terracota."
     },
     "brightSeam": {
       "title": "Plateado Brillante",
-      "description": "Junta alzada plateada muy luminosa."
+      "description": "Junta alzada en plata clara."
     },
     "charcoalSeam": {
       "title": "Acabado Carbón",
-      "description": "Junta alzada carbón sobre aleros."
+      "description": "Junta alzada en color carbón."
     },
     "blackSeam": {
       "title": "Acabado Negro",
-      "description": "Junta alzada negra sobre patio."
+      "description": "Junta alzada negra en patio."
     },
     "navySeam": {
       "title": "Acabado Marino",
-      "description": "Junta alzada azul marino intensa."
+      "description": "Junta alzada en azul marino."
     },
     "graphiteSeam": {
       "title": "Acabado Grafito",
@@ -66,7 +66,7 @@
     },
     "maroonSeam": {
       "title": "Acabado Granate",
-      "description": "Junta alzada granate en limas."
+      "description": "Junta alzada en rojo granate."
     },
     "greySeam": {
       "title": "Acabado Gris",
@@ -74,27 +74,27 @@
     },
     "pewterSeam": {
       "title": "Acabado Peltre",
-      "description": "Junta alzada peltre sobre rancho."
+      "description": "Junta alzada en tono peltre."
     },
     "clayBarrel": {
       "title": "Barril Terracota",
-      "description": "Teja de barro barril terracota."
+      "description": "Teja de arcilla color terracota."
     },
     "coralBarrel": {
       "title": "Barril Coral",
-      "description": "Teja de barro barril coral."
+      "description": "Teja de arcilla color coral."
     },
     "agedAsphalt": {
       "title": "Shingle Envejecido",
-      "description": "Shingle gris envejecido aún firme."
+      "description": "Shingle gris viejo aún firme."
     },
     "shingleSkylight": {
       "title": "Tragaluz Integrado",
-      "description": "Tragaluz encajado en shingle gris."
+      "description": "Tragaluz en el shingle gris."
     },
     "roofLantern": {
       "title": "Linterna Acristalada",
-      "description": "Linterna de vidrio sobre plana."
+      "description": "Linterna sobre un techo plano."
     }
   }
 }
