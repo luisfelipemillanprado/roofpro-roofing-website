@@ -7,7 +7,7 @@
     "residential": {
       "titleLead": "Techos Para Hogares",
       "titleAccent": "Para Toda Florida",
-      "intro": "Techado residencial completo con instalación experta, sistemas duraderos y protección respaldada por garantías de mano de obra y fabricante.",
+      "intro": "Techado completo para tu hogar, con instalación experta, sistemas duraderos y protección respaldada por garantías de obra y fabricante.",
       "included": [
         "Inspección gratuita",
         "Estimado en 24 horas",
@@ -16,7 +16,7 @@
         "Barrido magnético",
         "Garantía de obra"
       ],
-      "steps": ["Inspección & Estimado", "Material & Color", "Agenda & Permiso", "Instalación & Recorrido"],
+      "steps": ["Visita & Estimado", "Material & Color", "Agenda & Permiso", "Instalación & Entrega"],
       "ideal": ["Techos envejecidos", "Daño por huracán", "Inspección fallida", "Reclamos al seguro"]
     },
     "metal": {
@@ -31,18 +31,13 @@
         "Ventilación adecuada",
         "Garantía de obra"
       ],
-      "steps": [
-        "Evaluación Estructural",
-        "Selección de Paneles",
-        "Preparación del Sistema",
-        "Instalación & Revisión"
-      ],
+      "steps": ["Revisión Estructural", "Elección de Paneles", "Base & Preparación", "Montaje & Revisión"],
       "ideal": ["Larga duración", "Casas costeras", "Zonas de huracanes", "Diseños modernos"]
     },
     "tile": {
       "titleLead": "Cubiertas De Tejas",
       "titleAccent": "Clásicas Y Firmes",
-      "intro": "Techado de teja que combina sistemas premium de concreto y barro con instalación profesional para durabilidad, resistencia y belleza.",
+      "intro": "Techado de teja que une sistemas premium de concreto y barro con instalación experta para durabilidad, resistencia y belleza.",
       "included": [
         "Inspección completa",
         "Concreto o arcilla",
@@ -51,12 +46,7 @@
         "Fijación para viento",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Evaluación",
-        "Selección & Preparación",
-        "Instalación & Fijación",
-        "Revisión & Protección"
-      ],
+      "steps": ["Visita & Evaluación", "Teja & Preparación", "Instalación & Fijación", "Revisión & Cuidado"],
       "ideal": ["Tejas envejecidas", "Instalaciones nuevas", "Zonas de huracanes", "Protección duradera"]
     },
     "flat": {
@@ -71,12 +61,7 @@
         "Penetraciones selladas",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Evaluación",
-        "Plan & Preparación",
-        "Instalación & Sellado",
-        "Revisión & Cierre"
-      ],
+      "steps": ["Visita & Evaluación", "Plan & Preparación", "Instalación & Sellado", "Revisión & Cierre"],
       "ideal": ["Casas familiares", "Negocios y locales", "Agua estancada", "Techos envejecidos"]
     },
     "gutters": {
@@ -91,7 +76,7 @@
         "Uniones selladas",
         "Prueba final de flujo"
       ],
-      "steps": ["Inspección & Evaluación", "Plan & Preparación", "Instalación & Sellado", "Prueba & Entrega"],
+      "steps": ["Visita & Evaluación", "Plan & Preparación", "Instalación & Sellado", "Prueba & Entrega"],
       "ideal": ["Canaletas dañadas", "Manchas en bordes", "Canaletas viejas", "Daño por tormenta"]
     },
     "replacement": {
@@ -106,7 +91,7 @@
         "Tejas premium",
         "Garantía por escrito"
       ],
-      "steps": ["Inspección & Estimado", "Agenda & Permiso", "Retiro & Instalación", "Limpieza & Recorrido"],
+      "steps": ["Visita & Estimado", "Agenda & Permiso", "Retiro & Instalación", "Limpieza & Entrega"],
       "ideal": ["Asfalto con 18 años", "Huracán o granizo", "Reclamos al seguro", "Casas en venta"]
     },
     "repair": {
@@ -121,12 +106,7 @@
         "Sellado de ductos",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Diagnóstico",
-        "Reparación & Reemplazo",
-        "Sellado & Protección",
-        "Revisión & Garantía"
-      ],
+      "steps": ["Visita & Diagnóstico", "Arreglo & Reemplazo", "Sellado & Protección", "Revisión & Garantía"],
       "ideal": ["Fugas activas", "Tejas levantadas", "Daño por tormenta", "Tapajuntas dañados"]
     },
     "skylights": {
@@ -141,12 +121,7 @@
         "Sellado impermeable",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Planeación",
-        "Apertura & Enmarcado",
-        "Instalación & Sellado",
-        "Entrega & Garantía"
-      ],
+      "steps": ["Inspección & Plan", "Apertura & Marco", "Instalación & Sellado", "Entrega & Garantía"],
       "ideal": ["Cuartos oscuros", "Baños sin ventanas", "Cocinas y salas", "Áticos y buhardillas"]
     },
     "storm": {
@@ -161,12 +136,7 @@
         "Apoyo con el seguro",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Registro",
-        "Evaluación & Planeación",
-        "Obra & Restauración",
-        "Revisión & Protección"
-      ],
+      "steps": ["Visita & Registro", "Evaluación & Plan", "Obra & Restauración", "Revisión & Cuidado"],
       "ideal": ["Daño por huracán", "Daño por viento", "Daño por granizo", "Fugas tras lluvias"]
     },
     "commercial": {
@@ -181,12 +151,7 @@
         "Mejoras de drenaje",
         "Garantía de obra"
       ],
-      "steps": [
-        "Inspección & Evaluación",
-        "Planeación & Agenda",
-        "Instalación & Protección",
-        "Revisión & Entrega"
-      ],
+      "steps": ["Visita & Evaluación", "Plan & Agenda", "Obra & Protección", "Revisión & Entrega"],
       "ideal": ["Edificios de oficinas", "Centros comerciales", "Bodegas industriales", "Condominios"]
     },
     "inspections": {
@@ -201,12 +166,7 @@
         "Informe por escrito",
         "Consulta profesional"
       ],
-      "steps": [
-        "Inspección & Registro",
-        "Evaluación & Detalle",
-        "Informe & Explicación",
-        "Revisión & Consejos"
-      ],
+      "steps": ["Visita & Registro", "Evaluación & Detalle", "Informe Explicado", "Revisión & Consejos"],
       "ideal": ["Compra o venta", "Mantenimiento anual", "Requisitos de seguro", "Tras una tormenta"]
     },
     "solar": {
@@ -221,7 +181,7 @@
         "Base para paneles",
         "Garantía de obra"
       ],
-      "steps": ["Inspección & Evaluación", "Plan & Preparación", "Reparación & Mejora", "Revisión & Listo"],
+      "steps": ["Visita & Evaluación", "Plan & Preparación", "Reparación & Mejora", "Revisión & Listo"],
       "ideal": ["Futuros paneles", "Techos viejos", "Reemplazos previos", "Refuerzo de techo"]
     }
   },

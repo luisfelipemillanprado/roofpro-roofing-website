@@ -14,7 +14,7 @@ const sizes: Record<TitleSize, string> = {
   banner: "text-banner lg:text-5xl leading-heading" /* 48px from lg — CTA banner h2 */,
   section: "text-section sm:text-section-sm leading-heading" /* section headings */,
   cover:
-    "text-[length:min(8vw,var(--text-section))] sm:text-section-sm lg:max-xl:text-section leading-heading" /* service cover heading: 8vw keeps its 17 letter lines whole on the narrowest phones, smaller where the photo is narrow */,
+    "text-section sm:text-banner lg:max-xl:text-3xl leading-heading" /* service cover heading: a section's on mobile, smaller over the photo */,
   feature: "text-feature leading-heading" /* service detail included panel, legal page section headings */,
   card: "text-card leading-heading" /* service, product, project and icon card titles */,
   panel: "text-subhead leading-heading" /* block headings inside the shop tabs */,

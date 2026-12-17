@@ -8,7 +8,6 @@ import { ContactCard } from "@/shared-sections/about/components/molecules/Contac
 import { ServiceCover } from "@/features/service-detail/components/molecules/ServiceCover";
 import { ServicePanel } from "@/features/service-detail/components/molecules/ServicePanel";
 import { ServicePoints } from "@/features/service-detail/components/molecules/ServicePoints";
-import { ServiceSteps } from "@/features/service-detail/components/molecules/ServiceSteps";
 import { aboutData } from "@/data/shared-sections/about";
 import { servicesData } from "@/data/shared-sections/services";
 import { serviceDetailData } from "@/data/features/service-detail";
@@ -65,8 +64,8 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
             </Reveal>
             <div className="grid gap-7 md:grid-cols-2 md:gap-6 lg:max-xl:col-span-2 lg:max-xl:grid-cols-subgrid lg:max-xl:gap-x-13">
               <Reveal order={2} fill>
-                <ServicePanel title={t("expectTitle")} tone="muted">
-                  <ServiceSteps items={steps} />
+                <ServicePanel title={t("expectTitle")}>
+                  <ServicePoints numbered items={steps} />
                 </ServicePanel>
               </Reveal>
               <Reveal order={3} fill>

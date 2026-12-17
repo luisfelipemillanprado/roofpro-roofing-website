@@ -27,16 +27,16 @@ export const ServiceCover = ({
       <div className="absolute top-7 -right-3">{badge}</div>
       <div className="absolute bottom-0 left-6 translate-y-1/2">{contact}</div>
     </div>
-    {/* mobile: below the photo, as in about; from sm on its scrim, the bottom padding clearing the contact card, which stays clickable */}
+    {/* mobile: below the photo, the eyebrow centered on its title as in every heading; from sm on its scrim, the bottom padding clearing the contact card, which stays clickable */}
     {/* w-fit: the title drives the width and the description fills it */}
-    <div className="pointer-events-none relative col-start-1 grid w-fit gap-5.25 pt-20 *:pointer-events-auto sm:row-start-1 sm:gap-4 sm:self-end sm:p-7 sm:pb-17 sm:theme-dark xl:p-9 xl:pb-18">
-      <Eyebrow text={eyebrow} />
+    <div className="pointer-events-none relative col-start-1 grid w-fit justify-items-center gap-5.25 pt-20 *:pointer-events-auto sm:row-start-1 sm:justify-items-start sm:gap-4 sm:self-end sm:p-7 sm:pb-17 sm:theme-dark xl:p-9 xl:pb-18">
+      <Eyebrow size="coverLabel" text={eyebrow} />
       <Title size="cover" text={title} accent={accent} />
       <div className="w-0 min-w-full sm:hidden">
-        <Text size="lead" tone="muted" text={description} />
+        <Text size="cover" tone="muted" text={description} />
       </div>
       <div className="w-0 min-w-full max-sm:hidden">
-        <Text size="lead" tone="white" text={description} />
+        <Text size="cover" tone="white" text={description} />
       </div>
     </div>
   </div>

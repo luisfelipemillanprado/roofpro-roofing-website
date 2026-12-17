@@ -24,15 +24,11 @@ export interface ServiceCoverProps {
 
 export interface ServicePanelProps {
   title: string;
-  tone?: "panel" | "muted";
   children: ReactNode;
 }
 
 export interface ServicePointsProps {
   items: string[];
   columns?: 1 | 2; /* 2: side by side wherever the panel is wide enough */
-}
-
-export interface ServiceStepsProps {
-  items: string[];
+  numbered?: boolean; /* steps in order: a number in each pill instead of the check */
 }
