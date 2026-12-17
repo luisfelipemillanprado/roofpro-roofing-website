@@ -56,7 +56,7 @@
     "viewProjects": "Nuestros Proyectos",
     "viewShop": "Ver La Tienda",
     "viewWork": "Nuestros Trabajos",
-    "shopNow": "Ver Tienda",
+    "viewStore": "Ver Tienda",
     "getQuote": "Cotizar Ahora"
   },
   "showcase": {
@@ -91,11 +91,11 @@
       "specs": "Tejas Nuevas · Cobertura Total"
     },
     "banner": {
-      "title": "Materiales de Techado",
-      "description": "En stock y listo para salir."
+      "title": "Materiales Para Techado",
+      "description": "Marcas líderes para tu techo."
     },
     "bannerShop": {
-      "title": "¿Ayuda para Elegir?",
+      "title": "¿Ayuda Para Elegir?",
       "description": "Háblanos de tu techo."
     }
   },
