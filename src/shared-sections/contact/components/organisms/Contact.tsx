@@ -5,16 +5,16 @@ import { Reveal } from "@/common/reveal/components/Reveal";
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { contactData } from "@/data/shared-sections/contact";
-import type { ContactProps } from "@/shared-sections/contact/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, image, cta, input } = contactData;
 
-export const Contact = async ({ tone = "base" }: ContactProps) => {
+/* the closing band of every page: always white with its pantiles art, wherever it falls */
+export const Contact = async () => {
   const t = await getTranslations("contact");
 
   return (
-    <SectionWrapper id="contact" tone={tone} backdrop="pantiles">
+    <SectionWrapper id="contact" tone="base" backdrop="pantiles">
       <Container>
         {/* border outside the theme-dark pin so --line follows the page theme */}
         <div className="relative isolate overflow-hidden rounded-card border border-line px-5 py-12 sm:p-10">

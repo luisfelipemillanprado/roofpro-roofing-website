@@ -3,17 +3,17 @@ import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { routeMetadata } from "@/seo/metadata";
-import { breadcrumbJsonLd } from "@/seo/structured-data";
+import { breadcrumbJsonLd, serviceJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ServiceOverview } from "@/features/service-detail/components/organisms/ServiceOverview";
-import { ServiceProcess } from "@/features/service-detail/components/organisms/ServiceProcess";
+import { Projects } from "@/shared-sections/projects/components/Projects";
 import { Faq } from "@/shared-sections/faq/components/organisms/Faq";
 import { Products } from "@/shared-sections/products/components/Products";
-import { ServiceAreas } from "@/shared-sections/service-areas/components/organisms/ServiceAreas";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 import { servicesData } from "@/data/shared-sections/services";
+import { pageHeaderData } from "@/data/shared-sections/page-header";
 
 const { items } = servicesData;
 
@@ -49,9 +49,10 @@ export default async function ServiceDetailPage({ params }: Props) {
   const service = items.find((item) => item.slug === slug);
   if (!service) notFound();
 
-  /* title split from the shared section, detail copy from the page namespace */
+  /* service name from the shared section, its intro from the page namespace, the hero from /services */
   const t = await getTranslations("services");
   const td = await getTranslations("service-detail");
+  const th = await getTranslations("page-header.pages.services");
 
   return (
     <>
@@ -61,20 +62,28 @@ export default async function ServiceDetailPage({ params }: Props) {
           href: `/services/${slug}`,
         })}
       />
+      <JsonLd
+        data={serviceJsonLd(locale as Locale, {
+          name: t(`items.${service.key}.title`),
+          description: td(`items.${service.key}.intro`),
+          href: `/services/${slug}`,
+          image: service.image,
+        })}
+      />
+      {/* the /services hero with a way back to every service; the service names itself in the overview below */}
       <PageHeader
-        titleLead={t(`items.${service.key}.titleLead`)}
-        titleAccent={t(`items.${service.key}.titleAccent`)}
+        titleLead={th(pageHeaderData.titleLeadKey)}
+        titleAccent={th(pageHeaderData.titleAccentKey)}
+        description={th(pageHeaderData.descriptionKey)}
         secondaryCta="services"
-        description={td(`items.${service.key}.intro`)}
       />
       <Marquee />
-      {/* service overview: per-service image + checklist, chrome shared from about */}
       <ServiceOverview serviceKey={service.key} />
-      <ServiceProcess serviceKey={service.key} tone="muted" />
+      {/* the closest finished jobs, its questions, then the service's own shop shelf */}
+      <Projects variant="contact" tone="muted" service={service.key} />
       <Faq variant={service.key} tone="base" />
-      <ServiceAreas tone="muted" />
-      <Products tone="base" limit={6} />
-      <Contact tone="muted" />
+      <Products tone="muted" limit={6} category={service.productCategory} />
+      <Contact />
     </>
   );
 }

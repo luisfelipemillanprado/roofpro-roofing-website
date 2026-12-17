@@ -8,7 +8,6 @@ Project decisions, historical context, and pending work. Conventions live in
 - The visual e2e suite covers the **light theme only**: `src/app/[locale]/layout.tsx` sets
   `defaultTheme: "light"` with `enableSystem: false`, so Playwright's `colorScheme` reaches
   the form controls but never the app. Dark-theme changes need a browser pass.
-- `ServiceAreas` ships both as the `/areas` page and as a section on service detail pages.
 - The contact `EmailForm` posts to `src/app/api/contact/route.ts` (Node.js runtime), which
   sends via Amazon SES and is bot-hardened (honeypot, time-trap, origin check, in-memory
   rate limit). It needs `AWS_REGION`/`SES_FROM`/`CONTACT_TO` plus AWS credentials in every

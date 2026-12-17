@@ -36,7 +36,7 @@ export type IconBadgeKey =
   | "smile";
 
 export type IconBadgeSize = "stat" | "feature";
-export type IconBadgeTone = "card" | "muted" | "panel";
+export type IconBadgeTone = "card" | "panel";
 
 export interface IconBadgeProps {
   icon: IconBadgeKey;

@@ -36,7 +36,7 @@ export default async function TermsPage() {
       <Marquee />
       <Legal variant="terms" tone="base" />
       <Products tone="muted" limit={6} />
-      <Contact tone="base" />
+      <Contact />
     </>
   );
 }

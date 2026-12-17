@@ -209,8 +209,9 @@ every route, and `Pitch` renders three variants (`why-choose`, `process`, `value
   Projects → Testimonials → Products → Contact.
 - **Services (`/services`):** PageHeader → Marquee → Services → Process (Pitch) →
   Testimonials → FAQ → Showreel → Products → Contact.
-- **Service detail (`/services/[slug]`):** PageHeader → Marquee → ServiceOverview →
-  ServiceProcess → FAQ → ServiceAreas → Products → Contact.
+- **Service detail (`/services/[slug]`):** PageHeader (the `/services` hero) → Marquee →
+  ServiceOverview (photo, included, what to expect, ideal for) → Projects (the service's six closest
+  jobs) → FAQ → Products (the service's shop category) → Contact.
 - **Shop (`/shop`):** PageHeader → Marquee → ShopCatalog (search / category / sort) →
   Brands → Contact.
 - **Product detail (`/shop/[slug]`):** PageHeader → Marquee → ProductOverview → ProductInfo
@@ -230,7 +231,6 @@ The dynamic routes — `services/[slug]` and `shop/[slug]` — enumerate a **fix
 valid slugs from `src/data/` via `generateStaticParams` and set `dynamicParams = false`, so
 any unknown slug 404s. There is no free-form slug generation.
 
-> `ServiceAreas` ships both as the `/areas` page and as a section on service-detail pages.
 > A localized 404 reached through `notFound()` arrives as an empty server shell drawn in the
 > browser: an open Next.js bug ([#99287](https://github.com/vercel/next.js/issues/99287)).
 

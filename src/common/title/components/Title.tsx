@@ -13,6 +13,8 @@ const sizes: Record<TitleSize, string> = {
     "text-display sm:text-display-sm desk:text-[length:min(var(--text-display-sm),11.18svh)] leading-none" /* hero h1; desk follows short screens */,
   banner: "text-banner lg:text-5xl leading-heading" /* 48px from lg — CTA banner h2 */,
   section: "text-section sm:text-section-sm leading-heading" /* section headings */,
+  cover:
+    "text-headline sm:text-section-sm lg:max-xl:text-section leading-heading" /* section heading on a photo tile, smaller where the tile is narrow */,
   feature: "text-feature leading-heading" /* service detail included panel, legal page section headings */,
   card: "text-card leading-heading" /* service, product, project and icon card titles */,
   panel: "text-subhead leading-heading" /* block headings inside the shop tabs */,
