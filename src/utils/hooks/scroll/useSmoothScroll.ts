@@ -5,11 +5,12 @@ import { useEffect } from "react";
 /* share of the remaining distance covered per second: higher settles sooner */
 const WHEEL_PACE = 9; /* about 60% in 100ms, settled by 0.6s */
 const DRAG_PACE = 60; /* glued to the finger */
-const FLING_PACE = 4.5; /* the long tail after the release */
+const FLING_PACE = 3; /* the long tail after the release: 95% in a second */
 
-/* a fling grows faster than the finger, up to this many screens: the ceiling that lets the paint keep up */
-const FLING_POWER = 1.7;
-const FLING_MAX_SCREENS = 1.5;
+/* a fling leaves at the finger's own speed, up to these screens per second: the paint keeps up with it */
+const FLING_MAX_SPEED = 6.5;
+/* ms: the last stretch of the swipe that tells its speed, and the rest before the release that cancels it */
+const FLING_WINDOW = 100;
 
 /* wheel deltas reported in lines (firefox), in px */
 const LINE_HEIGHT = 100 / 6;
@@ -50,22 +51,19 @@ export const useSmoothScroll = () => {
     let position = 0;
     let target = 0;
     let pace = 0;
-    let velocity = 0; /* px in the last frame */
 
     const stop = () => {
       cancelAnimationFrame(frame);
-      frame = velocity = 0;
+      frame = 0;
     };
 
     const step = (time: number) => {
       /* something else moved the page (a link, the scrollbar, the back button): it wins */
       if (Math.abs(window.scrollY - position) > 2) return stop();
-      const previous = position;
       position = target + (position - target) * Math.exp((-pace * (time - lastTime)) / 1000);
-      const settled = Math.abs(target - position) < 0.05;
+      const settled = Math.abs(target - position) < 0.2;
       if (settled) position = target;
       lastTime = time;
-      velocity = settled ? 0 : position - previous;
       window.scrollTo({ top: position, behavior: "instant" });
       frame = settled ? 0 : requestAnimationFrame(step);
     };
@@ -92,6 +90,7 @@ export const useSmoothScroll = () => {
     };
 
     let finger = { x: 0, y: 0 };
+    let trail: { y: number; time: number }[] = [];
     /* who moves the current gesture; unset until its first move */
     let owner: "page" | "browser" | undefined;
 
@@ -101,6 +100,7 @@ export const useSmoothScroll = () => {
       const touch = event.touches[0];
       if (!touch) return;
       finger = { x: touch.clientX, y: touch.clientY };
+      trail = [{ y: finger.y, time: event.timeStamp }];
       /* a pinch, a zoomed view and the handles of a text selection stay native */
       const native = event.touches.length > 1 || isZoomed() || getSelection()?.isCollapsed === false;
       owner = native ? "browser" : undefined;
@@ -114,6 +114,7 @@ export const useSmoothScroll = () => {
       const dx = finger.x - touch.clientX;
       const dy = finger.y - touch.clientY;
       finger = { x: touch.clientX, y: touch.clientY };
+      trail.push({ y: finger.y, time: event.timeStamp });
       owner ??= belongsInside(event.target, dx, dy) ? "browser" : "page";
       if (owner === "browser" || !dy) return;
       event.preventDefault();
@@ -121,10 +122,16 @@ export const useSmoothScroll = () => {
     };
 
     const onTouchEnd = (event: TouchEvent) => {
-      if (owner !== "page" || event.touches.length || !velocity) return;
+      if (owner !== "page" || event.touches.length) return;
       if (event.cancelable) event.preventDefault();
-      const reach = Math.min(Math.abs(velocity) ** FLING_POWER, window.innerHeight * FLING_MAX_SCREENS);
-      glideBy(Math.sign(velocity) * reach, FLING_PACE);
+      const last = trail.at(-1);
+      const from = trail.find(({ time }) => last && last.time - time <= FLING_WINDOW);
+      if (!last || !from || event.timeStamp - last.time > FLING_WINDOW || isLocked()) return;
+      const speed = ((from.y - last.y) / Math.max(last.time - from.time, 1)) * 1000;
+      const ceiling = window.innerHeight * FLING_MAX_SPEED;
+      /* from where the page is, not from the target: a distance of speed / pace starts at that very speed */
+      target = position;
+      glideBy(Math.max(-ceiling, Math.min(speed, ceiling)) / FLING_PACE, FLING_PACE);
     };
 
     const listeners = new AbortController();
