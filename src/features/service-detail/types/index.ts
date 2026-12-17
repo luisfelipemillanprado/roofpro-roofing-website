@@ -14,10 +14,6 @@ export interface ServiceOverviewProps {
 export interface ServiceCoverProps {
   image: string;
   imageAlt: string;
-  eyebrow: string;
-  title: string;
-  accent: string;
-  description: string;
   badge: ReactNode; /* overhangs the photo's top right corner, as in about */
   contact: ReactNode; /* straddles the photo's bottom edge, as in about */
 }
