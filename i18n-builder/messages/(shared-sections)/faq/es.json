@@ -105,32 +105,32 @@
   "repair": {
     "items": {
       "assessment": {
-        "q": "¿Cómo sé si mi techo necesita reparación en lugar de reemplazo?",
-        "a": "La respuesta depende de la edad de tu techo, la magnitud del daño y su estado general. Durante la inspección determinamos si una reparación profesional puede restaurar tu techo de forma segura o si un reemplazo completo es la mejor solución a largo plazo."
+        "q": "¿Mi techo necesita reparación o reemplazo?",
+        "a": "Depende de la edad de tu techo, la magnitud del daño y su estado general. Durante la inspección determinamos si una reparación lo restaura de forma segura o si un reemplazo completo es la mejor solución a largo plazo."
       },
       "damage": {
         "q": "¿Qué tipos de daño en el techo suelen poder repararse?",
-        "a": "Muchos problemas se pueden reparar, como fugas, tejas faltantes, tejas agrietadas, tapajuntas dañado, componentes de la cumbrera sueltos y daño por tormenta. Cada reparación comienza con una inspección minuciosa para identificar el origen del problema."
+        "a": "Muchos problemas se pueden reparar: fugas, tejas sueltas, faltantes o agrietadas, tapajuntas dañados, cumbreras flojas y daños por tormenta. Cada reparación comienza con una inspección minuciosa para encontrar el origen."
       },
       "leak": {
-        "q": "¿Pueden reparar una fuga activa sin reemplazar todo el techo?",
-        "a": "Sí. En muchos casos, las fugas se deben a materiales, tapajuntas o penetraciones dañados y no a todo el sistema de techo. Identificamos el origen de la fuga y hacemos las reparaciones necesarias cuando no se requiere reemplazo."
+        "q": "¿Pueden reparar una fuga sin reemplazar el techo?",
+        "a": "Sí. En muchos casos, las fugas vienen de materiales, tapajuntas o ductos dañados y no de todo el sistema de techo. Encontramos el origen de la fuga y hacemos las reparaciones necesarias cuando no se requiere un reemplazo."
       },
       "duration": {
         "q": "¿Cuánto tarda en completarse una reparación típica de techo?",
         "a": "La mayoría de las reparaciones se completan en una sola visita, según el tipo de daño, el clima y la disponibilidad de materiales. Las reparaciones más grandes o complejas pueden requerir tiempo adicional."
       },
       "extend": {
-        "q": "¿Una reparación ayudará a extender la vida de mi techo actual?",
-        "a": "Sí. Atender el daño a tiempo ayuda a prevenir la intrusión de agua y el deterioro adicional, permitiendo que tu sistema de techo actual siga funcionando como debe por más tiempo."
+        "q": "¿Una reparación alarga la vida de mi techo actual?",
+        "a": "Sí. Atender el daño a tiempo ayuda a prevenir la entrada de agua y un deterioro mayor, para que tu techo actual siga funcionando como debe por más tiempo y puedas aplazar el costo de un reemplazo completo."
       },
       "matching": {
         "q": "¿Pueden igualar los materiales y el color de mi techo actual?",
-        "a": "Hacemos todo lo posible por igualar los materiales, el perfil y el color de tu techo actual lo más posible. La disponibilidad depende de la edad de tu techo y de los productos que ofrecen actualmente los fabricantes."
+        "a": "Hacemos todo lo posible por igualar los materiales, el perfil y el color de tu techo actual. La disponibilidad depende de la edad de tu techo y de los productos que ofrecen actualmente los fabricantes."
       },
       "warranty": {
         "q": "¿Su trabajo de reparación tiene garantía?",
-        "a": "Sí. Nuestras reparaciones incluyen una garantía escrita de mano de obra que cubre la reparación realizada, dándote mayor confianza en la calidad del trabajo."
+        "a": "Sí. Nuestras reparaciones incluyen una garantía escrita de mano de obra que cubre el trabajo realizado, así que la protección queda por escrito y no solo de palabra. Eso te da más confianza en la calidad del resultado."
       }
     }
   },
@@ -138,23 +138,23 @@
     "items": {
       "duration": {
         "q": "¿Cuánto tarda un reemplazo completo de techo?",
-        "a": "La mayoría de los reemplazos residenciales se completan en uno o dos días. El tiempo puede variar según el tamaño de tu casa, el material del techo, los permisos, el clima y cualquier reparación adicional que se descubra durante el reemplazo."
+        "a": "La mayoría de los reemplazos residenciales se completan en uno a tres días. El tiempo varía según el tamaño de tu casa, el material del techo, los permisos, el clima y cualquier reparación adicional que surja en el proceso."
       },
       "presence": {
         "q": "¿Debo salir de casa durante el reemplazo del techo?",
-        "a": "No. La mayoría de los dueños puede quedarse en casa durante el proyecto. Nuestro equipo trabaja para minimizar las molestias manteniendo un área de trabajo segura, y recomendamos mantener a las mascotas y los niños lejos de las zonas de instalación activas."
+        "a": "No. La mayoría de los dueños puede quedarse en casa durante el proyecto. Trabajamos para minimizar las molestias y mantener el área segura, y recomendamos alejar a las mascotas y los niños de las zonas de instalación."
       },
       "cost": {
         "q": "¿Qué factores afectan el costo de un reemplazo de techo?",
-        "a": "La inversión total depende del tamaño del techo, los materiales elegidos, el estado actual del techo, las reparaciones del deck, los requisitos de tapajuntas y la complejidad del proyecto. Entregamos un estimado detallado por escrito que describe el alcance completo antes de empezar."
+        "a": "El costo depende del tamaño del techo, los materiales elegidos, su estado actual, las reparaciones de la base, los tapajuntas y la complejidad del proyecto. Te entregamos un estimado detallado por escrito antes de empezar."
       },
       "warranty": {
         "q": "¿La garantía es sobre los materiales o la mano de obra?",
         "a": "Un reemplazo de techo incluye la garantía del fabricante para los materiales y nuestra garantía escrita de mano de obra por la instalación. Esto brinda protección tanto para los productos usados como para la calidad del trabajo realizado."
       },
       "leaks": {
-        "q": "¿Un reemplazo de techo arreglará mis filtraciones actuales?",
-        "a": "Un reemplazo completo retira el sistema de techo viejo y ataca los problemas de fondo que afectan la protección de tu hogar. Con una instalación correcta, tu nuevo sistema está diseñado para brindar un desempeño confiable y protección contra el clima a largo plazo."
+        "q": "¿Un reemplazo arreglará mis filtraciones actuales?",
+        "a": "Sí. Un reemplazo completo retira el sistema viejo y nos permite corregir los problemas que causan las filtraciones, como una base o tapajuntas dañados. Tu nuevo techo se instala para mantener el agua afuera a largo plazo."
       },
       "rain": {
         "q": "¿Qué pasa si llueve durante el reemplazo de mi techo?",
@@ -162,39 +162,39 @@
       },
       "permit": {
         "q": "¿Se encargan de los permisos e inspecciones?",
-        "a": "Sí. Gestionamos los permisos requeridos y coordinamos las inspecciones durante todo el reemplazo. Esto ayuda a asegurar que tu nuevo sistema de techo se instale conforme a los requisitos de construcción locales y los estándares del proyecto."
+        "a": "Sí. Gestionamos los permisos requeridos y coordinamos las inspecciones durante todo el reemplazo. Así tu nuevo techo se instala conforme a los requisitos de construcción locales y a los estándares del proyecto."
       }
     }
   },
   "storm": {
     "items": {
       "signs": {
-        "q": "¿Cómo sé si mi techo tiene daño por tormenta tras un clima severo?",
-        "a": "El daño por tormenta no siempre es visible desde el suelo. Tejas faltantes, tejas agrietadas, tapajuntas levantado, abolladuras, manchas de agua o fugas interiores son señales comunes. Una inspección profesional ayuda a identificar el daño visible y oculto antes de que genere reparaciones más costosas."
+        "q": "¿Cómo sé si mi techo tiene daño por tormenta?",
+        "a": "El daño no siempre se ve desde el suelo. Tejas faltantes o agrietadas, tapajuntas levantados, abolladuras, manchas de agua o fugas interiores son señales comunes. Una inspección profesional detecta el daño oculto a tiempo."
       },
       "inspect": {
         "q": "¿Debo agendar una inspección aunque no vea una fuga?",
-        "a": "Sí. Los vientos fuertes, el granizo y los escombros voladores pueden debilitar los materiales del techo sin causar una fuga inmediata. Una inspección nos permite identificar el daño oculto a tiempo y recomendar reparaciones antes de que la humedad llegue al sistema de techo."
+        "a": "Sí. Los vientos fuertes, el granizo y los escombros pueden debilitar el techo sin causar una fuga inmediata. Una inspección nos permite encontrar el daño oculto a tiempo y repararlo antes de que la humedad llegue más adentro."
       },
       "insurance": {
-        "q": "¿Pueden proporcionar documentación para mi reclamo de seguro?",
-        "a": "Sí. Documentamos el daño por tormenta con fotos detalladas y una evaluación escrita que identifica claramente las áreas afectadas. Esta información puede ayudar a respaldar tu reclamo de seguro y ofrecer un registro claro del estado de tu techo."
+        "q": "¿Pueden documentar el daño para mi seguro?",
+        "a": "Sí. Documentamos el daño por tormenta con fotos detalladas y una evaluación escrita que identifica las áreas afectadas. Esta información ayuda a respaldar tu reclamo y deja un registro claro del estado de tu techo."
       },
       "leak": {
-        "q": "¿Qué debo hacer si mi techo empieza a filtrar tras una tormenta?",
-        "a": "Contáctanos lo antes posible. Evaluamos las áreas dañadas, recomendamos protección inmediata cuando es necesario y realizamos las reparaciones requeridas para ayudar a prevenir más intrusión de agua y daños adicionales a tu hogar."
+        "q": "¿Qué hago si mi techo empieza a gotear tras una tormenta?",
+        "a": "Contáctanos lo antes posible. Evaluamos las áreas dañadas, recomendamos protección inmediata cuando hace falta y realizamos las reparaciones necesarias para evitar que entre más agua y que el daño a tu hogar aumente."
       },
       "types": {
-        "q": "¿Qué tipos de daño por tormenta suelen poder repararse?",
-        "a": "Reparamos daños causados por huracanes, tormentas tropicales, granizo, vientos fuertes y escombros arrastrados por el viento. Esto incluye reemplazar materiales dañados, reparar tapajuntas, sellar áreas vulnerables y restaurar el desempeño protector del techo."
+        "q": "¿Qué daños por tormenta se pueden reparar?",
+        "a": "Reparamos daños causados por huracanes, tormentas tropicales, granizo, vientos fuertes y escombros. Esto incluye reemplazar materiales dañados, reparar tapajuntas, sellar áreas vulnerables y restaurar la protección del techo."
       },
       "urgency": {
-        "q": "¿Con qué rapidez debe repararse el daño una vez que pasa el clima?",
-        "a": "El daño por tormenta debe atenderse tan pronto como las condiciones sean seguras. Las reparaciones rápidas ayudan a prevenir fugas, deterioro estructural, moho y daños adicionales que pueden desarrollarse cuando el agua sigue entrando al sistema de techo."
+        "q": "¿Qué tan pronto debo reparar el daño?",
+        "a": "Debe atenderse tan pronto como sea seguro hacerlo. Las reparaciones rápidas ayudan a prevenir fugas, deterioro estructural, moho y otros daños que aparecen cuando el agua sigue entrando al sistema de techo."
       },
       "matching": {
-        "q": "¿Las áreas reparadas combinarán con mis materiales de techo actuales?",
-        "a": "Hacemos todo lo posible por igualar el material, el perfil y el color de tu techo actual lo más posible. La disponibilidad depende de la edad de tu techo y de la oferta actual del fabricante, pero nuestra meta siempre es una apariencia consistente y profesional."
+        "q": "¿La reparación combinará con mi techo actual?",
+        "a": "Hacemos todo lo posible por igualar el material, el perfil y el color de tu techo. La disponibilidad depende de su edad y de lo que ofrecen hoy los fabricantes, pero la meta siempre es una apariencia uniforme y profesional."
       }
     }
   },
@@ -202,31 +202,31 @@
     "items": {
       "includes": {
         "q": "¿Qué incluye una inspección profesional de techo?",
-        "a": "Nuestra inspección evalúa el estado general de tu sistema de techo, incluyendo tejas, tapajuntas, penetraciones y otras áreas vulnerables. También documentamos los hallazgos con fotos y entregamos un informe escrito detallado."
+        "a": "Nuestra inspección evalúa el estado general de tu techo, incluyendo tejas, tapajuntas, ductos y otras áreas vulnerables. También documentamos los hallazgos con fotos y te entregamos un informe escrito y detallado."
       },
       "frequency": {
-        "q": "¿Con qué frecuencia debo inspeccionar mi techo profesionalmente?",
-        "a": "La mayoría de los dueños se benefician de una inspección profesional al menos una vez al año y después de tormentas fuertes. Las inspecciones regulares ayudan a identificar problemas en desarrollo antes de que se vuelvan reparaciones costosas o acorten la vida del techo."
+        "q": "¿Cada cuánto debo inspeccionar mi techo?",
+        "a": "Recomendamos una inspección profesional al menos una vez al año y después de tormentas fuertes. Las inspecciones regulares detectan problemas a tiempo, antes de que se vuelvan reparaciones costosas o acorten la vida del techo."
       },
       "hidden": {
-        "q": "¿Una inspección puede identificar fugas o daños ocultos?",
-        "a": "Sí. Aunque algunas condiciones son visibles de inmediato, una inspección profesional a menudo identifica señales tempranas de intrusión de agua, tapajuntas dañado, materiales deteriorados y otros problemas que no son obvios desde el suelo."
+        "q": "¿La inspección detecta fugas o daños ocultos?",
+        "a": "Sí. Aunque algunos problemas se ven de inmediato, una inspección profesional suele detectar señales tempranas de humedad, tapajuntas dañados, materiales deteriorados y otros detalles que no son obvios desde el suelo."
       },
-      "report": {
-        "q": "¿Recibiré fotos y un informe de inspección escrito?",
-        "a": "Sí. Cada inspección incluye documentación con fotos y un informe escrito detallado que explica el estado del techo, cualquier área de preocupación y nuestras recomendaciones profesionales para reparaciones o mantenimiento futuro."
+      "cost": {
+        "q": "¿La inspección de techo tiene algún costo?",
+        "a": "No. La inspección es gratis y sin ningún compromiso. Visitamos tu propiedad, revisamos el techo y respondemos tus preguntas, para que sepas en qué estado está y decidas el siguiente paso con calma y sin presión."
       },
       "insurance": {
         "q": "¿Una inspección puede ayudar con un reclamo de seguro?",
         "a": "Sí. Una inspección documentada ofrece un registro claro del estado de tu techo y puede ayudar a respaldar las conversaciones con el seguro al identificar daño por tormenta u otros problemas que requieren atención profesional."
       },
       "buying": {
-        "q": "¿Necesito una inspección antes de comprar o vender una casa?",
-        "a": "Una inspección profesional ayuda a los compradores a entender el estado del techo antes del cierre, mientras que los vendedores pueden identificar y atender posibles problemas que puedan surgir durante la transacción."
+        "q": "¿Necesito inspección para comprar o vender casa?",
+        "a": "Lo recomendamos. Una inspección ayuda a los compradores a conocer el estado del techo antes del cierre y permite a los vendedores atender problemas que podrían surgir en la venta, con fotos y un informe escrito de respaldo."
       },
       "recommendations": {
-        "q": "¿La inspección incluye recomendaciones de reparación si se encuentran problemas?",
-        "a": "Por supuesto. Si identificamos daños o áreas de preocupación, explicamos los hallazgos, recomendamos la solución adecuada y ofrecemos una guía clara para que tomes una decisión informada sobre tu techo."
+        "q": "¿Recomiendan reparaciones si encuentran problemas?",
+        "a": "Por supuesto. Si encontramos daños o puntos que requieren atención, explicamos los hallazgos, recomendamos la solución adecuada y te damos una guía clara para que tomes una decisión informada sobre tu techo."
       }
     }
   },
@@ -237,56 +237,56 @@
         "a": "Señales de canaletas en mal estado incluyen desbordes frecuentes, secciones caídas, grietas visibles, óxido, conexiones flojas, agua acumulada cerca de los cimientos, o canaletas que ya no alejan bien el agua de tu casa."
       },
       "flashing": {
-        "q": "¿Por qué es importante un buen tapajuntas para mi casa?",
-        "a": "El tapajuntas protege las áreas vulnerables por donde puede entrar el agua, como bordes del techo, paredes, limas, chimeneas y otras penetraciones. Bien instalado, ayuda a prevenir filtraciones y daños por humedad a largo plazo."
+        "q": "¿Por qué son importantes los tapajuntas en mi casa?",
+        "a": "Los tapajuntas protegen las áreas vulnerables por donde puede entrar el agua, como bordes del techo, paredes, limahoyas, chimeneas y ductos. Bien instalados, ayudan a prevenir filtraciones y daños por humedad a largo plazo."
       },
       "damage": {
-        "q": "¿Las canaletas dañadas pueden causar más problemas que el desborde?",
+        "q": "¿Las canaletas dañadas causan otros problemas?",
         "a": "Sí. Las canaletas que funcionan mal pueden dejar que el agua se acumule cerca de los cimientos, dañar superficies exteriores, afectar el jardín y contribuir a problemas de humedad alrededor de tu casa."
       },
-      "areas": {
-        "q": "¿Qué áreas de mi casa necesitan protección con tapajuntas?",
-        "a": "El tapajuntas se instala comúnmente donde los materiales del techo se encuentran con paredes, chimeneas, ductos, limas y otras transiciones. Estas áreas requieren un sellado adecuado para ayudar a prevenir filtraciones."
+      "cleaning": {
+        "q": "¿Cada cuánto debo limpiar mis canaletas?",
+        "a": "Al menos dos veces al año y después de tormentas fuertes. Si tienes árboles cerca del techo, límpialas más seguido, porque las hojas y los residuos bloquean el agua, suman peso y hacen que se desborden."
       },
       "combined": {
-        "q": "¿Pueden reemplazar canaletas y reparar tapajuntas al mismo tiempo?",
-        "a": "Sí. Combinar los servicios de canaletas y tapajuntas nos permite atender varios problemas de manejo de agua a la vez y crear mejor protección en las áreas más vulnerables de tu casa."
+        "q": "¿Pueden cambiar canaletas y reparar tapajuntas a la vez?",
+        "a": "Sí. Combinar ambos servicios nos permite resolver varios problemas de manejo de agua en un solo proyecto, y les da a las áreas más vulnerables de tu casa una protección más completa contra fugas y desbordes."
       },
       "drainage": {
-        "q": "¿Cómo se aseguran de que las canaletas nuevas drenen correctamente?",
-        "a": "Evaluamos el flujo del agua del techo, la pendiente de las canaletas, la ubicación de las bajantes y los puntos de drenaje para dirigir el agua lejos de tu casa de forma eficiente."
+        "q": "¿Cómo se aseguran de que las canaletas drenen bien?",
+        "a": "Evaluamos el flujo del agua del techo, la pendiente, la ubicación de las bajantes y los puntos de drenaje. Al terminar, hacemos una prueba final de flujo para confirmar que el agua se aleja de tu casa."
       },
       "lifespan": {
         "q": "¿Cuánto duran las canaletas y los tapajuntas nuevos?",
-        "a": "La vida útil depende de los materiales, la calidad de la instalación, la exposición al clima y el mantenimiento. Los sistemas bien instalados brindan protección confiable contra el agua por muchos años."
+        "a": "Su vida útil depende de los materiales, la calidad de la instalación, la exposición al clima y el mantenimiento. Bien instalados y con limpieza regular, brindan protección confiable contra el agua por muchos años."
       }
     }
   },
   "commercial": {
     "items": {
       "systems": {
-        "q": "¿Qué tipos de sistemas de techado comercial instalan y reemplazan?",
-        "a": "Trabajamos con una variedad de sistemas de techado comercial según el diseño de tu edificio, los requisitos de desempeño y tus metas a largo plazo. Durante la evaluación recomendamos la solución más adecuada para tu propiedad específica."
+        "q": "¿Qué sistemas de techado comercial instalan?",
+        "a": "Trabajamos con varios sistemas de techado comercial según el diseño de tu edificio, los requisitos de desempeño y tus metas a largo plazo. Durante la evaluación recomendamos la solución más adecuada para tu propiedad."
       },
       "disruption": {
-        "q": "¿El trabajo se puede completar sin interrumpir las operaciones del negocio?",
+        "q": "¿Pueden trabajar sin interrumpir mi negocio?",
         "a": "En muchos casos, sí. Planeamos cuidadosamente el cronograma y coordinamos el trabajo para minimizar la interrupción siempre que sea posible, manteniendo un entorno seguro para empleados, clientes y visitantes."
       },
       "assessment": {
-        "q": "¿Cómo determinan si un techo comercial necesita reparación o reemplazo?",
+        "q": "¿Mi techo comercial necesita reparación o reemplazo?",
         "a": "Nuestra inspección evalúa el estado general del techo, su edad, el daño existente, el desempeño del drenaje y la vida útil restante. Con base en esos hallazgos, recomendamos la solución más práctica y rentable."
       },
       "duration": {
-        "q": "¿Cuánto suele tardar un proyecto de techado comercial?",
-        "a": "Los tiempos varían según el tamaño del edificio, el sistema de techo, el clima y la complejidad del proyecto. Entregamos un cronograma detallado antes de empezar para que sepas qué esperar."
+        "q": "¿Cuánto tarda un proyecto de techado comercial?",
+        "a": "Los tiempos varían según el tamaño del edificio, el sistema de techo, el clima y la complejidad del proyecto. Entregamos un cronograma detallado antes de empezar, para que tú y tu equipo sepan qué esperar."
       },
       "managers": {
-        "q": "¿Pueden trabajar con administradores de propiedades y comunidades HOA?",
-        "a": "Sí. Coordinamos regularmente con administradores de propiedades, gerentes de instalaciones y representantes de HOA para ayudar a que los proyectos cumplan con los requisitos de horario, los estándares de la propiedad y las necesidades operativas."
+        "q": "¿Trabajan con administradores y comunidades HOA?",
+        "a": "Sí. Coordinamos regularmente con administradores de propiedades, gerentes de instalaciones y representantes de HOA, para que cada proyecto cumpla con los horarios, los estándares y las necesidades de la propiedad."
       },
-      "inspection": {
-        "q": "¿Realizan inspecciones del techo antes de recomendar una solución?",
-        "a": "Por supuesto. Cada proyecto comercial comienza con una inspección completa para identificar problemas existentes, evaluar el sistema de techo y determinar el mejor curso de acción."
+      "permits": {
+        "q": "¿Se encargan de los permisos del proyecto?",
+        "a": "Sí. Obtenemos los permisos que requiere tu proyecto y coordinamos las inspecciones de principio a fin, para que la obra cumpla con los códigos locales y tú sigas al frente de tu negocio sin ocuparte de trámites."
       },
       "warranty": {
         "q": "¿Su trabajo de techado comercial incluye garantía?",
@@ -297,64 +297,64 @@
   "residential": {
     "items": {
       "assessment": {
-        "q": "¿Cómo sé si mi techo necesita reemplazo en lugar de reparación?",
-        "a": "Nuestra inspección evalúa la edad del techo, su condición estructural, las filtraciones, los materiales faltantes y su desempeño general. Si una reparación sigue siendo una opción segura y rentable, la recomendaremos en lugar de un reemplazo."
+        "q": "¿Mi casa necesita un techo nuevo o una reparación?",
+        "a": "Evaluamos la edad del techo, su condición estructural, las filtraciones, los materiales faltantes y su desempeño general. Si una reparación sigue siendo una opción segura y rentable, la recomendamos en lugar de un reemplazo."
       },
       "materials": {
         "q": "¿Qué materiales de techado hay disponibles para mi casa?",
-        "a": "Instalamos tejas de asfalto, teja de barro y concreto, techos de metal y sistemas de techo plano. Te ayudaremos a elegir la mejor opción según el estilo de tu casa, tu presupuesto y el desempeño a largo plazo."
+        "a": "Instalamos tejas de asfalto, tejas de arcilla y concreto, techos metálicos y sistemas de techo plano. Te ayudamos a elegir la mejor opción según el estilo de tu casa, tu presupuesto y el desempeño a largo plazo."
       },
       "permits": {
-        "q": "¿Se encargan de los permisos y requisitos de código?",
-        "a": "Sí. Obtenemos los permisos requeridos y completamos tu proyecto conforme a los códigos de construcción locales vigentes y los requisitos de inspección."
+        "q": "¿Se encargan de los permisos y los códigos locales?",
+        "a": "Sí. Obtenemos los permisos requeridos, coordinamos las inspecciones y completamos tu proyecto conforme a los códigos de construcción locales vigentes, para que no tengas que ocuparte de los trámites por tu cuenta."
       },
-      "duration": {
-        "q": "¿Cuánto tarda un reemplazo de techo residencial?",
-        "a": "La mayoría de los reemplazos residenciales se completan en uno o dos días. Casas más grandes, materiales especiales y el clima pueden extender el cronograma."
+      "estimate": {
+        "q": "¿El estimado es gratis?",
+        "a": "Sí. La inspección y el estimado son gratis y sin compromiso. Después de revisar tu techo, te enviamos un estimado claro por escrito en 24 horas, con el trabajo recomendado y los materiales que incluye el proyecto."
       },
-      "weather": {
-        "q": "¿Qué pasa si llega mal clima durante la instalación?",
-        "a": "Nuestra cuadrilla vigila de cerca el clima y protege tu hogar durante todo el proyecto. Si es necesario, la instalación se pausa de forma segura hasta que mejoren las condiciones."
+      "financing": {
+        "q": "¿Ofrecen financiamiento para un techo nuevo?",
+        "a": "Sí. Ofrecemos opciones de financiamiento y pago flexibles, para que un techo nuevo se ajuste mejor a tu presupuesto. Nuestro equipo te explica los planes disponibles y te ayuda a compararlos antes de que decidas."
       },
       "property": {
         "q": "¿Protegerán mi propiedad durante el proyecto?",
-        "a": "Sí. Protegemos el jardín, hacemos limpieza diaria, usamos barrido magnético de clavos, retiramos todos los escombros y completamos un recorrido final antes de terminar."
+        "a": "Sí. Protegemos tu jardín, limpiamos todos los días, pasamos un barrido magnético para recoger los clavos y retiramos los escombros. Antes de terminar, recorremos la propiedad contigo para confirmar que todo esté bien."
       },
       "warranty": {
         "q": "¿Qué garantías incluye un techo nuevo?",
-        "a": "Cada proyecto incluye una garantía escrita de mano de obra junto con la garantía del fabricante sobre los materiales, brindándote protección y tranquilidad a largo plazo."
+        "a": "Cada techo nuevo incluye nuestra garantía escrita de mano de obra y la garantía del fabricante sobre los materiales. Juntas protegen tanto la instalación como los productos, para darte tranquilidad a largo plazo."
       }
     }
   },
   "metal": {
     "items": {
       "suitable": {
-        "q": "¿El techo metálico es una buena opción para casas en Florida?",
-        "a": "Sí. El techo metálico está diseñado para soportar el calor, la lluvia intensa y el clima severo de Florida, brindando durabilidad y protección a largo plazo."
+        "q": "¿El techo metálico es buena opción para casas en Florida?",
+        "a": "Sí. El techo metálico soporta muy bien el calor, la lluvia intensa y el clima severo de Florida. Resiste vientos fuertes cuando se fija correctamente y ofrece durabilidad a largo plazo con muy poco mantenimiento."
       },
       "lifespan": {
         "q": "¿Cuánto puede durar un techo metálico bien instalado?",
-        "a": "Un sistema de techo metálico bien instalado puede ofrecer décadas de desempeño con mínimo mantenimiento, comparado con muchos materiales de techado tradicionales."
+        "a": "Un techo metálico bien instalado puede durar décadas con mínimo mantenimiento, más que muchos materiales tradicionales. Su vida útil real depende del metal, el acabado, la instalación y la exposición al aire salino."
       },
       "efficiency": {
-        "q": "¿Instalar un techo metálico ayudará a mejorar la eficiencia energética de mi casa?",
-        "a": "Sí. El techo metálico ayuda a reflejar el calor solar y mejora el desempeño energético cuando se combina con aislamiento y ventilación adecuados."
+        "q": "¿Un techo metálico mejora la eficiencia energética?",
+        "a": "Puede hacerlo. El techo metálico refleja parte del calor del sol, lo que ayuda a mantener tu casa más fresca en verano. El resultado es mejor con buen aislamiento y con la ventilación que planeamos en cada proyecto."
       },
       "overlay": {
-        "q": "¿Se puede instalar un sistema de techo metálico sobre mi techo actual?",
-        "a": "Depende del estado del techo actual, los requisitos locales y el sistema elegido. Evaluamos tu propiedad y recomendamos el método de instalación correcto."
+        "q": "¿Se puede instalar metal sobre mi techo actual?",
+        "a": "Depende del estado de tu techo actual, los requisitos de construcción locales y el sistema metálico que elijas. Primero evaluamos tu propiedad y después recomendamos el método de instalación seguro y permitido."
       },
       "options": {
-        "q": "¿Qué estilos, acabados y colores de techo metálico hay disponibles?",
-        "a": "Ofrecemos distintos perfiles, acabados y colores de metal para combinar con el diseño de tu casa, brindando la durabilidad y el desempeño que esperas."
+        "q": "¿Qué estilos y colores de techo metálico ofrecen?",
+        "a": "Ofrecemos distintos perfiles, acabados y colores de metal que combinan con el diseño de tu casa. Durante la elección de paneles te ayudamos a comparar las opciones según tu estilo, tu presupuesto y tu zona."
       },
       "noise": {
-        "q": "¿La lluvia y las tormentas harán ruidoso un techo metálico dentro de mi casa?",
-        "a": "Con el underlayment, el aislamiento y los métodos de instalación adecuados, el techo metálico ofrece niveles de sonido cómodos durante la lluvia y el clima severo."
+        "q": "¿Un techo metálico hace ruido en la casa cuando llueve?",
+        "a": "No cuando está bien instalado. La membrana, el aislamiento y el método de instalación adecuados absorben gran parte del sonido, así que el nivel de ruido en tu casa se mantiene cómodo con lluvia o mal clima."
       },
       "warranty": {
-        "q": "¿Qué protección de garantía incluye un techo metálico nuevo?",
-        "a": "Tu sistema de techo metálico incluye la cobertura del fabricante aplicable junto con nuestra garantía escrita de mano de obra por la calidad de instalación."
+        "q": "¿Qué garantía incluye un techo metálico nuevo?",
+        "a": "Tu techo metálico incluye nuestra garantía escrita de mano de obra por la instalación, junto con la cobertura del fabricante que corresponda a los paneles y el acabado que elijas. Juntas protegen tu inversión."
       }
     }
   },
@@ -362,27 +362,27 @@
     "items": {
       "materials": {
         "q": "¿Cuál es la diferencia entre teja de concreto y de arcilla?",
-        "a": "Tanto la teja de concreto como la de arcilla ofrecen una durabilidad y resistencia al clima excepcionales. La teja de arcilla es conocida por su apariencia tradicional y retención del color, mientras que la de concreto ofrece gran resistencia, una amplia variedad de perfiles y excelente valor para casas de Florida."
+        "a": "Ambas son duraderas y resisten bien el clima. La de arcilla destaca por su aspecto tradicional y su color duradero, mientras que la de concreto ofrece gran resistencia, más variedad de perfiles y un excelente valor."
       },
       "hurricane": {
-        "q": "¿La teja es una buena opción para la temporada de huracanes de Florida?",
-        "a": "Sí. Los sistemas de teja bien instalados están diseñados para desempeñarse bien en el exigente clima de Florida. Usar los métodos de fijación, el underlayment y el tapajuntas correctos ayuda a mejorar la resistencia al viento y la protección a largo plazo."
+        "q": "¿La teja es buena opción para la temporada de huracanes?",
+        "a": "Sí. Los sistemas de teja bien instalados están diseñados para el exigente clima de Florida. Una fijación, una membrana y unos tapajuntas correctos mejoran la resistencia al viento y la protección a largo plazo."
       },
       "lifespan": {
         "q": "¿Cuánto dura normalmente un techo de teja bien instalado?",
-        "a": "La teja es uno de los sistemas de techado residencial más duraderos disponibles. La vida útil real depende de la calidad de la instalación, el underlayment, el mantenimiento y las condiciones ambientales, pero puede brindar protección confiable por décadas."
+        "a": "La teja es uno de los sistemas residenciales más duraderos y puede proteger tu hogar por décadas. Su vida útil real depende de la calidad de la instalación, la membrana, el mantenimiento y las condiciones del lugar."
       },
       "repair": {
-        "q": "¿Se pueden reemplazar tejas rotas o agrietadas de forma individual?",
+        "q": "¿Se pueden cambiar solo las tejas rotas o agrietadas?",
         "a": "Sí. A menudo se pueden reemplazar tejas dañadas individuales sin retirar todo el sistema de techo, siempre que el techo circundante esté en buen estado. Evaluamos el daño y recomendamos la solución de reparación más adecuada."
       },
       "underlayment": {
-        "q": "¿Un techo de teja requiere un sistema de underlayment especial?",
-        "a": "Sí. Como las tejas funcionan como la capa protectora exterior, un underlayment de alta calidad cumple un papel crítico para proteger tu hogar de la intrusión de agua. Instalamos sistemas de underlayment diseñados para el clima y los requisitos de Florida."
+        "q": "¿Un techo de teja requiere una membrana especial?",
+        "a": "Sí. Las tejas son la capa exterior, así que una membrana de alta calidad es clave para que el agua no entre a tu hogar. Instalamos membranas diseñadas para el clima de Florida y sus requisitos de construcción."
       },
       "value": {
-        "q": "¿Un techo de teja aumentará el valor y la apariencia de mi casa?",
-        "a": "Muchos dueños eligen la teja porque ofrece una apariencia arquitectónica distintiva, durabilidad excepcional y larga vida útil. Un techo de teja bien instalado puede mejorar significativamente el atractivo y el valor de la propiedad."
+        "q": "¿Un techo de teja aumentará el valor de mi casa?",
+        "a": "Puede hacerlo. La teja ofrece un aspecto distintivo, gran durabilidad y larga vida útil, por eso muchos dueños la eligen para mejorar la fachada. Una instalación profesional ayuda a respaldar el valor de la propiedad."
       },
       "warranty": {
         "q": "¿La instalación de teja incluye garantía de mano de obra?",
@@ -393,31 +393,31 @@
   "flat": {
     "items": {
       "buildings": {
-        "q": "¿Qué tipos de edificios son ideales para sistemas de techo plano?",
-        "a": "Los sistemas de techo plano se instalan comúnmente en edificios comerciales, casas modernas, garajes, ampliaciones y estructuras de baja pendiente. El sistema adecuado depende del diseño del edificio, los requisitos de drenaje y las metas de desempeño a largo plazo."
+        "q": "¿Qué edificios son ideales para un techo plano?",
+        "a": "Los techos planos son comunes en edificios comerciales, casas modernas, garajes, ampliaciones y estructuras de baja pendiente. El sistema adecuado depende del diseño, los requisitos de drenaje y tus metas a largo plazo."
       },
       "drainage": {
-        "q": "¿Cómo evitan los techos planos que el agua se acumule en la superficie?",
-        "a": "Aunque parecen nivelados, los techos planos se construyen con una ligera pendiente que dirige el agua hacia drenajes, escupidores o canaletas. Un buen diseño de drenaje y una instalación profesional son esenciales para evitar el agua estancada y prolongar la vida del techo."
+        "q": "¿Cómo evita un techo plano que se acumule agua?",
+        "a": "Aunque parecen nivelados, tienen una ligera pendiente que lleva el agua hacia drenajes, desagües laterales o canaletas. Un buen diseño y una instalación profesional evitan el agua estancada y prolongan la vida del techo."
       },
       "durability": {
-        "q": "¿Los sistemas de techo plano son lo bastante duraderos para el clima de Florida?",
-        "a": "Sí. Los sistemas de techo plano bien instalados están diseñados para resistir el sol intenso, la lluvia fuerte y el clima severo de Florida. Elegir el sistema adecuado y mantener un buen drenaje son clave para el desempeño a largo plazo."
+        "q": "¿Los techos planos resisten el clima de Florida?",
+        "a": "Sí. Los techos planos bien instalados están diseñados para resistir el sol intenso, la lluvia fuerte y el clima severo de Florida. Elegir el sistema adecuado y mantener un buen drenaje es la clave a largo plazo."
       },
       "lifespan": {
-        "q": "¿Cuánto dura normalmente un sistema de techo plano?",
-        "a": "La vida útil depende del sistema elegido, la calidad de la instalación, la exposición al clima y el mantenimiento regular. Las inspecciones de rutina y las reparaciones oportunas ayudan a maximizar el desempeño y la longevidad del techo."
+        "q": "¿Cuánto dura normalmente un techo plano?",
+        "a": "La vida útil depende del sistema elegido, la calidad de la instalación, la exposición al clima y el mantenimiento. Las inspecciones de rutina y las reparaciones a tiempo ayudan a que el techo dure y rinda al máximo."
       },
       "repair": {
-        "q": "¿Se puede reparar un techo plano con fugas sin reemplazar todo el sistema?",
-        "a": "En muchos casos, sí. Las fugas localizadas por tapajuntas, uniones o materiales dañados a menudo se pueden reparar. Una inspección profesional nos permite determinar si una reparación o un reemplazo completo es la solución más adecuada."
+        "q": "¿Se puede reparar un techo plano con fugas?",
+        "a": "En muchos casos, sí. Las fugas localizadas por tapajuntas, uniones o materiales dañados a menudo se pueden reparar. Una inspección profesional nos indica si conviene una reparación o un reemplazo completo."
       },
       "inspection": {
-        "q": "¿Con qué frecuencia debe inspeccionarse un techo plano profesionalmente?",
-        "a": "Recomendamos programar una inspección profesional al menos una vez al año y después de tormentas fuertes. Las inspecciones regulares ayudan a identificar problemas de drenaje, daño en la membrana y otras condiciones antes de que se vuelvan reparaciones costosas."
+        "q": "¿Cada cuánto debo inspeccionar un techo plano?",
+        "a": "Recomendamos una inspección profesional al menos una vez al año y después de tormentas fuertes. Así se detectan a tiempo problemas de drenaje, daños en la membrana y otros detalles que podrían volverse costosos."
       },
       "warranty": {
-        "q": "¿La instalación de techo plano incluye garantía de mano de obra?",
+        "q": "¿El techo plano incluye garantía de mano de obra?",
         "a": "Sí. Cada proyecto de techo plano incluye nuestra garantía escrita de mano de obra que cubre la calidad de la instalación, junto con la cobertura de garantía del fabricante aplicable para los materiales elegidos."
       }
     }
@@ -425,60 +425,60 @@
   "skylights": {
     "items": {
       "existing": {
-        "q": "¿Se puede instalar una claraboya en mi sistema de techo actual?",
-        "a": "Sí. En muchos casos se puede agregar una claraboya a un techo existente sin necesidad de un reemplazo completo. Evaluamos la estructura, la pendiente, el enmarcado y el material del techo para determinar el método de instalación más seguro y efectivo."
+        "q": "¿Se puede instalar un tragaluz en mi techo actual?",
+        "a": "Sí. En muchos casos se puede agregar un tragaluz sin reemplazar todo el techo. Evaluamos la estructura, la pendiente, el enmarcado y el material para definir el método de instalación más seguro y efectivo."
       },
       "leak": {
-        "q": "¿Una claraboya instalada profesionalmente tendrá filtraciones con el tiempo?",
-        "a": "Una claraboya bien instalada debe ofrecer un desempeño confiable a largo plazo sin filtraciones. El tapajuntas correcto, el sellado impermeable y los métodos de instalación aprobados por el fabricante son esenciales para proteger tu hogar de la intrusión de agua."
+        "q": "¿Un tragaluz tendrá filtraciones con el tiempo?",
+        "a": "No debería si está bien instalado. Los tapajuntas correctos, el sellado impermeable y los métodos aprobados por el fabricante son esenciales para que el agua no entre y tu hogar quede protegido por años."
       },
       "types": {
-        "q": "¿Qué opciones de claraboya hay disponibles para mi casa?",
-        "a": "Instalamos varios estilos de claraboyas, incluyendo modelos fijos y ventilados, para combinar con el diseño de tu casa y tus necesidades de iluminación. Durante la consulta te ayudamos a elegir el tamaño, la ubicación y las características adecuadas para tu espacio."
+        "q": "¿Qué opciones de tragaluz hay para mi casa?",
+        "a": "Instalamos modelos fijos y ventilados que combinan con el diseño de tu casa y tus necesidades de luz. Durante la consulta te ayudamos a elegir el tamaño, la ubicación y las características adecuadas para tu espacio."
       },
       "duration": {
-        "q": "¿Cuánto tarda una instalación típica de claraboya?",
-        "a": "La mayoría de las instalaciones residenciales se completan en un solo día. El tiempo exacto depende del acceso al techo, las modificaciones estructurales, el modelo de claraboya elegido y la complejidad de la instalación."
+        "q": "¿Cuánto tarda la instalación de un tragaluz?",
+        "a": "La mayoría de las instalaciones residenciales se completan en un solo día. El tiempo exacto depende del acceso al techo, las modificaciones estructurales, el modelo de tragaluz elegido y la complejidad del trabajo."
       },
       "efficiency": {
-        "q": "¿Instalar una claraboya mejorará la eficiencia energética de mi casa?",
-        "a": "Las claraboyas modernas dejan entrar más luz natural a tu hogar, reduciendo la necesidad de luz artificial durante el día. Las opciones de vidriado energéticamente eficientes también ayudan a mejorar el confort interior al reducir la transferencia de calor no deseada."
+        "q": "¿Un tragaluz mejora la eficiencia energética?",
+        "a": "Puede hacerlo. Los tragaluces modernos dejan entrar luz natural y reducen el uso de luz artificial durante el día. Los vidrios eficientes también mejoran el confort al reducir el calor que pasa por el cristal."
       },
       "replace": {
-        "q": "¿Pueden reemplazar una claraboya vieja o con filtraciones por una nueva?",
-        "a": "Sí. Retiramos claraboyas viejas o con filtraciones y las reemplazamos por unidades modernas con sistemas de tapajuntas actualizados y sellado impermeable. Esto ayuda a restaurar una protección confiable mientras mejora la apariencia y la iluminación natural."
+        "q": "¿Pueden cambiar un tragaluz viejo o con fugas?",
+        "a": "Sí. Retiramos tragaluces viejos o con filtraciones y los reemplazamos por unidades modernas, con tapajuntas actualizados y sellado impermeable. Así recuperas la protección y mejoras la apariencia y la luz natural."
       },
       "warranty": {
-        "q": "¿Mi instalación de claraboya incluye garantía de mano de obra?",
-        "a": "Sí. Cada instalación de claraboya incluye nuestra garantía escrita de mano de obra que cubre la calidad de la instalación. La unidad de claraboya también está respaldada por la garantía del fabricante correspondiente al producto elegido."
+        "q": "¿La instalación del tragaluz incluye garantía?",
+        "a": "Sí. Cada instalación incluye nuestra garantía escrita de mano de obra sobre la calidad del trabajo. El tragaluz también está respaldado por la garantía del fabricante que corresponda al producto que elijas."
       }
     }
   },
   "solar": {
     "items": {
       "replace": {
-        "q": "¿Debo reemplazar mi techo antes de instalar paneles solares?",
-        "a": "Si tu techo está cerca del final de su vida útil, reemplazarlo antes de instalar los paneles solares suele ser la opción más práctica. Esto ayuda a evitar el costo de retirar y reinstalar los paneles cuando el techo finalmente necesite reemplazo."
+        "q": "¿Debo cambiar mi techo antes de instalar paneles?",
+        "a": "Si tu techo está cerca del final de su vida útil, reemplazarlo antes de instalar los paneles suele ser lo más práctico. Así evitas el costo de retirarlos y volver a instalarlos cuando el techo necesite un reemplazo."
       },
       "compatibility": {
-        "q": "¿Se pueden instalar paneles solares en cualquier tipo de techo?",
-        "a": "La mayoría de los techos residenciales pueden soportar paneles solares, pero el estado, la edad, la integridad estructural y la vida útil restante del techo deben evaluarse antes de la instalación para asegurar un buen desempeño a largo plazo."
+        "q": "¿Se pueden instalar paneles en cualquier tipo de techo?",
+        "a": "La mayoría de los techos residenciales pueden soportar paneles solares. Antes de instalarlos conviene evaluar el estado, la edad, la estructura y la vida útil restante del techo para asegurar un buen desempeño."
       },
       "readiness": {
-        "q": "¿Cómo determinan si mi techo está listo para solar?",
-        "a": "Inspeccionamos los materiales, el tapajuntas, el estado estructural y la vida útil restante. Si se recomiendan reparaciones o mejoras, completamos ese trabajo antes de la instalación solar para ofrecer un sistema de techo confiable."
+        "q": "¿Cómo saben si mi techo está listo para paneles?",
+        "a": "Inspeccionamos los materiales, los tapajuntas, el estado estructural y la vida útil restante. Si recomendamos reparaciones o mejoras, completamos ese trabajo antes de la instalación solar para darte un techo confiable."
       },
       "damage": {
-        "q": "¿Instalar paneles solares dañará mi techo?",
-        "a": "Cuando se instalan correctamente sobre un techo bien preparado, los paneles solares no deberían dañar el sistema de techo. El tapajuntas adecuado y los métodos de instalación profesionales ayudan a proteger contra la intrusión de agua en los puntos de anclaje."
+        "q": "¿Los paneles solares dañarán mi techo?",
+        "a": "No deberían si se instalan correctamente sobre un techo bien preparado. Unos tapajuntas adecuados y una instalación profesional ayudan a proteger contra la entrada de agua en los puntos de anclaje de los paneles."
       },
-      "repair": {
-        "q": "¿Pueden reparar mi techo antes de que empiece mi contratista solar?",
-        "a": "Sí. Podemos completar las reparaciones o el reemplazo necesarios antes de tu instalación solar, ayudando a asegurar que el techo esté listo para un buen desempeño a largo plazo una vez que se instalen los paneles."
+      "panels": {
+        "q": "¿Ustedes también instalan los paneles solares?",
+        "a": "No. Nos encargamos del techo, no de los paneles. Lo inspeccionamos, hacemos las reparaciones, mejoramos los tapajuntas y preparamos los puntos de montaje, para que tu contratista solar instale sobre una base firme."
       },
       "coordination": {
         "q": "¿Coordinan con mi empresa de instalación solar?",
-        "a": "Sí. Podemos coordinar el trabajo de techo con tu contratista solar para ayudar a agilizar el proceso de instalación y reducir demoras innecesarias entre ambas fases del proyecto."
+        "a": "Sí. Podemos coordinar el trabajo de techo con tu contratista solar, acordando las fechas y la preparación que necesita el techo, para agilizar la instalación y evitar demoras entre ambas fases del proyecto."
       },
       "warranty": {
         "q": "¿El trabajo de techo incluye garantía de mano de obra?",

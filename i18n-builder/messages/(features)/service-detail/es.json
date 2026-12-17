@@ -21,7 +21,7 @@
     },
     "metal": {
       "titleLead": "Techados Metálicos",
-      "titleAccent": "Firme Por Décadas",
+      "titleAccent": "Firmes Por Décadas",
       "intro": "El techo metálico ofrece durabilidad, eficiencia energética y apariencia moderna, con instalación experta pensada para el clima de Florida.",
       "included": [
         "Inspección completa",
@@ -37,7 +37,7 @@
     "tile": {
       "titleLead": "Cubiertas De Tejas",
       "titleAccent": "Clásicas Y Firmes",
-      "intro": "Techado de teja que une sistemas premium de concreto y barro con instalación experta para durabilidad, resistencia y belleza.",
+      "intro": "Techado de teja que une sistemas premium de concreto y arcilla con instalación experta para durabilidad, resistencia y belleza.",
       "included": [
         "Inspección completa",
         "Concreto o arcilla",
@@ -80,7 +80,7 @@
       "ideal": ["Canaletas dañadas", "Manchas en bordes", "Canaletas viejas", "Daño por tormenta"]
     },
     "replacement": {
-      "titleLead": "Reemplazo De Techos",
+      "titleLead": "Reemplaza Tu Techo",
       "titleAccent": "Con Garantía Total",
       "intro": "Reemplazo completo de techo con retiro total, impermeabilización nueva y materiales premium, instalado por nuestro equipo con garantías sólidas.",
       "included": [
@@ -112,7 +112,7 @@
     "skylights": {
       "titleLead": "Montaje De Tragaluz",
       "titleAccent": "Para Más Claridad",
-      "intro": "Claraboyas instaladas profesionalmente que traen luz natural a tu hogar manteniendo un techo hermético, con tapajuntas y sellado adecuados.",
+      "intro": "Tragaluces instalados profesionalmente que traen luz natural a tu hogar manteniendo un techo hermético, con tapajuntas y sellado adecuados.",
       "included": [
         "Evaluación del lugar",
         "Diseño de ubicación",
