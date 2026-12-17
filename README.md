@@ -15,8 +15,8 @@ The coding conventions Claude follows in this repo are documented in
   (`@theme`, `@theme inline`, `@layer base`, `@utility`, `@custom-variant`).
 - **next-intl v4** — locale routing (`localePrefix: "as-needed"`), server/client
   translations, message keys type-checked via [`src/global.d.ts`](src/global.d.ts).
-- **Lenis** — smooth wheel, trackpad and touch scrolling (`useSmoothScroll`, off under
-  reduced motion).
+- **Own smooth scroll** — wheel, trackpad and touch, with a ceiling on the touch fling
+  (`useSmoothScroll`, no package, off under reduced motion).
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
   (Plus Jakarta Sans + Inter), **next/image** (WebP sources, served as AVIF with a WebP
   fallback), **clsx** for class composition.
@@ -98,7 +98,7 @@ src/
     global-not-found.tsx         # 404 for unmatched urls (experimental.globalNotFound)
     global-error.tsx             # root error boundary: its own html, fonts and copy
     apple-icon.png               # iOS home-screen icon (180px, the logo on #1a2126)
-    SmoothScroll.tsx             # mounts the Lenis smooth scroll
+    SmoothScroll.tsx             # mounts the page's smooth scroll
     globals.css                  # design tokens + base layer + custom utilities
     styles/fonts.ts              # font definitions, shared by the root layout and the global 404
     styles/og-fonts/             # Jakarta + Inter as ttf (and their OFL) for the share card
