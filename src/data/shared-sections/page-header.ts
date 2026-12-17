@@ -55,7 +55,7 @@ export const pageHeaderData = {
     /* per variant: the catalog pitch everywhere, an advice pitch on the shop heroes */
     bannerKey: { default: "showcase.banner", shop: "showcase.bannerShop" },
     /* route-aware CTA: the shop hero funnels to contact, every other hero to the shop */
-    shopCta: { key: "action.shopNow", href: "/shop" },
+    shopCta: { key: "action.viewStore", href: "/shop" },
     contactCta: { key: "action.getQuote", href: "#contact" },
   },
   /* social proof: avatars + rating label by key + the count it names (from site) */

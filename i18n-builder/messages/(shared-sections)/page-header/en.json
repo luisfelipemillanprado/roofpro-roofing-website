@@ -56,7 +56,7 @@
     "viewProjects": "View Our Projects",
     "viewShop": "Browse The Shop",
     "viewWork": "View Our Work",
-    "shopNow": "Shop Now",
+    "viewStore": "View Shop",
     "getQuote": "Get A Quote"
   },
   "showcase": {
@@ -92,7 +92,7 @@
     },
     "banner": {
       "title": "Roofing Materials",
-      "description": "Stocked and ready to go."
+      "description": "Top brands for your roof."
     },
     "bannerShop": {
       "title": "Need Help Choosing?",

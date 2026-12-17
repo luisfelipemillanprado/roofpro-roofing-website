@@ -17,8 +17,8 @@ export const FloatingContact = async () => {
   }));
 
   return (
-    <div className="fixed right-5 bottom-5 z-overlay animate-float-y">
+    <aside aria-label={t("label")} className="fixed right-5 bottom-5 z-overlay animate-float-y">
       <FloatingActions actions={actionItems} />
-    </div>
+    </aside>
   );
 };
