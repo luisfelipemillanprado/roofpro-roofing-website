@@ -12,7 +12,6 @@ import { ServicePanel } from "@/features/service-detail/components/molecules/Ser
 import { ServicePoints } from "@/features/service-detail/components/molecules/ServicePoints";
 import { aboutData } from "@/data/shared-sections/about";
 import { testimonialsData } from "@/data/shared-sections/testimonials";
-import { googleRatingData } from "@/data/shared-sections/google-rating";
 import { servicesData } from "@/data/shared-sections/services";
 import { serviceDetailData } from "@/data/features/service-detail";
 import type { ServiceOverviewProps } from "@/features/service-detail/types";
@@ -21,7 +20,6 @@ import type { ServiceOverviewProps } from "@/features/service-detail/types";
 const { years, call } = aboutData;
 /* the reviews badge borrowed from testimonials */
 const { badge } = testimonialsData;
-const { logo } = googleRatingData;
 const { ctaHref } = serviceDetailData;
 
 /* one service: the shared section header over a bento of its photo, what it includes, what to expect and who it suits */
@@ -48,7 +46,11 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
             accent={t(`items.${item.key}.titleAccent`)}
             description={t(`items.${item.key}.intro`)}
             badge={
-              <RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${tt(badge.key)}`} />
+              <RatingBadge
+                mark={badge.mark}
+                score={badge.score}
+                caption={`${badge.count} ${tt(badge.key)}`}
+              />
             }
           >
             <Button href={ctaHref.href} variant="secondary" pulse>

@@ -9,7 +9,8 @@
     "kit": "Complete Kit",
     "canister": "TPO Canister",
     "foot": "Linear Foot",
-    "pack": "Panel Pack"
+    "pack": "Panel Pack",
+    "fourPack": "Pack Of Four"
   },
   "availability": {
     "in-stock": "In Stock",
@@ -217,7 +218,6 @@
     "polymerAsphalt": "Polymer modified asphalt",
     "laminated": "Laminated architectural shingle",
     "starter": "Starter shingle",
-    "notPublished": "Not published",
     "windStandard": "110 mph, or 130 mph with special installation",
     "galvanizedSteel": "Galvanized steel",
     "ribbedPanel": "Ribbed roof panel",
@@ -498,12 +498,21 @@
     "years": "{n, plural, one {# year} other {# years}}",
     "months": "{n, plural, one {# month} other {# months}}",
     "peel40chalk30": "40 yr peel, 30 yr chalk",
-    "pass": "Pass"
+    "pass": "Pass",
+    "polypropylene": "Polypropylene",
+    "hotOrCold": "Hot asphalt or cold adhesive",
+    "lowVocContact": "Low VOC contact adhesive and primer",
+    "fortyPoundCylinder": "40 lb cylinder, 30 lb fill",
+    "cylinderAbove70": "Cylinder above 70°F to spray",
+    "sprayGun": "Spray gun and hose",
+    "epdmTpo": "EPDM and TPO membrane",
+    "triGround": "Three cutting surfaces",
+    "outsideClosure": "Outside closure"
   },
   "items": {
     "timberline-hdz-charcoal": {
       "title": "GAF Timberline HDZ Charcoal Shingles",
-      "cardTitle": "Timberline Charcoal",
+      "cardTitle": "Timberline HDZ Charcoal",
       "titleLead": "GAF Timberline HDZ",
       "titleAccent": "Charcoal Shingles",
       "description": "Architectural laminate shingles in deep charcoal, featuring LayerLock technology that considerably widens the nailing zone for a faster, surer fastening.",
@@ -533,7 +542,7 @@
     },
     "timberline-hdz-pewter-gray": {
       "title": "GAF Timberline HDZ Pewter Gray",
-      "cardTitle": "Timberline Pewter Gray",
+      "cardTitle": "Timberline HDZ Pewter Gray",
       "titleLead": "GAF Timberline HDZ",
       "titleAccent": "Pewter Gray",
       "description": "Architectural laminate shingles in soft pewter gray, engineered for exceptional wind resistance and weathering performance across any pitched residential roof.",
@@ -563,7 +572,7 @@
     },
     "timberline-hdz-barkwood": {
       "title": "GAF Timberline HDZ Barkwood",
-      "cardTitle": "Timberline Barkwood",
+      "cardTitle": "Timberline HDZ Barkwood",
       "titleLead": "GAF Timberline HDZ",
       "titleAccent": "Barkwood",
       "description": "Architectural laminate shingles in warm barkwood, reproducing the shadow depth of natural wood shakes without their considerable ongoing maintenance burden.",
@@ -593,7 +602,7 @@
     },
     "timberline-hdz-hunter-green": {
       "title": "GAF Timberline HDZ Hunter Green",
-      "cardTitle": "Timberline Hunter",
+      "cardTitle": "Timberline HDZ Hunter Green",
       "titleLead": "GAF Timberline HDZ",
       "titleAccent": "Hunter Green",
       "description": "Architectural laminate shingles in rich hunter green, a distinctive roof color settling naturally into wooded lots and heavily shaded settings.",
@@ -623,7 +632,7 @@
     },
     "timberline-hdz-shakewood": {
       "title": "GAF Timberline HDZ Shakewood",
-      "cardTitle": "Timberline Shakewood",
+      "cardTitle": "Timberline HDZ Shakewood",
       "titleLead": "GAF Timberline HDZ",
       "titleAccent": "Shakewood",
       "description": "Architectural laminate shingles in light shakewood, a sandy blend that brightens any roofline without visually overwhelming the walls positioned beneath.",
@@ -651,7 +660,7 @@
         ]
       }
     },
-    "brakki-10pc": {
+    "brakki-ribbed-gray-10pc": {
       "title": "Ribbed Steel Panels Gray 10 Pack",
       "cardTitle": "Gray Ribbed 10 Pack",
       "titleLead": "Ribbed Steel Panels",
@@ -661,7 +670,7 @@
         "Brakki sells these panels as a ready to fit pack rather than as a factory run cut to your roof, so a small building arrives complete in one delivery. The sheets are ribbed galvanized steel in gray, each one measuring 61.02 x 17.72 in (1,550 x 450 mm), and ten come in the box. Grooved side edges interlock, which keeps the seam tight and makes the sheets quicker to line up on a frame. Nothing has to be cut or formed on site at all.",
         "The ten piece pack covers 75.3 sq ft in total, which is the gross sheet area rather than the net area once the sheets overlap, so allow for the side and end laps when you work out how many packs a roof needs. Steel thickness is 0.01 in (0.25 mm). Fifty screws ship in the box, five per sheet, along with a pair of gloves for handling the cut edges safely. Brakki offers the same profile in a ten piece pack when the job is bigger.",
         "Brakki lists the panels for garages, chicken coops, sheds, stables and patio covers, which is the work a light gauge sheet is meant for. They fasten straight through the flat of the profile into timber or steel purlins using the screws supplied. Lay each sheet so it laps the groove of the one before it, work from the eave upward, and keep the laps turned away from the prevailing wind. A cordless driver with a hex socket is the only tool needed.",
-        "Galvanizing is what carries the corrosion resistance here, and Brakki rates the finish as UV resistant and colorfast so the gray holds up in full sun. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. No warranty term, wind rating or fire classification is published for the pack, so treat it as accessory grade. Check local code before putting it over habitable space."
+        "Galvanizing is what carries the corrosion resistance here, and Brakki rates the finish as UV resistant and colorfast so the gray holds up in full sun. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. Roofpro covers the pack for one year, and it is sold as accessory grade material. Check local code before putting it over habitable space."
       ],
       "features": {
         "install": [
@@ -672,18 +681,18 @@
           "Allow for side and end laps: the stated coverage is gross sheet area"
         ],
         "coverage": [
-          "No warranty term is published by Brakki for this pack",
+          "One year of Roofpro cover on the pack",
           "Galvanized coating carries the corrosion resistance",
           "Finish is rated UV resistant and colorfast",
-          "No wind uplift rating is published",
-          "No fire classification is published",
+          "Sized for sheds, carports, coops and other light outbuildings",
+          "Every panel is fixed with the screws supplied in the box",
           "Light gauge at 0.01 in: intended for outbuildings, not a dwelling roof"
         ]
       }
     },
     "decra-stone-tiles": {
       "title": "DECRA Stone Coated Steel Roof Tile",
-      "cardTitle": "DECRA Stone Coated",
+      "cardTitle": "DECRA Stone Coated Tile",
       "titleLead": "DECRA Stone Coated",
       "titleAccent": "Steel Roof Tile",
       "about": [
@@ -711,35 +720,35 @@
       },
       "description": "Stone coated steel roofing tiles, twenty individual panels per square, warranted against sustained winds reaching one hundred twenty miles hourly."
     },
-    "isopan-isodomus-panel": {
-      "title": "Isopan Isodomus Panel Insulated Sandwich",
-      "cardTitle": "Isopan Isodomus Panel",
-      "titleLead": "Isopan Isodomus Panel",
-      "titleAccent": "Insulated Sandwich",
+    "fabral-5-rib-galvanized": {
+      "title": "Fabral 5 Rib Galvanized Steel Roof Panel",
+      "cardTitle": "Fabral 5 Rib Panel",
+      "titleLead": "Fabral 5 Rib",
+      "titleAccent": "Galvanized Panel",
+      "description": "Ribbed galvanized steel roof panel, twelve feet long and three feet wide, for barns, sheds, carports and other agricultural buildings.",
       "about": [
-        "Isodomus is an insulated sandwich panel from Isopan that arrives as a finished roof in one piece: a pressed steel outer sheet in a barrel tile shape, a rigid polyurethane core and a second steel sheet on the inside. One panel replaces tile, batten and insulation at once, which is why it turns up on rural and public buildings where a tiled look is required but the structure is light. Isopan makes the range in Italy in colors that imitate traditional tile.",
-        "The useful covering width is 1,000 mm and the tile pattern repeats on a 350 mm module with a profile height of 50 mm. The outer sheet is 0.5 mm steel and the inner sheet 0.4 mm, with a 0.6 mm aluminium outer face offered as an alternative. Core thicknesses start at 30 mm and rise from there, and working length is held to a tolerance of plus or minus 2 mm under EN 14509. Catalogue weight tables are given separately for steel and mono faced versions.",
-        "Fixing is the penetrating type, driven through the panel with exposed caps, and the number and position of the fasteners has to be worked out from the loads on the roof rather than taken as a fixed pattern. Minimum slope is seven percent. Published load tables run from a 1,050 mm span up to 3,500 mm, so the purlin spacing follows the core thickness chosen. Counter battens are not part of the system, so drainage is handled by the panel profile itself.",
-        "Thermal transmittance runs from 0.55 W/m2K on the thinnest core down to 0.19 W/m2K on the thickest, calculated to EN ISO 6946 and declared under UNI EN 14509:2007. The panel is light enough to help on seismic loads and fast enough to close a roof in a day, which is where most of its value sits on a refurbishment job. Isopan also lists a Classic version of the same panel with a different tile step running across its visible face."
+        "The Fabral 5 Rib is the plain exposed fastener panel that farm stores and lumber yards across the United States keep in the rack. Each sheet is 12 ft long and covers 36 in of width once lapped, with five ribs 3/4 in high pressed across that width. It is the panel that goes on a pole barn, a machine shed, a carport or a lean to, where the roof has to be quick and economical to put up.",
+        "The steel is 29 gauge, grade 80 full hard, about 0.015 in thick, and each 12 ft sheet weighs around 25 lb, light enough for one person to carry up a ladder. Full hard steel is what lets a thin sheet span between purlins without sagging, because the stiffness comes from the grade and the rib shape rather than from extra thickness. The finish is plain galvanized, with no paint to chalk or fade.",
+        "Fabral recommends it for roofs of 3:12 or steeper. Below that slope water moves too slowly across the laps of an exposed fastener panel, and the side laps and screw holes start to take water instead of shedding it. On a steeper roof the ribs carry the water straight down to the eave, and the laps stay on the dry side of the flow.",
+        "Sheets are fastened through the flat with gasketed metal roofing screws into purlins or solid decking, and each sheet laps one rib over the one beside it. Lowe's lists no manufacturer warranty for the plain galvanized panel, so Roofpro covers each panel for one year. For a house roof, a standing seam panel or a painted panel with a paint warranty is the better choice."
       ],
       "features": {
         "install": [
-          "Penetrating fixing driven through the panel with exposed caps",
-          "Fastener count and position worked out from the roof loads, not fixed",
-          "Minimum slope of seven percent",
-          "Purlin spacing follows the load tables, from 1,050 mm to 3,500 mm",
-          "One panel replaces tile, batten and insulation in a single pass"
+          "Use it on roofs of 3:12 or steeper, as Fabral recommends",
+          "Lap each sheet one rib over the next, working away from the prevailing wind",
+          "Fasten through the flat with gasketed metal roofing screws into purlins or decking",
+          "Drive screws snug so the washer seals without crushing it out of shape",
+          "Sweep off metal shavings the same day so they do not rust on the surface"
         ],
         "coverage": [
-          "Declared under UNI EN 14509:2007 with EN ISO 6946 thermal calculation",
-          "Working length tolerance of plus or minus 2 mm under EN 14509",
-          "Thermal transmittance from 0.55 down to 0.19 W/m2K by core thickness",
-          "Outer sheet 0.5 mm steel, inner sheet 0.4 mm steel",
-          "Aluminium outer face of 0.6 mm offered as an alternative",
-          "No warranty term is published in the general catalogue"
+          "Each sheet is 12 ft long and covers 36 in once lapped",
+          "Five ribs 3/4 in high across the width of the sheet",
+          "Grade 80 full hard steel in 29 gauge, about 0.015 in thick",
+          "Around 25 lb per sheet, light enough to carry up a ladder",
+          "Plain galvanized finish with no paint to chalk or fade",
+          "One year of Roofpro cover on each panel"
         ]
-      },
-      "description": "Insulated sandwich panel combining a pressed tile facing with polyurethane core, measuring one meter wide in thicknesses reaching eighty millimeters."
+      }
     },
     "certainteed-roofrunner": {
       "title": "RoofRunner Synthetic Underlayment",
@@ -771,33 +780,33 @@
         ]
       }
     },
-    "protect-a1": {
-      "title": "Protect A1 Type HR Roofing Underlay",
-      "cardTitle": "Protect A1 Type HR",
-      "titleLead": "Protect A1 Type HR",
-      "titleAccent": "Roofing Underlay",
-      "description": "Vapour impermeable underlay keeping the roof airtight and watertight beneath tiles, supplied in generous rolls reaching forty five metres long.",
+    "gaf-deck-armor": {
+      "title": "GAF Deck Armor Breathable Underlayment",
+      "cardTitle": "Deck Armor Underlayment",
+      "titleLead": "GAF Deck Armor",
+      "titleAccent": "Breathable Underlayment",
+      "description": "Breathable synthetic roof deck protection that lets trapped moisture escape upward while shedding water, in one thousand square foot rolls.",
       "about": [
-        "Protect A1 is a Type HR impermeable roof underlay produced in the United Kingdom. A polypropylene non woven layer is coated on one face with a continuous film of polypropylene and polyethylene blend, and the sheet is black top and bottom with print on the upper face as installed. It is UKCA and CE marked, independently approved by BM TRADA and carries a Q Mark certification. It was developed to get past the drawbacks of Type 1F and 5U felts.",
-        "Mass is 145 g per square metre at a thickness of 0.6 mm, and it comes as 1 m by 45 m or 1.5 m by 30 m rolls. Water vapour transmission resistance is 112 MNs per gram, an Sd of 22 m, to BS EN ISO 12572, which satisfies the permeability that BM TRADA and the NHBC recommend. It stays flexible at low temperature and resists tearing at the nails. Thickness and mass are held across both roll formats. It also resists damage from handling on site.",
-        "Wind uplift use is unrestricted across the United Kingdom and Ireland, Zones 1 to 5, under BS 5534:2018, and at a batten gauge of 345 mm or less the sheet resists 1,732 Pa of wind pressure. Nail tear strength is 230 N along the roll and 234 N across it to BS EN 12310-1, while tensile strength reaches 287 N and 274 N to BS EN 12311-1. Both figures are measured with the modifications named in the standards. It is a secondary layer, never the roof itself.",
-        "Because it is a high resistance underlay, extra ventilation is required to BS 5250: a warm roof wants 25,000 mm² per metre at the eaves and 5,000 at the ridge, and a cold roof 10,000 at the eaves and 5,000 at the ridge behind a well sealed ceiling. Resistance to water penetration to BS EN 1928 with modifications is a pass at Class W1. A separate vapour control layer goes on the warm side of the insulation. Dust ingress is held back as well."
+        "Deck Armor is GAF's premium breathable roof deck protection, the layer that goes over the plywood or OSB before the shingles. Most synthetic underlayments are close to vapor tight, around 0.05 perms, so any moisture already in the deck or rising from the attic has nowhere to go. Deck Armor is rated at 16 perms, more breathable than the 5 to 6 perms of #15 or #30 felt, so that moisture can work its way out through the roof instead of condensing under it.",
+        "A full roll is 48 in wide by 250 ft long and covers 10 squares, 1,000 sq ft before laps, at a weight of about 43 lb. The sheet is UV stabilized polypropylene and GAF rates it to sit exposed for up to 180 days, which covers a long gap between dry in and shingles. The surface is built for grip, so a crew can walk it on a pitched deck.",
+        "GAF is direct about one point: Deck Armor is water resistant, not waterproof. It sheds water while the roof is open, but it does not replace an ice and water barrier at eaves, valleys and penetrations, where a self adhered membrane still belongs. It is fastened with plastic cap nails or with caps and staples, never with bare staples that tear out in wind.",
+        "It counts as a qualifying accessory toward the GAF system warranties, such as System Plus, Silver Pledge and Golden Pledge, when it is installed with the other GAF components those warranties require. On its own it carries no separate GAF warranty, so Roofpro covers each roll for one year. In a humid climate a breathable layer is a sensible upgrade on any vented attic."
       ],
       "features": {
         "install": [
-          "Lay it to BS 5534, BS 8000 Part 6 and the maker's own instructions on any pitched roof, new build or existing",
-          "Keep the batten gauge at 345 mm or less to hold the published 1,732 Pa of wind uplift resistance",
-          "Over rigid sarking, place counter battens of at least 12 mm and limit the drape of the sheet to 10 mm",
-          "Where it is laid straight onto sarking, add counter battens and tiling battens above to avoid trapping moisture",
-          "In a warm roof, add a separate vapour control layer on the warm side of the insulation"
+          "Lay it over clean plywood or OSB, starting at the eave and working up the slope",
+          "Fasten with plastic cap nails or caps and staples, never with bare staples",
+          "Lap the courses as printed on the sheet so water always runs over each joint",
+          "Keep an ice and water membrane at eaves, valleys and penetrations",
+          "Cover it with shingles within 180 days, the exposure GAF allows"
         ],
         "coverage": [
-          "A 1 m by 45 m roll covers 45 m² and a 1.5 m by 30 m roll covers the same",
-          "Unrestricted wind uplift use across all five UK and Ireland exposure zones",
-          "Works as the secondary weather resisting layer against wind driven rain and snow",
-          "Also holds back tile uplift and the dust that gets through a tiled covering",
-          "Warm roofs need 25,000 mm² per metre of ventilation at eaves, 5,000 at the ridge",
-          "Cold roofs need 10,000 mm² per metre at eaves and 5,000 at the ridge"
+          "A 48 in by 250 ft roll covers 10 squares, 1,000 sq ft before laps",
+          "Rated at 16 perms, far more breathable than standard synthetics",
+          "UV stabilized polypropylene rated for up to 180 days exposed",
+          "About 43 lb per full roll",
+          "Counts toward the GAF System Plus, Silver Pledge and Golden Pledge warranties",
+          "One year of Roofpro cover on each roll"
         ]
       }
     },
@@ -811,7 +820,7 @@
         "Exoperm Mono 150 from Partel is a three ply sarking membrane whose middle layer is monolithic rather than microporous, so vapour crosses it by molecular diffusion instead of through pores that dirt or surfactants could block. It works as sarking, as a roof underlay and as a windtight barrier, on pitched roofs and on timber frame walls alike. The three plies are laminated so the functional layer sits protected between two covers.",
         "One roll is 1.5 m by 50 m and covers 75 m², which is 807 sq ft, at a mass of 150 g per square metre measured to EN 1849-2. The vapour diffusion resistance is an Sd of just 0.07 m to EN ISO 12572 method C, among the most open figures published for a roofing membrane, while air permeance stays below 0.001 cubic metres per square metre hour. Partel measures both figures on the finished membrane rather than on the functional layer alone.",
         "Water resistance is Class W1 to EN 1928, and Partel publishes that class as holding both before and after artificial ageing, which is the part that matters over a long build programme. Tensile strength is 255 N in the machine direction and 145 N across it per 50 mm to EN 12311-1, and nail tear resistance is 130 N and 160 N to EN 12310-1. Both strengths are quoted per 50 mm of width, the convention in the European standards.",
-        "The membrane holds its properties from 40 degrees below zero up to 80 degrees Celsius. Partel rates ultraviolet exposure at six months on a wall and four months on a roof, so it can sit open through a winter if the cladding slips. Partel does not publish a reaction to fire class or a wind uplift figure for this membrane. The membrane is listed for pitched roofs and for timber frame walls, and Partel supplies it through its own USA arm."
+        "The membrane holds its properties from 40 degrees below zero up to 80 degrees Celsius. Partel rates ultraviolet exposure at six months on a wall and four months on a roof, so it can sit open through a winter if the cladding slips. The membrane is listed for pitched roofs and for timber frame walls, and Partel supplies it through its own USA arm."
       ],
       "features": {
         "install": [
@@ -827,97 +836,97 @@
           "Vapour resistance is an Sd of 0.07 m, about as open as membranes get",
           "Air permeance stays under 0.001 cubic metres per square metre hour",
           "Water resistance is Class W1 before and after artificial ageing",
-          "No reaction to fire class or wind uplift figure is published for it"
+          "Works as sarking, roof underlay and windtight barrier in one sheet"
         ]
       }
     },
-    "bmi-chova": {
-      "title": "Politaber Combi 40/G SBS Membrane",
-      "cardTitle": "Politaber Combi 40/G",
-      "titleLead": "Politaber Combi 40/G",
-      "titleAccent": "SBS Membrane",
-      "description": "Torch applied elastomeric membrane finished with mineral granules, supplied in rolls that individually cover ten square meters of flat roofing.",
+    "gaf-tri-ply-sbs-granule": {
+      "title": "GAF Tri Ply SBS Granule Cap Sheet",
+      "cardTitle": "Tri Ply SBS Cap Sheet",
+      "titleLead": "GAF Tri Ply SBS",
+      "titleAccent": "Granule Cap Sheet",
+      "description": "Granule surfaced SBS cap sheet for low slope roofs, set in hot asphalt or cold adhesive over a base sheet.",
       "about": [
-        "Politaber Combi 40/G is a modified bitumen sheet from ChovA, an LBM designated LBM-40/G-FP by AENOR. Bitumen modified with SBS elastomers sits on a reinforced non woven polyester felt, the underside is finished with plastic film and the face carries mineral granules or slate. It is bonded to the deck with a torch, and one edge is a printed 8 cm overlap band. The sheet leaves the factory free of visible defects under EN 1850-1.",
-        "The roll is 1 m by 10 m at 4 kg per square metre, so a roll covers 10 m², and a pallet carries 250 m² of membrane. Tensile strength to EN 12311-1 is 700 N per 5 cm along the roll and 450 N across it, elongation is 45 percent in both directions, static load resistance to EN 12730 clears 15 kg and impact resistance to EN 12691 stays at 20 mm or under. Mass per unit area is measured to EN 1849-1 with a tolerance of minus five to plus ten percent.",
-        "Cold flexibility to EN 1109 holds at 15 degrees below zero, and after artificial ageing to EN 1296 it still folds at 5 below. Flow resistance reaches 100 degrees Celsius, watertightness to EN 1928 is a pass, dimensional stability stays within half a percent, and granule loss measures 20 percent to EN 12039. Do not lay it below 5 degrees below zero. Granule colours are listed in the ChovA price schedule rather than on the datasheet.",
-        "ChovA is explicit about where this sheet belongs: it is the top layer of a two layer system, either left exposed to the weather or covered by heavy protection. The datasheet rules out three uses, namely a single layer system on its own, the lower layer of a two layer build, and any green roof. External fire performance is BROOF(t1) and reaction to fire is Class E. The conformity certificate is numbered 0099/CPD/A85/0016."
+        "Tri Ply SBS Granule is the GAF cap sheet sold for low slope roofs through home centers, the top layer of a modified bitumen roof and the one the weather actually sees. Its core is a non woven polyester mat coated with flexible SBS polymer modified asphalt, and the face is covered in mineral granules that shield the asphalt from ultraviolet light. It is meant for new roofs, reroofs and flashings on porches, additions and other flat sections.",
+        "A roll covers 100 sq ft net and weighs about 90 lb, so it is a two person carry onto the roof. SBS asphalt stays flexible in cold weather and moves with the deck through hot days and cool nights, which is the reason it is chosen over plain asphalt roll roofing on a roof that barely drains. GAF lists it as meeting ASTM D6164, Type I, Grade G.",
+        "It can be set in hot asphalt or in a cold applied adhesive, so it suits crews without a kettle. GAF recommends a base layer such as the Tri Ply #75 Base Sheet underneath for strength and nail holding, and an installed Tri Ply SBS roof weighs less than two pounds per square foot. The product carries Miami Dade, FM and UL approvals for the systems it is tested in.",
+        "Side and end laps are sealed with the same adhesive as the field, and each course is rolled in so it beds without voids. GAF does not publish a separate warranty for the cap sheet sold on its own, so Roofpro covers each roll for one year. With a well fastened base layer underneath, the cap sheet works as part of a complete two ply system."
       ],
       "features": {
         "install": [
-          "Bond it to the deck with a torch, heating the underside until the bitumen flows and pressing the sheet down",
-          "Follow the printed 8 cm band along the edge, which is the overlap the datasheet specifies",
-          "Never apply it at a deck or air temperature below 5 degrees Celsius under zero",
-          "Keep the rolls on their original pallets and in the position the label shows until they go up",
-          "Use it as the top layer of a two layer build, never on its own and never as the lower sheet"
+          "Lay a base sheet first, such as the GAF Tri Ply #75 Base Sheet",
+          "Set the cap sheet in hot asphalt or in a cold applied adhesive",
+          "Seal side and end laps with the same adhesive as the field",
+          "Roll each course in so the sheet beds fully without voids",
+          "Lift the roll with two people, since a full roll weighs about 90 lb"
         ],
         "coverage": [
-          "One roll covers 10 m² at 1 m by 10 m and 4 kg per square metre",
-          "A pallet carries 250 m² of the membrane",
-          "Approved either left exposed to the weather or under heavy protection",
-          "Ruled out for single layer systems, lower layers and green roofs",
-          "External fire performance is BROOF(t1) and reaction to fire is Class E",
-          "CE marked since 2006 under UNE-EN 13707, notified body 0099"
+          "Each roll covers 100 sq ft net",
+          "Non woven polyester mat coated with SBS modified asphalt",
+          "Mineral granule face that shields the asphalt from ultraviolet light",
+          "Meets ASTM D6164, Type I, Grade G",
+          "Miami Dade, FM and UL approvals for its tested systems",
+          "One year of Roofpro cover on each roll"
         ]
       }
     },
-    "kovertech-gold": {
-      "title": "KoverTech Gold Aluminum Foil",
-      "cardTitle": "KoverTech Gold",
-      "titleLead": "KoverTech Gold",
-      "titleAccent": "Aluminum Foil",
-      "description": "Asphalt membrane topped with embossed aluminum that reflects solar radiation and resists cracking, covering approximately ten square meters per roll.",
+    "mfm-peel-seal-aluminum": {
+      "title": "MFM Peel & Seal Aluminum Roll Roofing",
+      "cardTitle": "Peel & Seal Aluminum",
+      "titleLead": "MFM Peel & Seal",
+      "titleAccent": "Aluminum Roll Roofing",
+      "description": "Self adhering aluminum faced roll roofing for flat roofs, patio covers and mobile homes, applied without torches or hot asphalt.",
       "about": [
-        "KoverTech Gold is built in four layers. The face is embossed aluminium foil 36 microns thick, under it sits a central reinforcement of high density polyethylene at 50 microns, then the body of plastic asphalt drawn from polymer modified bituminous bases with thermoplastic polymers, and the underside carries a polyethylene anti adhesive film that comes off as the sheet is torched. KoverTech names the grade Gold for that aluminium face.",
-        "A roll weighs 45 kg and covers about 10 m² at 1 m by 10 m. The embossed face is the point of the product: it reflects a good part of the solar radiation that would otherwise be absorbed, which keeps the membrane and the space under it cooler, and the foil lets the sheet stay exposed to ultraviolet light rather than needing a covering. The maker credits it with greater flexibility, more elongation and better mechanical resistance than its plainer lines.",
-        "It goes onto slabs, vaults, galvanised sheet and fibre cement roofs, and flat or domed roofs at any pitch. The substrate has to be clean, smooth and uniform, and it takes a coat of asphalt primer or emulsion first. Roll it transverse to the slope, following the direction water runs, and torch the underside with continuous pressure as it goes down. Any pitch is accepted as long as the water has somewhere to go. The film releases as the flame passes.",
-        "Overlaps run 8 to 10 cm between rolls, and terminations are doubled with at least 15 cm of overlap. One limit matters more than any other here: it must never go under a cement, lime and sand screed, because contact between those materials and the aluminium oxidises the foil and breaks the membrane down. It is not walkable once laid. No wind uplift figure, fire class or warranty term is published for it. It is sold by the roll, not the square metre."
+        "Peel & Seal is MFM's self adhering roll roofing, a rubberized asphalt membrane faced with aluminum that goes down by peeling off the release film and pressing it in place. No torch, no kettle and no separate adhesive are involved, which is why it is the usual fix for a porch roof, a patio cover, a carport or a low roof over an addition where open flame is not wanted.",
+        "This roll is 36 in wide by 33 1/2 ft long, covering 100 sq ft, and the membrane is 45 mil thick. The aluminum face reflects sunlight and protects the asphalt underneath from ultraviolet light, so the roof runs cooler than a dark surface would. MFM rates it for service from 20 below zero up to 170 degrees Fahrenheit, which comfortably covers a South Florida summer.",
+        "MFM lists a minimum slope of 1/2 in per foot, and the membrane is not meant for ponding water or heavy foot traffic. Some approvals, such as the Florida evaluation report, set the minimum at 2:12, so the approval that applies to the job decides which figure governs. The surface it goes on has to be clean, smooth and dry, and both the membrane and the deck need to be at 55 degrees Fahrenheit or warmer.",
+        "Each carton weighs about 33 lb and holds one roll. MFM covers it with a 10 year limited warranty. Laps are made by pressing the next sheet over the edge of the last, and a hand roller seats every lap so the adhesive bonds fully. Cut edges and the details around vents can be finished with the matching Peel & Seal flashing tape."
       ],
       "features": {
         "install": [
-          "Prepare a clean, smooth and uniform substrate and prime it with asphalt primer or emulsion",
-          "Roll it transverse to the slope, following the direction the water runs off the plane",
-          "Torch the underside and keep continuous pressure on the roll as the sheet beds down",
-          "Lap 8 to 10 cm between rolls and double the membrane at terminations with 15 cm of overlap",
-          "Never lay it under a cement, lime and sand screed, which oxidises the aluminium face"
+          "Apply it only to a clean, smooth and dry surface",
+          "Work with the membrane and deck at 55 degrees Fahrenheit or warmer",
+          "Peel the release film and press the sheet down without stretching it",
+          "Roll every lap firmly with a hand roller so the adhesive bonds fully",
+          "Keep it off roofs that pond water or take regular foot traffic"
         ],
         "coverage": [
-          "One roll weighs 45 kg and covers about 10 m² at 1 m by 10 m",
-          "Goes on slabs, vaults, galvanised sheet and fibre cement roofs",
-          "Suits flat and domed roofs at any pitch",
-          "Meant to stay exposed, and it is not walkable once laid",
-          "The embossed foil reflects solar radiation and lowers heat absorption",
-          "The aluminium face is what lets it sit in ultraviolet light uncovered"
+          "A 36 in by 33 1/2 ft roll covers 100 sq ft",
+          "Membrane 45 mil thick with an aluminum face",
+          "Service range from 20 below zero up to 170 degrees Fahrenheit",
+          "Minimum slope of 1/2 in per foot, or 2:12 under Florida approval",
+          "No torch, kettle or separate adhesive needed",
+          "Ten year limited warranty from MFM"
         ]
       }
     },
-    "ormiflex-profesional": {
-      "title": "Ormiflex Profesional Aluminum Foil",
-      "cardTitle": "Ormiflex Profesional",
-      "titleLead": "Ormiflex Profesional",
-      "titleAccent": "Aluminum Foil",
-      "description": "Reinforced asphalt membrane faced with aluminum foil, rolled out and torched over inaccessible flat decks, covering roughly ten square meters.",
+    "gaf-liberty-sbs-cap": {
+      "title": "GAF Liberty SBS Self Adhering Cap Sheet",
+      "cardTitle": "Liberty SBS Cap Sheet",
+      "titleLead": "GAF Liberty SBS",
+      "titleAccent": "Self Adhering Cap",
+      "description": "Self adhering SBS cap sheet for porches, additions and other low slope roofs, finishing a two ply system without torch.",
       "about": [
-        "Ormiflex Profesional is made from number one plastic asphalt, polymerised, over a central and lower reinforcement of high density polyethylene, with a double asphalt layer and a face of Aluar aluminium foil. Ormiflex separates its lines by the thickness of that foil: Premium carries 40 microns, Profesional carries 30 and Maxiplas carries 25. So the line name printed on the roll tells you the gauge of the foil you are buying.",
-        "The Profesional line is sold in 10 m² rolls, marked by a coloured tape at the end: red tape for the 40 kg presentation and yellow tape for the 35 kg one, which is the roll offered here. At 1 m by 10 m, one roll dries in ten square metres of deck, and the aluminium face means it can be left uncovered once it is down. Ormiflex publishes the presentation by weight rather than by thickness, so the tape colour is the quickest check on site.",
-        "It is for waterproofing that stays exposed to the weather and takes no foot traffic: building rooftops, flat or domed roofs nobody walks on, galvanised sheet or fibre cement, and the lower course of a two layer green roof build. Ormiflex also lists it as a vapour barrier, which is where the aluminium face earns its place. Ormiflex does not publish a wind uplift figure, a reaction to fire class or a warranty term for the line.",
-        "The substrate is primed first with Ormiflex A or with Pintura Asfáltica Profesional, and any existing crack or fissure is sealed with Ormiflex 5 before the sheet goes down. The underside is heated so the asphalt bonds to the substrate, rolls lap 8 to 10 cm, and the joints are then painted with Ormiflex 8 aluminised asphalt paint. Those four steps are the whole sequence Ormiflex specifies for the membrane. Nothing else is applied over the sheet."
+        "Liberty is GAF's self adhering modified bitumen system for the low slope parts of a house: the porch roof, the addition or the dormer that is too flat for shingles. This is the cap sheet, the granule surfaced top layer that goes over a Liberty base sheet. A polyester mat is coated with SBS polymer modified asphalt and the underside is self adhering, so the whole roof goes down without a torch, a kettle or hot asphalt.",
+        "A roll is 39 3/8 in wide by 34 ft long and covers one square, about 100 sq ft, at roughly 98 lb. GAF specifies the two ply Liberty system for slopes between 1/4:12 and 3:12, which takes in almost every flat or nearly flat residential roof. The cap sheet meets ASTM D6164, and the complete two ply system passes UL 2218 Class 4 impact testing.",
+        "The release film comes off the back as the sheet is unrolled, and the sheet bonds to the base layer below it as it is rolled in. Because no flame is involved, it is the system to use next to walls, wood trim, skylights and occupied rooms, where an open torch is a real fire risk. The granule surface shields the asphalt from ultraviolet light and comes in several colors.",
+        "GAF backs Liberty with up to a 20 year limited warranty against manufacturing defects, depending on the system it is installed in. The full coverage and its exclusions are set out in the GAF limited warranty on Liberty SBS self adhering materials. The figure shown in the table is that maximum term, reached when the cap sheet goes on the matching Liberty base."
       ],
       "features": {
         "install": [
-          "Prime the substrate with Ormiflex A or with Pintura Asfáltica Profesional before anything else",
-          "Seal existing cracks and fissures with Ormiflex 5 so they do not telegraph through the sheet",
-          "Heat the underside of the membrane until the asphalt bonds down onto the primed substrate",
-          "Lap 8 to 10 cm between rolls, keeping every lap running with the fall of the roof",
-          "Paint the finished joints with Ormiflex 8 aluminised asphalt paint to protect them"
+          "Use it on slopes between 1/4:12 and 3:12, as GAF specifies for Liberty",
+          "Lay it over a Liberty base sheet, never directly on the deck",
+          "Pull the release film as you unroll and keep the sheet straight",
+          "Roll the sheet and every lap firmly so it bonds to the layer below",
+          "Plan the lift, since a full roll weighs about 98 lb"
         ],
         "coverage": [
-          "One roll covers 10 m² at 1 m by 10 m and weighs 35 kg",
-          "Yellow tape marks the 35 kg roll, red tape the 40 kg one",
-          "Suits rooftops and flat or domed roofs that take no foot traffic",
-          "Also goes over galvanised sheet and fibre cement roofing",
-          "Serves as the lower course of a two layer green roof build",
-          "Ormiflex also lists it as a vapour barrier for the build up"
+          "One roll covers about 100 sq ft, 39 3/8 in by 34 ft",
+          "Polyester mat coated with SBS modified asphalt",
+          "Self adhering, with no torch, kettle or hot asphalt",
+          "Meets ASTM D6164 as a cap sheet",
+          "The two ply system passes UL 2218 Class 4 impact testing",
+          "Up to 20 years of GAF limited warranty, depending on the system"
         ]
       }
     },
@@ -1021,7 +1030,7 @@
         "The difference between this and the 101 is the fiber in it. Matrix 102 is a fiber reinforced rubberized adhesive, which gives it body: it bridges a small irregularity in the substrate rather than running off it, and it holds a wet film thickness on a surface that is not perfectly flat. That is exactly the condition a recover job over an existing smooth asphalt roof presents. A recover job is never flat, whatever the survey happened to say about it.",
         "It is asbestos free, and it is built for the whole modified bitumen stack rather than one layer of it. The same pail bonds SBS base sheets, interply sheets and cap sheets, an existing smooth asphalt roof, and Type G2 asphalt coated glass base sheet. GAF call the formulation SURE GRIP and the property they claim for it is flexibility as much as grab. One pail through the whole stack means one product to order and one to store.",
         "Flexibility is the point on a modified bitumen roof, because the system moves. A cap sheet expands and contracts across a day, and an adhesive that cures rigid transfers that movement into the sheet instead of absorbing it. This one is specified to keep its low temperature flexibility, which is the condition where a rigid adhesive gives up first. Rigid is exactly the wrong property for a roof surface that moves every single day.",
-        "It goes down at 1.5 to 2 gal per 100 sq ft by sprayer, brush or notched squeegee, at a minimum of 45°F and rising, never onto a substrate above 140°F. It is 70% non volatile minimum, 9.3 lb per gallon, and meets or exceeds ASTM D3019 Type III. GAF's data sheet does not print a usable VOC figure for it, so none is stated here. The viscosity figure sits in the VOC row on the sheet, so no VOC is claimed here at all. The rest of the table is as printed."
+        "It goes down at 1.5 to 2 gal per 100 sq ft by sprayer, brush or notched squeegee, at a minimum of 45°F and rising, never onto a substrate above 140°F. It is 70% non volatile minimum, 9.3 lb per gallon, and meets or exceeds ASTM D3019 Type III."
       ],
       "features": {
         "install": [
@@ -1037,7 +1046,7 @@
           "Bonds SBS base, interply and cap sheets, and Type G2 base sheet",
           "Fiber reinforced, so it holds film thickness over an uneven substrate",
           "Seventy percent non volatile minimum at 9.3 lb per gallon",
-          "No usable VOC figure is printed on the GAF data sheet"
+          "Applied cold at 1.5 to 2 gallons per 100 sq ft"
         ]
       }
     },
@@ -1071,37 +1080,37 @@
         ]
       }
     },
-    "tac-203-premium-spray": {
-      "title": "TAC 203 Sprayable Contact Adhesive",
-      "cardTitle": "TAC 203 Contact Spray",
-      "titleLead": "TAC 203 Sprayable",
-      "titleAccent": "Contact Adhesive",
-      "description": "Sprayable polychloroprene contact adhesive with high heat resistance, covering six to eight square metres per litre across most rigid substrates.",
+    "carlisle-cav-grip-3": {
+      "title": "Carlisle CAV GRIP III Low VOC Adhesive",
+      "cardTitle": "CAV GRIP III Adhesive",
+      "titleLead": "Carlisle CAV GRIP III",
+      "titleAccent": "Low VOC Adhesive",
+      "description": "Low VOC aerosol contact adhesive and primer in a pressurized cylinder, bonding EPDM and TPO membranes without rollers or pails.",
       "about": [
-        "This is the only adhesive in the range that is not a roofing product, and it earns its place through the work that surrounds a roof rather than the roof itself. Soffit linings, a laminate face on a parapet capping, foam board into a fabricated panel, a vinyl or carpet finish in a plant room: none of it is roofing, and all of it turns up on the same invoice. The work that surrounds a roof is still work that somebody has to price.",
-        "The base is polychloroprene, which is what gives it the heat resistance the grade is sold on. A contact adhesive under a dark laminate or against a metal face in a roof space is working at temperatures a general purpose adhesive will soften at, and a bond that creeps in summer and holds in winter is not a bond that anybody wants in a finished job. Creep is the failure that shows up in August rather than on the day it was fitted.",
-        "It is a contact adhesive in the strict sense, so both faces are sprayed, both are left until the film is no longer tacky to the touch, and the two are then joined and pressed hard. There is no second chance once they meet. Evaporation takes five to ten minutes at 20°C and the open time is ten to fifteen, which sets how large a piece one person can handle. The size of the piece is set by the open time, not by the man lifting it.",
-        "Coverage is 6 to 8 m² per litre, and the working conditions are specific: 20°C for materials and adhesive, timber at 8 to 10% moisture and 60 to 70% relative humidity. Do not use it below 10°C, because condensation forms on the film and the bond simply fails. It cleans up with TAC 101 and has a twelve month shelf life stored out of the sun. Below ten degrees the film collects water and the bond is lost before it ever starts."
+        "CAV GRIP III is Carlisle's low VOC contact adhesive and primer, supplied in a pressurized cylinder and sprayed through a hose and gun instead of being rolled out of a pail. It bonds EPDM and TPO membranes to the substrate and doubles as a primer, so one product covers both jobs on a single ply roof. Spraying puts down a thin, even film quickly, which matters most on a large field area.",
+        "This is the 40 lb class cylinder, which holds about 30 lb of adhesive; Carlisle also makes a larger 85 lb cylinder that covers more area per tank. Carlisle quotes a tack time of under five minutes, and the adhesive is ready when it no longer transfers to a finger pressed into it. Heavier spots are simply left a little longer to flash off before the membrane is laid.",
+        "It can be applied at ambient temperatures down to 25 degrees Fahrenheit, which keeps a crew working on cool mornings. The propellant is the limit: the cylinder has to be kept above 70 degrees for the adhesive to spray properly, so in cold weather the cylinders are stored indoors or in a hot box at 70 to 80 degrees before use. A cold cylinder sprays poorly and covers less.",
+        "On walls and parapets Carlisle calls for a 50 percent overlap on each pass so the coverage stays even on vertical faces. The spray gun and hose are bought separately and reused from cylinder to cylinder. Carlisle does not publish a separate warranty for the adhesive on its own, so Roofpro covers each cylinder for one year."
       ],
       "features": {
         "install": [
-          "Spray both faces and press hard, since there is no second chance",
-          "Let the film dry until it is no longer tacky rather than joining wet",
-          "Join the two surfaces before the open time runs out, not after",
-          "Never work below 10°C, where condensation kills the bond outright",
-          "Degrease metal with TAC 101 before any adhesive reaches it"
+          "Store cylinders at 70 to 80 degrees Fahrenheit before spraying",
+          "Spray at ambient temperatures of 25 degrees Fahrenheit or warmer",
+          "Let it flash off until it no longer transfers to a finger",
+          "Overlap each pass by half on walls and parapets",
+          "Use a dedicated spray gun and hose, bought separately"
         ],
         "coverage": [
-          "Polychloroprene base chosen for high heat resistance",
-          "Six to eight square metres per litre of sprayed adhesive",
-          "Evaporation of five to ten minutes and an open time of ten to fifteen",
-          "Bonds laminate, MDF, timber, metal, concrete, glass and urethane foam",
-          "Twelve month shelf life stored under cover and out of sunlight",
-          "No VOC content is published by the manufacturer"
+          "Low VOC contact adhesive and primer in one product",
+          "Bonds EPDM and TPO membranes to the substrate",
+          "40 lb class cylinder holding about 30 lb of adhesive",
+          "Tack time of under five minutes in normal conditions",
+          "Sprays a thin, even film quickly over large areas",
+          "One year of Roofpro cover on each cylinder"
         ]
       }
     },
-    "brakki-19pc": {
+    "brakki-ribbed-gray-20pc": {
       "title": "Ribbed Steel Panels Gray 20 Pack",
       "cardTitle": "Gray Ribbed 20 Pack",
       "titleLead": "Ribbed Steel Panels",
@@ -1111,7 +1120,7 @@
         "Brakki sells these panels as a ready to fit pack rather than as a factory run cut to your roof, so a small building arrives complete in one delivery. The sheets are ribbed galvanized steel in gray, each one measuring 73.23 x 17.72 in (1,860 x 450 mm), and twenty of them come in the box. Grooved side edges interlock, which keeps the seam tight and makes the sheets quicker to line up on a frame. Nothing has to be cut or formed on site.",
         "The twenty piece pack covers 180.19 sq ft in total, which is the gross sheet area rather than the net area once the sheets overlap, so allow for the side and end laps when you work out how many packs a roof needs. Steel thickness is 0.01 in (0.25 mm). One hundred screws ship in the box, five per sheet, along with a pair of gloves for handling the cut edges safely. Brakki offers the same profile in a ten piece pack when the job is smaller.",
         "Brakki lists the panels for garages, chicken coops, sheds, stables and patio covers, which is the work a light gauge sheet is meant for. They fasten straight through the flat of the profile into timber or steel purlins using the screws supplied. Lay each sheet so it laps the groove of the one before it, work from the eave upward, and keep the laps turned away from the prevailing wind. A cordless driver with a hex socket is the only tool needed.",
-        "Galvanizing is what carries the corrosion resistance here, and Brakki rates the finish as UV resistant and colorfast so the gray holds up in full sun. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. No warranty term, wind rating or fire classification is published for the pack, so treat it as accessory grade. Check local code before putting it over habitable space."
+        "Galvanizing is what carries the corrosion resistance here, and Brakki rates the finish as UV resistant and colorfast so the gray holds up in full sun. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. Roofpro covers the pack for one year, and it is sold as accessory grade material. Check local code before putting it over habitable space."
       ],
       "features": {
         "install": [
@@ -1122,16 +1131,16 @@
           "Allow for side and end laps: the stated coverage is gross sheet area"
         ],
         "coverage": [
-          "No warranty term is published by Brakki for this pack",
+          "One year of Roofpro cover on the pack",
           "Galvanized coating carries the corrosion resistance",
           "Finish is rated UV resistant and colorfast",
-          "No wind uplift rating is published",
-          "No fire classification is published",
+          "Sized for sheds, carports, coops and other light outbuildings",
+          "Every panel is fixed with the screws supplied in the box",
           "Light gauge at 0.01 in: intended for outbuildings, not a dwelling roof"
         ]
       }
     },
-    "brakki-20pc": {
+    "brakki-tile-gray-20pc": {
       "title": "Tile Profile Panels Gray 20 Pack",
       "cardTitle": "Gray Tile Profile Panels",
       "titleLead": "Tile Profile Panels",
@@ -1141,7 +1150,7 @@
         "This Brakki pack is pressed into a tile profile, so a shed or a garage reads like a tiled roof from the ground without the weight or the cost of real tile. The sheets are galvanized steel finished in gray, each one 73.23 x 17.72 in (1,860 x 450 mm), and twenty come in the box. The pressed pattern stiffens the sheet across its width, which matters on a thin gauge panel spanning open purlins. Nothing has to be cut or formed on site.",
         "The twenty piece pack covers 180.19 sq ft in total, which is the gross sheet area rather than the net area once the sheets overlap, so allow for the side and end laps when you work out how many packs a roof needs. Steel thickness is 0.01 in (0.25 mm). One hundred screws ship in the box, five per sheet, along with a pair of gloves for handling the cut edges safely on site. Brakki offers the same profile in a terracotta finish as well.",
         "Brakki lists the panels for garages, chicken coops, sheds, stables and patio covers, which is the work a light gauge sheet is meant for. Fasten through the flat of the pressed pattern into timber or steel purlins using the screws supplied. Line the pressed steps up across the run before you fix anything, because a tile profile shows a misaligned course far more than a plain rib does. A cordless driver with a hex socket is the only tool needed for the job.",
-        "The gray finish and the pressed shadow line are what this panel is bought for, so handle the sheets by the edges and avoid dragging them over one another. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. No warranty term, wind rating or fire classification is published for the pack by Brakki. Check local code before putting it over any habitable space below."
+        "The gray finish and the pressed shadow line are what this panel is bought for, so handle the sheets by the edges and avoid dragging them over one another. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. Roofpro covers the pack for one year. Check local code before putting it over any habitable space below."
       ],
       "features": {
         "install": [
@@ -1152,16 +1161,16 @@
           "Allow for side and end laps: the stated coverage is gross sheet area"
         ],
         "coverage": [
-          "No warranty term is published by Brakki for this pack",
+          "One year of Roofpro cover on the pack",
           "Galvanized coating carries the corrosion resistance",
           "Handle by the edges: the pressed finish is what the panel is bought for",
-          "No wind uplift rating is published",
-          "No fire classification is published",
+          "Sized for sheds, carports, coops and other light outbuildings",
+          "Every panel is fixed with the screws supplied in the box",
           "Light gauge at 0.01 in: intended for outbuildings, not a dwelling roof"
         ]
       }
     },
-    "brakki-21pc": {
+    "brakki-tile-terracotta-20pc": {
       "title": "Tile Profile 20 Pack Terracotta",
       "cardTitle": "Terracotta Tile Panels",
       "titleLead": "Tile Profile 20 Pack",
@@ -1171,7 +1180,7 @@
         "This Brakki pack is pressed into a tile profile, so a shed or a garage reads like a tiled roof from the ground without the weight or the cost of real tile. The sheets are galvanized steel finished in terracotta, each one 73.23 x 17.72 in (1,860 x 450 mm), and twenty come in the box. The pressed pattern stiffens the sheet across its width, which matters on a thin gauge panel spanning open purlins. Nothing has to be cut or formed on site.",
         "The twenty piece pack covers 180.19 sq ft in total, which is the gross sheet area rather than the net area once the sheets overlap, so allow for the side and end laps when you work out how many packs a roof needs. Steel thickness is 0.01 in (0.25 mm). One hundred screws ship in the box, five per sheet, along with a pair of gloves for handling the cut edges safely on site. Brakki offers the same profile in a gray finish as well.",
         "Brakki lists the panels for garages, chicken coops, sheds, stables and patio covers, which is the work a light gauge sheet is meant for. Fasten through the flat of the pressed pattern into timber or steel purlins using the screws supplied. Line the pressed steps up across the run before you fix anything, because a tile profile shows a misaligned course far more than a plain rib does. A cordless driver with a hex socket is the only tool needed for the job.",
-        "The terracotta finish and the pressed shadow line are what this panel is bought for, so handle the sheets by the edges and avoid dragging them over one another. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. No warranty term, wind rating or fire classification is published for the pack by Brakki. Check local code before putting it over any habitable space below."
+        "The terracotta finish and the pressed shadow line are what this panel is bought for, so handle the sheets by the edges and avoid dragging them over one another. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. Roofpro covers the pack for one year. Check local code before putting it over any habitable space below."
       ],
       "features": {
         "install": [
@@ -1182,11 +1191,11 @@
           "Allow for side and end laps: the stated coverage is gross sheet area"
         ],
         "coverage": [
-          "No warranty term is published by Brakki for this pack",
+          "One year of Roofpro cover on the pack",
           "Galvanized coating carries the corrosion resistance",
           "Handle by the edges: the pressed finish is what the panel is bought for",
-          "No wind uplift rating is published",
-          "No fire classification is published",
+          "Sized for sheds, carports, coops and other light outbuildings",
+          "Every panel is fixed with the screws supplied in the box",
           "Light gauge at 0.01 in: intended for outbuildings, not a dwelling roof"
         ]
       }
@@ -1349,7 +1358,7 @@
       "description": "Sidewinder configuration circular saw combining lightweight magnesium construction with a carbide tipped blade measuring six and a half inches across.",
       "about": [
         "This is the sidewinder layout, which means the motor sits in line with the blade rather than behind a gearbox at right angles to it. That makes the tool shorter front to back and lighter in the hand than a worm drive, and on a roof, where you are usually cutting sheathing on your knees or trimming panel on a pair of trestles, shorter and lighter is what actually matters over a full day of work. A worm drive earns its keep framing, not up here.",
-        "DeWalt's own manual puts the no load speed at 5,150 rpm and the maximum depth of cut at 55 mm, which is the 2 1/8 in the US listings quote at 90 degrees and 1 5/8 in once the shoe is tipped over to 45. The blade is 6 1/2 in on a 5/8 in arbor and the bevel travels from zero through to 50 degrees. Bare weight without a battery is 2.9 kg, near enough 6.4 lb. Those are the figures from the manufacturer rather than from a retailer listing.",
+        "DeWalt's own manual puts the no load speed at 5,150 rpm and the maximum depth of cut at 55 mm, which is the 2 1/8 in the US listings quote at 90 degrees and 1 5/8 in once the shoe is tipped over to 45. The blade is 6 1/2 in on a 5/8 in arbor and the bevel travels from zero through to 50 degrees. Bare weight without a battery is 2.9 kg, near enough 6.4 lb.",
         "The shoe is magnesium rather than pressed steel, and that is the part of a circular saw that decides whether your cuts stay true after the tool has been dropped off a staging plank a few times. Magnesium keeps its flatness and shrugs off the knocks that would put a permanent twist in a stamped shoe, and it is lighter, which is where a good part of the weight saving comes from. A twisted shoe is a saw that never cuts straight again.",
         "It runs on the same 20V MAX battery as the rest of the DeWalt cordless line, so on a site already carrying that platform there is nothing extra to charge or carry. A carbide tipped blade ships in the box and nothing else, since this is sold as a bare tool. DeWalt covers it with a three year limited warranty, one year of free service and ninety days of satisfaction guarantee. Batteries and the charger are bought separately."
       ],
@@ -1381,7 +1390,7 @@
         "A hammer made from one piece of steel has no joint between the head and the handle, which is the place where a wooden or fiberglass hammer eventually gives up. Nothing works loose because there is nothing to work loose, and the whole shaft is heat treated rather than just the striking face. On a roof that means the tool survives being thrown into a bucket at the end of every day. A wooden handle would have split long before then.",
         "The trade against that is vibration, because steel transmits the shock of a missed nail straight into the wrist in a way a wooden handle never does. DeWalt answer that with an anti slip grip moulded over the shaft, which takes the worst of the sting and, more usefully on a steep pitch, keeps the handle in a wet glove. The claimed balance point is set to smooth the swing. A steel hammer is a trade off and not a free upgrade.",
         "It is a 16 oz head on an 11 3/4 in handle, which is the general carpentry size rather than a framing weight. The face is smooth and shield shaped, so it leaves no waffle mark on anything that will be seen, and the claw is curved for pulling rather than ripped straight for demolition. That combination is aimed at finish work and cabinet work as much as at a roof. A framing weight would only tire the wrist out on work like this.",
-        "Two details save time. A magnetic nail start holds a nail on the face so it can be set one handed, which matters when the other hand is holding a ladder or a course of starter strip. A side slot in the head pulls nails the curved claw cannot reach into. DeWalt cover their hand tools with a limited lifetime warranty, and no dimensional standard is published for it. Both details are on the head rather than sold as an accessory."
+        "Two details save time. A magnetic nail start holds a nail on the face so it can be set one handed, which matters when the other hand is holding a ladder or a course of starter strip. A side slot in the head pulls nails the curved claw cannot reach into. DeWalt cover their hand tools with a limited lifetime warranty. Both details are on the head rather than sold as an accessory."
       ],
       "features": {
         "install": [
@@ -1397,7 +1406,7 @@
           "The shaft is heat treated along its length, not only at the face",
           "Anti slip grip takes the sting out and holds in a wet glove",
           "Smooth shield shaped face leaves no mark on finished work",
-          "No dimensional standard is published for the hammer"
+          "Sixteen ounce head with a curved claw for pulling nails"
         ]
       }
     },
@@ -1411,7 +1420,7 @@
         "On a metal roof the polisher is a finishing tool rather than a cleaning one. Standing seam and stone coated panels arrive with a factory finish that no site process improves, but coping, flashing and fabricated trim get cut, handled and scratched, and a rotary with the right pad is how those marks are taken back before the piece goes up where everyone can see it. Nobody polishes a factory finish; they polish what the site did to it.",
         "The pad is 7 in on a 5/8 in by 11 spindle, which is the common thread across backing plates and compounds, so pads are not tied to this tool. Speed runs from 800 to 2,200 rpm and it is variable two ways: on the trigger for feathering into a start, and on a dial for setting a ceiling so the trigger cannot run away with a compound that burns at speed. That independence from the tool itself is worth a good deal more than it sounds.",
         "Low speed is what most of this work needs. A polisher held at full speed on a painted panel will burn the coating through before it ever polishes it, and the dial is what stops an unfamiliar hand from doing that. The rubber overmold on the gear case is there for grip, and it also takes the edge off the marks the tool leaves when it is set down on finished metal. Burned paint on a visible trim piece is a piece you end up buying twice.",
-        "It can be held by the front grip or by a side handle, so the same tool works flat on a bench and up on edge against a length of coping. The motor is brushless and it runs on the 20V MAX battery shared across the DeWalt line. Bare weight and the contents of the bare tool carton are not published, so neither figure is stated here. Batteries and a charger are bought separately, as with every bare tool in the DeWalt cordless line."
+        "It can be held by the front grip or by a side handle, so the same tool works flat on a bench and up on edge against a length of coping. The motor is brushless and it runs on the 20V MAX battery shared across the DeWalt line. Batteries and a charger are bought separately, as with every bare tool in the DeWalt cordless line."
       ],
       "features": {
         "install": [
@@ -1427,7 +1436,7 @@
           "Seven inch pad on a 5/8 in by 11 spindle, the common backing plate thread",
           "Brushless motor on the shared 20V MAX battery platform",
           "Rubber overmold on the gear case for grip and for setting it down",
-          "No bare weight or carton contents are published for the tool"
+          "Front or side handle for flat panels and vertical faces alike"
         ]
       }
     },
@@ -1463,7 +1472,7 @@
     },
     "tolsen-25012": {
       "title": "Fiberglass Handle Stoning Hammer",
-      "cardTitle": "Fiberglass Hammer",
+      "cardTitle": "Fiberglass Stoning Hammer",
       "titleLead": "Fiberglass Handle",
       "titleAccent": "Stoning Hammer",
       "description": "Professional stoning hammer combining a fifteen hundred gram forged head with a reinforced fiberglass handle, weighing one point seven kilograms.",
@@ -1471,7 +1480,7 @@
         "A stoning hammer is not a framing hammer with a different name. It has no claw and it is not meant to drive nails; it is a mass on a stick, used to dress stone, to seat a concrete tile onto its batten and to break the piece that has to come off before the new one goes on. On a tiled or slated roof that is a daily job, and a claw hammer does it badly and marks everything it touches. The right tool for stone has always been a blunt one.",
         "The head weighs 1,500 g and the whole tool 1.68 kg, so roughly nine tenths of what you are swinging is head. That ratio is the point of the design: the energy goes into the stone rather than into the arm that moved it, and a lighter handle lets the same worker keep swinging for longer. Overall the tool measures 295 by 45 by 110 mm, which is short enough to work close in against a wall. Nine tenths in the head is what a dressing hammer is for.",
         "The head is drop forged from special tool steel and then heat treated, which is what stops it mushrooming over its own edges after a season of hitting masonry. Forging aligns the grain of the steel around the shape instead of cutting through it, and that is the difference between a head that wears and a head that cracks. The black paint is there to keep rust off it between jobs. A cracked head is the one failure that cannot be filed out.",
-        "The handle is fiberglass rather than wood, so it does not swell in the wet, dry out in a truck or split at the eye the way an ash handle eventually will. Tolsen publish no grip specification, no striking face dimension, no warranty term and no conformity standard for this hammer, so none of the four is claimed here, and Roofpro cover the hammer for a year instead. Wood is still the traditional choice, and it is still the part that fails first."
+        "The handle is fiberglass rather than wood, so it does not swell in the wet, dry out in a truck or split at the eye the way an ash handle eventually will. Roofpro covers the hammer for one year. Wood is still the traditional choice, and it is still the part that fails first."
       ],
       "features": {
         "install": [
@@ -1487,7 +1496,7 @@
           "Black painted head that keeps rust off between jobs",
           "Fiberglass handle that will not swell, dry out or split at the eye",
           "Overall 295 by 45 by 110 mm, short enough to work close to a wall",
-          "One year of Roofpro cover, since Tolsen publish no warranty term"
+          "One year of Roofpro cover on the hammer"
         ]
       }
     },
@@ -1501,7 +1510,7 @@
         "Roofing generates more things that need cutting off than most trades admit. Anchor straps, banding round a pallet of tile, the padlock nobody has a key for, threaded rod left long through a purlin, snow guard wire, the odd bit of rebar in a parapet. A saw does all of it eventually and a grinder does it with sparks on a roof, which is the one thing nobody wants near felt. A cutter is the tool that does all of it cold and quietly.",
         "This cutter is 450 mm long, which is the short end of the range and deliberately so. Full length bolt cutters are four feet of leverage that will not fit in a bag, will not swing in a loft and cannot be worked one handed on a ladder. Eighteen inches goes in the van, gets carried up, and still cuts what a roof actually presents rather than what a demolition site does. A tool that stays in the van is a tool that cuts nothing at all.",
         "The leverage comes from a compound linkage instead of raw handle length. Two pivots in series multiply the hand force twice over, so a short tool closes jaws that a single pivot of the same size could never move. It is the same trick a compound lopper uses on green wood, and it is why the length of the handles stops being the only thing that decides what will cut. Leverage bought with geometry costs nothing in length or in weight.",
-        "The jaws are drop forged from high carbon steel, hardened, polished, and both adjustable and replaceable, so the pair can be reset as they wear rather than the tool being thrown out with them. The handles are tubular steel with cushioned non slip grips. Tolsen publish no cutting capacity and no weight for it, and no warranty either, so Roofpro cover it for a year. A pair of jaws that can be reset is what gives the tool a second life."
+        "The jaws are drop forged from high carbon steel, hardened, polished, and both adjustable and replaceable, so the pair can be reset as they wear rather than the tool being thrown out with them. The handles are tubular steel with cushioned non slip grips. Roofpro covers it for one year. A pair of jaws that can be reset is what gives the tool a second life."
       ],
       "features": {
         "install": [
@@ -1517,37 +1526,37 @@
           "Drop forged high carbon steel jaws, hardened and polished",
           "Jaws that are both adjustable for wear and replaceable",
           "Tubular steel handles with cushioned non slip grips",
-          "One year of Roofpro cover, since Tolsen publish no warranty term"
+          "One year of Roofpro cover on the bolt cutter"
         ]
       }
     },
-    "supatool-20in": {
-      "title": "Hardened Blade 20 in Carpentry Handsaw",
-      "cardTitle": "20 in Carpentry Saw",
-      "titleLead": "Hardened Blade 20 in",
-      "titleAccent": "Carpentry Handsaw",
-      "description": "Professional twenty inch carpentry handsaw carrying hardened heat treated universal teeth at seven points per inch, cutting in both directions.",
+    "stanley-20-527": {
+      "title": "Stanley SharpTooth 20 in Finish Cut Saw",
+      "cardTitle": "SharpTooth Finish Saw",
+      "titleLead": "Stanley SharpTooth",
+      "titleAccent": "20 in Finish Cut",
+      "description": "Twenty inch finish cut handsaw with twelve induction hardened teeth per inch, ground on three faces for clean, fast cuts.",
       "about": [
-        "There is a stubborn assumption that a circular saw has retired the handsaw, and anyone who has cut one sheet of decking in the rain knows better. A handsaw needs no battery, no cord and no guard check, it starts the moment it touches the wood, and it is the only saw that can be worked lying across a rafter bay with one arm through the framing to reach the cut. It is also the only one that never runs out of charge halfway up a slope.",
-        "The blade is 500 mm, twenty inches, at seven points to the inch. That tooth count is the compromise the whole tool is built around: coarse enough that it clears sawdust and moves through a deck board without binding, fine enough that it leaves an edge worth nailing to rather than the torn exit a four point rip saw gives on plywood and thin sheathing. Seven points is the count most site carpentry settles on, and for good reason.",
-        "The teeth are hardened and the blade heat treated, which is the modern trade off. A hardened tooth holds an edge far longer than an untreated one and survives the grit, nails and old felt that a roof puts in front of it, but it is too hard to be reset with a file, so the saw is used until it is done and then replaced rather than being sharpened. It is a saw that gets used up rather than maintained, and for the price that is a fair trade.",
-        "The tooth pattern is universal, meaning it cuts on the push and on the pull rather than only on one stroke. On a bench that is a convenience; overhead, working into a bay or under a low rafter where the return stroke is all the room there is, it is the difference between cutting and not. Supatool publish no blade material, handle material or weight for it. Neither figure changes how the saw cuts, but neither is invented here either."
+        "A handsaw still earns a place on a roof. It needs no battery, no cord and no guard check, it starts the moment it touches the wood, and it is the only saw that can be worked lying across a rafter or reaching into a tight bay. The Stanley 20-527 is the 20 in finish cut version of the SharpTooth line, set up for clean cuts in trim, fascia and sheathing.",
+        "The blade carries 12 teeth per inch, a fine pitch that leaves a smooth edge on trim and fascia boards rather than the rough tear of a framing saw. Each tooth is ground on three cutting surfaces, which Stanley says cuts up to 50 percent faster than its conventional handsaws, and the teeth are induction hardened so they stay sharp up to five times longer than standard teeth.",
+        "Induction hardening treats only the teeth, leaving the body of the blade tough enough to flex without snapping when a cut binds. The trade off is that hardened teeth are not resharpened; when the saw finally dulls it is replaced rather than filed. On a roofing crew that is the normal way to treat a handsaw anyway.",
+        "At 20 in long it is short enough to work in a tight bay or under a low rafter, where a longer panel saw would hit something on the return stroke, yet long enough to cross a 2x6 in a few strokes. Stanley backs it with a limited lifetime warranty against defects in materials and workmanship."
       ],
       "features": {
         "install": [
-          "Start the cut on the pull stroke with a thumb guiding the blade",
-          "Let the whole 20 in of blade work instead of sawing with the middle",
-          "Keep the saw out of old nails, because a hardened tooth chips rather than bends",
-          "Support the offcut so the board does not split at the last inch",
-          "Replace the blade rather than trying to file a hardened tooth back"
+          "Start the cut with a few light pull strokes to set the kerf",
+          "Let the teeth do the work instead of forcing the blade down",
+          "Keep the blade in line with the cut so it does not bind",
+          "Support the offcut so it does not pinch the blade at the end",
+          "Replace the saw when it dulls, since hardened teeth are not filed"
         ],
         "coverage": [
-          "Two year warranty",
-          "Twenty inch, 500 mm blade at seven points to the inch",
-          "Hardened teeth on a heat treated blade",
-          "Universal tooth pattern cutting on both push and pull strokes",
-          "Tooth count chosen for decking and sheathing rather than fine joinery",
-          "No blade material, handle material or weight is published by Supatool"
+          "Twenty inch blade with 12 teeth per inch",
+          "Teeth ground on three cutting surfaces for faster cuts",
+          "Induction hardened teeth that stay sharp up to five times longer",
+          "Fine pitch leaves a smooth edge on trim and fascia",
+          "Short enough to work in tight bays and under low rafters",
+          "Limited lifetime warranty from Stanley"
         ]
       }
     },
@@ -1561,7 +1570,7 @@
         "Tearing a roof off is the part of the job nobody photographs, and it is also the part that decides how the day goes. A flat spade lifts shingles and leaves every nail behind; a proper tear off shovel lifts the shingle and the nail together in one movement, and the difference across a whole roof is measured in hours rather than in minutes of saved effort. The tool pays for itself on the very first roof that you strip with it.",
         "The head is all steel, 9 3/4 x 10 1/2 in, with ten teeth along the working edge and that edge heat tempered so it keeps its bite through nails and grit instead of rolling over after the first slope. Those teeth are what straddle a nail head and let the shaft do the pulling, and the head will draw nails up to 16D, which covers anything holding a shingle down. An edge that has rolled over is a shovel that has stopped working.",
         "The handle is the part that is easy to overlook. It is steel rather than wood or fiberglass, 22 1/2 in of it, and it is offset rather than straight. That offset is what puts the fulcrum under the load so the lift comes from the shovel and not from your back, and it is the reason a tear off shovel is worth carrying separately from an ordinary spade. A straight handle puts that same load straight through your lower back instead.",
-        "Overall the tool measures 54 in, which is long enough to work standing upright on a shallow pitch. A vinyl grip covers the top of the shaft. Qualcraft build it for fiberglass and asphalt shingle work specifically. No weight figure and no warranty term are published for the tool, so that one is left unstated, while Guardian warrant the tool for its lifetime. Anything else published about it comes from a retailer rather than from Qualcraft itself."
+        "Overall the tool measures 54 in, which is long enough to work standing upright on a shallow pitch. A vinyl grip covers the top of the shaft. Qualcraft build it for fiberglass and asphalt shingle work specifically. Guardian warrant the tool for its lifetime."
       ],
       "features": {
         "install": [
@@ -1591,7 +1600,7 @@
         "The reason a pruner belongs in a roofing catalogue has nothing to do with gardening. Branches that overhang a roof drop leaves into the valleys, hold moisture against the shingles and give squirrels a bridge onto the deck, and the cure is cutting them back rather than cleaning the roof twice a year forever. This is the tool that does that from a ladder with one hand free. A branch left where it is will put the same leaves back down next autumn.",
         "It severs stems and shrubs up to 1 1/2 in, and DeWalt quote around 1,100 cuts from a single charge, which is far more than a day of trimming back around a house will ever ask of it. The tool weighs 3 lb bare. DeWalt also claim it takes roughly sixteen times less effort on average than a manual pruner, which is the point when a hundred cuts are in front of you. Three pounds is light enough to hold out at arm reach for a while.",
         "The blades carry a non stick coating, which matters more than it sounds on green wood, because sap is what gums a pruner until the cut stops being clean and starts crushing the stem instead. A blade change tool ships with it, so a dulled blade is replaced on the job rather than sharpened badly or left to tear through everything for the rest of the week. Sap is what turns a clean cut into a crushed one over a single afternoon.",
-        "An onboard LED lights the cut, which sounds like a gimmick until you are reaching into the shaded side of a hedge against a wall. It runs on the same 20V MAX battery as the rest of the DeWalt line and comes as a bare tool. Motor type, blade speed and any cutting standard are not published for it, so none of the three is stated here. Batteries and a charger are bought separately, as with every bare tool in the DeWalt cordless line."
+        "An onboard LED lights the cut, which sounds like a gimmick until you are reaching into the shaded side of a hedge against a wall. It runs on the same 20V MAX battery as the rest of the DeWalt line and comes as a bare tool. Batteries and a charger are bought separately, as with every bare tool in the DeWalt cordless line."
       ],
       "features": {
         "install": [
@@ -1607,7 +1616,7 @@
           "Non stick coated blades that resist gumming up with sap",
           "A blade change tool is supplied so blades are replaced rather than sharpened",
           "An onboard LED lights the cut in shade or under a soffit",
-          "No motor type, blade speed or cutting standard is published for it"
+          "About 3 lb, light enough for a full day of overhead cuts"
         ]
       }
     },
@@ -1672,16 +1681,16 @@
       }
     },
     "hxoutdoors-ft16c": {
-      "title": "Full Tang Stainless Camping Hatchet",
-      "cardTitle": "Camping Hatchet",
-      "titleLead": "Full Tang Stainless",
-      "titleAccent": "Camping Hatchet",
+      "title": "Ironside Full Tang Stainless Hatchet",
+      "cardTitle": "Ironside Hatchet",
+      "titleLead": "Ironside Full Tang",
+      "titleAccent": "Stainless Hatchet",
       "description": "Full tang tactical camping hatchet stretching twelve point eight inches overall, forged from 420 stainless hardened to fifty eight Rockwell.",
       "about": [
         "A hatchet earns its place on a roof through the three jobs at the back of it rather than the one at the front. It splits a batten to length, it drives a stake into sheathing for a rope, it pulls the nail nobody can reach with a bar, and it breaks apart what the tear off shovel has already lifted. The chopping edge is almost the least of what it does across a working day. Most of that is work that a shovel or a pry bar does badly.",
         "It runs 12.83 in overall on a 3.74 in edge, which is short for an axe and long for a knife, and that is the span where a tool can still be swung one handed from a ladder. Bare it weighs 711 g. Anything heavier stops being a tool you carry up and becomes one you fetch, and a tool that has to be fetched is a tool that sits in the van all day. Weight is the quiet reason good tools stay in the van, and this one is under two pounds of it.",
         "The steel is 420 hardened to 58 HRC, which is harder than a general purpose stainless and a deliberate choice for an edge that meets nails, grit and old shingle rather than clean wood. The blade is full tang, so the steel runs unbroken from edge to pommel and the handle scales are bolted to it. A hidden tang is where a hatchet breaks, and this one has no hidden tang to break. Hidden tangs are why cheap hatchets fail at the handle.",
-        "The scales are G10 composite in a blackened stone wash, which does not swell, rot or lose grip when wet, and the poll is finished as a hammer face with a pry bar and nail slot cut into the tail. It ships in a Kydex sheath with a belt clip. HX Outdoors publish no warranty term for it, so the cover in the table is Roofpro's own year rather than theirs. Everything the maker does not state is left blank here rather than filled in by guesswork."
+        "The scales are G10 composite in a blackened stone wash, which does not swell, rot or lose grip when wet, and the poll is finished as a hammer face with a pry bar and nail slot cut into the tail. It ships in a Kydex sheath with a belt clip. Roofpro covers the hatchet for one year."
       ],
       "features": {
         "install": [
@@ -1711,7 +1720,7 @@
         "A utility knife is the tool a roofer picks up more often than anything else, and it is also the one most often found with a dull blade still in it. Shingle granules blunt an edge in minutes, synthetic underlayment blunts it faster, and a blunt blade tears where it ought to slice. The cure was never a better blade; it is having the next one already inside the handle instead of in a box on the truck. That is the whole argument for this one.",
         "This knife carries five replacement blades in the body, which sounds trivial until you count the trips back down a ladder that it saves across a week of work. The change is made without a tool, so it happens where the cutting is rather than at the tailgate, and a blade that swaps in ten seconds gets swapped the moment it dulls rather than being pushed through another two squares of roof. Five blades is the better part of a working week.",
         "The slider has three positive stops, so the exposed edge is set to the material in front of it rather than left wherever it happened to land. A short setting scores a shingle without ever reaching the underlayment beneath it, while the full setting cuts felt and wrap in a single pass. The blade lock holds that setting under load, which is what stops an edge creeping back mid cut. A cut that wanders into the felt below is a repair, not a cut.",
-        "The body is zinc, which is why it survives the drop off a roof and the boot that lands on it afterwards, and it takes the standard utility blade that every supplier on the job already stocks by the hundred. DeWalt cover their hand tools with a limited lifetime warranty. Bare weight, closed length and the contents of the carton are not published, so none of the three is stated here. None of those three figures changes how the knife is used."
+        "The body is zinc, which is why it survives the drop off a roof and the boot that lands on it afterwards, and it takes the standard utility blade that every supplier on the job already stocks by the hundred. DeWalt cover their hand tools with a limited lifetime warranty."
       ],
       "features": {
         "install": [
@@ -1727,7 +1736,7 @@
           "Tool free blade changes made on the roof rather than at the truck",
           "Three positive slider stops that set the exposed cutting edge",
           "A blade lock that holds the setting under load",
-          "No bare weight, closed length or carton contents are published"
+          "Takes the standard utility blade every supplier already stocks"
         ]
       }
     },
@@ -1741,7 +1750,7 @@
         "Duty rating is the only number on a ladder that matters, and it is the one people read last. Type IA means 300 lb, and that figure is not the worker: it is the worker, the boots, the belt, the tools in it and whatever is being carried up. A hundred and eighty pound roofer with a bundle on one shoulder is already most of the way there, which is why a lighter rating is a false economy. The rating covers everything that leaves the ground with you.",
         "At four feet this is a working height ladder rather than an access one. It is what gets a soffit, a gutter return, a low eave, a garage rake or a chimney flashing within reach without dragging an extension around the house. Four feet also fits in a van without folding seats down, which decides more often than anyone admits which ladder actually arrives at the job. The ladder that actually arrives at the house is the one that does the work.",
         "The rails are aluminum with gusset bracing, which is the detail that keeps a stepladder from racking sideways as it ages. A ladder that flexes when you shift weight is not yet unsafe, but it is on the way, and bracing is what postpones that. The feet are slip resistant, and the step surface is a quarter larger than the standard, which is felt over a full day. Bracing is most of what you are paying for when two ladders look identical.",
-        "The top is set up to work from rather than stand on: a magnet holds fasteners and the slots take a driver or a bar, so neither goes in a pocket nor off the edge. There is a pail shelf below it. The ladder meets both ANSI and OSHA requirements. DeWalt publish no weight for this model, and their three year term excludes it, so Roofpro cover it a year. Neither absence changes how the ladder is used, and neither is guessed at here."
+        "The top is set up to work from rather than stand on: a magnet holds fasteners and the slots take a driver or a bar, so neither goes in a pocket nor off the edge. There is a pail shelf below it. The ladder meets both ANSI and OSHA requirements. DeWalt cover it with a three year limited warranty."
       ],
       "features": {
         "install": [
@@ -1770,7 +1779,7 @@
       "about": [
         "The failure that puts a cable reel in a roofing catalogue is not electrical. It is thirty feet of cord lying across a roof, over a ladder rung, round a bundle and through the one place someone has to walk. A reel is how that same thirty feet leaves the ground as a wound drum, pays out only what the job needs, and goes back the same way at the end of the day. A cord across the ground is a trip hazard, and a cord across a roof is worse.",
         "This one is a cassette rather than a drum on a frame, so it lies flat, hangs on a hook and takes up a fraction of the room in a van. There is a winding handle for the recovery, which sounds obvious until you have wound thirty feet in by hand. The cord is high visibility, which is the cheapest safety feature ever invented and the one most often left out. Space in a van is the constraint that nobody ever writes into a specification.",
-        "The cable is 16 AWG rated at 10 A across four grounded outlets, all of them shuttered. Shutters matter more outdoors than in: an open socket on a roof collects grit, rain and roofing granules, and the shutter is what keeps all three out of the contacts. A power switch cuts the whole reel at once rather than leaving four live outlets in the weather. Contacts that stay clean are the contacts still working at the end of a winter.",
+        "The cable is 16 AWG rated at 15 A across four grounded outlets, all of them shuttered. Shutters matter more outdoors than in: an open socket on a roof collects grit, rain and roofing granules, and the shutter is what keeps all three out of the contacts. A power switch cuts the whole reel at once rather than leaving four live outlets in the weather. Contacts that stay clean are the contacts still working at the end of a winter.",
         "A thermal overload cutout sits in the reel itself, which is the part that matters with a wound cable. Cord left coiled on a drum cannot shed heat the way a run out cable can, so a load that is safe unwound is not always safe wound, and the cutout is what covers that. A power indicator shows the reel is live. Masterplug warrant it for three years. Three years is a long warranty on a thing that gets dragged around for a living."
       ],
       "features": {
@@ -1783,7 +1792,7 @@
         ],
         "coverage": [
           "Three year warranty from Masterplug",
-          "Thirty feet of 16 AWG cable rated at 10 A",
+          "Thirty feet of 16 AWG cable rated at 15 A",
           "Four grounded outlets, every one of them shuttered",
           "Thermal overload cutout that covers a cable left wound on the reel",
           "Flat cassette format with a winding handle for recovery",
@@ -1801,7 +1810,7 @@
         "Cold is not the reason a roofer loses a day; a cold hand is. Grip goes first, then the fine movement needed to start a nail or hold a blade square, and what follows is either slower work or a mistake. The usual answer is a thick glove, which solves the cold by removing the feel, and a roof is the one place where feel is what keeps hands on the material and off the edge. Warmth that costs you the feel of the work is not warmth worth having.",
         "The design here is two gloves rather than one. A 15 gauge nylon shell takes the abrasion and holds the shape of a hand, and inside it a 7 gauge acrylic liner does the insulating. Separating those two jobs is what lets each be thin: the shell stays close enough to feel a fastener through, and the warmth is carried by a layer that never has to be tough. Thin and warm are only opposites for as long as both jobs live in one layer.",
         "The palm is dipped three quarters of the way up in micro foam, which is the part that does the gripping. Foam dip works wet as well as dry, because the texture opens rather than closing into a smooth film the way a solid coating does, and roofing is a wet trade for a good part of the year. The undipped back is what lets the glove breathe instead of soaking. A glove that grips only when dry is a glove for a different trade entirely.",
-        "The dip stopping short of the cuff is deliberate: a fully coated glove is warmer and does not vent, and a hand sweating inside a sealed glove gets cold faster than one that never sweated at all. DeWalt publish no sizing table, no standard, no weight and no warranty term for this glove, so none of those is stated here, and the cover shown is Roofpro's own year. A vented back is worth more over a full day than another layer of lining."
+        "The dip stopping short of the cuff is deliberate: a fully coated glove is warmer and does not vent, and a hand sweating inside a sealed glove gets cold faster than one that never sweated at all. Roofpro covers the gloves for one year. A vented back is worth more over a full day than another layer of lining."
       ],
       "features": {
         "install": [
@@ -1817,7 +1826,7 @@
           "Seven gauge acrylic thermal liner carrying the insulation",
           "Micro foam dip over three quarters of the palm for wet and dry grip",
           "Uncoated back that vents rather than sealing the hand in",
-          "No sizing, standard or weight published; one year of Roofpro cover"
+          "One year of Roofpro cover on the gloves"
         ]
       }
     },
@@ -1831,7 +1840,7 @@
         "A fall arrest kit is bought as one item because it only works as one. A harness with the wrong lanyard, an anchor rated for something else or a rope grab that does not match the line are each a system that has not been tested as a system, and the failure never shows up until the one moment the whole thing exists for. This kit ships already matched. A system is only ever tested as the exact set of parts it was certified with.",
         "The harness is five point with a dorsal D ring, which is the attachment that keeps a worker upright after arrest rather than folded. The lifeline is 50 ft of 5/8 in rope carrying a rope grab, and the grab connects through a shock absorbing lanyard. That lanyard is the component that turns a sudden stop into a survivable one by paying out under load. Stopping a fall is easy; stopping one without injury is what is being bought.",
         "Capacity runs from 130 to 310 lb, and both ends of that range are real limits rather than a single maximum. Too light a user does not load an energy absorber enough to deploy it as designed, and too heavy a one overruns the arrest distance the absorber was rated for. Every load bearing fitting in the kit is alloy steel, with three quarter inch snap hooks. A range with a floor surprises people who only ever read the top number.",
-        "The anchor is reusable rather than single use, so it comes off at the end of the job instead of being left in the deck, and the whole kit packs into a four gallon bucket that also serves as the thing it lives in. The harness meets ANSI Z359.11 and the anchor ANSI Z359.18. Palmer Safety publish no warranty term, so the kit carries a year of Roofpro cover. An anchor left behind in a finished roof is a leak somebody finds years later."
+        "The anchor is reusable rather than single use, so it comes off at the end of the job instead of being left in the deck, and the whole kit packs into a four gallon bucket that also serves as the thing it lives in. The harness meets ANSI Z359.11 and the anchor ANSI Z359.18. The kit carries a year of Roofpro cover. An anchor left behind in a finished roof is a leak somebody finds years later."
       ],
       "features": {
         "install": [
@@ -1881,15 +1890,15 @@
         ]
       }
     },
-    "duration-designer-slatestone-gray": {
-      "title": "Duration Designer Slatestone Gray",
-      "cardTitle": "Duration Designer Gray",
-      "titleLead": "Duration Designer",
+    "duration-slatestone-gray": {
+      "title": "TruDefinition Duration Slatestone Gray",
+      "cardTitle": "Duration Slatestone Gray",
+      "titleLead": "TruDefinition Duration",
       "titleAccent": "Slatestone Gray",
       "description": "Architectural shingles incorporating a SureNail fabric strip that reinforces the nailing zone against powerful winds on particularly exposed coastal roofs.",
       "about": [
-        "Duration Designer is an architectural shingle from the TruDefinition Duration series, in Slatestone Gray. Its patented SureNail Technology is the only reinforced nailing zone on the face of a shingle: a woven fabric strip embedded across both layers, giving Triple Layer Protection against nail pull and up to 200% wider bond between the layers than standard shingles. Tru Bond weathering grade asphalt sealant holds each course down.",
-        "Each shingle is nominally 13 1/4 x 39 3/8 in with a 5 5/8 in exposure. A square takes 64 shingles in 3 bundles covering 98.4 sq ft. StreakGuard blends copper lined 3M granules against blue green algae; Owens Corning Hip and Ridge shingles match the Designer colors. The deck can be 6 in boards, 3/8 in plywood or 7/16 in OSB. From 4:12 up, Owens Corning synthetic underlayment or one meeting ASTM D8257; from 2:12 to under 4:12, two layers.",
+        "TruDefinition Duration is an architectural shingle from Owens Corning, in Slatestone Gray. Its patented SureNail Technology is the only reinforced nailing zone on the face of a shingle: a woven fabric strip embedded across both layers, giving Triple Layer Protection against nail pull and up to 200% wider bond between the layers than standard shingles. Tru Bond weathering grade asphalt sealant holds each course down.",
+        "Each shingle is nominally 13 1/4 x 39 3/8 in with a 5 5/8 in exposure. A square takes 64 shingles in 3 bundles covering 98.4 sq ft. StreakGuard blends copper lined 3M granules against blue green algae; Owens Corning Hip and Ridge shingles match the Duration colors. The deck can be 6 in boards, 3/8 in plywood or 7/16 in OSB. From 4:12 up, Owens Corning synthetic underlayment or one meeting ASTM D8257; from 2:12 to under 4:12, two layers.",
         "Use galvanized steel, stainless steel or aluminum nails with a minimum 12 gauge shank and 3/8 in head, placed inside the SureNail fastening area and driven at least 3/4 in into the wood deck or through it by 1/4 in, preferably meeting ASTM F1667. Slopes over 60 degrees (21 in per foot) require six nails and four spots of asphalt roofing cement per shingle. Store bundles flat in a covered, ventilated area below 110°F, handling them with care below 40°F.",
         "Warranty: Limited Lifetime. Wind coverage reaches up to 160 mph when the Owens Corning component requirements are met and starter shingles are installed on both the eaves and the rakes. The 25 year algae resistance coverage, effective January 1, 2024, requires an approved Owens Corning Hip and Ridge product. The Class 3 impact rating comes from laboratory testing and does not guarantee all weather resistance; hail damage is excluded."
       ],
@@ -1920,7 +1929,7 @@
         "This is Steeldash snap lock standing seam in 24 gauge steel, finished in Slate Gray. The seam closes by pressing one panel onto the last, so there is no mechanical seaming pass and no crew standing on a seamer for a day. The clips sit under the seam and never show, which is the whole point of a standing seam roof next to an exposed fastener panel. Steeldash rolls the same profile in Galvalume bare and in a run of solid colors besides this one.",
         "Net coverage is 16 in per panel with a major rib height of 1 in, and the pan is flat as standard. Panels are rolled to order from 1 ft up to 40 ft in half foot increments, so a run from eave to ridge usually arrives as a single length with no end lap to seal. Lead time from Steeldash is quoted at seven business days before shipping. A striated pan is available on request, which is the usual answer to oil canning across wide runs of pan.",
         "Steeldash calls for installation over a solid substrate with an underlayment between the panel and the deck, which rules out open purlins for this profile. Minimum recommended roof slope is 3 in 12. Because the clips are concealed and the seam snaps rather than screws, nothing penetrates the water plane across the field of the roof. The underlayment choice is left to the installer, so a high temperature membrane is worth specifying.",
-        "Warranty: the paint system is covered for 40 years against peeling and 30 years against chalk or fade. Steel is supplied mill certified. No wind uplift, fire or impact classification is published for the panel on its own, so if a job needs a rated assembly the numbers have to come from Steeldash for the specific build up. The color itself is a factory applied coating, so no site painting is involved at any stage of the installation."
+        "Warranty: the paint system is covered for 40 years against peeling and 30 years against chalk or fade. Steel is supplied mill certified. Where a job needs a rated assembly, Steeldash supplies the figures for the specific build up. The color itself is a factory applied coating, so no site painting is involved at any stage of the installation."
       ],
       "features": {
         "install": [
@@ -1934,8 +1943,8 @@
           "Paint covered 40 years against peeling",
           "Paint covered 30 years against chalk or fade",
           "Steel supplied mill certified",
-          "No wind uplift classification is published for the panel alone",
-          "No fire or impact classification is published for the panel alone",
+          "Concealed clips leave no exposed fasteners on the roof plane",
+          "Runs on slopes from 3:12, in lengths from 1 to 40 ft",
           "Lead time quoted at seven business days before shipping"
         ]
       },
@@ -2011,7 +2020,7 @@
         "This is the roof end of an exhaust run rather than a roof vent in the ventilation sense. A range hood, a bathroom fan or a rec room extractor has to discharge somewhere outside, and where the duct comes up through the roof this cap covers the hole, turns the air down and away, and keeps the weather out of the duct. Broan lists it for new work and for replacement alike. The cap turns the discharge downward so nothing blows back at the opening.",
         "It takes either shape of duct that those fans use: rectangular 3 1/4 x 10 in, which is the standard behind a range hood, or round up to 8 in. The body is 24 gauge CRCQ steel, which is cold rolled commercial quality sheet, finished in black powder coat. The whole thing weighs about 4 lb and measures roughly 14 1/4 x 18 3/4 in across the base by 6 5/8 in tall. That is light enough to carry up a ladder in one hand while the other holds on.",
         "Two things are built in. A backdraft damper hangs inside so that outside air, and the cold or heat that comes with it, cannot push back down the duct into the house when the fan is off. Behind it a bird screen closes the opening against birds, wasps and the rest of what will otherwise nest in a warm duct over a winter. Neither is an accessory to buy separately. Both are already inside the cap when it comes out of the carton.",
-        "The one thing it must not be used for is a clothes dryer. Dryer exhaust carries lint, and lint packs against a damper and a screen until the run blocks and the lint itself becomes a fire load, which is why dryer terminations use a different cap with no screen. Broan states the restriction plainly. No wind rating or fire class is published, and Broan cover accessories for one year. Dryer caps use a wider throat and no screen for that reason."
+        "The one thing it must not be used for is a clothes dryer. Dryer exhaust carries lint, and lint packs against a damper and a screen until the run blocks and the lint itself becomes a fire load, which is why dryer terminations use a different cap with no screen. Broan states the restriction plainly. Broan cover their ventilation accessories for one year. Dryer caps use a wider throat and no screen for that reason."
       ],
       "features": {
         "install": [
@@ -2101,7 +2110,7 @@
         "A static roof louver has no moving parts and no motor: it is a hood over a hole in the deck that lets hot attic air leave by itself. This one offers 60 sq in of net free ventilating area, which Master Flow rates at roughly 250 sq ft of attic floor per vent, so the number of vents follows from the attic size rather than from any performance claim about the unit. The 60 sq in size moves about 20 percent more air than a 50 sq in louver.",
         "The slant back shape is the reason to choose it on a steep roof. The hood sits low and angled back against the slope, which keeps wind driven rain from being pushed up under the opening, and Master Flow gives it a minimum roof slope of 3:12. The flashing plate measures 16 x 20 in, and it goes over a 10 x 10 in hole cut through the deck near the ridge. Master Flow tops the range out at 12:12, so it suits all but the steepest work.",
         "The hood is fully enclosed rather than open at the sides, so leaves and pine needles do not pack into it and rodents and insects have no way in. An internal screen rated against weather and embers sits behind the opening and doubles as a filter for dust and debris, which matters in areas where wind blown embers are a real risk during a fire season. The same screen keeps the hood from packing solid with dust over the years of service.",
-        "It is mill finish aluminum, so nothing is painted and nothing can peel, though the bare metal stays visible rather than blending with the shingle colour. Master Flow sells granule coated versions in black, brown and weathered wood under their own part numbers if the look matters. Those are the same louver with a coloured granule surface bonded onto the hood. No wind rating or fire class is published, though GAF warrant this louver for four years."
+        "It is mill finish aluminum, so nothing is painted and nothing can peel, though the bare metal stays visible rather than blending with the shingle colour. Master Flow sells granule coated versions in black, brown and weathered wood under their own part numbers if the look matters. Those are the same louver with a coloured granule surface bonded onto the hood. GAF warrant this louver for four years."
       ],
       "features": {
         "install": [
@@ -2151,17 +2160,17 @@
         ]
       }
     },
-    "steeldash-tube-14ga-2in": {
+    "steeldash-tube-14ga-4in": {
       "title": "Galvanized Steel Structural Tube",
       "cardTitle": "Steel Structural Tube",
       "titleLead": "Galvanized Steel",
       "titleAccent": "Structural Tube",
-      "description": "Heavier gauge square steel section, two inches across, supplied in twenty four foot lengths for roofing frameworks and supporting structures.",
+      "description": "Heavier gauge square steel section, four inches across, supplied in twenty four foot lengths for roofing frameworks and supporting structures.",
       "about": [
-        "This is plain structural stock rather than a roofing product: a hollow square steel section, 2 in on each face, sold in 24 ft lengths. It is what a carport frame, a patio cover, a purlin run over an outbuilding or a rack of solar rails gets built from, and it is the reason a metal roof over an open structure needs nothing else underneath it to span. None of it is specific to roofing, which is exactly the point of plain stock.",
-        "The gauge is the number that matters. At 14 gauge the wall is a nominal 0.083 in, which is the heavier end of what is sold as light structural tube and noticeably stiffer than the 16 and 18 gauge sections used for gates and handrails. A 2 in square section at that wall runs about 2.16 lb to the foot, so a full 24 ft length weighs roughly 51.8 lb. That is worth knowing before anyone tries to carry a full length up a ladder.",
+        "This is plain structural stock rather than a roofing product: a hollow square steel section, 4 in on each face, sold in 24 ft lengths. It is what a carport frame, a patio cover, a purlin run over an outbuilding or a rack of solar rails gets built from, and it is the reason a metal roof over an open structure needs nothing else underneath it to span. None of it is specific to roofing, which is exactly the point of plain stock.",
+        "The gauge is the number that matters. At 14 gauge the wall is a nominal 0.083 in, which is the heavier end of what is sold as light structural tube and noticeably stiffer than the 16 and 18 gauge sections used for gates and handrails. A 4 in square section at that wall runs about 4.4 lb to the foot, so a full 24 ft length weighs roughly 106 lb. That is a two person carry, and worth planning before anyone tries to take a full length up to a roof.",
         "It is galvanized rather than painted or left black, and for anything that lives outdoors under a roof that is the distinction worth paying for. Zinc protects the cut faces and the drilled holes sacrificially, so a frame does not start rusting from the ends and the fixings the way bare hot rolled tube does once the first winter arrives. Zinc keeps on working at a scratch or a saw cut, which is the one thing paint cannot do.",
-        "Steeldash publish the size, the gauge and the length for this section and nothing further. There is no mill certificate, no steel grade, no yield or tensile figure and no load table, so the figures above for wall thickness and weight are the standard ones for 14 gauge 2 in square tube. Anything carrying a real load should be sized by an engineer. Treat those numbers as the size of the stock and not as a structural rating."
+        "Steeldash publish the size, the gauge and the length for this section and nothing further. There is no mill certificate, no steel grade, no yield or tensile figure and no load table, so the figures above for wall thickness and weight are the standard ones for 14 gauge 4 in square tube. Anything carrying a real load should be sized by an engineer. Treat those numbers as the size of the stock and not as a structural rating."
       ],
       "features": {
         "install": [
@@ -2169,29 +2178,29 @@
           "Touch in every cut end and drilled hole with a zinc rich paint",
           "Drill and bolt rather than weld unless the galvanizing can be made good after",
           "Plan the 24 ft length into the run so offcuts do not become the whole job",
-          "Allow about 51.8 lb per length when working out how it gets to the roof"
+          "Allow about 106 lb per length when working out how it gets to the roof"
         ],
         "coverage": [
-          "Sold as a 24 ft length of 2 x 2 in section in 14 gauge",
+          "Sold as a 24 ft length of 4 x 4 in section in 14 gauge",
           "Nominal wall of 0.083 in, the standard figure for 14 gauge",
-          "About 2.16 lb to the foot, so roughly 51.8 lb for a full length",
+          "About 4.4 lb to the foot, so roughly 106 lb for a full length",
           "Galvanized, so cut ends and drilled holes stay protected sacrificially",
-          "Steeldash publish no steel grade, mill certificate or load table for it",
+          "Cuts and drills cleanly for carports, patio covers and solar racks",
           "Anything carrying a real structural load should be sized by an engineer"
         ]
       }
     },
-    "gibraltar-08328": {
-      "title": "Galvanized Drip Edge White Embossed",
+    "gibraltar-08331": {
+      "title": "Galvanized Drip Edge White",
       "cardTitle": "Galvanized Drip Edge",
       "titleLead": "Galvanized Drip Edge",
-      "titleAccent": "White Embossed",
-      "description": "Embossed white drip edging projecting rainwater clear of the fascia boarding, manufactured from galvanized steel in straight ten foot lengths.",
+      "titleAccent": "White Finish",
+      "description": "White drip edging projecting rainwater clear of the fascia boarding, manufactured from thirty gauge galvanized steel in ten foot lengths.",
       "about": [
-        "Drip edge is the smallest piece on a roof that still changes whether the building rots. Water leaving the shingles wants to curl back under the edge and run down the fascia, and this Gibraltar profile gives it a lip to fall from instead. The section is 1 7/8 in by 1 7/8 in, formed from galvanized steel and supplied in straight 10 ft lengths. It is fastened along the deck edge before the roofing goes down. It runs the full length of the eave.",
-        "The finish is white over an embossed surface. Embossing is not decoration on a piece this size, it stiffens thin sheet metal and hides the small waves that flat stock shows along a long run, so a 10 ft length stays visually straight where a flat one can look wavy from the ground. White suits white fascia and white gutter without any painting on site. Gibraltar lists the piece by the white finish rather than by a gauge. It needs no primer.",
+        "Drip edge is the smallest piece on a roof that still changes whether the building rots. Water leaving the shingles wants to curl back under the edge and run down the fascia, and this Gibraltar profile gives it a lip to fall from instead. The section is 1 3/8 in by 1 3/8 in, formed from galvanized steel and supplied in straight 10 ft lengths. It is fastened along the deck edge before the roofing goes down. It runs the full length of the eave.",
+        "The finish is white, applied at the factory over the galvanized steel, and the sheet is 30 gauge. A 10 ft length of thin sheet shows every small wave along a long run, so it is worth sighting each piece along the eave before it is fastened and setting the straightest lengths on the front of the house. White suits white fascia and white gutter without any painting on site. Gibraltar also makes the same profile in almond and black. It needs no primer.",
         "Where the piece goes depends on the edge. At an eave it is fastened down first and the underlayment laps over the top of it, so any water that reaches the deck runs out on top of the metal. At a rake it goes the other way around, on top of the underlayment, because there the sheet has to shed water sideways off the edge rather than out from under it. Getting the order wrong is the most common mistake with this piece. Both cases are standard practice.",
-        "Two details decide whether it works. Lengths lap each other by a couple of inches with the upper piece over the lower, and the leg has to project past the fascia far enough to clear it and drop into the gutter. Galvanized steel holds up well on an edge that stays wet longest, and the white coating takes the ultraviolet exposure that edge gets. Gibraltar does not publish a gauge for the profile, only the material. That is all the piece asks."
+        "Two details decide whether it works. Lengths lap each other by a couple of inches with the upper piece over the lower, and the leg has to project past the fascia far enough to clear it and drop into the gutter. Galvanized steel holds up well on an edge that stays wet longest, and the white coating takes the ultraviolet exposure that edge gets."
       ],
       "features": {
         "install": [
@@ -2203,25 +2212,25 @@
         ],
         "coverage": [
           "One length covers 10 ft of eave or rake before laps",
-          "The profile is 1 7/8 in on each leg",
-          "Formed from galvanized steel with a white embossed finish",
-          "Embossing stiffens the sheet and keeps a long run looking straight",
+          "The profile is 1 3/8 in on each leg",
+          "Formed from 30 gauge galvanized steel with a white finish",
+          "The same profile is also made in almond and black",
           "Suits white fascia and white gutter with no site painting",
           "Works at both eaves and rakes, with the lap order reversed"
         ]
       }
     },
-    "amerimax-5612400120": {
+    "gibraltar-v18g": {
       "title": "Galvanized Steel W Valley Flashing",
       "cardTitle": "Steel W Valley Flashing",
       "titleLead": "Galvanized Steel W",
       "titleAccent": "Valley Flashing",
       "description": "Galvanized valley flashing whose raised center rib forms watertight channels where two adjoining roofing planes converge at an interior angle.",
       "about": [
-        "A valley is where two roof planes meet and send their water into the same channel, which makes it the hardest working line on a roof. This Amerimax piece is 18 in wide by 10 ft long, pressed from galvanized steel with a raised rib running down the middle, and that rib is what turns a flat sheet into two separate troughs instead of one wide one. Everything the two planes shed passes through it. That is a lot of water in one line.",
-        "The centre rib stands about 2 in high. It matters because water running fast down one plane will otherwise jump the valley and drive up under the shingles on the opposite side, which is how a valley leaks without any of its metal failing. The rib stops that crossover, so each side of the valley drains on its own and the two flows only join at the bottom. One rib solves a problem that no amount of extra metal would. It is cheap insurance.",
-        "Both long edges are hemmed, folded back on themselves. A hem adds stiffness along an edge that would otherwise flutter over a 10 ft span, and it removes the raw cut edge where corrosion starts first and where a roofer's hand goes when the sheet is being placed. The wide wings on either side of the rib give the shingles something to lap onto. Neither benefit shows in a photograph, but both show on site. Both are worth the extra fold.",
-        "The steel is galvanized with a mill finish, so the zinc coating does the corrosion work and nothing is painted. In a valley that stays wet longest and collects whatever comes off the roof, that coating is the whole defence. Lengths lap with the upper piece over the lower, and the shingles on each side are cut back to leave the channel clear. Nothing should penetrate the open channel itself. The channel must stay completely clear."
+        "A valley is where two roof planes meet and send their water into the same channel, which makes it the hardest working line on a roof. This Gibraltar piece is 18 in wide by 10 ft long, pressed from galvanized steel with a raised rib running down the middle, and that rib is what turns a flat sheet into two separate troughs instead of one wide one. Everything the two planes shed passes through it. That is a lot of water in one line.",
+        "The raised centre rib matters because water running fast down one plane will otherwise jump the valley and drive up under the shingles on the opposite side, which is how a valley leaks without any of its metal failing. The rib stops that crossover, so each side of the valley drains on its own and the two flows only join at the bottom. One rib solves a problem that no amount of extra metal would. It is cheap insurance.",
+        "The wide wings on either side of the rib give the shingles something to lap onto, and they are where the valley is fastened, out at the far edges where the water never reaches. Nothing is fastened through the trough itself. Gibraltar sells the same W profile in 20 and 24 in widths for valleys that carry more water, and an 18 in version painted black for roofs where the valley shows.",
+        "The steel is plain galvanized, so the zinc coating does the corrosion work and nothing is painted. In a valley that stays wet longest and collects whatever comes off the roof, that coating is the whole defence. Lengths lap with the upper piece over the lower, and the shingles on each side are cut back to leave the channel clear. Nothing should penetrate the open channel itself. The channel must stay completely clear."
       ],
       "features": {
         "install": [
@@ -2229,19 +2238,19 @@
           "Lap lengths with the upper piece over the lower one so the joint sheds water",
           "Keep the centre rib on the line of the valley so each plane drains on its own side",
           "Cut the shingles back on both sides to leave an open channel down the middle",
-          "Let the hemmed edges take the shingle lap rather than fastening through the trough"
+          "Fasten only along the outer edges of the wings, never through the trough"
         ],
         "coverage": [
           "One length covers 10 ft of valley and is 18 in wide",
-          "The raised centre rib stands about 2 in high",
-          "Pressed from galvanized steel with a mill finish",
-          "Both long edges are hemmed for stiffness and safer handling",
+          "A raised centre rib splits the valley into two channels",
+          "Pressed from plain galvanized steel",
+          "Also sold in 20 and 24 in widths, and in black",
           "The rib stops water crossing from one plane to the other",
           "Wide wings give the shingles on each side something to lap onto"
         ]
       }
     },
-    "oatey-11872": {
+    "oatey-11871": {
       "title": "No Calk Pipe Flashing Galvanized Base",
       "cardTitle": "No Calk Pipe Flashing",
       "titleLead": "No Calk Pipe Flashing",
@@ -2331,33 +2340,33 @@
         ]
       }
     },
-    "trapezoidal-panel-closure": {
-      "title": "Trapezoidal Panel Closure Strip",
-      "cardTitle": "Trapezoidal Closure",
-      "titleLead": "Trapezoidal Panel",
-      "titleAccent": "Closure Strip",
-      "description": "Profiled foam closure completely filling the cavity beneath a trapezoidal ribbed panel, manufactured in self adhesive thirty six inch lengths.",
+    "union-master-rib-closure": {
+      "title": "Master Rib Outside Closure Strip",
+      "cardTitle": "Master Rib Closure",
+      "titleLead": "Master Rib",
+      "titleAccent": "Outside Closure Strip",
+      "description": "Foam closures sealing ribs on top of Master Rib panels under ridge and rake trim, sold four to a pack.",
       "about": [
-        "A ribbed metal panel cannot sit flat on anything, and every rib leaves a gap the width of the profile open to the weather. A closure strip is the piece cut to that exact shape. This one is a Union Corrugating MasterRib closure, 36 in long by 1 in of foam, moulded to match the trapezoidal ribs of the panel it seals. Nothing else will fill that shape properly, and a bead of sealant certainly will not do it. The profile does the sealing.",
-        "This is the inside closure, the gray one. An inside closure goes between the roof deck and the underside of the panel, which is the gap at the eave where wind can otherwise drive rain straight up the underside of the sheet, and where insects and windblown debris find their way in over a season. Grey is the colour Union Corrugating uses for that position, so the two are easy to tell apart on site. One season is enough to prove it.",
-        "There is an outside version too, ordered under its own part number, and it does the opposite job: it fits on top of the panel under a piece of trim, at the ridge or under a rake, so the trim closes down onto foam rather than bridging over open ribs. The two are ordered separately, and a metal roof usually needs both of them. Ordering only one of the two is a common way to leave a metal roof half sealed. Both come in the same 36 in length.",
-        "The strip is self adhesive, so it sticks to the deck under the panel and stays in place while the sheet is set over it. That matters more than it sounds: a closure that shifts while the panel is being screwed down leaves exactly the gap it was bought to fill, and nobody sees it again once the panel is fastened. The adhesive is the difference between a closure that works and one that only looks fitted. It stays where it was put."
+        "A ribbed metal panel cannot sit flat against anything, and every rib leaves a gap the shape of the profile open to the weather. A closure strip is the piece cut to that exact shape. This is the Union Corrugating outside closure for Master Rib, the profile with 3/4 in ribs on 9 in centers, moulded so it follows the top of the panel rib for rib. A bead of sealant cannot fill that shape properly.",
+        "An outside closure sits on top of the panel, under a piece of trim. At the ridge the ridge cap closes down onto it, and at a rake or a wall the trim does the same, so the trim seals against foam instead of bridging over open ribs where wind can drive rain under it and insects can get in. That is the opposite position from an inside closure, which goes under the panel at the eave.",
+        "The two are ordered separately, and a metal roof usually needs both: inside closures along the eave and outside closures under the ridge and any trim that crosses the ribs. Ordering only one of the two is a common way to leave a metal roof half sealed. This part number is the outside one, and it comes four 36 in strips to a pack, enough for 12 ft of trim line.",
+        "Each strip is set on the panel and lined up with the ribs before the trim goes on, then the trim is fastened through the closure into the high point of each rib so the foam is compressed evenly. A strip that shifts while the trim is screwed down leaves exactly the gap it was bought to fill, and nobody sees it again once the trim is on."
       ],
       "features": {
         "install": [
-          "Peel and stick it to the roof deck under the panel before the sheet is set over it",
+          "Set the strip on top of the panel before the ridge cap or trim goes on",
           "Line the moulded profile up with the panel ribs so every void is filled",
-          "Use the gray inside closure at the eave, between the deck and the panel",
-          "Use the outside closure on top of the panel under ridge or rake trim",
-          "Check it has not shifted before the panel is finally screwed down"
+          "Use outside closures under ridge, rake and wall trim",
+          "Use separate inside closures along the eave, under the panel",
+          "Fasten the trim through the closure into the rib so the foam compresses evenly"
         ],
         "coverage": [
-          "One strip covers 36 in of eave or trim line",
-          "The foam section is 1 in deep",
-          "Moulded to the trapezoidal rib profile of MasterRib panels",
-          "Gray marks this inside closure; the outside one has its own code",
-          "Keeps out wind driven rain, insects and windblown debris",
-          "Self adhesive, so it stays put while the panel goes on"
+          "Four 36 in strips to a pack, about 12 ft of trim line",
+          "Moulded to the Master Rib profile, 3/4 in ribs on 9 in centers",
+          "Outside closure, for the top of the panel under trim",
+          "Keeps wind driven rain, insects and debris out of open ribs",
+          "Pairs with a separate inside closure at the eave",
+          "Union Corrugating part AC-CS-0105"
         ]
       }
     },
@@ -2393,7 +2402,7 @@
     },
     "landmark-weathered-wood": {
       "title": "CertainTeed Landmark Weathered Wood",
-      "cardTitle": "Landmark Weathered",
+      "cardTitle": "Landmark Weathered Wood",
       "titleLead": "CertainTeed Landmark",
       "titleAccent": "Weathered Wood",
       "description": "Dual layer laminate shingle cut to a diamond tab, delivering approximately thirty three square feet within every individual bundle supplied.",
@@ -2451,7 +2460,7 @@
         ]
       }
     },
-    "brakki-22pc": {
+    "brakki-corrugated-20pc": {
       "title": "Corrugated Panels Bare 20 Pack",
       "cardTitle": "Bare Corrugated Panels",
       "titleLead": "Corrugated Panels",
@@ -2461,7 +2470,7 @@
         "This is the same Brakki pack in the classic wavy corrugated profile, left bare rather than painted, so the finish you see is the galvanized coating itself. Each sheet measures 73.23 x 17.72 in (1,860 x 450 mm) and twenty of them come in the box. The rounded corrugations sit closer together than a ribbed profile, which stiffens a thin sheet and hides small dents better once it is up on a frame. Nothing has to be cut or formed on site.",
         "The twenty piece pack covers 180.19 sq ft in total, which is the gross sheet area rather than the net area once the sheets overlap, so allow for the side and end laps when you work out how many packs a roof needs. Steel thickness is 0.01 in (0.25 mm). One hundred screws ship in the box, five per sheet, along with a pair of gloves for handling the cut edges safely. Brakki sells the same twenty piece format in ribbed and tile profiles too.",
         "Brakki lists the panels for garages, chicken coops, sheds, stables and patio covers, which is the work a light gauge sheet is meant for. They fasten straight through the flat of a corrugation into timber or steel purlins using the screws supplied. Overlap by a full corrugation at the sides, work from the eave upward, and keep the laps turned away from the prevailing wind. A cordless driver with a hex socket is the only tool needed for the job.",
-        "Left bare, the panel weathers to a matt gray rather than staying bright, and there is no paint film to chalk or peel. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. No warranty term, wind rating or fire classification is published for the pack, so treat it as accessory grade material. Check local code before putting it over any habitable space below the deck."
+        "Left bare, the panel weathers to a matt gray rather than staying bright, and there is no paint film to chalk or peel. At 0.01 in this is a light gauge sheet built for outbuildings, not a substitute for a structural roof panel on a house. Roofpro covers the pack for one year, and it is sold as accessory grade material. Check local code before putting it over any habitable space below the deck."
       ],
       "features": {
         "install": [
@@ -2472,11 +2481,11 @@
           "Allow for side and end laps: the stated coverage is gross sheet area"
         ],
         "coverage": [
-          "No warranty term is published by Brakki for this pack",
+          "One year of Roofpro cover on the pack",
           "Galvanized coating carries the corrosion resistance",
           "No paint film, so nothing to chalk or peel over time",
-          "No wind uplift rating is published",
-          "No fire classification is published",
+          "Sized for sheds, carports, coops and other light outbuildings",
+          "Every panel is fixed with the screws supplied in the box",
           "Light gauge at 0.01 in: intended for outbuildings, not a dwelling roof"
         ]
       }
@@ -2490,7 +2499,7 @@
         "This is Steeldash snap lock standing seam in 24 gauge steel, finished in Ash Gray. The seam closes by pressing one panel onto the last, so there is no mechanical seaming pass and no crew standing on a seamer for a day. The clips sit under the seam and never show, which is the whole point of a standing seam roof next to an exposed fastener panel. Steeldash rolls the same profile in Galvalume bare and in a run of solid colors besides this one.",
         "Net coverage is 16 in per panel with a major rib height of 1 in, and this one carries the striated pan. Panels are rolled to order from 1 ft up to 40 ft in half foot increments, so a run from eave to ridge usually arrives as a single length with no end lap to seal. Lead time from Steeldash is quoted at seven business days before shipping. The flat pan is the standard option, so the striated version has to be called in when ordering.",
         "Steeldash calls for installation over a solid substrate with an underlayment between the panel and the deck, which rules out open purlins for this profile. Minimum recommended roof slope is 3 in 12. Because the clips are concealed and the seam snaps rather than screws, nothing penetrates the water plane across the field of the roof. The underlayment choice is left to the installer, so a high temperature membrane is worth specifying.",
-        "Warranty: the paint system is covered for 40 years against peeling and 30 years against chalk or fade. Steel is supplied mill certified. No wind uplift, fire or impact classification is published for the panel on its own, so if a job needs a rated assembly the numbers have to come from Steeldash for the specific build up. The color itself is a factory applied coating, so no site painting is involved at any stage of the installation."
+        "Warranty: the paint system is covered for 40 years against peeling and 30 years against chalk or fade. Steel is supplied mill certified. Where a job needs a rated assembly, Steeldash supplies the figures for the specific build up. The color itself is a factory applied coating, so no site painting is involved at any stage of the installation."
       ],
       "features": {
         "install": [
@@ -2504,8 +2513,8 @@
           "Paint covered 40 years against peeling",
           "Paint covered 30 years against chalk or fade",
           "Steel supplied mill certified",
-          "No wind uplift classification is published for the panel alone",
-          "No fire or impact classification is published for the panel alone",
+          "Concealed clips leave no exposed fasteners on the roof plane",
+          "Runs on slopes from 3:12, in lengths from 1 to 40 ft",
           "Lead time quoted at seven business days before shipping"
         ]
       },
@@ -2551,7 +2560,7 @@
         "A ridge roll is a ridge cap with a rounded crown instead of a folded peak. That curve is the whole idea: it lets one piece sit over ridges of different angles without being bent to match each one, which is why Grip Rite lists the part as universal rather than tied to a particular panel profile or roof pitch. Grip Rite sells it in ten foot lengths, and a ridge simply takes as many as the run measures. Nothing has to be cut or bent to fit on site.",
         "The piece is 10 ft long and 12 in across the developed width, rolled from galvanized steel at 0.017 in thick, in a plain silver mill finish. Twelve inches of width gives six inches of cover on each slope, enough to reach past the first rib on both sides so the fastener line lands on flat panel rather than on a rib crown. The silver finish is the mill coating rather than paint, so nothing has to be touched up on site. Hence the twelve inch width.",
         "Both long edges are hemmed. The fold stiffens an edge that would otherwise ripple along a 10 ft span in the wind, and it removes the raw cut edge where galvanized steel corrodes first. It also makes the piece safer to handle on a roof, because a hemmed edge is the one part of sheet metal work that stops cutting hands. The fold costs nothing extra and solves three separate problems at once on a working roof. It is a small detail with an outsized effect.",
-        "It closes the crown of the roof against rain, and on a ribbed panel it wants foam closure strips underneath to fill the rib profile, the same as any other metal ridge trim. Grip Rite publishes the material and the dimensions for this part but no wind rating, fire class or warranty term, so none is claimed here either. Anything beyond the material and the dimensions would be a guess on our part, so it is left out. The dimensions are the reliable part."
+        "It closes the crown of the roof against rain, and on a ribbed panel it wants foam closure strips underneath to fill the rib profile, the same as any other metal ridge trim. Roofpro covers the ridge roll for one year. Anything beyond the material and the dimensions would be a guess on our part, so it is left out. The dimensions are the reliable part."
       ],
       "features": {
         "install": [
@@ -2567,7 +2576,7 @@
           "Rolled from galvanized steel at 0.017 in thick",
           "Plain silver mill finish with both long edges hemmed",
           "Listed as universal rather than tied to one panel profile",
-          "No wind rating, fire class or warranty term is published for it"
+          "One year of Roofpro cover on the ridge roll"
         ]
       }
     },
@@ -2579,9 +2588,9 @@
       "description": "Stainless steel cap sheltering any six inch flue against rain, snow and nesting, while the draught continues underneath without obstruction.",
       "about": [
         "An open flue is a hole pointing at the sky, and everything that falls or flies takes advantage of it: rain, snow, leaves, birds and the odd rodent. A cap solves that without closing the flue, because the plate is held clear above the opening on legs and the smoke leaves sideways through the gap. This one is sized for a 6 in flue, with a collar of 5.91 in. The legs between the plate and the collar are what keep the path open.",
-        "It is made throughout in 304 stainless, which is the grade that holds up against the acids in flue gas as well as against weather, and the sheet is 0.6 mm thick in both the collar and the top plate. The whole cap weighs 1.54 lb. The top plate measures 11.81 in across, and the cap stands 11.81 x 11.81 x 8.66 in overall once it is assembled. VEVOR list the model as SRC 6 C and the gross shipping weight as 2.65 lb, packaging included.",
+        "It is made throughout in 304 stainless, which is the grade that holds up against the acids in flue gas as well as against weather, and the sheet is 0.6 mm thick in both the collar and the top plate. The whole cap weighs 1.54 lb. The top plate measures 11.81 in across, and the cap stands 11.81 x 11.81 x 8.66 in overall once it is assembled. The gross shipping weight is 2.65 lb, packaging included.",
         "The plate overhangs the flue by a wide margin on purpose. At 11.81 in across a 5.91 in collar, rain driven at an angle still lands on metal rather than down the pipe, which is the difference between a cap that works in a storm and one that only works in a drizzle. VEVOR call this the increased cap, and the dimension is the whole point of it. A cap sized tight against the collar would not do the same job in a driving gale.",
-        "Stainless mesh wraps the sides between the plate and the collar. It blocks birds, wasps and leaves, and it arrests sparks that would otherwise leave the flue and land on a roof. The cap fixes to the pipe with the reinforced expansion screws supplied. No draught figure or fire classification is published, and VEVOR warrant it twelve months. The screws supplied are reinforced rather than plain. That is the part that has to hold in wind."
+        "Stainless mesh wraps the sides between the plate and the collar. It blocks birds, wasps and leaves, and it arrests sparks that would otherwise leave the flue and land on a roof. The cap fixes to the pipe with the reinforced expansion screws supplied. VEVOR warrant it for twelve months. The screws supplied are reinforced rather than plain. That is the part that has to hold in wind."
       ],
       "features": {
         "install": [

@@ -8,12 +8,9 @@
   --color-*: initial;
 
   /* Brand — the amber family and its soft tint */
-  --color-amber-vivid: oklch(0.7552 0.1253 80.01); /* → --amber on desk (lg width + mouse) */
-  --color-amber: oklch(0.78 0.1 72); /* → --primary (accent, mobile + tablet base) */
-  --color-amber-gold-vivid: oklch(0.7311 0.12 82.5); /* #cda045 → --amber-gold on desk */
-  --color-amber-gold: oklch(0.7497 0.102 82.5); /* #cea85f → --secondary (mobile + tablet base) */
-  --color-amber-ochre: oklch(0.53 0.1205 81.85); /* #8e6300 → --heading-accent (light), 4.6 at worst */
-  --color-amber-umber: oklch(0.555 0.1205 81.85); /* #966a00 → --title-accent (light), big text only */
+  --color-amber: oklch(0.7552 0.1253 80.01); /* #d9a648 → --primary (accent) */
+  --color-amber-gold: oklch(0.7311 0.12 82.5); /* #cda045 → --secondary */
+  --color-amber-umber: oklch(0.63 0.125 80); /* #b07f15 → --heading-accent (light), 3.4:1 by choice */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
   /* Status — WhatsApp, stock and live dots */
@@ -34,7 +31,7 @@
   --color-slate-deep: oklch(0.3262 0.024 243.72); /* → scrollbar thumb */
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
   /* Neutrals — light theme, the site's only theme */
-  --color-stone: oklch(0.4837 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
+  --color-stone: oklch(0.46 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
   --color-mist: oklch(0.9816 0.0017 247.84); /* #f8f9fa → --surface-muted (light), the alternating sections */
 
   /* Static semantic roles — theme-switching ones in @theme inline */
@@ -48,7 +45,7 @@
   --color-line-glass: --alpha(var(--color-white) / 10%); /* wide translucent panels */
   --color-line-chip: --alpha(var(--color-white) / 20%); /* chips, raised pieces */
   --color-line-control: --alpha(var(--color-white) / 30%); /* interactive controls */
-  --color-line-gold: --alpha(var(--color-amber-vivid) / 30%); /* light theme's line; viewer media frames */
+  --color-line-gold: --alpha(var(--color-amber) / 30%); /* light theme's line; viewer media frames */
   /* Fills on a dark piece — translucent white by strength (bg-glass-*), the lines' companions */
   --color-glass-faint: --alpha(var(--color-white) / 5%); /* glass panels, chips, inputs, ghost, nav hover */
   --color-glass-soft: --alpha(var(--color-white) / 10%); /* the current nav link, viewer controls */
@@ -74,6 +71,7 @@
 
   /* Type scale — fluid sizes for Title, Text and TextNumber; the line height stays with each variant */
   --text-label: clamp(0.7625rem, 0.6125rem + 0.6667vw, 0.79375rem); /* 12.2→12.7px, 360→435vw */
+  --text-eyebrow: max(12px, var(--text-label)); /* the label size, never under 12px on short laptops */
   --text-note: clamp(0.825rem, 0.675rem + 0.6667vw, 0.85625rem); /* 13.2→13.7px, 360→435vw */
   --text-caption: clamp(0.8375rem, 0.6575rem + 0.8vw, 0.875rem); /* 13.4→14px, 360→435vw */
   --text-body: clamp(0.95625rem, 0.83625rem + 0.5333vw, 0.98125rem); /* 15.3→15.7px, 360→435vw */
@@ -85,8 +83,10 @@
   --text-headline: clamp(1.5rem, 6.6667vw, 1.625rem); /* 24→26px */
   --text-figure: clamp(1.75rem, -0.9773rem + 12.1212vw, 2rem); /* 28→32px, 360→393vw */
   --text-banner: clamp(1.875rem, 0.375rem + 6.6667vw, 2.25rem); /* 30→36px, 360→450vw */
+  --text-banner-lg: 2.75rem; /* from lg: ~44px, a step over the section titles */
   --text-section: clamp(1.875rem, 0.675rem + 5.3333vw, 2.125rem); /* 30→34px, 360→435vw */
   --text-section-sm: clamp(2.2rem, 1.99375rem + 0.73vw, 2.6875rem); /* from sm: 36.57px, cap ~1595px */
+  --text-section-lg: clamp(2.2rem, 2.05625rem + 0.73vw, 2.6875rem); /* from lg: sm + 1px, same cap */
   --text-display: clamp(2.8125rem, 1.03125rem + 8.90625vw, 4.59375rem); /* 45→73.5px, 320→640vw */
   --text-display-sm: clamp(4.5625rem, 3.5rem + 2.734375vw, 6rem); /* from sm: 73.5px, cap ~1517px */
   --leading-heading: 1.3; /* every title but the hero */
@@ -182,8 +182,7 @@
   --color-line: var(--line); /* borders & dividers */
   --color-line-neutral: var(--line-neutral); /* the untinted line, where the gold would read wrong */
   --color-shade: var(--shade); /* shadow color (shadow-shade) */
-  --color-heading-accent: var(--heading-accent); /* section eyebrow accent: text + line */
-  --color-title-accent: var(--title-accent); /* section title accent span */
+  --color-heading-accent: var(--heading-accent); /* section eyebrow (text + line) and title accent span */
 
   /* Radius per role — surfaces 20px (off-scale), small & interior 2xl, short pieces xl */
   --radius-card: 1.25rem; /* content cards */
@@ -208,8 +207,7 @@
   /* a tint of the text: the gold line would read as a highlight on a bare panel or a pill */
   --line-neutral: --alpha(var(--color-eclipse) / 14%);
   --shade: var(--color-onyx); /* shadows */
-  --heading-accent: var(--color-amber-ochre); /* darker gold: the vivid one washes out here */
-  --title-accent: var(--color-amber-umber); /* the title a touch lighter than the eyebrow */
+  --heading-accent: var(--color-amber-umber); /* darker gold: the vivid one washes out here */
 }
 
 /* Dark pieces — theme-dark pins these roles on a subtree (navbar, hero, contact panel, footer, viewer); a utility, so a breakpoint can gate it */
@@ -226,15 +224,6 @@
   --line-neutral: var(--line); /* the white line is untinted already */
   --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
-  --title-accent: var(--heading-accent); /* the vivid gold reads on dark, no darker title */
-}
-
-/* Mobile amber and gold; the vivid ones on desk only, so AMOLED tablets in landscape keep the soft pair */
-:root {
-  @variant desk {
-    --color-amber: var(--color-amber-vivid);
-    --color-amber-gold: var(--color-amber-gold-vivid);
-  }
 }
 
 /* Base element styles (cascade layer so utilities can override) */

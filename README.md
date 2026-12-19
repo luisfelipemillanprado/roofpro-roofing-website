@@ -36,7 +36,8 @@ tiers. A slice's **tier folder** (not an inner `organisms/` folder) determines t
 - `common/` — reusable primitives (atoms + molecules); no domain data.
 - `shared-sections/` — organisms reused by **two or more** routes.
 - `layout/` — app-shell chrome (navbar, footer, floating-contact).
-- `features/<route>/` — organisms specific to a **single** route.
+- `features/<slice>/` — organisms specific to a **single** route, named for the route or the
+  section (`shop`, `service-detail`, `results`).
 - `utils/` — non-component code that is not data: `utils/hooks/` (every custom hook, filed by
   the slice its imports belong to; `utils/hooks/carousel/` is the self-contained carousel
   engine) and `utils/helpers/` (pure functions).
@@ -84,9 +85,9 @@ i18n-builder/
     (global)/                    # navbar, footer, floating-contact, contact-email,
                                  #   metadata (per-route page metadata)
     (shared-sections)/           # about, contact, error, faq, legal, marquee, not-found,
-                                 #   page-header, pitch, products, projects, results,
-                                 #   service-areas, services, showreel, testimonials
-    (features)/                  # service-detail, shop
+                                 #   page-header, pitch, products, projects, services,
+                                 #   testimonials
+    (features)/                  # results, service-areas, service-detail, showreel, shop
       shop/                      # split to mirror src/data/features/shop/:
         (products)/              #   items, units, availability, warranty, specs
         (catalog)/               #   categories, sort, search
@@ -123,7 +124,7 @@ src/
   common/<slice>/components/            # primitives (Button, ActionButton, Media, …)
   shared-sections/<slice>/components/   # organisms reused by ≥2 routes (services, pitch, …)
   layout/<slice>/components/            # app-shell chrome (navbar, footer, floating-contact)
-  features/<route>/components/          # route-only organisms (shop, service-detail, projects)
+  features/<slice>/components/          # one-route organisms (shop, service-detail, results, …)
   utils/
     hooks/<slice>/useX.ts        # every custom hook, filed by the slice its imports belong to
     hooks/carousel/              # self-contained carousel engine: hooks + types
@@ -134,7 +135,7 @@ src/
     global/layout.ts             # navbar / footer / floating-contact shell data
     global/backdrops.ts          # backdrop masks: section textures tiled at a fixed scale, the footer roof
     shared-sections/<section>.ts # per-section metadata (icons, image paths, keys)
-    features/service-detail.ts   # service detail sections data
+    features/<section>.ts        # one-route sections: service detail, results, service areas, showreel
     features/shop/<file>.ts      # shop catalog + product-detail data
   i18n/
     routing.ts                   # locales, defaultLocale, localePrefix: "as-needed"
@@ -388,7 +389,7 @@ offices map's tile host in `connect-src` and MapLibre's `worker-src 'self'`
 (`upgrade-insecure-requests` is left out in development, which serves plain http);
 `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, and HSTS with
 `includeSubDomains; preload`. `X-Powered-By` is off. Changing the map provider
-(`styleUrl` in `src/data/shared-sections/service-areas.ts`) means updating `connect-src`.
+(`styleUrl` in `src/data/features/service-areas.ts`) means updating `connect-src`.
 
 ## Development notes
 

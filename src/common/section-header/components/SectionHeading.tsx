@@ -7,8 +7,8 @@ import type { SectionHeadingLayout, SectionHeadingProps } from "@/common/section
 
 /* where the eyebrow leaves the center; beside media the heading hugs its title until lg */
 const roots: Record<SectionHeadingLayout, string> = {
-  /* left beside its CTA, recentered at xl */
-  header: "md:max-xl:justify-items-start",
+  /* left beside its CTA, recentered at lg */
+  header: "md:max-lg:justify-items-start",
   pitch: "md:justify-items-start",
   profile: "max-lg:w-fit max-lg:justify-self-start lg:justify-items-start",
   product: "max-lg:w-fit max-lg:justify-self-start lg:justify-items-start",
@@ -17,8 +17,8 @@ const roots: Record<SectionHeadingLayout, string> = {
 
 /* where the copy leaves the left; a width cap only where the title flows */
 const blocks: Partial<Record<SectionHeadingLayout, string>> = {
-  /* centered 640–767 (title wrapping inside 452px) and from xl */
-  header: "sm:justify-self-auto sm:max-md:max-w-113 sm:max-md:text-center xl:text-center",
+  /* centered 640–767 (title wrapping inside 452px) and from lg */
+  header: "sm:justify-self-auto sm:max-md:max-w-113 sm:max-md:text-center lg:text-center",
   pitch: "sm:justify-self-auto sm:max-md:text-center",
   /* short titles keep a readable copy width beside the media */
   product: "lg:min-w-105",
@@ -27,7 +27,7 @@ const blocks: Partial<Record<SectionHeadingLayout, string>> = {
 
 /* where each title breaks its lines; product and banner keep the accent on its own line */
 const linePlans: Partial<Record<SectionHeadingLayout, TitleLines>> = {
-  header: "rise-lg-flow-sm-xl",
+  header: "flow-sm-lg",
   pitch: "rise-sm",
   profile: "rise-sm-md-xl",
 };

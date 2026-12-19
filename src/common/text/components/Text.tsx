@@ -8,7 +8,8 @@ const sizes: Record<TextSize, string> = {
   caption:
     "text-caption leading-relaxed" /* marquee, stat and rating badge captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions */,
   note: "text-note leading-relaxed" /* hero availability badge, navbar locale code */,
-  label: "text-label leading-relaxed" /* eyebrows, hero material labels */,
+  eyebrow: "text-eyebrow leading-relaxed" /* section eyebrows */,
+  label: "text-label leading-relaxed" /* hero material labels */,
 };
 
 const tones: Record<TextTone, string> = {

@@ -38,7 +38,7 @@ export const pageHeaderData = {
         },
         {
           key: "showcase.metal",
-          image: "/images/products/metal-roofing/brakki-19pc/brakki-19pc-1.webp",
+          image: "/images/products/metal-roofing/brakki-ribbed-gray-20pc/brakki-ribbed-gray-20pc-1.webp",
           linked: true,
         },
         {

@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { serviceAreasData } from "../src/data/shared-sections/service-areas";
+import { serviceAreasData } from "../src/data/features/service-areas";
 
 /* functional check of the interactive offices map: real style + tiles (network dependent) */
 const pinnedOffices = serviceAreasData.offices.filter((office) => office.position !== null).length;

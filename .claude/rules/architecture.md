@@ -5,7 +5,8 @@
   - `common/` — primitives only (atoms + molecules), no domain data.
   - `shared-sections/` — organisms reused by **two or more** routes.
   - `layout/` — app-shell chrome (navbar, footer, floating-contact).
-  - `features/<route>/` — organisms used by a **single** route.
+  - `features/<slice>/` — organisms used by a **single** route; the slice is named for the
+    route or for the section (`shop`, `service-detail`, `results`, `service-areas`).
   - `utils/` — non-component code that is not data: `utils/hooks/` for every custom hook,
     `utils/helpers/` for pure functions, each file named for what it holds
     (`helpers/price.ts`).
@@ -37,7 +38,9 @@
 - Atomic subfolders (`atoms/`/`molecules/`/`organisms/`) appear **only** when a slice truly
   spans multiple tiers; a single-component slice stays flat at `<slice>/components/X.tsx`.
   Promote an organism from `features/` to `shared-sections/` **only** when a real 2nd route
-  consumes it — never create shared abstractions preemptively.
+  consumes it — never create shared abstractions preemptively. Demote it back when a page
+  change leaves it with one route; its data (`data/features/`) and i18n (`(features)/`)
+  move with it, and the namespace stays, since builder groups are stripped.
 - **i18n build:** `messages/{en,es}.json` are **generated and gitignored**, compiled by
   `i18n-builder` from the split sources in `i18n-builder/messages/` (the `(global)`,
   `(shared-sections)`, `(features)` folders are builder groups, stripped from the namespace;

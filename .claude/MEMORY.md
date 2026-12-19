@@ -5,9 +5,11 @@ Project decisions, historical context, and pending work. Conventions live in
 
 ## Current Project State
 
-- The visual e2e suite covers the **light theme only**: `src/app/[locale]/layout.tsx` sets
-  `defaultTheme: "light"` with `enableSystem: false`, so Playwright's `colorScheme` reaches
-  the form controls but never the app. Dark-theme changes need a browser pass.
+- **One light theme** since 2026-12-16: the theme toggle, `next-themes` and the dark masks
+  are gone; the dark pieces (navbar, hero, contact panel, footer, viewer) pin their roles
+  with the `theme-dark` utility.
+- The visual e2e baselines date from 2026-12-04 and predate the later UI work; the suite
+  runs only when the user asks, and its first run will need reviewed `--update-snapshots`.
 - The contact `EmailForm` posts to `src/app/api/contact/route.ts` (Node.js runtime), which
   sends via Amazon SES and is bot-hardened (honeypot, time-trap, origin check, in-memory
   rate limit). It needs `AWS_REGION`/`SES_FROM`/`CONTACT_TO` plus AWS credentials in every
@@ -23,6 +25,8 @@ Project decisions, historical context, and pending work. Conventions live in
 - Kept by decision even where the real company differs: `/areas` keeps its six sample
   offices and `yearsExperience` stays 25. See the README "Customizing for the Client"
   section for where to edit.
+- The shop is a client demo: prices are approximate, and a product whose maker publishes no
+  warranty carries "Roofpro 1 Year". `company.facebookScore` (4.9) is a sample too.
 - `company.siteUrl` is the Vercel domain `https://roofpro-roofing-website.vercel.app` for
   now; it feeds `metadataBase`, so a custom domain only changes that one value.
 
@@ -30,14 +34,18 @@ Project decisions, historical context, and pending work. Conventions live in
 
 - 30 of the 71 shop products still show other products' photos in their gallery. Wire a
   folder's own `-2` to `-5` as soon as it holds five shots, as the other 41 already do.
-- `next.config.ts` holds no redirects: the seven renamed paths (`/gallery` and six shop
-  slugs) were dropped before the site was published, since a stale redirect shadows a
-  future route of the same name (redirects are matched before the filesystem). **The site
-  is live now, so every slug or route rename needs its own 308 in `next.config.ts`**, one
-  entry per locale (`/x` and `/es/x`), because the App Router does not localize redirects.
-- Known accessibility gaps live in the `accessibility-review` skill's "Known gaps to check"
-  section (the source of truth) — MobileMenu focus on open, focus-visible rings, nav
-  `aria-current`, skip-to-content link. Don't restate the detail here; update the skill.
+- **The site is live, so every slug or route rename needs its own 308 in `next.config.ts`**,
+  one entry per locale (`/x` and `/es/x`), because the App Router does not localize
+  redirects. `movedProducts` holds the 18 shop slugs renamed or swapped on 2026-12-18; a
+  stale entry shadows a future route of the same name (redirects match before the filesystem).
+- The seven products swapped for real US models on 2026-12-18 still show the photos of the
+  ones they replaced, until the client's photos arrive.
+- Accessibility lives in the `accessibility-review` skill (the source of truth): what to
+  check, and what the client chose to keep (gold contrast, no pause button). Don't restate
+  the detail here; update the skill.
+- Responsive leftovers from the 2026-12-18 review: the hero's "24/7 … Miami, FL" badge
+  truncates at 320–360px, and on short laptop windows (1366×768) the height-scaled root
+  brings body text to ~12.8px across the site, not only the hero (a decision for the client).
 
 ## Important Decisions
 
@@ -49,25 +57,34 @@ Project decisions, historical context, and pending work. Conventions live in
   fill: `--color-line-glass` (10%, wide translucent panels), `--color-line-chip` (20%,
   chips and raised pieces), `--color-line-control` (30%, interactive controls).
 - **A gold icon on a grey chip has a valley, not a slope.** The gold sits at lightness
-  0.78, so darkening a chip from near-white walks _toward_ it and the icon loses contrast
+  0.76, so darkening a chip from near-white walks _toward_ it and the icon loses contrast
   as the chip gains presence, bottoming out around `#b4b4b9`. Past that the icon reads
   lighter than the chip and recovers. Chips live on the far side now (`--color-pewter`
   `#5c6063` for the pill's check, `--color-ash` `#828689` for the card chips).
+- **One gold pair for every device** (`--color-amber`, `--color-amber-gold`) since
+  2026-12-19: the softer phone pair for AMOLED screens read dull and orange next to the
+  desktop. `--color-amber-umber` is the darker step for section titles and eyebrows on light.
+- **Each section badge speaks for one network**: Facebook on services and products, Instagram
+  (the account, no score) on projects and results, Google on testimonials. One network
+  everywhere, or captions that all count reviews, were tried and dropped.
+- **A mask texture keeps its tones**: export backdrops with lossless alpha and a fine grain.
+  A low alpha quality cut `shingles.webp` to 11 tones, which showed as vertical stripes.
 - **Radius is six roles and no raw values.** `card`/`media` 20px (off-scale), `badge`/
   `panel`/`control` 16px, `pill` 12px. `src/` holds no bare `rounded-xl`/`lg`/`md`; the last
   one (the mobile menu trigger) was folded into `control` on 2026-11-19. Pick the role by
   what the thing _is_, not by the value that happens to match: a short label pill reads far
   rounder than a card at the same radius, so `pill` exists for pieces under ~40px tall.
 - **A border on a `.theme-dark` subtree belongs outside the pin.** `.theme-dark` redefines
-  `--line`, so a bordered element that pins it gets the dark line in _both_ themes. Put the
+  `--line`, so a bordered element that pins it gets the dark line on a light page too. Put the
   border on the wrapper and pin `theme-dark` on the content (see `Contact.tsx`).
 - An opaque `background-color` hides a translucent border: `background-clip` defaults to
   `border-box`, so the element's own fill composites under its border instead of the
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
 - **The page scrolls through `useSmoothScroll`, not the browser.** A fast native fling on phones
   and tablets outran the paint and showed blank bands. Lenis fixed it by moving the page from
-  the main thread; its own hook replaced it on 2026-12-17, with the same wheel, a fling that
-  leaves at the finger's own speed up to a ceiling (`FLING_MAX_SPEED`) and pinch zoom free. Do not go back to native touch scrolling.
+  the main thread; its own hook replaced it on 2026-12-17 (22.5 → 2.5 KB minified), with the
+  same wheel, a fling that leaves at the finger's own speed up to a ceiling
+  (`FLING_MAX_SPEED`) and pinch zoom free. Do not go back to native touch scrolling.
 - `PageHeader` is the shared hero band used across routes.
 - Detail routes use fixed slugs from `src/data/` with `generateStaticParams` and
   `dynamicParams = false`.
@@ -76,12 +93,9 @@ Project decisions, historical context, and pending work. Conventions live in
 
 - The previous Pitch i18n exception is obsolete. Pitch chip values were moved to
   `src/data`; only genuinely translatable content remains in i18n.
-- **Section backdrops no longer vanish on an offline theme switch** (fixed 2026-12-09).
-  Each theme has its own mask file and only the active theme's download, so an offline
-  switch used to drop the art until the next switch. `usePreloadOtherThemeBackdrops`
-  (`utils/hooks/theme/`, called by `ThemeToggle`) warms the other theme's masks of the
-  visible backdrops after load, when idle, on every route, and skips under Save-Data. It
-  uses `new Image()` with `crossOrigin = "anonymous"`: CSS fetches masks in CORS mode, so a
-  plain preload is never reused, and `<link rel="preload" crossorigin>` logs an
-  unused-preload warning per file. Cost: ~146 KiB more on Home for light visitors, ~115 KiB
-  for dark ones, ~300 B per mask on later pages.
+- The offline theme-switch fix for the backdrops (`usePreloadOtherThemeBackdrops`,
+  2026-12-09) left with the dark theme on 2026-12-16: one theme means one mask per pattern.
+  The lesson stands for any CSS mask preload: masks are fetched in CORS mode, so warm them
+  with `new Image()` and `crossOrigin = "anonymous"`, not a plain `<link rel="preload">`.
+- `results`, `service-areas` and `showreel` moved from `shared-sections/` to `features/` on
+  2026-12-18, once each was down to one route; data, i18n and HTML output are unchanged.

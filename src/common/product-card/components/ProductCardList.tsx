@@ -3,7 +3,7 @@ import { ProductCard } from "@/common/product-card/components/ProductCard";
 import { Reveal } from "@/common/reveal/components/Reveal";
 import type { ProductCardListProps } from "@/common/product-card/types";
 
-/* product card grid: two columns from sm, three from xl */
+/* product card grid: two columns from sm, three from lg */
 export const ProductCardList = ({
   cards,
   viewLabel,
@@ -12,7 +12,7 @@ export const ProductCardList = ({
 }: ProductCardListProps) => (
   <div
     className={clsx(
-      "grid gap-7 sm:grid-cols-2 sm:gap-x-6 lg:gap-6 xl:grid-cols-3",
+      "grid gap-7 sm:grid-cols-2 sm:gap-x-6 lg:grid-cols-3 lg:gap-6",
       /* teaser (6): last card hidden on mobile, shown from sm up */
       trimLastOnMobile && "[&>*:last-child]:hidden sm:[&>*:last-child]:grid",
     )}

@@ -17,9 +17,13 @@ export const company = {
   satisfaction: 98,
   /* why-choose: certified roofers stat figure */
   certifiedRoofers: 40,
-  /* pitch stats + rating badges: Google rating score (all but products) and review count */
+  /* pitch stats + testimonials badge: Google rating score and review count */
   googleScore: 4.9,
   googleReviews: 820,
+  /* services badge: sample score until the Facebook page exists */
+  facebookScore: 4.9,
+  /* projects and results badges: the account instagramHref opens */
+  instagramHandle: "@roofpro",
   /* areas: branch name and street address, by the key the section's photo and pin share */
   offices: {
     northMiami: { name: "North Miami", address: "1250 NE 125th St, North Miami, FL" },

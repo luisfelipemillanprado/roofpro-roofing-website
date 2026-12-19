@@ -9,7 +9,8 @@
     "kit": "Kit Completo",
     "canister": "Cilindro TPO",
     "foot": "Pie Lineal",
-    "pack": "Paquete De Panel"
+    "pack": "Paquete De Panel",
+    "fourPack": "Paquete De Cuatro"
   },
   "availability": {
     "in-stock": "En Stock",
@@ -217,7 +218,6 @@
     "polymerAsphalt": "Asfalto modificado con polímero",
     "laminated": "Teja arquitectónica laminada",
     "starter": "Teja de arranque",
-    "notPublished": "No publicado",
     "windStandard": "110 mph, o 130 mph con instalación especial",
     "galvanizedSteel": "Acero galvanizado",
     "ribbedPanel": "Panel nervado",
@@ -280,7 +280,7 @@
     "closedCellFoam": "Espuma de célula cerrada",
     "insideClosure": "Cierre interior",
     "selfAdhesive": "Autoadhesivo",
-    "counterFlashing": "Contrababero",
+    "counterFlashing": "Contraplancha",
     "galvannealedSteel": "Acero galvanneal",
     "redOxidePrimer": "Imprimación de óxido rojo",
     "roofHatch": "Escotilla de techo",
@@ -498,7 +498,16 @@
     "years": "{n, plural, one {# año} other {# años}}",
     "months": "{n, plural, one {# mes} other {# meses}}",
     "peel40chalk30": "40 años pelado, 30 tizado",
-    "pass": "Cumple"
+    "pass": "Cumple",
+    "polypropylene": "Polipropileno",
+    "hotOrCold": "Asfalto caliente o adhesivo en frío",
+    "lowVocContact": "Adhesivo de contacto e imprimación de bajo COV",
+    "fortyPoundCylinder": "Cilindro de 40 lb, 30 lb de carga",
+    "cylinderAbove70": "Cilindro por encima de 70°F para pulverizar",
+    "sprayGun": "Pistola y manguera",
+    "epdmTpo": "Membrana EPDM y TPO",
+    "triGround": "Tres caras de corte",
+    "outsideClosure": "Cierre exterior"
   },
   "items": {
     "timberline-hdz-charcoal": {
@@ -622,10 +631,10 @@
       }
     },
     "timberline-hdz-shakewood": {
-      "title": "Tejas Timberline HDZ Color Arena",
-      "cardTitle": "Timberline HDZ Arena",
+      "title": "Tejas Timberline HDZ Color Shakewood",
+      "cardTitle": "Timberline HDZ Shakewood",
       "titleLead": "Tejas Timberline HDZ",
-      "titleAccent": "Color Arena",
+      "titleAccent": "Color Shakewood",
       "description": "Tejas laminadas arquitectónicas en tono arena claro, mezcla luminosa que realza cualquier línea de techo sin desdibujar paredes circundantes.",
       "about": [
         "Timberline HDZ es la teja más vendida de GAF, una teja arquitectónica de asfalto con fibra de vidrio, aquí en el color Shakewood de su gama High Definition. La tecnología LayerLock hace posible StrikeZone, la zona de clavado más grande del sector, y el sellador térmico Dura Grip une las tejas entre sí al exponerse al sol y al calor, para que se mantengan firmes con vientos fuertes. Cumple la norma ASTM D3462 y es Clase A al fuego.",
@@ -651,7 +660,7 @@
         ]
       }
     },
-    "brakki-10pc": {
+    "brakki-ribbed-gray-10pc": {
       "title": "10 Paneles Nervados Grises De Acero",
       "cardTitle": "Nervado Gris 10 Piezas",
       "titleLead": "10 Paneles Nervados",
@@ -661,7 +670,7 @@
         "Brakki vende estos paneles como paquete listo para colocar y no como tramo de fábrica cortado a tu techo, así que una construcción pequeña llega completa en una sola entrega. Son láminas nervadas de acero galvanizado en gris, cada una de 61.02 x 17.72 in (1,550 x 450 mm), y en la caja vienen diez. Los bordes ranurados encajan entre sí, lo que cierra la junta y agiliza la alineación. Nada hay que cortar ni conformar en obra, en absoluto.",
         "El paquete de diez piezas cubre 75.3 sq ft en total, que es la superficie bruta de la lámina y no la neta una vez solapadas, así que hay que contar los solapes laterales y de testa al calcular cuántos paquetes lleva el techo. El espesor del acero es 0.01 in (0.25 mm). En la caja van cincuenta tornillos, cinco por lámina, y un par de guantes para manejar los bordes cortados. Brakki ofrece el mismo perfil en paquete de diez piezas para trabajos mayores.",
         "Brakki indica estos paneles para garajes, gallineros, cobertizos, establos y cubiertas de patio, que es el trabajo para el que sirve una lámina de calibre ligero. Se fijan atravesando el valle del perfil sobre correas de madera o de acero con los tornillos incluidos. Cada lámina encaja en la ranura de la anterior, se avanza desde el alero y los solapes se orientan contra el viento dominante. Basta un atornillador con vaso hexagonal.",
-        "El galvanizado es lo que aporta aquí la resistencia a la corrosión, y Brakki declara el acabado como resistente a los rayos UV y de color estable, de modo que el gris aguanta a pleno sol. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. No se publica garantía, resistencia al viento ni clasificación al fuego. Conviene revisar la normativa local antes de usarlo sobre vivienda."
+        "El galvanizado es lo que aporta aquí la resistencia a la corrosión, y Brakki declara el acabado como resistente a los rayos UV y de color estable, de modo que el gris aguanta a pleno sol. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Roofpro cubre el paquete un año, y se vende como material para anexos. Conviene revisar la normativa local antes de usarlo sobre vivienda."
       ],
       "features": {
         "install": [
@@ -672,11 +681,11 @@
           "Hay que contar los solapes: la cobertura indicada es superficie bruta"
         ],
         "coverage": [
-          "Brakki no publica plazo de garantía para este paquete",
+          "Un año de cobertura Roofpro para el paquete",
           "El galvanizado es lo que aporta la resistencia a la corrosión",
           "El acabado se declara resistente a los rayos UV y de color estable",
-          "No se publica resistencia al levantamiento por viento",
-          "No se publica clasificación al fuego",
+          "Pensado para cobertizos, cocheras, gallineros y otros anexos ligeros",
+          "Cada panel se fija con los tornillos incluidos en la caja",
           "Calibre ligero de 0.01 in: para anexos, no para cubierta de vivienda"
         ]
       }
@@ -711,35 +720,35 @@
       },
       "description": "Placas de acero con recubrimiento pétreo, veinte piezas por cuadro, garantizadas contra vientos sostenidos de ciento veinte millas horarias."
     },
-    "isopan-isodomus-panel": {
-      "title": "Panel Isopan Isodomus Sándwich Aislante",
-      "cardTitle": "Panel Isopan Isodomus",
-      "titleLead": "Panel Isopan Isodomus",
-      "titleAccent": "Sándwich Aislante",
+    "fabral-5-rib-galvanized": {
+      "title": "Panel Fabral 5 Rib De Acero Galvanizado",
+      "cardTitle": "Panel Fabral 5 Rib",
+      "titleLead": "Panel Fabral 5 Rib",
+      "titleAccent": "Acero Galvanizado",
+      "description": "Panel nervado de acero galvanizado, de doce pies de largo y tres de ancho, para establos, cobertizos, cocheras y naves agrícolas.",
       "about": [
-        "Isodomus es un panel sándwich aislante de Isopan que llega como cubierta terminada en una sola pieza: chapa exterior prensada con forma de teja curva, núcleo rígido de poliuretano y una segunda chapa por dentro. Un panel sustituye a la vez teja, rastrel y aislamiento, y por eso aparece en obra rural y pública donde se exige aspecto de teja con estructura ligera. Isopan fabrica la gama en Italia y ofrece colores que imitan la cubierta tradicional de teja.",
-        "El ancho útil de cubrición es de 1,000 mm y el dibujo de teja se repite en un módulo de 350 mm con 50 mm de altura de perfil. La chapa exterior es de 0.5 mm y la interior de 0.4 mm, con cara exterior de aluminio de 0.6 mm como alternativa. Los espesores de núcleo arrancan en 30 mm, y la longitud útil se mantiene en más menos 2 mm según EN 14509. Las tablas de peso del catálogo se dan aparte para las versiones de acero y las monocara.",
-        "La fijación es de tipo pasante, atravesando el panel con tapas vistas, y el número y la posición de los elementos hay que sacarlos de las cargas del tejado y no de un patrón fijo. La pendiente mínima es del siete por ciento. Las tablas de carga publicadas van de una luz de 1,050 mm hasta 3,500 mm, así que la separación de correas sigue al espesor. El sistema no lleva contrarrastrel, así que el drenaje lo resuelve el propio perfil del panel.",
-        "La transmitancia térmica va de 0.55 W/m2K en el núcleo más fino hasta 0.19 W/m2K en el más grueso, calculada según EN ISO 6946 y declarada bajo UNI EN 14509:2007. El panel es lo bastante ligero para ayudar frente a cargas sísmicas y lo bastante rápido para cerrar una cubierta en un día, que es donde está su valor. Isopan lista además una versión Classic del mismo panel con otro escalón de teja a lo largo de toda la cara vista."
+        "El Fabral 5 Rib es el panel sencillo de tornillo visto que tienen en el estante las tiendas de granja y los almacenes de madera de todo Estados Unidos. Cada lámina mide 12 ft de largo y cubre 36 in de ancho una vez solapada, con cinco nervios de 3/4 in prensados a lo ancho. Es el panel que se pone en un granero, un cobertizo de maquinaria, una cochera o un tejadillo, donde la cubierta tiene que ser rápida y económica.",
+        "El acero es de calibre 29, grado 80 full hard, de unas 0.015 in de espesor, y cada lámina de 12 ft pesa unas 25 lb, lo bastante ligera para que una persona la suba por la escalera. El acero full hard es lo que permite que una chapa fina salve la distancia entre correas sin combarse, porque la rigidez sale del grado y de la forma del nervio y no de más espesor. El acabado es galvanizado, sin pintura que se tice o se decolore.",
+        "Fabral lo recomienda para pendientes de 3:12 o más. Por debajo de esa pendiente el agua avanza demasiado despacio sobre los solapes de un panel de tornillo visto, y los solapes laterales y los taladros empiezan a recibir agua en lugar de desalojarla. En un faldón más inclinado los nervios llevan el agua directa al alero y los solapes quedan del lado seco.",
+        "Las láminas se fijan por el valle con tornillos para cubierta metálica con arandela, sobre correas o sobre tablero, y cada lámina solapa un nervio sobre la contigua. Lowe's no indica garantía del fabricante para el panel galvanizado sin pintar, así que Roofpro cubre cada panel un año. Para la cubierta de una vivienda, un panel de junta alzada o uno pintado con garantía de pintura es mejor opción."
       ],
       "features": {
         "install": [
-          "Fijación pasante que atraviesa el panel con tapas vistas",
-          "Número y posición de fijaciones según las cargas, no por patrón fijo",
-          "Pendiente mínima del siete por ciento",
-          "Separación de correas según las tablas, de 1,050 mm a 3,500 mm",
-          "Un panel sustituye teja, rastrel y aislamiento en una sola pasada"
+          "Úsalo en pendientes de 3:12 o más, como recomienda Fabral",
+          "Solapa cada lámina un nervio sobre la siguiente, de espaldas al viento dominante",
+          "Fija por el valle con tornillos con arandela sobre correas o tablero",
+          "Aprieta los tornillos lo justo para que la arandela selle sin aplastarse",
+          "Barre las virutas el mismo día para que no se oxiden sobre la chapa"
         ],
         "coverage": [
-          "Declarado bajo UNI EN 14509:2007 con cálculo térmico EN ISO 6946",
-          "Tolerancia de longitud útil de más menos 2 mm según EN 14509",
-          "Transmitancia de 0.55 a 0.19 W/m2K según el espesor del núcleo",
-          "Chapa exterior de 0.5 mm y chapa interior de 0.4 mm",
-          "Cara exterior de aluminio de 0.6 mm como alternativa",
-          "El catálogo general no publica plazo de garantía"
+          "Cada lámina mide 12 ft de largo y cubre 36 in solapada",
+          "Cinco nervios de 3/4 in a lo ancho de la lámina",
+          "Acero grado 80 full hard de calibre 29, unas 0.015 in",
+          "Unas 25 lb por lámina, fácil de subir por la escalera",
+          "Acabado galvanizado sin pintura que se tice o se decolore",
+          "Un año de cobertura Roofpro en cada panel"
         ]
-      },
-      "description": "Panel sándwich de un metro de ancho, superficie prensada tipo teja, núcleo de poliuretano y ochenta milímetros de espesor."
+      }
     },
     "certainteed-roofrunner": {
       "title": "Membrana Sintética RoofRunner",
@@ -771,33 +780,33 @@
         ]
       }
     },
-    "protect-a1": {
-      "title": "Membrana Protect A1 Impermeable",
-      "cardTitle": "Protect A1 Impermeable",
-      "titleLead": "Membrana Protect A1",
-      "titleAccent": "Impermeable",
-      "description": "Subcapa impermeable que mantiene la cubierta hermética y estanca bajo teja, servida en rollos de cuarenta y cinco metros.",
+    "gaf-deck-armor": {
+      "title": "Membrana Transpirable GAF Deck Armor",
+      "cardTitle": "Membrana Deck Armor",
+      "titleLead": "GAF Deck Armor",
+      "titleAccent": "Membrana Transpirable",
+      "description": "Protección sintética transpirable del tablero que deja escapar la humedad atrapada y desaloja el agua, en rollos de diez cuadros.",
       "about": [
-        "Protect A1 es una membrana de cubierta impermeable de Tipo HR fabricada en el Reino Unido. Una capa no tejida de polipropileno va recubierta por una cara con un film continuo de polipropileno y polietileno, y la lámina es negra por las dos caras con impresión en la superior tal como se instala. Lleva marcado UKCA y CE, aprobación independiente de BM TRADA y certificación Q Mark. Se desarrolló para superar los inconvenientes de los fieltros Tipo 1F y 5U.",
-        "El gramaje es de 145 g por metro cuadrado con un espesor de 0.6 mm, y se sirve en rollos de 1 m por 45 m o de 1.5 m por 30 m. La resistencia al paso de vapor de agua es de 112 MNs por gramo, un Sd de 22 m, según BS EN ISO 12572, lo que cumple la permeabilidad que recomiendan BM TRADA y la NHBC. Se mantiene flexible en frío y resiste el desgarro en los clavos. El gramaje y el espesor se mantienen en los dos formatos de rollo, y aguanta la obra.",
-        "El uso frente a la succión del viento no tiene restricción en el Reino Unido ni en Irlanda, Zonas 1 a 5, según BS 5534:2018, y con un paso de rastrel de 345 mm o menos la lámina resiste 1,732 Pa de presión de viento. El desgarro por clavo es de 230 N a lo largo del rollo y 234 N a lo ancho según BS EN 12310-1, y la tracción llega a 287 N y 274 N según BS EN 12311-1. Las dos cifras se miden con las modificaciones que indican las normas.",
-        "Al ser una membrana de alta resistencia, hace falta ventilación añadida según BS 5250: una cubierta caliente pide 25,000 mm² por metro en el alero y 5,000 en la cumbrera, y una cubierta fría 10,000 en el alero y 5,000 en la cumbrera con un techo bien sellado. La resistencia a la penetración de agua según BS EN 1928 modificada es apta en Clase W1. Una barrera de vapor aparte va en el lado cálido del aislamiento, y también frena el paso de polvo."
+        "Deck Armor es la protección de tablero transpirable de gama alta de GAF, la capa que va sobre el contrachapado o el OSB antes de las tejas. La mayoría de las membranas sintéticas son casi estancas al vapor, en torno a 0.05 perms, así que la humedad que ya hay en el tablero o la que sube del ático no tiene salida. Deck Armor está clasificada en 16 perms, más transpirable que los 5 a 6 perms del fieltro #15 o #30, y esa humedad puede salir a través de la cubierta en lugar de condensarse debajo.",
+        "Un rollo completo mide 48 in de ancho por 250 ft de largo y cubre 10 cuadros, 1,000 sq ft sin contar solapes, con un peso de unas 43 lb. La lámina es de polipropileno estabilizado frente al ultravioleta y GAF la califica para quedar expuesta hasta 180 días, lo que cubre una espera larga entre el secado de la cubierta y las tejas. La superficie está pensada para agarrar, de modo que se puede pisar en un faldón inclinado.",
+        "GAF es claro en un punto: Deck Armor resiste el agua, pero no es impermeable. Desaloja el agua mientras la cubierta está abierta, pero no sustituye a la barrera de hielo y agua en aleros, limahoyas y pasos, donde sigue haciendo falta una membrana autoadhesiva. Se fija con clavos de cabeza plástica o con arandelas y grapas, nunca con grapas solas, que el viento arranca.",
+        "Cuenta como accesorio válido para las garantías de sistema de GAF, como System Plus, Silver Pledge y Golden Pledge, cuando se instala con los demás componentes GAF que esas garantías exigen. Por sí sola no tiene garantía GAF propia, así que Roofpro cubre cada rollo un año. En un clima húmedo, una capa transpirable es una mejora sensata en cualquier ático ventilado."
       ],
       "features": {
         "install": [
-          "Se coloca según BS 5534, BS 8000 Parte 6 y las instrucciones del fabricante, en obra nueva o existente",
-          "Mantén el paso de rastrel en 345 mm o menos para conservar los 1,732 Pa de resistencia al viento",
-          "Sobre entablado rígido, pon contrarrastreles de 12 mm como mínimo y limita la flecha de la lámina a 10 mm",
-          "Si se apoya directamente en el entablado, añade contrarrastreles y rastreles encima para no atrapar humedad",
-          "En cubierta caliente, añade una barrera de vapor aparte en el lado cálido del aislamiento"
+          "Extiéndela sobre contrachapado u OSB limpio, empezando en el alero y subiendo",
+          "Fíjala con clavos de cabeza plástica o arandelas y grapas, nunca con grapas solas",
+          "Solapa las hiladas según lo impreso para que el agua pase siempre por encima",
+          "Mantén la membrana de hielo y agua en aleros, limahoyas y pasos",
+          "Cúbrela con tejas antes de 180 días, la exposición que permite GAF"
         ],
         "coverage": [
-          "El rollo de 1 m por 45 m cubre 45 m² y el de 1.5 m por 30 m cubre lo mismo",
-          "Uso sin restricción frente al viento en las cinco zonas de exposición británicas",
-          "Funciona como capa secundaria de protección frente a lluvia con viento y nieve",
-          "También frena la succión de la teja y el polvo que atraviesa la cobertura",
-          "La cubierta caliente pide 25,000 mm² por metro en alero y 5,000 en cumbrera",
-          "La cubierta fría pide 10,000 mm² por metro en alero y 5,000 en cumbrera"
+          "Un rollo de 48 in por 250 ft cubre 10 cuadros, 1,000 sq ft sin solapes",
+          "Clasificada en 16 perms, mucho más transpirable que una sintética común",
+          "Polipropileno estabilizado al ultravioleta, hasta 180 días expuesta",
+          "Unas 43 lb por rollo completo",
+          "Cuenta para las garantías GAF System Plus, Silver Pledge y Golden Pledge",
+          "Un año de cobertura Roofpro en cada rollo"
         ]
       }
     },
@@ -811,7 +820,7 @@
         "Exoperm Mono 150 de Partel es una membrana de entablado de tres capas cuya capa intermedia es monolítica y no microporosa, así que el vapor la atraviesa por difusión molecular y no por poros que el polvo o los tensioactivos puedan obstruir. Sirve de entablado, de membrana de cubierta y de barrera cortaviento, tanto en cubierta inclinada como en fachada. Las tres capas van laminadas y la capa funcional queda protegida entre las dos exteriores.",
         "El rollo mide 1.5 m por 50 m y cubre 75 m², es decir 807 sq ft, con un gramaje de 150 g por metro cuadrado medido según EN 1849-2. La resistencia a la difusión de vapor es un Sd de solo 0.07 m según EN ISO 12572 método C, de las más abiertas que se publican, y la permeabilidad al aire se queda por debajo de 0.001 metros cúbicos por metro cuadrado hora. Partel mide las dos cifras sobre la membrana acabada, no sobre la capa funcional sola.",
         "La resistencia al agua es Clase W1 según EN 1928, y Partel publica que esa clase se mantiene antes y después del envejecimiento artificial, que es lo que importa en una obra larga. La tracción es de 255 N en sentido longitudinal y 145 N en transversal por 50 mm según EN 12311-1, y el desgarro por clavo es de 130 N y 160 N según EN 12310-1. Las dos resistencias se expresan por 50 mm de ancho, como marcan las normas europeas.",
-        "La membrana conserva sus propiedades desde 40 grados bajo cero hasta 80 grados centígrados. Partel califica la exposición ultravioleta en seis meses sobre fachada y cuatro meses sobre cubierta, así que aguanta un invierno abierta si el acabado se retrasa. Partel no publica clase de reacción al fuego ni cifra de succión de viento para esta membrana. La membrana está prevista para cubierta inclinada y para fachada de entramado de madera. Partel la distribuye por su propia filial en Estados Unidos."
+        "La membrana conserva sus propiedades desde 40 grados bajo cero hasta 80 grados centígrados. Partel califica la exposición ultravioleta en seis meses sobre fachada y cuatro meses sobre cubierta, así que aguanta un invierno abierta si el acabado se retrasa. La membrana está prevista para cubierta inclinada y para fachada de entramado de madera. Partel la distribuye por su propia filial en Estados Unidos."
       ],
       "features": {
         "install": [
@@ -827,97 +836,97 @@
           "La resistencia al vapor es un Sd de 0.07 m, de las más abiertas",
           "La permeabilidad al aire no llega a 0.001 metros cúbicos por m² hora",
           "La resistencia al agua es Clase W1 antes y después del envejecimiento",
-          "No se publica clase de reacción al fuego ni cifra de succión de viento"
+          "Hace de bajo teja, membrana de cubierta y barrera cortaviento a la vez"
         ]
       }
     },
-    "bmi-chova": {
-      "title": "Politaber Combi 40/G Autoprotegida",
-      "cardTitle": "Politaber Combi 40/G",
-      "titleLead": "Politaber Combi 40/G",
-      "titleAccent": "Autoprotegida",
-      "description": "Membrana elastomérica autoprotegida de aplicación con soplete, suministrada en rollos que cubren individualmente diez metros cuadrados de cubierta plana.",
+    "gaf-tri-ply-sbs-granule": {
+      "title": "Lámina De Acabado GAF Tri Ply SBS",
+      "cardTitle": "Lámina Tri Ply SBS",
+      "titleLead": "GAF Tri Ply SBS",
+      "titleAccent": "Lámina Granulada",
+      "description": "Lámina de acabado SBS granulada para cubiertas de poca pendiente, adherida con asfalto caliente o adhesivo en frío sobre lámina base.",
       "about": [
-        "Politaber Combi 40/G es una lámina de betún modificado de ChovA, una LBM designada LBM-40/G-FP por AENOR. El betún modificado con elastómeros SBS va sobre un fieltro de poliéster no tejido reforzado, el acabado interior es plástico y la cara exterior lleva gránulo mineral o pizarra. Se adhiere con soplete y un borde es banda de solape de 8 cm. La lámina sale de fábrica sin defectos visibles según la norma EN 1850-1, que es lo que declara.",
-        "El rollo mide 1 m por 10 m a 4 kg por metro cuadrado, así que cubre 10 m², y un palé lleva 250 m² de lámina. La tracción según EN 12311-1 es de 700 N por 5 cm a lo largo del rollo y 450 N a lo ancho, el alargamiento es del 45 por ciento en ambas direcciones, la carga estática según EN 12730 supera 15 kg y el impacto según EN 12691 no pasa de 20 mm. La masa por unidad de área se mide según EN 1849-1 con tolerancia de menos cinco a más diez por ciento.",
-        "La plegabilidad según EN 1109 aguanta a 15 grados bajo cero, y tras el envejecimiento artificial según EN 1296 todavía plega a 5 bajo cero. La resistencia a fluencia llega a 100 grados, la estanquidad según EN 1928 es apta, la estabilidad dimensional se queda en medio por ciento y la pérdida de gránulo es del 20 por ciento según EN 12039. Los colores de gránulo figuran en la tarifa de ChovA y no en la ficha técnica. No se aplica por debajo de 5 grados bajo cero.",
-        "ChovA es explícita sobre dónde va esta lámina: es la capa superior de un sistema bicapa, expuesta a la intemperie o bajo protección pesada. La ficha descarta tres usos, el sistema monocapa por sí solo, la lámina inferior de un bicapa y cualquier cubierta ajardinada. El comportamiento frente a fuego externo es BROOF(t1) y la reacción al fuego es Clase E. El certificado de control de producción en fábrica lleva el número 0099/CPD/A85/0016."
+        "Tri Ply SBS Granule es la lámina de acabado de GAF que se vende para cubiertas de poca pendiente en las grandes tiendas, la capa superior de una cubierta de betún modificado y la que de verdad recibe el tiempo. Su alma es un fieltro de poliéster no tejido recubierto de asfalto modificado con polímero SBS, flexible, y la cara lleva gránulo mineral que protege el asfalto del ultravioleta. Está pensada para cubiertas nuevas, rehabilitaciones y remates en porches, ampliaciones y otras zonas planas.",
+        "Un rollo cubre 100 sq ft netos y pesa unas 90 lb, así que se sube entre dos. El asfalto SBS sigue flexible con frío y acompaña el movimiento del tablero entre días de calor y noches frescas, que es la razón de elegirlo frente al rollo asfáltico común en una cubierta que apenas desagua. GAF indica que cumple la ASTM D6164, Tipo I, Grado G.",
+        "Se puede adherir con asfalto caliente o con un adhesivo en frío, así que sirve a cuadrillas sin caldera. GAF recomienda una capa base debajo, como la Tri Ply #75 Base Sheet, por resistencia y agarre del clavo, y una cubierta Tri Ply SBS instalada pesa menos de dos libras por pie cuadrado. El producto cuenta con aprobaciones Miami Dade, FM y UL para los sistemas en que se ensaya.",
+        "Los solapes laterales y de testa se sellan con el mismo adhesivo que el resto de la lámina, y cada hilada se rodilla para que asiente sin huecos. GAF no publica una garantía propia para la lámina de acabado vendida suelta, así que Roofpro cubre cada rollo un año. Con una capa base bien fijada debajo, la lámina trabaja como parte de un sistema bicapa completo."
       ],
       "features": {
         "install": [
-          "Se adhiere con soplete, calentando la cara inferior hasta que el betún fluye y presionando la lámina",
-          "Sigue la banda impresa de 8 cm del borde, que es el solape que indica la ficha técnica",
-          "No la apliques nunca con el soporte o el aire por debajo de 5 grados bajo cero",
-          "Guarda los rollos en su palé original y en la posición que marca la etiqueta hasta subirlos",
-          "Úsala como capa superior de un bicapa, nunca sola ni como lámina inferior"
+          "Coloca primero una lámina base, como la GAF Tri Ply #75 Base Sheet",
+          "Adhiere la lámina de acabado con asfalto caliente o adhesivo en frío",
+          "Sella los solapes laterales y de testa con el mismo adhesivo",
+          "Pasa el rodillo por cada hilada para que asiente sin huecos",
+          "Sube el rollo entre dos personas, porque pesa unas 90 lb"
         ],
         "coverage": [
-          "Un rollo cubre 10 m² con 1 m por 10 m y 4 kg por metro cuadrado",
-          "Un palé lleva 250 m² de la lámina",
-          "Admitida expuesta a la intemperie o bajo protección pesada",
-          "Descartada para monocapa, para lámina inferior y para cubierta ajardinada",
-          "Fuego externo BROOF(t1) y reacción al fuego Clase E",
-          "Con marcado CE desde 2006 según UNE-EN 13707, organismo 0099"
+          "Cada rollo cubre 100 sq ft netos",
+          "Fieltro de poliéster no tejido con asfalto modificado SBS",
+          "Cara de gránulo mineral que protege el asfalto del ultravioleta",
+          "Cumple la ASTM D6164, Tipo I, Grado G",
+          "Aprobaciones Miami Dade, FM y UL en sus sistemas ensayados",
+          "Un año de cobertura Roofpro en cada rollo"
         ]
       }
     },
-    "kovertech-gold": {
-      "title": "KoverTech Gold Aluminio",
-      "cardTitle": "KoverTech Gold",
-      "titleLead": "KoverTech Gold",
-      "titleAccent": "Aluminio",
-      "description": "Membrana asfáltica con aluminio gofrado que refleja la radiación solar y resiste el agrietamiento, cubriendo aproximadamente diez metros cuadrados.",
+    "mfm-peel-seal-aluminum": {
+      "title": "Rollo Autoadhesivo MFM Peel & Seal Aluminio",
+      "cardTitle": "Peel & Seal Aluminio",
+      "titleLead": "MFM Peel & Seal",
+      "titleAccent": "Cara De Aluminio",
+      "description": "Rollo autoadhesivo con cara de aluminio para techos planos, pérgolas y casas móviles, que se aplica sin soplete ni asfalto caliente.",
       "about": [
-        "KoverTech Gold se construye en cuatro capas. La cara es lámina de aluminio gofrada de 36 micras, debajo va una armadura central de polietileno de alta densidad de 50 micras, después el cuerpo de asfalto plástico procedente de bases bituminosas modificadas con polímeros termoplásticos, y la cara inferior lleva un film antiadherente de polietileno que se retira al soplete. KoverTech llama Gold a esta gama justamente por esa cara de aluminio.",
-        "El rollo pesa 45 kg y cubre unos 10 m² con 1 m por 10 m. La cara gofrada es la razón de ser del producto: refleja buena parte de la radiación solar que de otro modo se absorbería, lo que mantiene más fría la membrana y el espacio bajo ella, y la lámina permite dejarla expuesta a la radiación ultravioleta sin necesidad de cubrirla. El fabricante le atribuye mayor flexibilidad, más alargamiento y mejor resistencia mecánica que a sus gamas simples.",
-        "Se coloca sobre losas, bóvedas, techos de chapa galvanizada y fibrocemento, y cubiertas planas o abovedadas con cualquier pendiente. El soporte debe estar limpio, liso y uniforme, y lleva antes una mano de imprimación asfáltica o emulsión. Se extiende transversal a la pendiente, siguiendo el sentido del agua, y se calienta la cara inferior con presión continua. Se admite cualquier pendiente siempre que el agua tenga salida. El film inferior se despega al paso de la llama.",
-        "Los solapes son de 8 a 10 cm entre rollos, y las terminaciones se doblan con 15 cm de solape como mínimo. Hay un límite que importa más que ningún otro: nunca debe ir bajo un mortero de cemento, cal y arena, porque el contacto de esos materiales con el aluminio oxida la lámina y degrada la membrana. Una vez colocada no es transitable. No se publica cifra de succión de viento, clase de fuego ni plazo de garantía. Se vende por rollo, no por metro."
+        "Peel & Seal es el rollo autoadhesivo de MFM, una membrana de asfalto cauchutado con cara de aluminio que se coloca retirando el film protector y presionándola en su sitio. No hace falta soplete, ni caldera, ni adhesivo aparte, y por eso es la solución habitual para el techo de un porche, una pérgola, una cochera o una cubierta baja sobre una ampliación donde no se quiere llama abierta.",
+        "Este rollo mide 36 in de ancho por 33 1/2 ft de largo, cubre 100 sq ft y la membrana tiene 45 mil de espesor. La cara de aluminio refleja el sol y protege del ultravioleta el asfalto que tiene debajo, así que la cubierta trabaja más fresca que una superficie oscura. MFM la clasifica para servicio desde 20 bajo cero hasta 170 grados Fahrenheit, lo que cubre de sobra un verano del sur de Florida.",
+        "MFM indica una pendiente mínima de 1/2 in por pie, y la membrana no está pensada para agua estancada ni para tránsito frecuente. Algunas aprobaciones, como el informe de evaluación de Florida, fijan el mínimo en 2:12, así que manda la aprobación que se aplique a la obra. La superficie tiene que estar limpia, lisa y seca, y tanto la membrana como el tablero deben estar a 55 grados Fahrenheit o más.",
+        "Cada caja pesa unas 33 lb y lleva un rollo. MFM la cubre con una garantía limitada de 10 años. Los solapes se hacen presionando la lámina siguiente sobre el borde de la anterior, y un rodillo de mano asienta cada solape para que el adhesivo agarre del todo. Los bordes cortados y los remates alrededor de las ventilaciones se terminan con la cinta Peel & Seal a juego."
       ],
       "features": {
         "install": [
-          "Prepara un soporte limpio, liso y uniforme e imprímelo con imprimación asfáltica o emulsión",
-          "Extiéndela transversal a la pendiente, siguiendo el sentido en que corre el agua",
-          "Calienta la cara inferior con soplete y mantén presión continua sobre el rollo al asentarlo",
-          "Solapa de 8 a 10 cm entre rollos y dobla la membrana en terminaciones con 15 cm de solape",
-          "No la coloques nunca bajo mortero de cemento, cal y arena, que oxida la cara de aluminio"
+          "Aplícala solo sobre una superficie limpia, lisa y seca",
+          "Trabaja con la membrana y el tablero a 55 grados Fahrenheit o más",
+          "Retira el film y presiona la lámina sin estirarla",
+          "Pasa el rodillo de mano por cada solape para que el adhesivo agarre",
+          "No la uses en cubiertas con agua estancada o tránsito frecuente"
         ],
         "coverage": [
-          "Un rollo pesa 45 kg y cubre unos 10 m² con 1 m por 10 m",
-          "Va sobre losas, bóvedas, chapa galvanizada y fibrocemento",
-          "Sirve en cubiertas planas y abovedadas con cualquier pendiente",
-          "Está pensada para quedar expuesta y no es transitable",
-          "El gofrado refleja la radiación solar y baja la absorción de calor",
-          "La cara de aluminio es lo que permite dejarla al ultravioleta"
+          "Un rollo de 36 in por 33 1/2 ft cubre 100 sq ft",
+          "Membrana de 45 mil con cara de aluminio",
+          "Servicio desde 20 bajo cero hasta 170 grados Fahrenheit",
+          "Pendiente mínima de 1/2 in por pie, o 2:12 con aprobación de Florida",
+          "Sin soplete, caldera ni adhesivo aparte",
+          "Garantía limitada de diez años de MFM"
         ]
       }
     },
-    "ormiflex-profesional": {
-      "title": "Ormiflex Profesional Cara De Aluminio",
-      "cardTitle": "Ormiflex Profesional",
-      "titleLead": "Ormiflex Profesional",
-      "titleAccent": "Cara De Aluminio",
-      "description": "Membrana asfáltica reforzada con cara de aluminio, extendida y sellada con soplete sobre cubiertas planas inaccesibles, diez metros cuadrados.",
+    "gaf-liberty-sbs-cap": {
+      "title": "Lámina Autoadhesiva GAF Liberty SBS",
+      "cardTitle": "Lámina Liberty SBS",
+      "titleLead": "GAF Liberty SBS",
+      "titleAccent": "Lámina Autoadhesiva",
+      "description": "Lámina de acabado SBS autoadhesiva para porches, ampliaciones y cubiertas de poca pendiente, que cierra un sistema bicapa sin soplete.",
       "about": [
-        "Ormiflex Profesional está hecha de asfalto plástico número uno polimerizado, sobre una armadura central e inferior de polietileno de alta densidad, con doble capa asfáltica y una cara de lámina de aluminio Aluar. Ormiflex distingue sus líneas por el espesor de esa lámina: Premium lleva 40 micras, Profesional lleva 30 y Maxiplas lleva 25. Así que el nombre de la línea impreso en el rollo dice el espesor de la lámina que se compra.",
-        "La línea Profesional se vende en rollos de 10 m², identificados por una cinta de color en el extremo: cinta roja para la presentación de 40 kg y cinta amarilla para la de 35 kg, que es el rollo que se ofrece aquí. Con 1 m por 10 m, un rollo cierra diez metros cuadrados y la cara de aluminio permite dejarla descubierta. Ormiflex publica la presentación por peso y no por espesor, así que el color de cinta es la comprobación más rápida en obra.",
-        "Es para impermeabilizaciones que quedan expuestas a la intemperie y no requieren tránsito: azoteas de edificios, techos planos o abovedados por los que nadie camina, chapa galvanizada o fibrocemento, y la capa inferior de un sistema bicapa de techo ajardinado. Ormiflex también la indica como barrera de vapor, que es donde luce el aluminio. Ormiflex no publica cifra de succión de viento, clase de reacción al fuego ni plazo de garantía para la línea.",
-        "El soporte se imprima primero con Ormiflex A o con Pintura Asfáltica Profesional, y cualquier grieta o fisura existente se sella con Ormiflex 5 antes de extender la lámina. Se calienta la cara inferior para que el asfalto se adhiera al soporte, los rollos solapan de 8 a 10 cm y las uniones se pintan con Ormiflex 8 aluminizada. Esos cuatro pasos son toda la secuencia que especifica Ormiflex. No se aplica nada más sobre la lámina acabada."
+        "Liberty es el sistema de betún modificado autoadhesivo de GAF para las zonas de poca pendiente de una casa: el techo del porche, la ampliación o la buhardilla demasiado plana para tejas. Esta es la lámina de acabado, la capa superior granulada que va sobre una lámina base Liberty. Un fieltro de poliéster recubierto de asfalto modificado SBS lleva la cara inferior autoadhesiva, así que toda la cubierta se coloca sin soplete, sin caldera y sin asfalto caliente.",
+        "Un rollo mide 39 3/8 in de ancho por 34 ft de largo y cubre un cuadro, unos 100 sq ft, con un peso aproximado de 98 lb. GAF especifica el sistema bicapa Liberty para pendientes de entre 1/4:12 y 3:12, lo que abarca casi cualquier cubierta residencial plana o casi plana. La lámina cumple la ASTM D6164, y el sistema bicapa completo supera el ensayo de impacto UL 2218 Clase 4.",
+        "El film protector sale de la cara inferior a medida que se desenrolla, y la lámina se adhiere a la capa de abajo al pasarle el rodillo. Como no hay llama, es el sistema indicado junto a muros, molduras de madera, claraboyas y habitaciones ocupadas, donde un soplete es un riesgo real de incendio. El gránulo protege el asfalto del ultravioleta y se fabrica en varios colores.",
+        "GAF respalda Liberty con hasta 20 años de garantía limitada contra defectos de fabricación, según el sistema en que se instale. La cobertura completa y sus exclusiones están en la garantía limitada de GAF para los materiales autoadhesivos Liberty SBS. La cifra de la tabla es ese plazo máximo, que se alcanza cuando la lámina va sobre la base Liberty correspondiente."
       ],
       "features": {
         "install": [
-          "Imprima el soporte con Ormiflex A o con Pintura Asfáltica Profesional antes que nada",
-          "Sella las grietas y fisuras existentes con Ormiflex 5 para que no se marquen en la lámina",
-          "Calienta la cara inferior de la membrana hasta que el asfalto se adhiera al soporte imprimado",
-          "Solapa de 8 a 10 cm entre rollos, dejando cada solape a favor de la pendiente",
-          "Pinta las uniones acabadas con pintura asfáltica aluminizada Ormiflex 8 para protegerlas"
+          "Úsala en pendientes de entre 1/4:12 y 3:12, como especifica GAF",
+          "Colócala sobre una lámina base Liberty, nunca directa sobre el tablero",
+          "Retira el film al desenrollar y mantén la lámina recta",
+          "Pasa el rodillo por la lámina y cada solape para que agarre abajo",
+          "Planifica la subida, porque un rollo completo pesa unas 98 lb"
         ],
         "coverage": [
-          "Un rollo cubre 10 m² con 1 m por 10 m y pesa 35 kg",
-          "La cinta amarilla marca el rollo de 35 kg y la roja el de 40 kg",
-          "Sirve en azoteas y cubiertas planas o abovedadas sin tránsito",
-          "También va sobre chapa galvanizada y cubierta de fibrocemento",
-          "Hace de capa inferior en un sistema bicapa de techo ajardinado",
-          "Ormiflex también la indica como barrera de vapor del conjunto"
+          "Un rollo cubre unos 100 sq ft, 39 3/8 in por 34 ft",
+          "Fieltro de poliéster con asfalto modificado SBS",
+          "Autoadhesiva, sin soplete, caldera ni asfalto caliente",
+          "Cumple la ASTM D6164 como lámina de acabado",
+          "El sistema bicapa supera el impacto UL 2218 Clase 4",
+          "Hasta 20 años de garantía limitada GAF, según el sistema"
         ]
       }
     },
@@ -1021,7 +1030,7 @@
         "La diferencia entre este y el 101 es la fibra que lleva dentro. El Matrix 102 es un adhesivo cauchutado reforzado con fibra, y eso le da cuerpo: puentea una pequeña irregularidad del soporte en vez de escurrirse por ella, y mantiene espesor de película húmeda sobre una superficie que no está perfectamente plana. Justo lo que presenta un recrecido. Un recrecido no está plano jamás, diga lo que diga el levantamiento previo de la obra.",
         "Está libre de amianto y está pensado para la pila entera de betún modificado y no para una sola capa. La misma cubeta pega láminas SBS de base, intermedias y de acabado, un tejado asfáltico liso existente y la lámina base de vidrio asfáltica Tipo G2. GAF llama SURE GRIP a la formulación y lo que reivindica de ella es tanta flexibilidad como agarre. Una sola cubeta para toda la pila es un producto que pedir y uno solo que almacenar.",
         "La flexibilidad es lo que importa en una cubierta de betún modificado, porque el sistema se mueve. Una lámina de acabado dilata y contrae a lo largo del día, y un adhesivo que cura rígido transmite ese movimiento a la lámina en vez de absorberlo. Este se especifica para conservar flexibilidad a baja temperatura, que es donde un adhesivo rígido cede antes. Rígido es justo la propiedad equivocada para algo que se mueve a diario.",
-        "Se extiende a 1.5 o 2 gal por 100 sq ft con pulverizador, brocha o rasqueta dentada, con un mínimo de 45°F en ascenso y nunca sobre un soporte por encima de 140°F. Tiene un 70% mínimo de no volátiles, pesa 9.3 lb por galón y cumple o supera la ASTM D3019 Tipo III. La ficha de GAF no imprime una cifra de COV utilizable, así que no se indica. La cifra de viscosidad está puesta en la fila del COV, así que aquí no se afirma ninguno."
+        "Se extiende a 1.5 o 2 gal por 100 sq ft con pulverizador, brocha o rasqueta dentada, con un mínimo de 45°F en ascenso y nunca sobre un soporte por encima de 140°F. Tiene un 70% mínimo de no volátiles, pesa 9.3 lb por galón y cumple o supera la ASTM D3019 Tipo III."
       ],
       "features": {
         "install": [
@@ -1037,7 +1046,7 @@
           "Pega lámina SBS de base, intermedia y acabado, y lámina Tipo G2",
           "Reforzado con fibra: mantiene espesor sobre un soporte irregular",
           "Setenta por ciento mínimo de no volátiles y 9.3 lb por galón",
-          "La ficha técnica de GAF no imprime una cifra de COV utilizable"
+          "Se aplica en frío a razón de 1.5 a 2 galones por 100 sq ft"
         ]
       }
     },
@@ -1071,37 +1080,37 @@
         ]
       }
     },
-    "tac-203-premium-spray": {
-      "title": "Adhesivo Pulverizable TAC 203 Premium",
-      "cardTitle": "TAC 203 Spray",
-      "titleLead": "Adhesivo Pulverizable",
-      "titleAccent": "TAC 203 Premium",
-      "description": "Adhesivo de contacto pulverizable de policloropreno con elevada resistencia térmica, seis a ocho metros cuadrados por cada litro pulverizado.",
+    "carlisle-cav-grip-3": {
+      "title": "Adhesivo Carlisle CAV GRIP III Bajo COV",
+      "cardTitle": "Adhesivo CAV GRIP III",
+      "titleLead": "Carlisle CAV GRIP III",
+      "titleAccent": "Adhesivo Bajo COV",
+      "description": "Adhesivo de contacto e imprimación en aerosol de bajo COV, en cilindro presurizado, para EPDM y TPO sin rodillos ni cubos.",
       "about": [
-        "Es el único adhesivo de la gama que no es un producto de cubierta, y se gana el sitio por el trabajo que rodea a un tejado y no por el tejado en sí. Revestir un alero, poner una cara de laminado sobre el remate de un peto, pegar un panel de espuma dentro de una pieza fabricada, rematar en vinilo un cuarto de máquinas: nada de eso es cubierta y todo acaba en la misma factura. El trabajo que rodea a un tejado también hay que presupuestarlo.",
-        "La base es policloropreno, que es lo que le da la resistencia térmica con la que se vende esta calidad. Un adhesivo de contacto bajo un laminado oscuro o contra una cara metálica dentro de un bajocubierta trabaja a temperaturas a las que un adhesivo corriente reblandece, y una unión que fluye en verano y aguanta en invierno no la quiere nadie en un trabajo acabado. El deslizamiento es el fallo que aparece en agosto y no el día del montaje.",
-        "Es un adhesivo de contacto en sentido estricto, así que se pulverizan las dos caras, se dejan hasta que la película deja de estar pegajosa al tacto y después se unen y se prensan fuerte. Cuando se tocan ya no hay segunda oportunidad. La evaporación tarda cinco a diez minutos a 20°C y el tiempo abierto es de diez a quince, que fija el tamaño de pieza manejable. El tamaño de la pieza lo fija el tiempo abierto y no quien la levanta.",
-        "El rendimiento son 6 a 8 m² por litro, y las condiciones de trabajo son concretas: 20°C de material y adhesivo, madera al 8 o 10% de humedad y 60 a 70% de humedad relativa. No se usa por debajo de 10°C, porque se forma condensación sobre la película y la unión falla sin más. Se limpia con TAC 101 y dura doce meses guardado fuera del sol. Por debajo de diez grados la película recoge agua y la unión se pierde antes de empezar."
+        "CAV GRIP III es el adhesivo de contacto e imprimación de bajo COV de Carlisle, que se sirve en un cilindro presurizado y se pulveriza con manguera y pistola en lugar de extenderse con rodillo desde un cubo. Pega membranas EPDM y TPO al soporte y sirve también de imprimación, así que un solo producto hace los dos trabajos en una cubierta monocapa. Pulverizar deja una película fina y uniforme en poco tiempo, que es lo que cuenta en un paño grande.",
+        "Este es el cilindro de la clase de 40 lb, que lleva unas 30 lb de adhesivo; Carlisle fabrica también un cilindro mayor de 85 lb que cubre más superficie por carga. Carlisle indica un tiempo de pegajosidad de menos de cinco minutos, y el adhesivo está listo cuando ya no se pasa al dedo al apretarlo. Las zonas más cargadas se dejan orear un poco más antes de colocar la membrana.",
+        "Se puede aplicar con temperatura ambiente desde 25 grados Fahrenheit, lo que permite trabajar las mañanas frescas. El límite es el propelente: el cilindro tiene que estar por encima de 70 grados para pulverizar bien, así que con frío los cilindros se guardan dentro o en una caja caliente a 70 u 80 grados antes de usarlos. Un cilindro frío pulveriza mal y cubre menos.",
+        "En muros y petos Carlisle pide solapar cada pasada al cincuenta por ciento para que la capa quede uniforme en las caras verticales. La pistola y la manguera se compran aparte y se reutilizan de un cilindro a otro. Carlisle no publica una garantía propia para el adhesivo, así que Roofpro cubre cada cilindro un año."
       ],
       "features": {
         "install": [
-          "Pulveriza las dos caras y prensa fuerte, porque no hay segunda oportunidad",
-          "Deja secar la película hasta que no pegue, en vez de unir en mojado",
-          "Une las dos superficies antes de que se agote el tiempo abierto",
-          "No trabajes nunca por debajo de 10°C: la condensación mata la unión",
-          "Desengrasa el metal con TAC 101 antes de que llegue el adhesivo"
+          "Guarda los cilindros entre 70 y 80 grados Fahrenheit antes de pulverizar",
+          "Pulveriza con temperatura ambiente de 25 grados Fahrenheit o más",
+          "Deja orear hasta que no se pase al dedo",
+          "Solapa cada pasada a la mitad en muros y petos",
+          "Usa pistola y manguera propias, que se compran aparte"
         ],
         "coverage": [
-          "Base de policloropreno elegida por su alta resistencia térmica",
-          "Seis a ocho metros cuadrados por litro de adhesivo pulverizado",
-          "Evaporación de cinco a diez minutos y tiempo abierto de diez a quince",
-          "Pega laminado, MDF, madera, metal, hormigón, vidrio y espuma de uretano",
-          "Doce meses de vida útil almacenado bajo cubierto y sin sol directo",
-          "El fabricante no publica contenido de COV"
+          "Adhesivo de contacto e imprimación de bajo COV en un solo producto",
+          "Pega membranas EPDM y TPO al soporte",
+          "Cilindro de la clase de 40 lb con unas 30 lb de adhesivo",
+          "Pegajosidad en menos de cinco minutos en condiciones normales",
+          "Pulveriza una película fina y uniforme en grandes superficies",
+          "Un año de cobertura Roofpro en cada cilindro"
         ]
       }
     },
-    "brakki-19pc": {
+    "brakki-ribbed-gray-20pc": {
       "title": "20 Paneles Nervados Grises De Acero",
       "cardTitle": "Nervado Gris 20 Piezas",
       "titleLead": "20 Paneles Nervados",
@@ -1111,7 +1120,7 @@
         "Brakki vende estos paneles como paquete listo para colocar y no como tramo de fábrica cortado a tu techo, así que una construcción pequeña llega completa en una sola entrega. Son láminas nervadas de acero galvanizado en gris, cada una de 73.23 x 17.72 in (1,860 x 450 mm), y en la caja vienen veinte. Los bordes ranurados encajan entre sí, lo que cierra la junta y agiliza mucho la alineación. Nada hay que cortar ni conformar en obra.",
         "El paquete de veinte piezas cubre 180.19 sq ft en total, que es la superficie bruta de la lámina y no la neta una vez solapadas, así que hay que contar los solapes laterales y de testa al calcular cuántos paquetes lleva el techo. El espesor del acero es 0.01 in (0.25 mm). En la caja van cien tornillos, cinco por lámina, y un par de guantes para manejar los bordes cortados. Brakki ofrece el mismo perfil en paquete de diez piezas para trabajos menores.",
         "Brakki indica estos paneles para garajes, gallineros, cobertizos, establos y cubiertas de patio, que es el trabajo para el que sirve una lámina de calibre ligero. Se fijan atravesando el valle del perfil sobre correas de madera o de acero con los tornillos incluidos. Cada lámina encaja en la ranura de la anterior, se avanza desde el alero y los solapes se orientan contra el viento dominante. Basta un atornillador con vaso hexagonal.",
-        "El galvanizado es lo que aporta aquí la resistencia a la corrosión, y Brakki declara el acabado como resistente a los rayos UV y de color estable, de modo que el gris aguanta a pleno sol. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. No se publica garantía, resistencia al viento ni clasificación al fuego. Conviene revisar la normativa local antes de usarlo sobre vivienda."
+        "El galvanizado es lo que aporta aquí la resistencia a la corrosión, y Brakki declara el acabado como resistente a los rayos UV y de color estable, de modo que el gris aguanta a pleno sol. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Roofpro cubre el paquete un año, y se vende como material para anexos. Conviene revisar la normativa local antes de usarlo sobre vivienda."
       ],
       "features": {
         "install": [
@@ -1122,16 +1131,16 @@
           "Hay que contar los solapes: la cobertura indicada es superficie bruta"
         ],
         "coverage": [
-          "Brakki no publica plazo de garantía para este paquete",
+          "Un año de cobertura Roofpro para el paquete",
           "El galvanizado es lo que aporta la resistencia a la corrosión",
           "El acabado se declara resistente a los rayos UV y de color estable",
-          "No se publica resistencia al levantamiento por viento",
-          "No se publica clasificación al fuego",
+          "Pensado para cobertizos, cocheras, gallineros y otros anexos ligeros",
+          "Cada panel se fija con los tornillos incluidos en la caja",
           "Calibre ligero de 0.01 in: para anexos, no para cubierta de vivienda"
         ]
       }
     },
-    "brakki-20pc": {
+    "brakki-tile-gray-20pc": {
       "title": "20 Paneles Tipo Teja Grises De Acero",
       "cardTitle": "Tipo Teja Gris",
       "titleLead": "20 Paneles Tipo Teja",
@@ -1141,7 +1150,7 @@
         "Este paquete de Brakki viene prensado con perfil de teja, así que un cobertizo o un garaje se lee desde abajo como un tejado de teja sin su peso ni su coste. Las láminas son de acero galvanizado acabado en gris, cada una de 73.23 x 17.72 in (1,860 x 450 mm), y en la caja vienen veinte. El prensado rigidiza la lámina a lo ancho, algo que cuenta en un calibre delgado sobre correas. Nada hay que cortar ni conformar en obra, solo solapar y atornillar.",
         "El paquete de veinte piezas cubre 180.19 sq ft en total, que es la superficie bruta de la lámina y no la neta una vez solapadas, así que hay que contar los solapes laterales y de testa al calcular cuántos paquetes lleva el techo. El espesor del acero es 0.01 in (0.25 mm). En la caja van cien tornillos, cinco por lámina, y un par de guantes para manejar los bordes cortados. Brakki ofrece el mismo perfil también en acabado terracota.",
         "Brakki indica estos paneles para garajes, gallineros, cobertizos, establos y cubiertas de patio, que es el trabajo para el que sirve una lámina de calibre ligero. Se fijan por el valle del prensado sobre correas de madera o de acero con los tornillos incluidos. Conviene alinear los escalones del prensado en todo el tramo antes de fijar nada, porque un perfil de teja delata la hilada torcida. Basta un atornillador con vaso hexagonal para todo el montaje.",
-        "El acabado gris y la sombra del prensado son justo lo que se compra en este panel, así que las láminas se manejan por los bordes y no se arrastran unas sobre otras. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Brakki no publica garantía, resistencia al viento ni clasificación al fuego para este paquete. Conviene revisar la normativa local antes de usarlo sobre vivienda."
+        "El acabado gris y la sombra del prensado son justo lo que se compra en este panel, así que las láminas se manejan por los bordes y no se arrastran unas sobre otras. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Roofpro cubre el paquete un año. Conviene revisar la normativa local antes de usarlo sobre vivienda."
       ],
       "features": {
         "install": [
@@ -1152,16 +1161,16 @@
           "Hay que contar los solapes: la cobertura indicada es superficie bruta"
         ],
         "coverage": [
-          "Brakki no publica plazo de garantía para este paquete",
+          "Un año de cobertura Roofpro para el paquete",
           "El galvanizado es lo que aporta la resistencia a la corrosión",
           "Manejar por los bordes: el prensado es lo que se compra en este panel",
-          "No se publica resistencia al levantamiento por viento",
-          "No se publica clasificación al fuego",
+          "Pensado para cobertizos, cocheras, gallineros y otros anexos ligeros",
+          "Cada panel se fija con los tornillos incluidos en la caja",
           "Calibre ligero de 0.01 in: para anexos, no para cubierta de vivienda"
         ]
       }
     },
-    "brakki-21pc": {
+    "brakki-tile-terracotta-20pc": {
       "title": "20 Paneles Tipo Teja Terracota De Acero",
       "cardTitle": "Tipo Teja Terracota",
       "titleLead": "20 Paneles Tipo Teja",
@@ -1171,7 +1180,7 @@
         "Este paquete de Brakki viene prensado con perfil de teja, así que un cobertizo o un garaje se lee desde abajo como un tejado de teja sin su peso ni su coste. Las láminas son de acero galvanizado acabado en terracota, cada una de 73.23 x 17.72 in (1,860 x 450 mm), y en la caja vienen veinte. El prensado rigidiza la lámina a lo ancho, algo que cuenta en un calibre delgado sobre correas. Nada hay que cortar ni conformar en obra, solo solapar y atornillar.",
         "El paquete de veinte piezas cubre 180.19 sq ft en total, que es la superficie bruta de la lámina y no la neta una vez solapadas, así que hay que contar los solapes laterales y de testa al calcular cuántos paquetes lleva el techo. El espesor del acero es 0.01 in (0.25 mm). En la caja van cien tornillos, cinco por lámina, y un par de guantes para manejar los bordes cortados. Brakki ofrece el mismo perfil también en acabado gris.",
         "Brakki indica estos paneles para garajes, gallineros, cobertizos, establos y cubiertas de patio, que es el trabajo para el que sirve una lámina de calibre ligero. Se fijan por el valle del prensado sobre correas de madera o de acero con los tornillos incluidos. Conviene alinear los escalones del prensado en todo el tramo antes de fijar nada, porque un perfil de teja delata la hilada torcida. Basta un atornillador con vaso hexagonal para todo el montaje.",
-        "El acabado terracota y la sombra del prensado son justo lo que se compra en este panel, así que las láminas se manejan por los bordes y no se arrastran unas sobre otras. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Brakki no publica garantía, resistencia al viento ni clasificación al fuego para este paquete. Conviene revisar la normativa local antes de usarlo sobre vivienda."
+        "El acabado terracota y la sombra del prensado son justo lo que se compra en este panel, así que las láminas se manejan por los bordes y no se arrastran unas sobre otras. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Roofpro cubre el paquete un año. Conviene revisar la normativa local antes de usarlo sobre vivienda."
       ],
       "features": {
         "install": [
@@ -1182,11 +1191,11 @@
           "Hay que contar los solapes: la cobertura indicada es superficie bruta"
         ],
         "coverage": [
-          "Brakki no publica plazo de garantía para este paquete",
+          "Un año de cobertura Roofpro para el paquete",
           "El galvanizado es lo que aporta la resistencia a la corrosión",
           "Manejar por los bordes: el prensado es lo que se compra en este panel",
-          "No se publica resistencia al levantamiento por viento",
-          "No se publica clasificación al fuego",
+          "Pensado para cobertizos, cocheras, gallineros y otros anexos ligeros",
+          "Cada panel se fija con los tornillos incluidos en la caja",
           "Calibre ligero de 0.01 in: para anexos, no para cubierta de vivienda"
         ]
       }
@@ -1313,7 +1322,7 @@
     },
     "titebond-61001": {
       "title": "Sellador De Metal WeatherMaster",
-      "cardTitle": "WeatherMaster Metal",
+      "cardTitle": "Sellador WeatherMaster",
       "titleLead": "Sellador De Metal",
       "titleAccent": "WeatherMaster",
       "description": "Sellador de polímero avanzado homologado para cincuenta por ciento de movimiento, aplicable desde cero grados Fahrenheit sobre superficies húmedas.",
@@ -1349,7 +1358,7 @@
       "description": "Sierra circular inalámbrica con zapata de magnesio ligera y disco de carburo de seis pulgadas y media de diámetro.",
       "about": [
         "Esta es la disposición en línea, que significa que el motor va alineado con el disco y no detrás de una caja de engranajes en ángulo recto. Eso hace la herramienta más corta de delante atrás y más ligera en la mano que una de tornillo sinfín, y sobre un tejado, donde sueles cortar tablero de rodillas o recortar panel sobre dos borriquetas, lo corto y lo ligero es lo que cuenta. Una de sinfín se gana el sueldo encofrando, no aquí arriba.",
-        "El manual de DeWalt da 5,150 rpm en vacío y una profundidad máxima de corte de 55 mm, que son las 2 1/8 in que citan los listados de EE. UU. a noventa grados y 1 5/8 in con la zapata volcada a 45. El disco es de 6 1/2 in sobre un eje de 5/8 in y el bisel recorre de cero a 50 grados. El peso desnudo sin batería es de 2.9 kg, o sea 6.4 lb. Son cifras del propio fabricante y no de un listado de tienda cualquiera, que es donde aparecen los errores.",
+        "El manual de DeWalt da 5,150 rpm en vacío y una profundidad máxima de corte de 55 mm, que son las 2 1/8 in que citan los listados de EE. UU. a noventa grados y 1 5/8 in con la zapata volcada a 45. El disco es de 6 1/2 in sobre un eje de 5/8 in y el bisel recorre de cero a 50 grados. El peso desnudo sin batería es de 2.9 kg, o sea 6.4 lb.",
         "La zapata es de magnesio y no de acero estampado, y esa es la pieza de una sierra circular que decide si tus cortes siguen saliendo rectos después de que la herramienta se haya caído un par de veces desde un tablón. El magnesio conserva su planitud y aguanta los golpes que dejarían torcida para siempre una zapata estampada, y además pesa menos. Una zapata torcida es una sierra que ya no vuelve a cortar recto por mucho que la ajustes.",
         "Funciona con la misma batería 20V MAX que el resto de la gama inalámbrica DeWalt, así que en una obra que ya trabaje con esa plataforma no hay nada extra que cargar ni que llevar. En la caja va un disco con dientes de carburo y nada más, porque se vende como herramienta sola. DeWalt la cubre con tres años de garantía, uno de servicio gratuito y noventa días de satisfacción. Las baterías y el cargador se compran por separado."
       ],
@@ -1381,7 +1390,7 @@
         "Un martillo hecho de una sola pieza de acero no tiene junta entre la cabeza y el mango, que es justo donde acaba cediendo uno de madera o de fibra. Nada se afloja porque no hay nada que pueda aflojarse, y el vástago entero va templado y no solo la cara de golpeo. En un tejado eso significa que la herramienta sobrevive a que la tires al cubo al final de cada jornada. Un mango de madera se habría partido bastante antes de eso.",
         "El precio de eso son las vibraciones, porque el acero transmite el golpe de un clavo fallado directo a la muñeca de una forma que un mango de madera nunca hace. DeWalt lo compensa con una empuñadura antideslizante moldeada sobre el vástago, que se lleva lo peor del picotazo y, más útil en pendiente fuerte, sujeta el mango dentro de un guante mojado. Un martillo de acero es un intercambio y no una mejora que salga del todo gratis.",
         "Son 16 oz de cabeza sobre un mango de 11 3/4 in, que es la medida de carpintería general y no un peso de encofrado. La cara es lisa y en forma de escudo, así que no deja marca de rejilla en nada que vaya a quedar visto, y la uña es curva para arrancar y no recta para demoler. Esa combinación apunta tanto al acabado y al mueble como al tejado. Un peso de encofrado solo serviría para cansar la muñeca en un trabajo como este.",
-        "Dos detalles ahorran tiempo. El arranque magnético sostiene el clavo en la cara para colocarlo con una sola mano, algo que cuenta cuando la otra sujeta la escalera o una hilada de arranque. Una ranura lateral en la cabeza saca los clavos a los que la uña curva no llega. DeWalt cubre sus herramientas de mano de por vida y no publica ninguna norma dimensional. Los dos detalles van en la cabeza y no se venden como accesorio."
+        "Dos detalles ahorran tiempo. El arranque magnético sostiene el clavo en la cara para colocarlo con una sola mano, algo que cuenta cuando la otra sujeta la escalera o una hilada de arranque. Una ranura lateral en la cabeza saca los clavos a los que la uña curva no llega. DeWalt cubre sus herramientas de mano de por vida. Los dos detalles van en la cabeza y no se venden como accesorio."
       ],
       "features": {
         "install": [
@@ -1397,7 +1406,7 @@
           "El vástago va templado en toda su longitud, no solo en la cara",
           "La empuñadura antideslizante amortigua y sujeta con el guante mojado",
           "La cara lisa en forma de escudo no deja marca en el trabajo visto",
-          "No se publica ninguna norma dimensional para el martillo"
+          "Cabeza de dieciséis onzas con uña curva para sacar clavos"
         ]
       }
     },
@@ -1411,7 +1420,7 @@
         "En una cubierta metálica la pulidora es herramienta de acabado y no de limpieza. La junta alzada y la teja con granulado llegan con un acabado de fábrica que ningún proceso en obra mejora, pero el remate, el babero y la pieza fabricada se cortan, se manipulan y se rayan, y una rotativa con el plato adecuado es como se recuperan esas marcas antes de subirlas. Nadie pule un acabado de fábrica; se pule lo que la obra le hizo encima.",
         "El plato es de 7 in sobre un eje de 5/8 in por 11, que es la rosca común de los platos y las pastas, así que los discos no quedan atados a esta herramienta. La velocidad va de 800 a 2,200 rpm y es variable por dos vías: en el gatillo para entrar poco a poco y en una rueda para fijar un techo que el gatillo ya no pueda superar. Esa independencia respecto de la propia herramienta vale bastante más de lo que parece a primera vista.",
         "La velocidad baja es lo que pide casi todo este trabajo. Una pulidora a tope sobre un panel pintado quema el recubrimiento antes de llegar a pulirlo, y la rueda es lo que impide que una mano poco habituada lo haga. La goma sobre la caja de engranajes está para el agarre, y además suaviza las marcas al dejar la herramienta sobre metal acabado. La pintura quemada en una pieza vista es una pieza que acabas comprando dos veces.",
-        "Se sujeta por la empuñadura frontal o por la lateral, así que la misma herramienta sirve plana sobre un banco y de canto contra un tramo de remate. El motor es sin escobillas y usa la batería 20V MAX compartida por toda la gama DeWalt. Ni el peso desnudo ni el contenido de la caja de la herramienta sola están publicados, así que no se indican. Las baterías y el cargador se compran aparte, como en cualquier herramienta desnuda."
+        "Se sujeta por la empuñadura frontal o por la lateral, así que la misma herramienta sirve plana sobre un banco y de canto contra un tramo de remate. El motor es sin escobillas y usa la batería 20V MAX compartida por toda la gama DeWalt. Las baterías y el cargador se compran aparte, como en cualquier herramienta desnuda."
       ],
       "features": {
         "install": [
@@ -1427,7 +1436,7 @@
           "Plato de siete pulgadas sobre eje de 5/8 in por 11, la rosca común",
           "Motor sin escobillas sobre la plataforma de batería 20V MAX compartida",
           "Goma sobre la caja de engranajes para agarrar y para posarla",
-          "No se publica el peso desnudo ni el contenido de la caja"
+          "Mango frontal o lateral para paneles planos y caras verticales"
         ]
       }
     },
@@ -1471,7 +1480,7 @@
         "Una maceta de cantero no es un martillo de carpintero con otro nombre. No tiene uña y no está pensada para clavar; es una masa en un palo, empleada para labrar piedra, para asentar una teja de hormigón sobre su rastrel y para romper la pieza que debe salir antes de colocar la nueva. En una cubierta de teja o pizarra eso es faena diaria, y un martillo de uña lo hace mal. La herramienta correcta para la piedra siempre ha sido una herramienta roma.",
         "La cabeza pesa 1,500 g y la herramienta entera 1.68 kg, así que cerca de nueve décimas partes de lo que mueves es cabeza. Esa proporción es justo el sentido del diseño: la energía se va a la piedra y no al brazo que la movió, y un mango ligero permite al mismo operario seguir golpeando más rato. Mide 295 por 45 por 110 mm, lo bastante corta para trabajar pegado a un muro. Nueve décimas en la cabeza es exactamente para lo que sirve una maceta.",
         "La cabeza se forja por estampación en acero especial de herramienta y después recibe tratamiento térmico, que es lo que impide que se aborregue por sus propios cantos tras una temporada golpeando fábrica. La forja orienta la fibra del acero alrededor de la forma en vez de cortarla, y esa es la diferencia entre una cabeza que se gasta y una que agrieta. Una cabeza agrietada es el único fallo que ya no se arregla con una lima.",
-        "El mango es de fibra de vidrio y no de madera, así que no se hincha con la humedad, no se reseca dentro de una furgoneta ni se raja por el ojo como acaba haciendo uno de fresno. Tolsen no publica especificación de empuñadura, ni medida de la cara de golpeo, ni plazo de garantía, ni norma de conformidad, así que no se afirma ninguna y Roofpro la cubre un año. La madera sigue siendo la opción tradicional y sigue siendo la parte que falla antes."
+        "El mango es de fibra de vidrio y no de madera, así que no se hincha con la humedad, no se reseca dentro de una furgoneta ni se raja por el ojo como acaba haciendo uno de fresno. Roofpro la cubre un año. La madera sigue siendo la opción tradicional y sigue siendo la parte que falla antes."
       ],
       "features": {
         "install": [
@@ -1487,7 +1496,7 @@
           "Cabeza pintada en negro que mantiene el óxido a raya entre obras",
           "Mango de fibra que no se hincha, ni se reseca, ni se raja por el ojo",
           "Medida total de 295 por 45 por 110 mm, corta para trabajar junto a un muro",
-          "Un año de cobertura Roofpro, porque Tolsen no publica garantía"
+          "Un año de cobertura Roofpro para la maceta"
         ]
       }
     },
@@ -1501,7 +1510,7 @@
         "El tejado genera más cosas que hay que cortar de lo que el oficio suele admitir. Cinchas de anclaje, el fleje de un palé de teja, el candado del que nadie tiene llave, varilla roscada que sobra por debajo de una correa, alambre de paranieves, algún redondo en un peto. Una sierra acaba con todo ello y una radial lo hace con chispas, que es lo único que nadie quiere sobre fieltro. Un cortapernos hace todo eso en frío y sin ruido.",
         "Este cortapernos mide 450 mm, que es el extremo corto de la gama y lo es a propósito. Los cortapernos largos son cuatro pies de palanca que no caben en una bolsa, no giran en un bajocubierta y no se manejan con una mano desde una escalera. Dieciocho pulgadas entran en la furgoneta, suben contigo y aún cortan lo que un tejado presenta de verdad. Una herramienta que se queda en la furgoneta es una herramienta que no corta nada.",
         "La palanca sale de una articulación compuesta y no de la longitud bruta del mango. Dos pivotes en serie multiplican dos veces la fuerza de la mano, así que una herramienta corta cierra unas mordazas que un solo pivote de ese tamaño no movería jamás. Es el mismo truco que usa una tijera compuesta en madera verde, y por eso el mango deja de decidirlo todo. La palanca comprada con geometría no cuesta ni longitud ni peso adicional.",
-        "Las mordazas se forjan por estampación en acero de alto carbono, se templan, se pulen y son a la vez ajustables y reemplazables, de modo que el par se reajusta según se gasta en lugar de tirar la herramienta con ellas. Los mangos son de acero tubular con empuñaduras acolchadas antideslizantes. Tolsen no publica capacidad, peso ni garantía: Roofpro lo cubre un año. Unas mordazas reajustables dan a la herramienta una segunda vida."
+        "Las mordazas se forjan por estampación en acero de alto carbono, se templan, se pulen y son a la vez ajustables y reemplazables, de modo que el par se reajusta según se gasta en lugar de tirar la herramienta con ellas. Los mangos son de acero tubular con empuñaduras acolchadas antideslizantes. Roofpro lo cubre un año. Unas mordazas reajustables dan a la herramienta una segunda vida."
       ],
       "features": {
         "install": [
@@ -1517,37 +1526,37 @@
           "Mordazas de acero de alto carbono forjadas, templadas y pulidas",
           "Mordazas a la vez ajustables por desgaste y reemplazables",
           "Mangos de acero tubular con empuñaduras acolchadas antideslizantes",
-          "Un año de cobertura Roofpro, porque Tolsen no publica garantía"
+          "Un año de cobertura Roofpro para el cortapernos"
         ]
       }
     },
-    "supatool-20in": {
-      "title": "Serrucho Profesional Templado 20 in",
-      "cardTitle": "Serrucho 20 in",
-      "titleLead": "Serrucho Profesional",
-      "titleAccent": "Templado 20 in",
-      "description": "Serrucho profesional de veinte pulgadas con dentado universal templado de siete dientes por pulgada, cortando eficazmente en ambas direcciones.",
+    "stanley-20-527": {
+      "title": "Serrucho Stanley SharpTooth 20 in Acabado",
+      "cardTitle": "Serrucho SharpTooth",
+      "titleLead": "Stanley SharpTooth",
+      "titleAccent": "Corte Fino 20 in",
+      "description": "Serrucho de acabado de veinte pulgadas con doce dientes por pulgada templados por inducción y afilados en tres caras.",
       "about": [
-        "Hay una suposición tozuda según la cual la sierra circular jubiló al serrucho, y cualquiera que haya cortado un tablero bajo la lluvia sabe que no. Un serrucho no pide batería, ni cable, ni revisar un protector, empieza en cuanto toca la madera, y es la única sierra que se maneja tumbado sobre un vano con un brazo metido entre la estructura. Es además la única que nunca se queda sin carga a media pendiente, lejos del cargador.",
-        "La hoja mide 500 mm, veinte pulgadas, a siete dientes por pulgada. Ese paso de dentado es el compromiso sobre el que está construida la herramienta entera: basto para evacuar serrín y avanzar por un tablero sin agarrotarse, fino para dejar un canto al que merezca la pena clavar y no la salida desgarrada de un dentado de cuatro dientes en contrachapado. Siete dientes por pulgada es el paso en el que acaba la carpintería de obra.",
-        "Los dientes van templados y la hoja tratada térmicamente, que es el intercambio moderno. Un diente templado conserva el filo mucho más que uno sin tratar y aguanta la arenilla, los clavos y el fieltro viejo que le pone delante un tejado, pero es demasiado duro para recuperarlo con lima, así que el serrucho se usa hasta el final y luego se sustituye. Es una sierra que se gasta en vez de mantenerse, y por el precio es un trato justo.",
-        "El dentado es universal, es decir que corta al empujar y al tirar y no solo en un sentido. Sobre un banco eso es comodidad; por encima de la cabeza, metido en un vano o bajo un cabio bajo donde el recorrido de vuelta es todo el sitio que hay, es la diferencia entre cortar y no cortar. Supatool no publica material de hoja, material de mango ni peso. Ninguna de esas cifras cambia cómo corta el serrucho, pero tampoco se inventan aquí."
+        "Un serrucho sigue ganándose el sitio en un tejado. No necesita batería, ni cable, ni revisar la protección, empieza a cortar en cuanto toca la madera, y es la única sierra que se puede usar tumbado sobre un cabio o metiendo el brazo en un vano estrecho. El Stanley 20-527 es la versión de corte fino de 20 in de la gama SharpTooth, pensada para cortes limpios en molduras, tablas de alero y entablado.",
+        "La hoja lleva 12 dientes por pulgada, un paso fino que deja un borde liso en molduras y tablas de alero en lugar del desgarro de un serrucho de obra. Cada diente está afilado en tres caras de corte, con las que Stanley afirma que corta hasta un 50 por ciento más rápido que sus serruchos convencionales, y los dientes van templados por inducción para mantener el filo hasta cinco veces más que unos dientes normales.",
+        "El temple por inducción trata solo los dientes y deja el cuerpo de la hoja lo bastante tenaz para flexar sin partirse cuando el corte se atasca. La contrapartida es que los dientes templados no se reafilan; cuando por fin pierde el filo, el serrucho se sustituye en lugar de limarse. En una cuadrilla de tejados es la forma normal de tratar un serrucho de todos modos.",
+        "Con 20 in de largo es lo bastante corto para trabajar en un vano estrecho o bajo un cabio bajo, donde un serrucho más largo tropezaría en la vuelta, y lo bastante largo para cruzar una tabla de 2x6 en pocas pasadas. Stanley lo respalda con una garantía limitada de por vida contra defectos de material y fabricación."
       ],
       "features": {
         "install": [
-          "Empieza el corte tirando, con el pulgar guiando la hoja",
-          "Aprovecha las 20 in enteras en vez de serrar solo con el centro",
-          "Aléjalo de clavos viejos: un diente templado se desconcha, no se dobla",
-          "Sujeta el recorte para que la tabla no se astille en la última pulgada",
-          "Sustituye la hoja en vez de intentar limar un dentado templado"
+          "Empieza el corte con unas pasadas suaves tirando para marcar la vía",
+          "Deja que trabajen los dientes en lugar de forzar la hoja",
+          "Mantén la hoja alineada con el corte para que no se atasque",
+          "Sujeta el recorte para que no pellizque la hoja al final",
+          "Sustituye el serrucho cuando pierda filo, los dientes templados no se liman"
         ],
         "coverage": [
-          "Dos años de garantía",
-          "Hoja de veinte pulgadas, 500 mm, a siete dientes por pulgada",
-          "Dientes templados sobre hoja tratada térmicamente",
-          "Dentado universal que corta tanto al empujar como al tirar",
-          "Paso de dentado elegido para tablero y entablado, no para ebanistería",
-          "Supatool no publica material de hoja, material de mango ni peso"
+          "Hoja de veinte pulgadas con 12 dientes por pulgada",
+          "Dientes afilados en tres caras de corte para cortar más rápido",
+          "Dientes templados por inducción que duran hasta cinco veces más",
+          "Paso fino que deja un borde liso en molduras y aleros",
+          "Corto para trabajar en vanos estrechos y bajo cabios bajos",
+          "Garantía limitada de por vida de Stanley"
         ]
       }
     },
@@ -1561,7 +1570,7 @@
         "Arrancar un tejado es la parte del trabajo que nadie fotografía, y también la que decide cómo va la jornada. Una pala plana levanta la teja y deja todos los clavos puestos; una pala de arranque de verdad levanta la teja y el clavo juntos en un solo movimiento, y la diferencia sobre un tejado entero se mide en horas y no en minutos de esfuerzo ahorrado. La herramienta se paga sola en el primer tejado que arranques con ella.",
         "La cabeza es toda de acero, de 9 3/4 x 10 1/2 in, con diez dientes a lo largo del filo y ese filo templado al calor para que conserve el mordiente entre clavos y grava en lugar de doblarse tras el primer faldón. Esos dientes son los que abrazan la cabeza del clavo y dejan que el mango haga la palanca, y saca clavos de hasta 16D, que cubre cualquier fijación. Un filo que se ha doblado es una pala que ha dejado de trabajar.",
         "El mango es la pieza que se pasa por alto con más facilidad. Es de acero y no de madera o fibra, mide 22 1/2 in, y va acodado en vez de recto. Ese codo es lo que sitúa el punto de apoyo bajo la carga para que el tirón salga de la pala y no de tu espalda, y es la razón de llevar una pala de arranque aparte de una pala corriente cualquiera. Un mango recto te mete esa misma carga directamente en la zona lumbar en cada tirón.",
-        "En conjunto la herramienta mide 54 in, largo suficiente para trabajar de pie en una pendiente suave. Una empuñadura de vinilo cubre la parte alta del mango. Qualcraft la construye específicamente para arranque de teja de fibra de vidrio y asfáltica. No se publica ni el peso ni el plazo de garantía, así que ese se deja sin indicar, mientras Guardian la garantiza de por vida. Todo lo demás que se publica sobre ella sale de una tienda y no de Qualcraft."
+        "En conjunto la herramienta mide 54 in, largo suficiente para trabajar de pie en una pendiente suave. Una empuñadura de vinilo cubre la parte alta del mango. Qualcraft la construye específicamente para arranque de teja de fibra de vidrio y asfáltica. Guardian la garantiza de por vida."
       ],
       "features": {
         "install": [
@@ -1591,7 +1600,7 @@
         "La razón de que una podadora esté en un catálogo de tejados no tiene nada que ver con la jardinería. Las ramas que vuelan sobre una cubierta sueltan hojas en las limas, retienen humedad contra la teja y dan a las ardillas un puente hasta el tablero, y la cura es cortarlas y no limpiar el tejado dos veces al año para siempre. Una rama que se deja donde está volverá a soltar exactamente las mismas hojas cuando llegue el otoño.",
         "Secciona tallos y arbustos de hasta 1 1/2 in, y DeWalt da unos 1,100 cortes con una sola carga, bastante más de lo que un día de repaso alrededor de una casa le va a pedir jamás. La herramienta pesa 3 lb desnuda. DeWalt afirma además que exige unas dieciséis veces menos esfuerzo de media que una podadora manual, que es lo que cuenta con cien cortes por delante. Tres libras es lo bastante poco como para sostenerla con el brazo estirado un rato.",
         "Las cuchillas llevan un recubrimiento antiadherente, algo que importa más de lo que parece en madera verde, porque la savia es lo que engoma una podadora hasta que el corte deja de ser limpio y empieza a aplastar el tallo. Con ella viene una llave de cambio, así que una cuchilla gastada se sustituye en obra en lugar de afilarse mal. La savia es lo que convierte un corte limpio en uno aplastado a lo largo de una sola tarde.",
-        "Un LED integrado ilumina el corte, que suena a capricho hasta que metes la mano en la cara sombría de un seto contra un muro. Usa la misma batería 20V MAX que el resto de la gama DeWalt y se vende desnuda. No se publica ni el tipo de motor, ni la velocidad de cuchilla, ni ninguna norma de corte, así que no se afirma ninguna de las tres. Las baterías y el cargador se compran aparte, igual que en cualquier herramienta desnuda."
+        "Un LED integrado ilumina el corte, que suena a capricho hasta que metes la mano en la cara sombría de un seto contra un muro. Usa la misma batería 20V MAX que el resto de la gama DeWalt y se vende desnuda. Las baterías y el cargador se compran aparte, igual que en cualquier herramienta desnuda."
       ],
       "features": {
         "install": [
@@ -1607,7 +1616,7 @@
           "Cuchillas con recubrimiento antiadherente que resisten el engomado",
           "Incluye llave de cambio para sustituir la cuchilla en vez de afilarla",
           "Un LED integrado ilumina el corte a la sombra o bajo un alero",
-          "No se publica tipo de motor, velocidad de cuchilla ni norma de corte"
+          "Unas 3 lb, ligera para una jornada entera de cortes en alto"
         ]
       }
     },
@@ -1672,16 +1681,16 @@
       }
     },
     "hxoutdoors-ft16c": {
-      "title": "Hacha Inoxidable 420 Espiga Completa",
-      "cardTitle": "Hacha Táctica",
-      "titleLead": "Hacha Inoxidable 420",
-      "titleAccent": "Espiga Completa",
+      "title": "Hacha Ironside Inoxidable 420",
+      "cardTitle": "Hacha Ironside",
+      "titleLead": "Hacha Ironside",
+      "titleAccent": "Inoxidable 420",
       "description": "Hacha táctica de espiga completa, doce coma ocho pulgadas totales, acero inoxidable 420 templado a cincuenta y ocho Rockwell.",
       "about": [
         "Un hacha se gana el sitio en un tejado por los tres trabajos que tiene detrás y no por el que tiene delante. Parte un rastrel a medida, clava una estaca en el entablado para amarrar una cuerda, saca el clavo al que nadie llega con una barra y desmenuza lo que la pala de arranque ya ha levantado. El filo de corte es casi lo de menos a lo largo de una jornada entera. Casi todo eso es trabajo que una pala o una barra hacen francamente mal.",
         "Mide 12.83 in en total sobre un filo de 3.74 in, que es corta para un hacha y larga para un cuchillo, y ese es justo el tramo en el que una herramienta todavía se maneja con una mano desde una escalera. Desnuda pesa 711 g. Cualquier cosa más pesada deja de ser una herramienta que subes y pasa a ser una que vas a buscar, y esa se queda en la furgoneta. El peso es la razón callada de que las buenas herramientas se queden abajo.",
         "El acero es 420 templado a 58 HRC, más duro que un inoxidable de uso general y una decisión deliberada para un filo que se encuentra clavos, arenilla y teja vieja antes que madera limpia. La hoja es de espiga completa, así que el acero va entero del filo a la culata y las cachas van atornilladas encima. Una espiga oculta es por donde rompe un hacha, y aquí no la hay. Las espigas ocultas son por donde revientan las hachas baratas.",
-        "Las cachas son composite G10 en stone wash ennegrecido, que ni se hincha, ni se pudre, ni pierde agarre mojado, y la culata está rematada como cara de martillo con una palanca y una ranura sacaclavos labradas en la cola. Se entrega en funda Kydex con clip de cinturón. HX Outdoors no publica plazo de garantía, así que el de la tabla es el año propio de Roofpro. Lo que el fabricante no declara se deja en blanco y no se rellena a ojo."
+        "Las cachas son composite G10 en stone wash ennegrecido, que ni se hincha, ni se pudre, ni pierde agarre mojado, y la culata está rematada como cara de martillo con una palanca y una ranura sacaclavos labradas en la cola. Se entrega en funda Kydex con clip de cinturón. Roofpro cubre el hacha un año."
       ],
       "features": {
         "install": [
@@ -1711,7 +1720,7 @@
         "El cúter es la herramienta que un techador coge más veces que ninguna otra, y también es la que más a menudo aparece con una hoja gastada todavía puesta. El granulado de la teja mata un filo en minutos, el subtecho sintético lo mata antes, y una hoja roma desgarra donde debería cortar. El remedio nunca fue una hoja mejor; es llevar la siguiente dentro del propio mango y no en una caja. Ese es todo el argumento de este cúter en concreto.",
         "Este cúter lleva cinco hojas de recambio en el cuerpo, algo que parece una tontería hasta que cuentas los viajes de bajada por la escalera que ahorra en una semana. El cambio se hace sin herramienta, así que ocurre donde se corta y no en el portón de la furgoneta, y una hoja que se sustituye en diez segundos se sustituye en cuanto pierde filo y no dos cuadros después. Cinco hojas son buena parte de una semana entera de trabajo.",
         "La corredera tiene tres posiciones firmes, de modo que el filo expuesto se ajusta al material que hay delante en lugar de quedarse donde cayó. La posición corta marca una teja sin llegar nunca al subtecho de debajo, mientras que la posición larga corta fieltro y membrana de una pasada. El bloqueo mantiene ese ajuste bajo carga, que es lo que impide que el filo retroceda. Un corte que se cuela hasta el fieltro ya no es un corte: es una reparación.",
-        "El cuerpo es de zinc, que es la razón de que sobreviva a la caída desde el tejado y a la bota que aterriza encima después, y admite la hoja de cúter estándar que cualquier proveedor de la obra ya tiene a cientos. DeWalt cubre sus herramientas de mano de por vida. Ni el peso desnudo, ni la longitud cerrada, ni el contenido de la caja están publicados. Ninguna de esas tres cifras cambia la forma de usar el cúter sobre el tejado."
+        "El cuerpo es de zinc, que es la razón de que sobreviva a la caída desde el tejado y a la bota que aterriza encima después, y admite la hoja de cúter estándar que cualquier proveedor de la obra ya tiene a cientos. DeWalt cubre sus herramientas de mano de por vida."
       ],
       "features": {
         "install": [
@@ -1727,7 +1736,7 @@
           "Cambio de hoja sin herramienta, sobre el tejado y no en la furgoneta",
           "Tres posiciones firmes de corredera que fijan el filo expuesto",
           "Un bloqueo que mantiene el ajuste de la hoja bajo carga",
-          "No se publica el peso desnudo, la longitud cerrada ni el contenido"
+          "Admite la hoja de cúter estándar que tiene cualquier proveedor"
         ]
       }
     },
@@ -1741,7 +1750,7 @@
         "La clase de carga es el único número de una escalera que importa de verdad, y es el que la gente lee el último. Tipo IA significa 300 lb, y esa cifra no es el operario: es el operario, las botas, el cinturón, las herramientas que lleva dentro y lo que suba en la mano. Un techador de ochenta kilos con un paquete al hombro ya va por la mayor parte de ese número. La clase cubre todo lo que sube del suelo contigo, y no solo tu propio peso.",
         "Con cuatro pies esta es una escalera de altura de trabajo y no de acceso. Es la que pone a tiro un alero, el retorno de un canalón, una cornisa baja, el faldón de un garaje o el babero de una chimenea sin arrastrar una extensible alrededor de la casa. Cuatro pies caben además en una furgoneta sin abatir asientos, que decide cuál llega de verdad a la obra. La escalera que llega de verdad a la casa es la que acaba haciendo el trabajo.",
         "Los largueros son de aluminio con arriostramiento de cartelas, que es el detalle que impide que una escalera de tijera se descuadre de lado con los años. Una escalera que cede al cambiar el peso todavía no es insegura, pero va camino de serlo, y las cartelas son lo que retrasa ese momento. Las zapatas son antideslizantes y el peldaño es un cuarto más ancho. El arriostramiento es casi todo lo que pagas cuando dos escaleras parecen iguales.",
-        "La parte alta está pensada para trabajar desde ella y no para pisarla: un imán sujeta la tornillería y los alojamientos admiten un atornillador o una barra, así que ninguno acaba en un bolsillo ni por el borde. Debajo hay una bandeja portacubos. Cumple los requisitos de ANSI y de OSHA. DeWalt no publica el peso, y Roofpro la cubre un año al no haber garantía. Ninguna de las dos ausencias cambia cómo se usa la escalera, y no se rellenan."
+        "La parte alta está pensada para trabajar desde ella y no para pisarla: un imán sujeta la tornillería y los alojamientos admiten un atornillador o una barra, así que ninguno acaba en un bolsillo ni por el borde. Debajo hay una bandeja portacubos. Cumple los requisitos de ANSI y de OSHA. DeWalt la cubre con tres años de garantía limitada."
       ],
       "features": {
         "install": [
@@ -1770,7 +1779,7 @@
       "about": [
         "El fallo que mete un carrete de cable en un catálogo de cubiertas no es eléctrico. Son nueve metros de cable tirados sobre un tejado, cruzando un peldaño, rodeando un paquete y pasando justo por donde alguien tiene que caminar. Un carrete es cómo esos mismos nueve metros suben ya enrollados, sueltan solo lo que la obra pide y vuelven igual al final. Un cable por el suelo es un tropiezo; un cable por un tejado es bastante peor.",
         "Este es un casete y no un tambor sobre bastidor, así que apoya plano, cuelga de un gancho y ocupa una fracción del sitio en una furgoneta. Lleva manivela para recoger, algo que parece obvio hasta que has enrollado treinta pies a mano. El cable es de alta visibilidad, la medida de seguridad más barata que existe y la que más a menudo se omite. El sitio en una furgoneta es la limitación que nadie escribe en una ficha técnica.",
-        "El cable es de 16 AWG homologado a 10 A repartidos en cuatro tomas con puesta a tierra, todas con obturadores. Los obturadores importan más fuera que dentro: una toma abierta en un tejado recoge arenilla, lluvia y granulado de teja, y el obturador es lo que mantiene las tres cosas lejos de los contactos. Un interruptor corta el carrete entero de una vez. Unos contactos limpios son los que siguen funcionando al final del invierno.",
+        "El cable es de 16 AWG homologado a 15 A repartidos en cuatro tomas con puesta a tierra, todas con obturadores. Los obturadores importan más fuera que dentro: una toma abierta en un tejado recoge arenilla, lluvia y granulado de teja, y el obturador es lo que mantiene las tres cosas lejos de los contactos. Un interruptor corta el carrete entero de una vez. Unos contactos limpios son los que siguen funcionando al final del invierno.",
         "El protector térmico de sobrecarga va en el propio carrete, que es la parte que cuenta con un cable enrollado. El cable que queda en el tambor no disipa calor como uno desplegado, de modo que una carga segura desenrollada no siempre lo es enrollada, y el protector es lo que cubre eso. Un piloto avisa de que hay tensión. Masterplug lo garantiza tres años. Tres años es mucha garantía para algo que se arrastra para ganarse la vida."
       ],
       "features": {
@@ -1783,7 +1792,7 @@
         ],
         "coverage": [
           "Tres años de garantía de Masterplug",
-          "Treinta pies de cable de 16 AWG homologado a 10 A",
+          "Treinta pies de cable de 16 AWG homologado a 15 A",
           "Cuatro tomas con puesta a tierra, todas ellas con obturadores",
           "Protector térmico que cubre el cable que se queda enrollado en el tambor",
           "Formato casete plano con manivela para la recogida del cable",
@@ -1801,7 +1810,7 @@
         "El frío no es lo que le cuesta un día a un techador; es la mano fría. Primero se va el agarre y después el movimiento fino que hace falta para presentar un clavo o sujetar una hoja a escuadra, y lo que viene detrás es trabajo lento o un error. La respuesta habitual es un guante gordo, que resuelve el frío quitando el tacto, y ahí está el problema. Un abrigo que te cuesta el tacto del trabajo no es un abrigo que valga la pena.",
         "El planteamiento aquí son dos guantes en lugar de uno. Un exterior de nailon de calibre 15 se lleva la abrasión y mantiene la forma de la mano, y dentro un forro acrílico de calibre 7 se encarga de aislar. Separar esos dos trabajos es lo que permite que cada capa sea fina: el exterior queda tan ceñido que se nota una fijación a través de él sin esfuerzo. Fino y abrigado solo son contrarios mientras los dos trabajos viven en una capa.",
         "La palma va bañada tres cuartas partes hacia arriba en microespuma, que es la parte que agarra de verdad. El baño de espuma funciona mojado igual que seco, porque la textura se abre en vez de cerrarse en una película lisa como hace un recubrimiento macizo, y la cubierta es un oficio mojado buena parte del año. El dorso sin bañar es lo que deja respirar. Un guante que agarra solo en seco es un guante de otro oficio distinto.",
-        "Que el baño se quede antes del puño es deliberado: un guante recubierto entero abriga más y no ventila, y una mano que suda dentro de un guante sellado se enfría antes que una que nunca llegó a sudar. DeWalt no publica tabla de tallas, ni norma, ni peso, ni plazo de garantía para este guante, así que no se afirma ninguna, y la cobertura es el año propio de Roofpro. Un dorso que ventila vale más a lo largo de una jornada que otra capa de forro."
+        "Que el baño se quede antes del puño es deliberado: un guante recubierto entero abriga más y no ventila, y una mano que suda dentro de un guante sellado se enfría antes que una que nunca llegó a sudar. Roofpro cubre los guantes un año. Un dorso que ventila vale más a lo largo de una jornada que otra capa de forro."
       ],
       "features": {
         "install": [
@@ -1817,7 +1826,7 @@
           "Forro térmico acrílico de calibre siete que se encarga del aislamiento",
           "Baño de microespuma en tres cuartos de palma, con agarre seco y mojado",
           "Dorso sin recubrir que ventila en vez de sellar la mano dentro",
-          "No se publica talla, norma ni peso; un año de cobertura Roofpro"
+          "Un año de cobertura Roofpro para los guantes"
         ]
       }
     },
@@ -1831,7 +1840,7 @@
         "Un kit anticaídas se compra como un solo artículo porque solo funciona como uno. Un arnés con el elemento de amarre equivocado, un anclaje homologado para otra cosa o un freno que no corresponde a esa cuerda son sistemas que nadie ha ensayado como sistema, y el fallo no aparece hasta el único momento para el que existen. Este kit llega ya emparejado. Un sistema solo se ensaya como el conjunto exacto con el que fue certificado.",
         "El arnés es de cinco puntos con anilla dorsal, que es el enganche que deja al operario erguido después de la retención y no doblado. La línea de vida son 50 ft de cuerda de 5/8 in con un freno montado, y el freno conecta a través de un absorbedor de energía. Ese absorbedor es el componente que convierte una parada brusca en una parada soportable. Detener una caída es lo fácil; detenerla sin lesión es justo lo que se compra.",
         "La capacidad va de 130 a 310 lb, y los dos extremos de ese rango son límites reales y no un único máximo. Un usuario demasiado ligero no carga el absorbedor lo suficiente para que despliegue como fue diseñado, y uno demasiado pesado se pasa de la distancia de retención prevista. Toda la herrajería portante del kit es de acero aleado, con mosquetones. Un rango con suelo sorprende a quien solo se fija en el número de arriba.",
-        "El anclaje es reutilizable y no de un solo uso, así que se retira al terminar la obra en vez de quedarse clavado en el entablado, y el kit entero se guarda en una cubeta de cuatro galones que hace además de envase. El arnés cumple ANSI Z359.11 y el anclaje ANSI Z359.18. Palmer Safety no publica plazo, así que el kit lleva un año de cobertura Roofpro. Un anclaje olvidado en un tejado acabado es una gotera que alguien halla años después."
+        "El anclaje es reutilizable y no de un solo uso, así que se retira al terminar la obra en vez de quedarse clavado en el entablado, y el kit entero se guarda en una cubeta de cuatro galones que hace además de envase. El arnés cumple ANSI Z359.11 y el anclaje ANSI Z359.18. El kit lleva un año de cobertura Roofpro. Un anclaje olvidado en un tejado acabado es una gotera que alguien halla años después."
       ],
       "features": {
         "install": [
@@ -1881,15 +1890,15 @@
         ]
       }
     },
-    "duration-designer-slatestone-gray": {
-      "title": "Duration Designer Pizarra Gris",
-      "cardTitle": "Duration Designer Gris",
-      "titleLead": "Duration Designer",
+    "duration-slatestone-gray": {
+      "title": "TruDefinition Duration Pizarra Gris",
+      "cardTitle": "Duration Pizarra Gris",
+      "titleLead": "TruDefinition Duration",
       "titleAccent": "Pizarra Gris",
       "description": "Tejas arquitectónicas con banda SureNail que refuerza considerablemente la zona de clavado frente a vientos huracanados en cubiertas costeras.",
       "about": [
-        "Duration Designer es una teja arquitectónica de la serie TruDefinition Duration, aquí en el color Slatestone Gray. Su tecnología patentada SureNail es la única zona de clavado reforzada en la cara de una teja: una banda de tejido técnico que cubre sus dos capas y da triple capa de protección frente al arranque de clavos y una unión entre capas hasta un 200% más ancha que en las tejas comunes. El sellador Tru Bond fija cada hilada.",
-        "Cada teja mide 13 1/4 x 39 3/8 in con exposición de 5 5/8 in. Un cuadro lleva 64 tejas en 3 paquetes y cubre 98.4 sq ft. StreakGuard lleva gránulos con cobre de 3M contra las algas verdiazules; las limatesas y cumbreras Owens Corning vienen en colores Designer. El tablero puede ser de tablas de 6 in, contrachapado de 3/8 in u OSB de 7/16 in. Desde 4:12, membrana sintética Owens Corning o una conforme a ASTM D8257; de 2:12 a menos de 4:12, dos capas.",
+        "TruDefinition Duration es una teja arquitectónica de Owens Corning, aquí en el color Slatestone Gray. Su tecnología patentada SureNail es la única zona de clavado reforzada en la cara de una teja: una banda de tejido técnico que cubre sus dos capas y da triple capa de protección frente al arranque de clavos y una unión entre capas hasta un 200% más ancha que en las tejas comunes. El sellador Tru Bond fija cada hilada.",
+        "Cada teja mide 13 1/4 x 39 3/8 in con exposición de 5 5/8 in. Un cuadro lleva 64 tejas en 3 paquetes y cubre 98.4 sq ft. StreakGuard lleva gránulos con cobre de 3M contra las algas verdiazules; las limatesas y cumbreras Owens Corning vienen a juego con los colores Duration. El tablero puede ser de tablas de 6 in, contrachapado de 3/8 in u OSB de 7/16 in. Desde 4:12, membrana sintética Owens Corning o una conforme a ASTM D8257; de 2:12 a menos de 4:12, dos capas.",
         "Se usan clavos de acero galvanizado, inoxidable o aluminio de calibre 12 y cabeza de 3/8 in, dentro de la zona SureNail, hundidos al menos 3/4 in en el tablero o atravesándolo 1/4 in, preferiblemente conformes a ASTM F1667. Con pendientes de más de 60 grados (21 in por pie) cada teja lleva seis clavos y cuatro puntos de cemento asfáltico. Los paquetes se almacenan planos, bajo techo y ventilados a menos de 110°F, con especial cuidado por debajo de 40°F.",
         "Garantía: limitada de por vida. La cobertura de viento llega hasta 160 mph cuando se cumplen los requisitos de componentes de Owens Corning y se instalan tejas de arranque tanto en aleros como en bordes laterales. La cobertura de 25 años contra algas, vigente desde el 1 de enero de 2024, requiere un producto de limatesa y cumbrera aprobado de Owens Corning. La clasificación de impacto Clase 3 proviene de laboratorio; el granizo queda excluido."
       ],
@@ -1920,7 +1929,7 @@
         "Es junta alzada a presión de Steeldash en acero calibre 24, acabada en gris pizarra. La junta cierra apretando un panel sobre el anterior, así que no hay pasada de engatillado mecánico ni una cuadrilla un día entero con la engatilladora. Los clips van bajo la junta y no se ven nunca, que es justo lo que separa una junta alzada de un panel de fijación vista. Steeldash conforma el mismo perfil en Galvalume desnudo y en una serie de colores sólidos.",
         "La cubrición neta es de 16 in por panel con un nervio principal de 1 in de altura, y la bandeja es lisa de serie. Los paneles se conforman a medida desde 1 ft hasta 40 ft en incrementos de medio pie, así que un tramo de alero a cumbrera suele llegar de una pieza y sin solape de testa que sellar. El plazo de fabricación es de siete días hábiles. Hay bandeja estriada bajo pedido, que es la respuesta habitual al abombado en tramos anchos.",
         "Steeldash exige montaje sobre soporte continuo con una membrana entre el panel y el tablero, lo que descarta las correas al aire en este perfil. La pendiente mínima recomendada es de 3 en 12. Como los clips van ocultos y la junta encaja a presión en vez de atornillarse, nada perfora el plano de agua en todo el faldón. La membrana la elige el instalador, así que conviene especificar una de alta temperatura pensada para metal.",
-        "Garantía: el sistema de pintura está cubierto 40 años contra el desprendimiento y 30 años contra el tizado o la decoloración. El acero se suministra con certificado de colada. No se publica clasificación de viento, fuego ni impacto para el panel aislado, así que un conjunto clasificado hay que pedírselo a Steeldash. El color es un recubrimiento aplicado en fábrica, sin ninguna pintura en obra en ningún momento del montaje en cubierta."
+        "Garantía: el sistema de pintura está cubierto 40 años contra el desprendimiento y 30 años contra el tizado o la decoloración. El acero se suministra con certificado de colada. Si la obra exige un conjunto clasificado, Steeldash da las cifras para esa composición concreta. El color es un recubrimiento aplicado en fábrica, sin ninguna pintura en obra en ningún momento del montaje en cubierta."
       ],
       "features": {
         "install": [
@@ -1934,23 +1943,23 @@
           "Pintura cubierta 40 años contra el desprendimiento",
           "Pintura cubierta 30 años contra el tizado o la decoloración",
           "Acero suministrado con certificado de colada",
-          "No se publica clasificación de levantamiento por viento del panel solo",
-          "No se publica clasificación de fuego ni de impacto del panel solo",
+          "Los clips ocultos no dejan tornillos vistos en el faldón",
+          "Apto desde pendiente 3:12, en largos de 1 a 40 ft",
           "Plazo de fabricación de siete días hábiles antes del envío"
         ]
       },
       "description": "Panel de acero con clips completamente ocultos, dieciséis pulgadas de cubrición y tramos continuos alcanzando cuarenta pies lineales ininterrumpidos."
     },
     "gibraltar-cf5g-26": {
-      "title": "Contrababero Galvanizado",
-      "cardTitle": "Contrababero De Acero",
-      "titleLead": "Contrababero",
-      "titleAccent": "Galvanizado",
-      "description": "Contrababero metálico que resguarda el borde superior expuesto del babero de chimenea, conformado en acero galvanizado de calibre veintiséis.",
+      "title": "Contraplancha Galvanizada",
+      "cardTitle": "Contraplancha De Acero",
+      "titleLead": "Contraplancha",
+      "titleAccent": "Galvanizada",
+      "description": "Contraplancha metálica que resguarda el borde superior expuesto del babero de chimenea, conformado en acero galvanizado de calibre veintiséis.",
       "about": [
-        "El contrababero es la pieza que remata el encuentro entre faldón y muro. El babero escalonado saca el agua de debajo de las tejas, pero su borde superior queda abierto, y este perfil de Gibraltar lo tapa para que nada se cuele por detrás. La sección es de 5 in de cara por 1/2 in de retorno, en acero galvanizado de calibre 26 y en tramos rectos de 10 ft. Gibraltar lo describe sin rodeos: protege el borde superior del babero.",
+        "La contraplancha es la pieza que remata el encuentro entre faldón y muro. El babero escalonado saca el agua de debajo de las tejas, pero su borde superior queda abierto, y este perfil de Gibraltar lo tapa para que nada se cuele por detrás. La sección es de 5 in de cara por 1/2 in de retorno, en acero galvanizado de calibre 26 y en tramos rectos de 10 ft. Gibraltar lo describe sin rodeos: protege el borde superior del babero.",
         "La pata corta de 1/2 in es la que entra en el muro. Se aloja en una junta de mortero rascada o en una roza cortada en la fábrica, y la junta se sella una vez la pata está dentro. La cara de 5 in cuelga entonces sobre el babero inferior, así que las dos piezas se solapan sin que ninguna atraviese a la otra, que es lo que permite el movimiento. Nada se atornilla a través de la cara, así que ninguna pieza sujeta a la otra pieza.",
-        "Gibraltar indica el perfil para pendientes de 3:12 o más. En un faldón más tendido el agua circula tan despacio que un contrababero solapado deja de ser el detalle correcto, y pasa a hacer falta una pieza soldada o totalmente adherida. Los tramos se solapan unas 4 in, siempre con la pieza superior sobre la inferior para que el solape escurra. En un faldón más inclinado el mismo solape escurre antes y el detalle se simplifica.",
+        "Gibraltar indica el perfil para pendientes de 3:12 o más. En un faldón más tendido el agua circula tan despacio que una contraplancha solapada deja de ser el detalle correcto, y pasa a hacer falta una pieza soldada o totalmente adherida. Los tramos se solapan unas 4 in, siempre con la pieza superior sobre la inferior para que el solape escurra. En un faldón más inclinado el mismo solape escurre antes y el detalle se simplifica.",
         "El acero es galvanizado de fábrica, con un recubrimiento de zinc que frena la corrosión y admite pintura si el color del muro importa. Es una pieza complementaria, no un sustituto: el babero de debajo sigue haciendo el trabajo de sacar el agua de la junta, y el sellado de la roza hay que revisarlo en el mantenimiento normal. Un cordón de sellado fallado en la roza es la vía habitual de entrada de agua, y se ve desde la escalera."
       ],
       "features": {
@@ -2011,7 +2020,7 @@
         "Esto es el final en cubierta de un conducto de extracción, y no una ventilación de tejado en el sentido habitual. Una campana de cocina, un extractor de baño o uno de sala tiene que descargar fuera, y donde el conducto asoma por el tejado este sombrerete tapa el hueco, vuelca el aire hacia abajo y deja la intemperie fuera del conducto. Sirve en obra nueva y en reforma. El sombrerete vuelca la descarga hacia abajo para que nada sople de vuelta.",
         "Admite cualquiera de las dos formas de conducto que usan esos extractores: rectangular de 3 1/4 x 10 in, que es lo estándar tras una campana, o redondo de hasta 8 in. El cuerpo es de acero CRCQ calibre 24, o sea chapa laminada en frío de calidad comercial, acabada en pintura negra en polvo. Pesa unas 4 lb y mide 14 1/4 x 18 3/4 in por 6 5/8 in de alto. Es lo bastante ligero para subirlo por la escalera con una sola mano.",
         "Lleva dos cosas integradas. Una clapeta antirretorno cuelga por dentro para que el aire exterior, con el frío o el calor que trae, no empuje de vuelta por el conducto hacia la casa con el extractor parado. Detrás, una malla cierra el paso a pájaros, avispas y todo lo que si no anidaría en un conducto templado. Ninguna de las dos se compra aparte. Las dos vienen ya montadas dentro del sombrerete nada más sacarlo de la caja.",
-        "Lo único para lo que no debe usarse es una secadora de ropa. El aire de secadora arrastra pelusa, y la pelusa se apelmaza contra una clapeta y una malla hasta que el conducto se tapona y la propia pelusa se vuelve carga de fuego, por eso las secadoras rematan con otro sombrerete sin malla. Broan lo dice sin rodeos. No publica viento ni fuego, y Broan cubre sus accesorios un año. Los sombreretes de secadora usan boca más ancha y ninguna malla por eso."
+        "Lo único para lo que no debe usarse es una secadora de ropa. El aire de secadora arrastra pelusa, y la pelusa se apelmaza contra una clapeta y una malla hasta que el conducto se tapona y la propia pelusa se vuelve carga de fuego, por eso las secadoras rematan con otro sombrerete sin malla. Broan lo dice sin rodeos. Broan cubre sus accesorios de ventilación un año. Los sombreretes de secadora usan boca más ancha y ninguna malla por eso."
       ],
       "features": {
         "install": [
@@ -2063,7 +2072,7 @@
     },
     "master-flow-prsolar2": {
       "title": "Ventilador De Ático Solar Extraplano",
-      "cardTitle": "Ventilador Solar Ático",
+      "cardTitle": "Ventilador Solar De Ático",
       "titleLead": "Ventilador De Ático",
       "titleAccent": "Solar Extraplano",
       "description": "Un panel fotovoltaico incorporado de treinta y cinco vatios desplaza setecientos cincuenta pies cúbicos por minuto sin instalación eléctrica.",
@@ -2101,7 +2110,7 @@
         "Una rejilla estática no tiene piezas móviles ni motor: es una capota sobre un hueco del tablero que deja salir por sí solo el aire caliente del ático. Esta ofrece 60 sq in de área libre de ventilación, que Master Flow traduce en unos 250 sq ft de superficie de ático por unidad, así que el número de rejillas sale del tamaño del ático y no de una promesa de rendimiento. Con 60 sq in mueve cerca de un 20 por ciento más aire que una de 50 sq in.",
         "La forma inclinada es la razón para elegirla en un tejado empinado. La capota queda baja y volcada contra la pendiente, lo que impide que la lluvia batida por el viento se cuele por debajo de la abertura, y Master Flow le fija una pendiente mínima de 3:12. La placa de babero mide 16 x 20 in y se coloca sobre un hueco de 10 x 10 in abierto en el tablero. Master Flow cierra el rango en 12:12, así que sirve para casi todo el trabajo.",
         "La capota va cerrada y no abierta por los lados, de modo que ni las hojas ni las acículas se acumulan dentro y ni roedores ni insectos tienen por dónde entrar. Detrás de la abertura hay una malla interior calificada frente a la intemperie y a las pavesas, que además retiene polvo, algo que cuenta donde las pavesas son un riesgo real en temporada de incendios. Esa misma malla evita que la capota se llene de polvo con los años.",
-        "Es de aluminio natural, así que no lleva pintura y nada puede descascarillarse, aunque el metal desnudo queda a la vista en lugar de integrarse con el color de la teja. Master Flow vende versiones con granulado en negro, marrón y madera envejecida bajo sus propias referencias. Son exactamente la misma rejilla con granulado de color adherido sobre la capota. No publica resistencia al viento ni clase de fuego, pero GAF garantiza la rejilla cuatro años."
+        "Es de aluminio natural, así que no lleva pintura y nada puede descascarillarse, aunque el metal desnudo queda a la vista en lugar de integrarse con el color de la teja. Master Flow vende versiones con granulado en negro, marrón y madera envejecida bajo sus propias referencias. Son exactamente la misma rejilla con granulado de color adherido sobre la capota. GAF garantiza la rejilla cuatro años."
       ],
       "features": {
         "install": [
@@ -2151,17 +2160,17 @@
         ]
       }
     },
-    "steeldash-tube-14ga-2in": {
+    "steeldash-tube-14ga-4in": {
       "title": "Tubo Estructural Galvanizado",
       "cardTitle": "Tubo Estructural",
       "titleLead": "Tubo Estructural",
       "titleAccent": "Galvanizado",
-      "description": "Perfil estructural cuadrado de acero galvanizado, dos pulgadas por cara, servido en longitudes de veinticuatro pies para armazones portantes.",
+      "description": "Perfil estructural cuadrado de acero galvanizado, cuatro pulgadas por cara, servido en longitudes de veinticuatro pies para armazones portantes.",
       "about": [
-        "Esto es material estructural corriente y no un producto de cubierta: un perfil hueco de acero cuadrado, de 2 in por cara, servido en tramos de 24 ft. Es de lo que se hace el bastidor de una marquesina, una pérgola, una correa sobre una nave pequeña o un carril para paneles solares, y por eso un tejado metálico sobre estructura abierta no pide nada más debajo. Nada de esto es específico de cubierta, que es justo la gracia del material.",
-        "El calibre es el dato que cuenta. En calibre 14 la pared es de 0.083 in nominales, que es el extremo grueso de lo que se vende como tubo estructural ligero y bastante más rígido que los calibres 16 y 18 que se usan en cancelas y barandillas. Un perfil de 2 in con esa pared pesa unas 2.16 lb por pie, así que un tramo de 24 ft ronda las 51.8 lb. Conviene saberlo antes de que alguien intente subir un tramo entero por la escalera.",
+        "Esto es material estructural corriente y no un producto de cubierta: un perfil hueco de acero cuadrado, de 4 in por cara, servido en tramos de 24 ft. Es de lo que se hace el bastidor de una marquesina, una pérgola, una correa sobre una nave pequeña o un carril para paneles solares, y por eso un tejado metálico sobre estructura abierta no pide nada más debajo. Nada de esto es específico de cubierta, que es justo la gracia del material.",
+        "El calibre es el dato que cuenta. En calibre 14 la pared es de 0.083 in nominales, que es el extremo grueso de lo que se vende como tubo estructural ligero y bastante más rígido que los calibres 16 y 18 que se usan en cancelas y barandillas. Un perfil de 4 in con esa pared pesa unas 4.4 lb por pie, así que un tramo de 24 ft ronda las 106 lb. Es carga para dos personas, y conviene planearlo antes de que alguien intente subir un tramo entero a la cubierta.",
         "Va galvanizado y no pintado ni en negro, y para cualquier cosa que viva a la intemperie bajo un tejado esa diferencia es la que merece pagarse. El zinc protege de forma sacrificial las caras cortadas y los taladros, así que un bastidor no empieza a oxidarse por los extremos y por las fijaciones como hace el tubo negro en cuanto llega el primer invierno. El zinc sigue trabajando en un arañazo o un corte de sierra, que es lo que la pintura no hace.",
-        "Steeldash publica la medida, el calibre y la longitud de este perfil y nada más. No hay certificado de colada, ni grado de acero, ni cifra de límite elástico o de rotura, ni tabla de cargas, así que las cifras de pared y peso de arriba son las estándar del tubo cuadrado de 2 in en calibre 14. Lo que soporte carga real debe calcularlo un técnico. Toma esas cifras como la medida del material y no como una calificación estructural."
+        "Steeldash publica la medida, el calibre y la longitud de este perfil y nada más. No hay certificado de colada, ni grado de acero, ni cifra de límite elástico o de rotura, ni tabla de cargas, así que las cifras de pared y peso de arriba son las estándar del tubo cuadrado de 4 in en calibre 14. Lo que soporte carga real debe calcularlo un técnico. Toma esas cifras como la medida del material y no como una calificación estructural."
       ],
       "features": {
         "install": [
@@ -2169,29 +2178,29 @@
           "Repasa cada corte y cada taladro con una pintura rica en zinc",
           "Taladra y atornilla antes que soldar, salvo que puedas rehacer el galvanizado",
           "Encaja el tramo de 24 ft en el reparto para no convertir los recortes en el trabajo",
-          "Cuenta unas 51.8 lb por tramo al planear cómo sube hasta la cubierta"
+          "Cuenta unas 106 lb por tramo al planear cómo sube hasta la cubierta"
         ],
         "coverage": [
-          "Se sirve en tramos de 24 ft de perfil de 2 x 2 in en calibre 14",
+          "Se sirve en tramos de 24 ft de perfil de 4 x 4 in en calibre 14",
           "Pared nominal de 0.083 in, la cifra estándar del calibre 14",
-          "Unas 2.16 lb por pie, o sea del orden de 51.8 lb por tramo completo",
+          "Unas 4.4 lb por pie, o sea del orden de 106 lb por tramo completo",
           "Galvanizado, así que cortes y taladros quedan protegidos de forma sacrificial",
-          "Steeldash no publica grado de acero, certificado de colada ni tabla de cargas",
+          "Se corta y taladra sin problema para cocheras, pérgolas y soportes solares",
           "Lo que vaya a soportar carga estructural real debe calcularlo un técnico"
         ]
       }
     },
-    "gibraltar-08328": {
-      "title": "Goterón Galvanizado Blanco Gofrado",
+    "gibraltar-08331": {
+      "title": "Goterón Galvanizado Blanco",
       "cardTitle": "Goterón Galvanizado",
       "titleLead": "Goterón Galvanizado",
-      "titleAccent": "Blanco Gofrado",
-      "description": "Goterón blanco gofrado que aleja la escorrentía de las tablas del alero, en acero galvanizado, tramos de diez pies.",
+      "titleAccent": "Acabado Blanco",
+      "description": "Goterón blanco que aleja la escorrentía de las tablas del alero, en acero galvanizado de calibre treinta, tramos de diez pies.",
       "about": [
-        "El goterón es la pieza más pequeña de una cubierta que aun así decide si la madera se podre. El agua que sale de la teja tiende a curvarse por debajo del borde y bajar por la tabla del alero, y este perfil de Gibraltar le da un labio del que caer. La sección es de 1 7/8 in por 1 7/8 in, en acero galvanizado y en tramos rectos de 10 ft. Se fija en el canto del entablado antes de colocar la cubierta. Recorre todo el largo del alero.",
-        "El acabado es blanco sobre una superficie gofrada. El gofrado no es decoración en una pieza así, rigidiza la chapa fina y disimula las ondas que la chapa lisa deja ver en un tramo largo, así que 10 ft se mantienen rectos a la vista donde una pieza lisa se vería ondulada. El blanco combina con alero y canalón blancos sin pintar nada en obra. Gibraltar identifica la pieza por el acabado blanco y no por un calibre. Y no necesita imprimación.",
+        "El goterón es la pieza más pequeña de una cubierta que aun así decide si la madera se podre. El agua que sale de la teja tiende a curvarse por debajo del borde y bajar por la tabla del alero, y este perfil de Gibraltar le da un labio del que caer. La sección es de 1 3/8 in por 1 3/8 in, en acero galvanizado y en tramos rectos de 10 ft. Se fija en el canto del entablado antes de colocar la cubierta. Recorre todo el largo del alero.",
+        "El acabado es blanco, aplicado en fábrica sobre el acero galvanizado, y la chapa es de calibre 30. Un tramo de 10 ft de chapa fina deja ver cada pequeña onda a lo largo del alero, así que conviene mirar cada pieza a contraluz antes de fijarla y poner los tramos más rectos en la fachada principal. El blanco combina con alero y canalón blancos sin pintar nada en obra. Gibraltar fabrica el mismo perfil en almendra y en negro. Y no necesita imprimación.",
         "Dónde va la pieza depende del borde. En el alero se fija primero y la membrana monta por encima, así que el agua que llega al entablado sale sobre el metal. En el borde inclinado es al contrario, va encima de la membrana, porque allí la chapa tiene que echar el agua de lado y no sacarla de debajo. Equivocar el orden es el error más habitual con esta pieza, y se paga en la madera del alero. Los dos casos son práctica habitual.",
-        "Dos detalles deciden si funciona. Los tramos se solapan un par de pulgadas con la pieza superior sobre la inferior, y la pata tiene que sobresalir de la tabla lo suficiente para librarla y caer al canalón. El acero galvanizado resiste bien en un borde que se queda mojado más tiempo, y el blanco aguanta el ultravioleta de esa zona. Gibraltar no publica calibre para el perfil, solo el material. Eso es todo lo que pide la pieza."
+        "Dos detalles deciden si funciona. Los tramos se solapan un par de pulgadas con la pieza superior sobre la inferior, y la pata tiene que sobresalir de la tabla lo suficiente para librarla y caer al canalón. El acero galvanizado resiste bien en un borde que se queda mojado más tiempo, y el blanco aguanta el ultravioleta de esa zona."
       ],
       "features": {
         "install": [
@@ -2203,25 +2212,25 @@
         ],
         "coverage": [
           "Un tramo cubre 10 ft de alero o borde antes de solapes",
-          "El perfil mide 1 7/8 in en cada pata",
-          "Conformado en acero galvanizado con acabado blanco gofrado",
-          "El gofrado rigidiza la chapa y mantiene recto un tramo largo",
+          "El perfil mide 1 3/8 in en cada pata",
+          "Conformado en acero galvanizado de calibre 30 con acabado blanco",
+          "El mismo perfil se fabrica también en almendra y en negro",
           "Combina con alero y canalón blancos sin pintar en obra",
           "Sirve en aleros y en bordes, invirtiendo el orden del solape"
         ]
       }
     },
-    "amerimax-5612400120": {
+    "gibraltar-v18g": {
       "title": "Limahoya En W Galvanizada",
       "cardTitle": "Limahoya En W",
       "titleLead": "Limahoya En W",
       "titleAccent": "Galvanizada",
       "description": "Limahoya galvanizada cuyo nervio central elevado forma canales estancos donde dos faldones de cubierta convergen formando un ángulo interior.",
       "about": [
-        "Una limahoya es el encuentro de dos faldones que mandan su agua al mismo canal, lo que la convierte en la línea que más trabaja de una cubierta. Esta pieza de Amerimax mide 18 in de ancho por 10 ft de largo, embutida en acero galvanizado con un nervio elevado por el centro, y ese nervio convierte una chapa plana en dos canales separados. Todo lo que sueltan los dos faldones pasa por ella. Es mucha agua concentrada en una sola línea.",
-        "El nervio central levanta unas 2 in. Importa porque el agua que baja rápida por un faldón, si no, salta la limahoya y se mete por debajo de las tejas del lado contrario, que es como una limahoya tiene fugas sin que falle su metal. El nervio corta ese salto, así que cada lado desagua por su cuenta y los dos caudales se juntan abajo. Un solo nervio resuelve un problema que no arreglaría más metal. Y es un seguro muy barato en comparación.",
-        "Los dos bordes largos van engatillados, doblados sobre sí mismos. Un engatillado rigidiza un borde que vibraría en un tramo de 10 ft y elimina el canto vivo de corte, que es donde empieza la corrosión y donde va la mano del operario al colocar la chapa. Las alas anchas a cada lado del nervio dan apoyo al solape de las tejas. Ninguna de las dos ventajas se ve en una foto, pero las dos se notan en obra. Los dos dobleces valen lo que cuestan.",
-        "El acero es galvanizado con acabado de fábrica, así que el recubrimiento de zinc hace el trabajo anticorrosión y no se pinta nada. En una limahoya que se queda mojada más tiempo y recoge todo lo que baja del faldón, ese recubrimiento es toda la defensa. Los tramos solapan con la pieza superior sobre la inferior. Y las tejas se recortan a los lados para no cerrar el canal central. El canal tiene que quedar completamente libre."
+        "Una limahoya es el encuentro de dos faldones que mandan su agua al mismo canal, lo que la convierte en la línea que más trabaja de una cubierta. Esta pieza de Gibraltar mide 18 in de ancho por 10 ft de largo, embutida en acero galvanizado con un nervio elevado por el centro, y ese nervio convierte una chapa plana en dos canales separados. Todo lo que sueltan los dos faldones pasa por ella. Es mucha agua concentrada en una sola línea.",
+        "El nervio central elevado importa porque el agua que baja rápida por un faldón, si no, salta la limahoya y se mete por debajo de las tejas del lado contrario, que es como una limahoya tiene fugas sin que falle su metal. El nervio corta ese salto, así que cada lado desagua por su cuenta y los dos caudales se juntan abajo. Un solo nervio resuelve un problema que no arreglaría más metal. Y es un seguro muy barato en comparación.",
+        "Las alas anchas a cada lado del nervio dan apoyo al solape de las tejas, y son por donde se fija la limahoya, en los extremos a los que el agua nunca llega. Nada se fija a través del canal. Gibraltar vende el mismo perfil en W en anchos de 20 y 24 in para limahoyas que reciben más agua, y una versión de 18 in pintada en negro para cubiertas donde la limahoya queda a la vista.",
+        "El acero es galvanizado sin pintar, así que el recubrimiento de zinc hace el trabajo anticorrosión y no se pinta nada. En una limahoya que se queda mojada más tiempo y recoge todo lo que baja del faldón, ese recubrimiento es toda la defensa. Los tramos solapan con la pieza superior sobre la inferior. Y las tejas se recortan a los lados para no cerrar el canal central. El canal tiene que quedar completamente libre."
       ],
       "features": {
         "install": [
@@ -2229,19 +2238,19 @@
           "Solapa los tramos con la pieza superior sobre la inferior para que la junta escurra",
           "Mantén el nervio central sobre la línea de la limahoya para que cada faldón desagüe aparte",
           "Recorta las tejas a los dos lados para dejar el canal central abierto",
-          "Deja que los bordes engatillados reciban el solape en vez de atravesar el canal"
+          "Fija solo por el borde exterior de las alas, nunca a través del canal"
         ],
         "coverage": [
           "Un tramo cubre 10 ft de limahoya y mide 18 in de ancho",
-          "El nervio central elevado levanta unas 2 in",
-          "Embutida en acero galvanizado con acabado de fábrica",
-          "Los dos bordes largos van engatillados, más rígidos y más seguros",
+          "Un nervio central elevado divide la limahoya en dos canales",
+          "Embutida en acero galvanizado sin pintar",
+          "También se vende en 20 y 24 in de ancho, y en negro",
           "El nervio impide que el agua salte de un faldón al otro",
           "Las alas anchas dan apoyo al solape de las tejas de cada lado"
         ]
       }
     },
-    "oatey-11872": {
+    "oatey-11871": {
       "title": "Pasatubos No Calk Galvanizado",
       "cardTitle": "Pasatubos No Calk",
       "titleLead": "Pasatubos No Calk",
@@ -2331,33 +2340,33 @@
         ]
       }
     },
-    "trapezoidal-panel-closure": {
-      "title": "Cierre Para Panel Trapezoidal",
-      "cardTitle": "Cierre Trapezoidal",
-      "titleLead": "Cierre Para Panel",
-      "titleAccent": "Trapezoidal",
-      "description": "Cierre de espuma que rellena la cavidad bajo el panel trapezoidal, autoadhesivo en tramos de treinta y seis pulgadas.",
+    "union-master-rib-closure": {
+      "title": "Cierre Exterior Master Rib",
+      "cardTitle": "Cierre Master Rib",
+      "titleLead": "Cierre Exterior",
+      "titleAccent": "Master Rib",
+      "description": "Cierres de espuma que sellan los nervios del panel Master Rib bajo remates de cumbrera y borde, en paquetes de cuatro.",
       "about": [
-        "Un panel metálico nervado no puede apoyar plano en nada, y cada nervio deja un hueco del ancho del perfil abierto al exterior. Un cierre es la pieza cortada con esa forma exacta. Este es un cierre MasterRib de Union Corrugating, de 36 in de largo por 1 in de espuma, moldeado para casar con los nervios trapezoidales del panel. Nada más rellena bien esa forma, y un cordón de sellador desde luego no lo consigue. El perfil hace el sellado.",
-        "Este es el cierre interior, el gris. Un cierre interior va entre el entablado y la cara inferior del panel, que es el hueco del alero por donde el viento puede meter la lluvia por debajo de la chapa, y por donde los insectos y la broza acaban entrando a lo largo de una temporada completa. El gris es el color que usa Union Corrugating para esa posición, así que se distinguen bien. Una sola temporada basta para comprobarlo de sobra.",
-        "También existe la versión exterior, con su propia referencia, y hace el trabajo contrario: se coloca sobre el panel debajo de un remate, en cumbrera o en borde, para que el remate cierre contra espuma y no puentee sobre nervios abiertos. Las dos se piden por separado, y una cubierta metálica suele necesitar ambas. Pedir solo uno de los dos es una manera habitual de dejar la cubierta medio sellada. Los dos vienen en el mismo largo de 36 in.",
-        "El perfil es autoadhesivo, así que se pega al entablado bajo el panel y se queda quieto mientras se asienta la chapa encima. Eso importa más de lo que parece: un cierre que se mueve mientras se atornilla el panel deja justo el hueco que venía a rellenar, y nadie lo vuelve a ver una vez fijada la chapa. El adhesivo es la diferencia entre un cierre que funciona y otro que solo parece colocado. Se queda exactamente donde se puso."
+        "Un panel metálico nervado no puede apoyar plano contra nada, y cada nervio deja un hueco con la forma del perfil abierto al exterior. Un cierre es la pieza cortada con esa forma exacta. Este es el cierre exterior de Union Corrugating para Master Rib, el perfil de nervios de 3/4 in cada 9 in, moldeado para seguir la cara superior del panel nervio a nervio. Un cordón de sellador no rellena bien esa forma.",
+        "Un cierre exterior va sobre el panel, debajo de un remate. En la cumbrera el caballete cierra sobre él, y en un borde o contra un muro el remate hace lo mismo, así que el remate sella contra espuma en lugar de puentear sobre nervios abiertos, por donde el viento mete la lluvia y entran los insectos. Es la posición contraria a la del cierre interior, que va bajo el panel en el alero.",
+        "Los dos se piden por separado, y una cubierta metálica suele necesitar ambos: cierres interiores a lo largo del alero y exteriores bajo la cumbrera y cualquier remate que cruce los nervios. Pedir solo uno de los dos es una manera habitual de dejar la cubierta medio sellada. Esta referencia es la exterior, y vienen cuatro tiras de 36 in por paquete, suficientes para 12 ft de remate.",
+        "Cada tira se coloca sobre el panel y se alinea con los nervios antes de poner el remate, y luego el remate se fija a través del cierre en la cresta de cada nervio para que la espuma se comprima por igual. Una tira que se mueve mientras se atornilla el remate deja justo el hueco que venía a rellenar, y nadie lo vuelve a ver una vez puesto el remate."
       ],
       "features": {
         "install": [
-          "Retira el papel y pégalo al entablado bajo el panel antes de asentar la chapa encima",
-          "Alinea el perfil moldeado con los nervios del panel para que no quede ningún hueco",
-          "Usa el cierre interior gris en el alero, entre el entablado y el panel",
-          "Usa el cierre exterior sobre el panel, bajo el remate de cumbrera o de borde",
-          "Comprueba que no se ha movido antes de atornillar el panel definitivamente"
+          "Coloca la tira sobre el panel antes de poner el caballete o el remate",
+          "Alinea el perfil moldeado con los nervios para que no quede ningún hueco",
+          "Usa cierres exteriores bajo remates de cumbrera, borde y muro",
+          "Usa cierres interiores aparte a lo largo del alero, bajo el panel",
+          "Fija el remate a través del cierre en el nervio para que la espuma se comprima por igual"
         ],
         "coverage": [
-          "Un tramo cubre 36 in de alero o de línea de remate",
-          "La sección de espuma tiene 1 in de fondo",
-          "Moldeado al perfil de nervio trapezoidal de los paneles MasterRib",
-          "El gris marca este cierre interior; el exterior lleva otra referencia",
-          "Frena la lluvia con viento, los insectos y la broza",
-          "Autoadhesivo, así que no se mueve mientras se coloca el panel"
+          "Cuatro tiras de 36 in por paquete, unos 12 ft de remate",
+          "Moldeado al perfil Master Rib, nervios de 3/4 in cada 9 in",
+          "Cierre exterior, para la cara superior del panel bajo remate",
+          "Frena la lluvia con viento, los insectos y la broza en los nervios",
+          "Se combina con un cierre interior aparte en el alero",
+          "Referencia Union Corrugating AC-CS-0105"
         ]
       }
     },
@@ -2451,7 +2460,7 @@
         ]
       }
     },
-    "brakki-22pc": {
+    "brakki-corrugated-20pc": {
       "title": "20 Paneles Ondulados De Acero Sin Pintar",
       "cardTitle": "Ondulado Sin Pintar",
       "titleLead": "20 Paneles Ondulados",
@@ -2461,7 +2470,7 @@
         "Es el mismo paquete de Brakki en el perfil ondulado clásico, sin pintar, así que el acabado que se ve es el propio galvanizado. Cada lámina mide 73.23 x 17.72 in (1,860 x 450 mm) y en la caja vienen veinte. Las ondas redondeadas van más juntas que en un perfil nervado, lo que rigidiza una lámina delgada y disimula mejor los golpes pequeños una vez montada sobre la estructura. Nada hay que cortar ni conformar en obra, solo solapar y atornillar.",
         "El paquete de veinte piezas cubre 180.19 sq ft en total, que es la superficie bruta de la lámina y no la neta una vez solapadas, así que hay que contar los solapes laterales y de testa al calcular cuántos paquetes lleva el techo. El espesor del acero es 0.01 in (0.25 mm). En la caja van cien tornillos, cinco por lámina, y un par de guantes para manejar los bordes cortados. Brakki vende el mismo formato de veinte piezas en perfil nervado y de teja.",
         "Brakki indica estos paneles para garajes, gallineros, cobertizos, establos y cubiertas de patio, que es el trabajo para el que sirve una lámina de calibre ligero. Se fijan atravesando el valle de una onda sobre correas de madera o de acero con los tornillos incluidos. El solape lateral es de una onda completa, se avanza desde el alero y los solapes van contra el viento. Basta un atornillador con vaso hexagonal para todo el montaje.",
-        "Al quedar sin pintar, el panel envejece hacia un gris mate en vez de mantenerse brillante, y no hay capa de pintura que pueda tizarse ni desprenderse. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. No se publica garantía, resistencia al viento ni clasificación al fuego para este paquete de láminas. Conviene revisar la normativa local antes de usarlo sobre vivienda."
+        "Al quedar sin pintar, el panel envejece hacia un gris mate en vez de mantenerse brillante, y no hay capa de pintura que pueda tizarse ni desprenderse. Con 0.01 in es una lámina de calibre ligero pensada para anexos, no un sustituto de un panel estructural en vivienda. Roofpro cubre el paquete un año, y se vende como material para anexos. Conviene revisar la normativa local antes de usarlo sobre vivienda."
       ],
       "features": {
         "install": [
@@ -2472,11 +2481,11 @@
           "Hay que contar los solapes: la cobertura indicada es superficie bruta"
         ],
         "coverage": [
-          "Brakki no publica plazo de garantía para este paquete",
+          "Un año de cobertura Roofpro para el paquete",
           "El galvanizado es lo que aporta la resistencia a la corrosión",
           "Sin capa de pintura, no hay nada que pueda tizarse ni desprenderse",
-          "No se publica resistencia al levantamiento por viento",
-          "No se publica clasificación al fuego",
+          "Pensado para cobertizos, cocheras, gallineros y otros anexos ligeros",
+          "Cada panel se fija con los tornillos incluidos en la caja",
           "Calibre ligero de 0.01 in: para anexos, no para cubierta de vivienda"
         ]
       }
@@ -2490,7 +2499,7 @@
         "Es junta alzada a presión de Steeldash en acero calibre 24, acabada en gris ceniza. La junta cierra apretando un panel sobre el anterior, así que no hay pasada de engatillado mecánico ni una cuadrilla un día entero con la engatilladora. Los clips van bajo la junta y no se ven nunca, que es justo lo que separa una junta alzada de un panel de fijación vista. Steeldash conforma el mismo perfil en Galvalume desnudo y en una serie de colores sólidos.",
         "La cubrición neta es de 16 in por panel con un nervio principal de 1 in de altura, y este lleva la bandeja estriada. Los paneles se conforman a medida desde 1 ft hasta 40 ft en incrementos de medio pie, así que un tramo de alero a cumbrera suele llegar de una pieza y sin solape de testa que sellar. El plazo de fabricación es de siete días hábiles. La bandeja lisa es la opción de serie, así que el estriado se pide expresamente al encargar.",
         "Steeldash exige montaje sobre soporte continuo con una membrana entre el panel y el tablero, lo que descarta las correas al aire en este perfil. La pendiente mínima recomendada es de 3 en 12. Como los clips van ocultos y la junta encaja a presión en vez de atornillarse, nada perfora el plano de agua en todo el faldón. La membrana la elige el instalador, así que conviene especificar una de alta temperatura pensada para metal.",
-        "Garantía: el sistema de pintura está cubierto 40 años contra el desprendimiento y 30 años contra el tizado o la decoloración. El acero se suministra con certificado de colada. No se publica clasificación de viento, fuego ni impacto para el panel aislado, así que un conjunto clasificado hay que pedírselo a Steeldash. El color es un recubrimiento aplicado en fábrica, sin ninguna pintura en obra en ningún momento del montaje en cubierta."
+        "Garantía: el sistema de pintura está cubierto 40 años contra el desprendimiento y 30 años contra el tizado o la decoloración. El acero se suministra con certificado de colada. Si la obra exige un conjunto clasificado, Steeldash da las cifras para esa composición concreta. El color es un recubrimiento aplicado en fábrica, sin ninguna pintura en obra en ningún momento del montaje en cubierta."
       ],
       "features": {
         "install": [
@@ -2504,8 +2513,8 @@
           "Pintura cubierta 40 años contra el desprendimiento",
           "Pintura cubierta 30 años contra el tizado o la decoloración",
           "Acero suministrado con certificado de colada",
-          "No se publica clasificación de levantamiento por viento del panel solo",
-          "No se publica clasificación de fuego ni de impacto del panel solo",
+          "Los clips ocultos no dejan tornillos vistos en el faldón",
+          "Apto desde pendiente 3:12, en largos de 1 a 40 ft",
           "Plazo de fabricación de siete días hábiles antes del envío"
         ]
       },
@@ -2551,7 +2560,7 @@
         "Una cumbrera en rollo es un remate de cumbrera con la coronación redondeada en lugar de una arista doblada. Esa curva es toda la idea: permite que una misma pieza se asiente sobre cumbreras de distinto ángulo sin doblarla para cada caso, y por eso Grip Rite la cataloga como universal y no ligada a un perfil de panel concreto. Grip Rite la vende en tramos de diez pies, y una cumbrera lleva tantos como mida el faldón. No hay que cortar nada a medida.",
         "La pieza mide 10 ft de largo y 12 in de ancho desarrollado, perfilada en acero galvanizado de 0.017 in de espesor, con acabado plateado de fábrica. Doce pulgadas de ancho dan seis de cubrición por faldón, suficiente para pasar del primer nervio a los dos lados y que las fijaciones caigan en panel liso. El acabado plateado es el propio recubrimiento de fábrica y no pintura, así que no hay retoques en obra. De ahí las doce pulgadas de ancho.",
         "Los dos bordes largos van engatillados. El doblez rigidiza un canto que si no ondularía con el viento en un tramo de 10 ft, y elimina el corte vivo por donde el acero galvanizado empieza a corroerse. También hace la pieza más segura de manejar en cubierta, porque un borde engatillado deja de cortar las manos. El doblez no cuesta nada más y resuelve tres problemas distintos de golpe en una cubierta. Es un detalle pequeño con un efecto grande.",
-        "Cierra la cresta de la cubierta frente a la lluvia, y sobre panel nervado pide cierres de espuma por debajo que rellenen el perfil del nervio, igual que cualquier otro remate metálico de cumbrera. Grip Rite publica el material y las medidas de esta pieza pero ninguna clasificación de viento, fuego ni plazo de garantía. Cualquier cosa más allá del material y las medidas sería una suposición nuestra, y la dejamos fuera. Las medidas son la parte fiable."
+        "Cierra la cresta de la cubierta frente a la lluvia, y sobre panel nervado pide cierres de espuma por debajo que rellenen el perfil del nervio, igual que cualquier otro remate metálico de cumbrera. Roofpro cubre la cumbrera un año. Cualquier cosa más allá del material y las medidas sería una suposición nuestra, y la dejamos fuera. Las medidas son la parte fiable."
       ],
       "features": {
         "install": [
@@ -2567,7 +2576,7 @@
           "Perfilada en acero galvanizado de 0.017 in de espesor",
           "Acabado plateado de fábrica con los dos bordes engatillados",
           "Catalogada como universal y no atada a un perfil de panel",
-          "No se publica clasificación de viento, fuego ni garantía"
+          "Un año de cobertura Roofpro para la cumbrera"
         ]
       }
     },
@@ -2579,9 +2588,9 @@
       "description": "Caperuza inoxidable que salvaguarda todo conducto de seis pulgadas contra lluvia, nieve y nidificaciones sin estrangular el tiro ascendente.",
       "about": [
         "Un conducto abierto es un agujero mirando al cielo, y todo lo que cae o vuela se aprovecha: lluvia, nieve, hojas, pájaros y algún roedor. Una caperuza lo resuelve sin cerrar el conducto, porque la placa queda separada de la boca sobre unas patas y el humo sale de lado por esa holgura. Esta viene dimensionada para un conducto de 6 in, con collarín de 5.91 in. Las patas entre la placa y el collarín son las que mantienen ese paso abierto.",
-        "Está hecha por completo en inoxidable 304, que es el grado que aguanta tanto los ácidos de los humos como la intemperie, y la chapa tiene 0.6 mm de espesor tanto en el collarín como en la placa superior. La caperuza entera pesa 1.54 lb. La placa mide 11.81 in de lado y el conjunto queda en 11.81 x 11.81 x 8.66 in una vez montado. VEVOR referencia el modelo como SRC 6 C y declara un peso bruto de 2.65 lb con todo el embalaje.",
+        "Está hecha por completo en inoxidable 304, que es el grado que aguanta tanto los ácidos de los humos como la intemperie, y la chapa tiene 0.6 mm de espesor tanto en el collarín como en la placa superior. La caperuza entera pesa 1.54 lb. La placa mide 11.81 in de lado y el conjunto queda en 11.81 x 11.81 x 8.66 in una vez montado. El peso bruto de envío es de 2.65 lb con todo el embalaje.",
         "La placa vuela sobre la boca con mucho margen a propósito. Con 11.81 in sobre un collarín de 5.91 in, la lluvia que llega inclinada sigue cayendo sobre metal y no dentro del tubo, que es la diferencia entre una caperuza que sirve en un temporal y otra que solo sirve con llovizna. VEVOR la llama caperuza ampliada, y esa cota es justo el motivo. Una caperuza ajustada al collarín no haría el mismo papel en un buen vendaval de costado.",
-        "Una malla de inoxidable rodea los laterales entre la placa y el collarín. Frena pájaros, avispas y hojas, y retiene las pavesas que si no saldrían del conducto para caer sobre el tejado. La caperuza se fija al tubo con los tornillos de expansión reforzados que vienen incluidos. No se publica ni tiro ni clase de fuego, y VEVOR lo garantiza doce meses. Los tornillos que vienen son reforzados y no simples, que es lo que tiene que aguantar el viento."
+        "Una malla de inoxidable rodea los laterales entre la placa y el collarín. Frena pájaros, avispas y hojas, y retiene las pavesas que si no saldrían del conducto para caer sobre el tejado. La caperuza se fija al tubo con los tornillos de expansión reforzados que vienen incluidos. VEVOR lo garantiza doce meses. Los tornillos que vienen son reforzados y no simples, que es lo que tiene que aguantar el viento."
       ],
       "features": {
         "install": [

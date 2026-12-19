@@ -1,5 +1,8 @@
+import type { SocialMarkData } from "@/common/social-mark/types";
+
 export interface RatingBadgeProps {
-  score: number; /* shown and starred */
-  logo: string; /* the rating's source mark */
-  caption: string; /* the line under the stars */
+  mark: SocialMarkData; /* the network it speaks for */
+  score?: number; /* shown and starred */
+  handle?: string; /* the account, where the network has no score (Instagram) */
+  caption: string; /* the line underneath */
 }

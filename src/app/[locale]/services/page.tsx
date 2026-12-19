@@ -9,7 +9,7 @@ import { Services } from "@/shared-sections/services/components/organisms/Servic
 import { Pitch } from "@/shared-sections/pitch/components/Pitch";
 import { Testimonials } from "@/shared-sections/testimonials/components/organisms/Testimonials";
 import { Faq } from "@/shared-sections/faq/components/organisms/Faq";
-import { Showreel } from "@/shared-sections/showreel/components/organisms/Showreel";
+import { Showreel } from "@/features/showreel/components/organisms/Showreel";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 

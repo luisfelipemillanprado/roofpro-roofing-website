@@ -51,7 +51,7 @@ export const Pitch = async ({ variant, tone = "base" }: PitchProps) => {
             </Button>
           }
         >
-          <IconCardList cards={cardItems} stackAtLg />
+          <IconCardList cards={cardItems} wideAtLg />
         </PitchWrapper>
       </Container>
     </SectionWrapper>

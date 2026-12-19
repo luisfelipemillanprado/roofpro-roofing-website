@@ -21,26 +21,33 @@ export const ProductCard = ({
   viewLabel,
   href,
 }: ProductCardProps) => (
-  <article className="group grid h-full overflow-hidden rounded-card border border-line bg-surface-panel shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-float">
+  /* the body takes the spare height a taller neighbour leaves */
+  <article className="group grid h-full grid-rows-[auto_1fr] overflow-hidden rounded-card border border-line bg-surface-panel shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-float">
     <Media
       src={image}
       alt={title}
       shape="wide"
-      /* the list grid: 1 column, 2 from sm, 3 from xl inside the 1280px container */
-      sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 410px"
+      /* the list grid: 1 column, 2 from sm, 3 from lg inside the 1280px container */
+      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 410px"
     />
 
     <div className="grid grid-cols-[1fr_auto] items-center gap-4 px-5.5 py-4.5">
-      <div className="grid min-w-0 gap-2">
-        <Title as="h3" size="card" weight="bold" truncate text={cardTitle} />
-        <div className="grid grid-flow-col items-center justify-start gap-3">
+      {/* from the top, so cards side by side keep their lines level; two lines kept for the name where some need them */}
+      <div className="grid min-w-0 gap-2 self-start">
+        {/* the title's own size and leading, so 2lh is two of its lines */}
+        <div className="text-card leading-heading lg:max-[70rem]:min-h-[2lh]">
+          <Title as="h3" size="card" weight="bold" text={cardTitle} />
+        </div>
+        {/* flex to wrap: each stays whole, and the stock drops under the brand when both do not fit */}
+        <div className="flex flex-wrap items-center gap-x-3 *:whitespace-nowrap">
           <Text as="span" size="caption" tone="muted" text={brand} />
           <AvailabilityDot availability={availability} label={availabilityLabel} size="caption" />
         </div>
         <ProductRating rating={rating} label={ratingLabel} size="caption" />
-        <div className="grid grid-flow-col items-end justify-start gap-1.5">
+        {/* flex to wrap: a unit too long for the line drops whole under the price */}
+        <div className="flex flex-wrap items-end gap-x-1.5">
           <TextNumber size="price" text={priceLabel} />
-          <span className="mb-0.5">
+          <span className="mb-0.5 whitespace-nowrap">
             <Text as="span" size="caption" tone="muted" text={`/ ${unit}`} />
           </span>
         </div>

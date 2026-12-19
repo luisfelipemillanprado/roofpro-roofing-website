@@ -1,3 +1,5 @@
+import { socialMarksData } from "@/data/shared-sections/social-marks";
+
 /* Products section: heading + CTA; cards from the shop catalog */
 export const productsData = {
   heading: {
@@ -8,15 +10,15 @@ export const productsData = {
   },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
-  /* rating badge: score, 70+ (rounded down from the shop catalog's 71), then its label by key */
-  badge: { score: 4.7, key: "badge", count: "70+" },
+  /* badge: the top rating among the featured picks below, label by key */
+  badge: { mark: socialMarksData.facebook, score: 4.8, key: "badge" },
   /* teaser picks by slug: shingles lead, then a spread, since the catalog is ordered in blocks */
   featured: [
     "timberline-hdz-pewter-gray",
     "steeldash-snap-lock-slate-gray",
     "dupont-tyvek-120",
     "broan-634",
-    "oatey-11872",
+    "oatey-11871",
     "titebond-61001",
   ],
 } as const;
