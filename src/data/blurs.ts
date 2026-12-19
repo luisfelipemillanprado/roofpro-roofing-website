@@ -13,7 +13,7 @@ export const photoBlurs: Record<string, string> = {
     "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAoAAoBCJYwC7AEHI38d8JgA/p/tJbUnamZX73oLhkAQIubIlb22PpKAugpK6NBMN8vScGMz/RjfgURYzkHLUTcl8GuFnClBF8lWrNjjB64AAAA=",
   "/images/products/roof-shingles/timberline-hdz-pewter-gray/timberline-hdz-pewter-gray-1.webp":
     "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAQCdASoQABAAAoBCJZwAAq16DAAA/vjjnQBe/5LKm5C3ImHkawGsZPIg5isSuzeoQy2j33iaDCf1jrmh3sVOWrasESKzV3bANLolPy8+dhtAAAA=",
-  "/images/products/metal-roofing/brakki-19pc/brakki-19pc-1.webp":
+  "/images/products/metal-roofing/brakki-ribbed-gray-20pc/brakki-ribbed-gray-20pc-1.webp":
     "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQABAAAoBCJZwAAmqR+ZhDLAAA+TF0gvXyXQV9MkFx4QS4LwCvPqDcWuxajhtXAZFBh6cqLORXBuBNG6bsPrN7NkKx24ree/fvWjKqQ2FYAAAA",
   "/images/products/underlayment/dupont-tyvek-120/dupont-tyvek-120-1.webp":
     "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAQCdASoQABAAAoBCJZwC7AEMJ0AAAPkjuWw7wW1tNtS3gmjsULp7ho6l4Ue/B+F2BoRRkyg6CVw8+5F7io10BDCcQAAA",
