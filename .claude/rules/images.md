@@ -11,7 +11,9 @@ paths:
 - **Every image renders through `Media`** (`src/common/media/`), the only file that imports
   `next/image`. It always uses `fill` (never bare `width`/`height`); photos get
   `placeholder="blur"` with a blur from `src/data/blurs.ts` (their own in `photoBlurs`, else
-  the flat tone), the small kinds none. Callers pass `src`, `alt`, `sizes` and a `shape`;
+  the flat tone), the small kinds none. The two hero photos are the exception: `heroPreviews`
+  holds a 160px copy already blurred, used as is, because the framework's own blur smears the
+  scene at full width. A new hero photo needs its own entry there. Callers pass `src`, `alt`, `sizes` and a `shape`;
   `shape="fill"` lets the parent's sized box own the size.
 - **`kind` sets the fit and the blur:** `photo` (default: `object-cover`, zooms under a
   hovered `group`, blurred while it loads), `avatar` (cover), `mark` and `logo`
