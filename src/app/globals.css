@@ -14,7 +14,7 @@
   --color-amber-gold: oklch(0.729 0.1103 84); /* #c8a14f → --secondary */
   --color-amber-gold-desk: oklch(0.737 0.126 82); /* #d1a140 */
   --color-amber-umber: oklch(0.658 0.1145 82.6); /* #b48a33 → --heading-accent (light), 3.2:1 by choice */
-  --color-amber-umber-desk: oklch(0.66 0.125 80.5); /* #b98924, 3.2:1 */
+  --color-amber-umber-desk: oklch(0.66 0.1313 80.5); /* #bb8816, 3.2:1 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
   /* Status — WhatsApp, stock and live dots */
