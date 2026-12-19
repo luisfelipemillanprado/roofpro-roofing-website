@@ -9,11 +9,11 @@
 
   /* Brand — the amber family and its soft tint */
   /* each gold has two steps: the base one for phones and tablets, whose screens oversaturate, and -desk */
-  --color-amber: oklch(0.753 0.109 82.3); /* #d1a859 → --primary (accent) */
+  --color-amber: oklch(0.753 0.1036 82.3); /* #cfa95e → --primary (accent) */
   --color-amber-desk: oklch(0.7552 0.1253 80.01); /* #d9a648 */
-  --color-amber-gold: oklch(0.729 0.105 84); /* #c7a255 → --secondary */
+  --color-amber-gold: oklch(0.729 0.1103 84); /* #c8a14f → --secondary */
   --color-amber-gold-desk: oklch(0.7311 0.12 82.5); /* #cda045 */
-  --color-amber-umber: oklch(0.698 0.109 83); /* #bf9747 → --heading-accent (light), 2.7:1 by choice */
+  --color-amber-umber: oklch(0.698 0.1145 83); /* #c09741 → --heading-accent (light), 2.7:1 by choice */
   --color-amber-umber-desk: oklch(0.7 0.125 81); /* #c69534 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
@@ -230,7 +230,7 @@
   --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
 }
 
-/* The desk golds: a saturating phone screen shows the base ones as these (the base is their P3 counterpart) */
+/* The desk golds: a saturating phone screen shows the base ones as these (their P3 counterpart, tuned by eye) */
 :root {
   @variant desk {
     --color-amber: var(--color-amber-desk);
