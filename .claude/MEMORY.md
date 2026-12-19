@@ -61,6 +61,8 @@ Project decisions, historical context, and pending work. Conventions live in
   as the chip gains presence, bottoming out around `#b4b4b9`. Past that the icon reads
   lighter than the chip and recovers. Chips live on the far side now (`--color-pewter`
   `#5c6063` for the pill's check, `--color-ash` `#828689` for the card chips).
+- **The site always opens in English** (2026-12-19, the client's call): `localeDetection` is off
+  in `src/i18n/routing.ts`, so Spanish is only for whoever presses the switch or opens `/es`.
 - **Three golds, two steps each** (2026-12-19): `--color-amber` (primary), `--color-amber-gold`
   (secondary) and `--color-amber-umber` (titles and eyebrows) share one hue family, each a step
   darker than the last. Phones and tablets get their own values, because a vivid AMOLED screen

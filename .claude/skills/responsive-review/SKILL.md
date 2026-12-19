@@ -14,9 +14,8 @@ dependency.
 - Review against the dev server on `http://localhost:3000` (`pnpm dev` if not running).
 - The site is EN at `/` and ES at `/es`, in **one light theme**; the dark pieces (navbar,
   hero, contact panel, footer, viewer) pin their roles with `.theme-dark`.
-- **Locale cookie:** `/` redirects by the `NEXT_LOCALE` cookie, so an English check must set
-  `NEXT_LOCALE=en` first (and put back the value it found). Changing it changes the user's
-  own browser, so say so when done.
+- **Locale by address only:** `/` always opens in English (`localeDetection` is off), so load
+  `/es` for Spanish; neither the browser's language nor the cookie changes it.
 - Open your own tab and close it when finished; never reuse the user's tabs.
 
 ## Review matrix

@@ -5,6 +5,8 @@ export const routing = defineRouting({
   defaultLocale: "en",
   /* as-needed: English at /, Spanish under /es */
   localePrefix: "as-needed",
+  /* always open in English: no guess from the browser or a past visit, only the switch changes it */
+  localeDetection: false,
 });
 
 export type Locale = (typeof routing.locales)[number];
