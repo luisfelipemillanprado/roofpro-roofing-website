@@ -42,7 +42,7 @@ export const ViewerExpandButton = ({ index, label }: ViewerExpandButtonProps) =>
 
   return (
     <IconButton
-      icon={<Expand className="size-5 text-white" />}
+      icon={<Expand className="size-5.25 text-white" />}
       label={label}
       onClick={() => open(index)}
       pulse

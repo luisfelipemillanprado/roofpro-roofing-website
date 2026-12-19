@@ -1,4 +1,5 @@
 import { company } from "@/data/site";
+import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Projects section: ordered items (image), text by key */
 export const projectsData = {
@@ -9,8 +10,8 @@ export const projectsData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* rating badge: the Google score, completed projects with a + suffix, then its label by key */
-  badge: { score: company.googleScore, key: "badge", count: `${company.projectsCompleted}+` },
+  /* badge: the Instagram account, since a photo network has no score; label by key */
+  badge: { mark: socialMarksData.instagram, handle: company.instagramHandle, key: "badge" },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/projects" },

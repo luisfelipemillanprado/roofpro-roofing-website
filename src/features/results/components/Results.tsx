@@ -6,12 +6,10 @@ import { Container } from "@/common/container/components/Container";
 import { Button } from "@/common/call-to-action/components/Button";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/components/ViewerProvider";
-import { resultsData } from "@/data/shared-sections/results";
-import { googleRatingData } from "@/data/shared-sections/google-rating";
-import type { ResultsProps } from "@/shared-sections/results/types";
+import { resultsData } from "@/data/features/results";
+import type { ResultsProps } from "@/features/results/types";
 
 const { heading, badge, ctaHref, items, viewer } = resultsData;
-const { logo } = googleRatingData;
 
 /* finished jobs that show how one material looks once installed */
 export const Results = async ({ category, tone = "base", limit }: ResultsProps) => {
@@ -34,7 +32,7 @@ export const Results = async ({ category, tone = "base", limit }: ResultsProps) 
             title={t(heading.titleLead)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
             <Button href={ctaHref.href} variant="secondary" pulse>
               {t(ctaHref.key)}

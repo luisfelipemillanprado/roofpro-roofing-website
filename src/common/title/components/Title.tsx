@@ -11,8 +11,8 @@ import type {
 const sizes: Record<TitleSize, string> = {
   display:
     "text-display sm:text-display-sm desk:text-[length:min(var(--text-display-sm),11.18svh)] leading-none" /* hero h1; desk follows short screens */,
-  banner: "text-banner lg:text-5xl leading-heading" /* 48px from lg — CTA banner h2 */,
-  section: "text-section sm:text-section-sm leading-heading" /* section headings */,
+  banner: "text-banner sm:text-section-sm lg:text-banner-lg leading-heading" /* CTA banner h2 */,
+  section: "text-section sm:text-section-sm lg:text-section-lg leading-heading" /* section headings */,
   feature: "text-feature leading-heading" /* service detail included panel, legal page section headings */,
   card: "text-card leading-heading" /* service, product, project and icon card titles */,
   panel: "text-subhead leading-heading" /* block headings inside the shop tabs */,
@@ -30,7 +30,7 @@ const weights: Record<TitleWeight, string> = {
 };
 
 const accentTones: Record<TitleAccentTone, string> = {
-  primary: "text-title-accent" /* the common case: gold in dark, a deeper ochre in light */,
+  primary: "text-heading-accent" /* the common case: the eyebrow's gold, darker in light */,
   faint: "text-white/35" /* hero accent */,
 };
 
@@ -38,14 +38,14 @@ const accentTones: Record<TitleAccentTone, string> = {
 const leadBreaks: Record<TitleLines, string> = {
   "rise-sm": "sm:max-md:hidden",
   "rise-sm-md-xl": "sm:max-lg:hidden xl:hidden",
-  "rise-lg-flow-sm-xl": "sm:max-md:hidden lg:hidden",
+  "flow-sm-lg": "sm:max-md:hidden lg:hidden" /* two lines below sm and md–lg, one from lg */,
 };
 
 /* break after the rise word: shown where that word ends line 1 */
 const riseBreaks: Record<TitleLines, string> = {
   "rise-sm": "hidden sm:max-md:inline",
   "rise-sm-md-xl": "hidden sm:max-lg:inline xl:inline",
-  "rise-lg-flow-sm-xl": "hidden lg:max-xl:inline",
+  "flow-sm-lg": "hidden",
 };
 
 export const Title = ({

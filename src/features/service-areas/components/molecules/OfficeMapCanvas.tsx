@@ -12,7 +12,7 @@ import {
   type StyleSpecification,
 } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { OfficeMapProps } from "@/shared-sections/service-areas/types";
+import type { OfficeMapProps } from "@/features/service-areas/types";
 
 /* turbopack emits the worker as a hashed asset; maplibre 6.13+ ships it self-contained */
 setWorkerUrl(new URL("maplibre-gl/dist/maplibre-gl-worker.mjs", import.meta.url).toString());

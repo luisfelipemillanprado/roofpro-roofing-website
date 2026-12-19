@@ -11,12 +11,12 @@ export const FooterLinks = ({ title, links }: FooterLinksProps) => (
     <ul className="grid w-full gap-3">
       {links.map((link) => (
         <li key={link.key}>
-          {/* minmax(0,auto) lets the label truncate on one line */}
+          {/* a long label wraps whole, in balanced lines centred like the column on phones */}
           <Link
             href={link.href}
-            className="group grid grid-cols-[minmax(0,auto)_auto] items-center justify-center gap-1.5 sm:justify-start"
+            className="group grid grid-cols-[minmax(0,auto)_auto] items-center justify-center gap-1.5 text-balance max-sm:text-center sm:justify-start"
           >
-            <Text as="span" size="body" tone="muted" truncate text={link.label} />
+            <Text as="span" size="body" tone="muted" text={link.label} />
             {/* hover affordance: pointless on touch, so it frees label width below lg */}
             <ArrowUpRight className="hidden size-4 text-foreground-muted opacity-0 transition-opacity group-hover:opacity-100 lg:block" />
           </Link>

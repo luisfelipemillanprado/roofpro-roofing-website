@@ -1,4 +1,5 @@
 import { company } from "@/data/site";
+import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Testimonials section: ordered items (avatar), text by key */
 export const testimonialsData = {
@@ -14,8 +15,13 @@ export const testimonialsData = {
     viewAll: { key: "action.viewAll", href: "/about" },
     contact: { key: "action.contact", href: "#contact" },
   },
-  /* rating badge: the Google score, review count with a + suffix, then its label by key */
-  badge: { score: company.googleScore, key: "reviews", count: `${company.googleReviews}+` },
+  /* badge: the Google score, review count with a + suffix, then its label by key */
+  badge: {
+    mark: socialMarksData.google,
+    score: company.googleScore,
+    key: "reviews",
+    count: `${company.googleReviews}+`,
+  },
   /* per-page groups of six, gender mixed; about reuses six picks */
   items: {
     /* company: quality and commitment */

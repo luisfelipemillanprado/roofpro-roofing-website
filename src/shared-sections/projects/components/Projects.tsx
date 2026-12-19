@@ -7,12 +7,10 @@ import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/compon
 import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
 import { getTranslations } from "next-intl/server";
 import { projectsData } from "@/data/shared-sections/projects";
-import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, badge, ctaHref, items, byService, viewer } = projectsData;
-const { logo } = googleRatingData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0, service }: ProjectsProps) => {
   const t = await getTranslations("projects");
@@ -38,7 +36,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0, ser
             rise={t(heading.titleRise)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}

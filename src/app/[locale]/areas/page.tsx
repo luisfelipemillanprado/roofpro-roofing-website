@@ -5,7 +5,7 @@ import { metadataFacts, routeMetadata } from "@/seo/metadata";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
-import { ServiceAreas } from "@/shared-sections/service-areas/components/organisms/ServiceAreas";
+import { ServiceAreas } from "@/features/service-areas/components/organisms/ServiceAreas";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 

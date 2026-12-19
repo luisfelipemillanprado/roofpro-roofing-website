@@ -5,6 +5,7 @@ export interface IconCardProps {
   title: string;
   description: string;
   highlights?: { label: string; accent: string };
+  wideAtLg?: boolean /* icon beside the text 1024–1279, where the pitch cards run half the page wide */;
 }
 
 /* resolved per-card item for the list */
@@ -14,5 +15,5 @@ interface IconCardItem extends Pick<IconCardProps, "icon" | "title" | "descripti
 
 export interface IconCardListProps {
   cards: IconCardItem[];
-  stackAtLg?: boolean /* one card per row 1024–1279, where a side column leaves two too narrow */;
+  wideAtLg?: IconCardProps["wideAtLg"];
 }

@@ -1,4 +1,5 @@
 import { company } from "@/data/site";
+import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Results section: finished jobs by the material they show; shop category keys, project photos, text by key */
 export const resultsData = {
@@ -8,8 +9,8 @@ export const resultsData = {
     titleAccent: "titleAccent",
     description: "description",
   },
-  /* rating badge: the projects one, Google score and completed projects with a + suffix, label by key */
-  badge: { score: company.googleScore, key: "badge", count: `${company.projectsCompleted}+` },
+  /* badge: the Instagram account, as in projects; label by key */
+  badge: { mark: socialMarksData.instagram, handle: company.instagramHandle, key: "badge" },
   /* single CTA: the contact form, same wording as every other section */
   ctaHref: { key: "action.contact", href: "#contact" },
   /* image viewer controls: labels by key */

@@ -3,7 +3,7 @@ export type TitleTone = "default" | "white";
 export type TitleWeight = "bold" | "extrabold";
 export type TitleAccentTone = "primary" | "faint";
 /* bands where the rise word ends line 1; flow: no forced break */
-export type TitleLines = "rise-sm" | "rise-sm-md-xl" | "rise-lg-flow-sm-xl";
+export type TitleLines = "rise-sm" | "rise-sm-md-xl" | "flow-sm-lg";
 
 export interface TitleProps {
   as?: "h1" | "h2" | "h3" | "h4";

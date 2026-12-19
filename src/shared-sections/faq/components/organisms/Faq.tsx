@@ -33,7 +33,8 @@ export const Faq = async ({ variant, tone = "muted" }: FaqProps) => {
             </Button>
           </SectionHeader>
 
-          <div className="mx-auto w-full max-w-3xl">
+          {/* the header's full width while it sits left; capped and centred under it from lg, where it centres too */}
+          <div className="w-full lg:mx-auto lg:max-w-3xl">
             <FaqList cards={cards} />
           </div>
         </div>

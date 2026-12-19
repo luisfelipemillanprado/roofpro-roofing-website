@@ -1,9 +1,9 @@
 import { getTranslations } from "next-intl/server";
 import { Container } from "@/common/container/components/Container";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { ShowreelPlayer } from "@/shared-sections/showreel/components/molecules/ShowreelPlayer";
-import { showreelData } from "@/data/shared-sections/showreel";
-import type { ShowreelProps } from "@/shared-sections/showreel/types";
+import { ShowreelPlayer } from "@/features/showreel/components/molecules/ShowreelPlayer";
+import { showreelData } from "@/data/features/showreel";
+import type { ShowreelProps } from "@/features/showreel/types";
 
 const { items, playKey, viewer } = showreelData;
 

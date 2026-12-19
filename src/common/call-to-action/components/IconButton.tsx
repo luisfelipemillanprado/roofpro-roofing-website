@@ -7,7 +7,7 @@ export const IconButton = ({ icon, label, onClick, pulse = false }: IconButtonPr
     type="button"
     aria-label={label}
     onClick={onClick}
-    className="relative isolate grid size-10 place-items-center rounded-full bg-primary shadow-card transition-transform duration-300 group-hover:translate-x-1"
+    className="relative isolate grid size-10.5 place-items-center rounded-full bg-primary shadow-card transition-transform duration-300 group-hover:translate-x-1"
   >
     {pulse && <PulseRing color="primary" rounded />}
     {icon}

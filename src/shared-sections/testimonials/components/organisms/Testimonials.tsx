@@ -5,12 +5,10 @@ import { RatingBadge } from "@/common/rating-badge/components/RatingBadge";
 import { TestimonialList } from "@/shared-sections/testimonials/components/molecules/TestimonialList";
 import { getTranslations } from "next-intl/server";
 import { testimonialsData } from "@/data/shared-sections/testimonials";
-import { googleRatingData } from "@/data/shared-sections/google-rating";
 import type { TestimonialsProps } from "@/shared-sections/testimonials/types";
 import { Container } from "@/common/container/components/Container";
 
 const { heading, ctaHref, badge, items } = testimonialsData;
-const { logo } = googleRatingData;
 
 export const Testimonials = async ({ variant, tone = "muted", group }: TestimonialsProps) => {
   const t = await getTranslations("testimonials");
@@ -33,14 +31,16 @@ export const Testimonials = async ({ variant, tone = "muted", group }: Testimoni
             rise={t(heading.titleRise)}
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
-            badge={<RatingBadge score={badge.score} logo={logo} caption={`${badge.count} ${t(badge.key)}`} />}
+            badge={
+              <RatingBadge mark={badge.mark} score={badge.score} caption={`${badge.count} ${t(badge.key)}`} />
+            }
           >
             <Button href={ctaHref[variant].href} variant="secondary" pulse>
               {t(ctaHref[variant].key)}
             </Button>
           </SectionHeader>
 
-          <TestimonialList cards={cards} logo={logo} />
+          <TestimonialList cards={cards} mark={badge.mark} />
         </div>
       </Container>
     </SectionWrapper>

@@ -1,4 +1,5 @@
 import type { SectionWrapperTone } from "@/common/section-wrapper/types";
+import type { SocialMarkData } from "@/common/social-mark/types";
 
 type TestimonialGroup = "company" | "services" | "projects" | "about";
 
@@ -13,7 +14,7 @@ export interface TestimonialCardProps {
   quote: string;
   name: string;
   location: string;
-  logo: string;
+  mark: SocialMarkData;
 }
 
 /* resolved per-card item for the list */
@@ -23,5 +24,5 @@ interface TestimonialCardItem extends Pick<TestimonialCardProps, "avatar" | "quo
 
 export interface TestimonialListProps {
   cards: TestimonialCardItem[];
-  logo: string;
+  mark: SocialMarkData;
 }

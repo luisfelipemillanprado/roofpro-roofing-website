@@ -10,7 +10,7 @@ import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ProductOverview } from "@/features/shop/product-detail/components/organisms/ProductOverview";
 import { ProductInfo } from "@/features/shop/product-detail/components/organisms/ProductInfo";
-import { Results } from "@/shared-sections/results/components/Results";
+import { Results } from "@/features/results/components/Results";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 import { shopProductsData } from "@/data/features/shop/products";

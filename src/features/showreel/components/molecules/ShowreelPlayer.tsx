@@ -7,7 +7,7 @@ import { MediaVideo } from "@/common/media-video/components/MediaVideo";
 import { CarouselViewer } from "@/common/carousel-viewer/components/CarouselViewer";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { IconButton } from "@/common/call-to-action/components/IconButton";
-import type { ShowreelPlayerProps } from "@/shared-sections/showreel/types";
+import type { ShowreelPlayerProps } from "@/features/showreel/types";
 
 /* the mosaic plus the viewer its discs open; a reel is heavy, so none mounts until asked */
 export const ShowreelPlayer = ({ items, closeLabel, previousLabel, nextLabel }: ShowreelPlayerProps) => {
@@ -21,7 +21,7 @@ export const ShowreelPlayer = ({ items, closeLabel, previousLabel, nextLabel }: 
         pattern="centered"
         renderAction={(_card, index) => (
           <IconButton
-            icon={<Play className="size-5 fill-white text-white" />}
+            icon={<Play className="size-5.25 fill-white text-white" />}
             label={items[index]!.playLabel}
             onClick={() => setOpenIndex(index)}
             pulse

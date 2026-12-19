@@ -1,7 +1,7 @@
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import type { SectionHeaderProps } from "@/common/section-header/types";
 
-/* centered heading with its call to action: stacked, side by side from md until xl; below sm the column hugs the title */
+/* centered heading with its call to action: stacked, side by side from md until lg; below sm the column hugs the title */
 export const SectionHeader = ({
   eyebrow,
   title,
@@ -11,7 +11,7 @@ export const SectionHeader = ({
   badge,
   children,
 }: SectionHeaderProps) => (
-  <div className="grid justify-items-center gap-6 max-sm:w-fit max-sm:justify-self-start md:max-xl:mr-5 md:max-xl:grid-cols-[1fr_auto] md:max-xl:items-center md:max-xl:justify-items-stretch md:max-xl:gap-x-6">
+  <div className="grid justify-items-center gap-6 max-sm:w-fit max-sm:justify-self-start md:max-lg:mr-5 md:max-lg:grid-cols-[1fr_auto] md:max-lg:items-center md:max-lg:justify-items-stretch md:max-lg:gap-x-6">
     <SectionHeading
       layout="header"
       eyebrow={eyebrow}
@@ -20,10 +20,10 @@ export const SectionHeader = ({
       rise={rise}
       description={description}
     />
-    <div className="mt-2 md:max-xl:mt-0">
+    <div className="mt-2 md:max-lg:mt-0">
       {badge ? (
-        /* badge above the CTA below sm; CTA first from sm, in a row or stacked beside the heading md–xl */
-        <div className="grid justify-items-center gap-9 max-sm:*:last:order-first sm:grid-flow-col sm:items-center sm:justify-center md:max-xl:grid-flow-row md:max-xl:justify-items-start">
+        /* badge above the CTA below sm; CTA first from sm, in a row or stacked beside the heading md–lg */
+        <div className="grid justify-items-center gap-9 max-sm:*:last:order-first sm:grid-flow-col sm:items-center sm:justify-center md:max-lg:grid-flow-row md:max-lg:justify-items-start">
           {children}
           {badge}
         </div>

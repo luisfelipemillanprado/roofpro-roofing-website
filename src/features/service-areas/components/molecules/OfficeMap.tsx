@@ -2,12 +2,12 @@
 
 import dynamic from "next/dynamic";
 import { useNearViewport } from "@/utils/hooks/viewport/useNearViewport";
-import type { OfficeMapProps } from "@/shared-sections/service-areas/types";
+import type { OfficeMapProps } from "@/features/service-areas/types";
 
 /* MapLibre + its CSS live in a split chunk, client only */
 const OfficeMapCanvas = dynamic(
   () =>
-    import("@/shared-sections/service-areas/components/molecules/OfficeMapCanvas").then(
+    import("@/features/service-areas/components/molecules/OfficeMapCanvas").then(
       (mod) => mod.OfficeMapCanvas,
     ),
   { ssr: false },

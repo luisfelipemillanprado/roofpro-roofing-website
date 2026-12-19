@@ -5,10 +5,10 @@ import { Button } from "@/common/call-to-action/components/Button";
 import { Container } from "@/common/container/components/Container";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/components/ViewerProvider";
-import { OfficeMap } from "@/shared-sections/service-areas/components/molecules/OfficeMap";
-import { serviceAreasData } from "@/data/shared-sections/service-areas";
+import { OfficeMap } from "@/features/service-areas/components/molecules/OfficeMap";
+import { serviceAreasData } from "@/data/features/service-areas";
 import { company } from "@/data/site";
-import type { ServiceAreasProps } from "@/shared-sections/service-areas/types";
+import type { ServiceAreasProps } from "@/features/service-areas/types";
 
 const { heading, ctaHref, viewer, offices, map } = serviceAreasData;
 
