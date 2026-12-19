@@ -2,7 +2,7 @@
 
 A multi-page, fully localized (EN `/`, ES `/es`), light-themed, statically prerendered
 roofing marketing site on the Next.js 16 App Router (React 19, TypeScript, Tailwind v4,
-next-intl v4, Lenis). **See `README.md` for the full stack, routes, folder layout,
+next-intl v4, an own smooth-scroll hook). **See `README.md` for the full stack, routes, folder layout,
 content-wiring model, theming, and scripts** — do not duplicate the README.
 
 ## Source of Truth
@@ -31,7 +31,8 @@ content-wiring model, theming, and scripts** — do not duplicate the README.
 ## Tooling & workflow
 
 - Before considering work done, run **`pnpm check`** and keep it green; UI changes also
-  need the visual e2e suite. The full gate order lives in the `verifying-changes` skill.
+  need the visual e2e suite, run only when the user asks for it. The full gate order lives
+  in the `verifying-changes` skill.
 - Formatting is Prettier (`.prettierrc.mjs`, printWidth 110, with
   `prettier-plugin-tailwindcss` class sorting); ESLint uses the flat config; lint-staged
   runs both on staged files at commit. Match the surrounding style so nothing reformats on

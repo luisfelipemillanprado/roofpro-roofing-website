@@ -64,5 +64,17 @@ These are not yet consistent in the codebase — always verify them on interacti
   shows a visible focus indicator.
 - Open each dialog/menu with the keyboard, confirm `Escape` closes it and focus returns to
   the trigger.
-- Confirm color contrast of text and focus indicators in both themes meets WCAG AA
-  (Chrome DevTools MCP).
+- Confirm color contrast of text and focus indicators meets WCAG AA, on the light page and
+  on the dark pieces (Chrome DevTools MCP).
+
+## Kept by decision — do not flag again
+
+The client reviewed these and chose to keep them (2026-12-17):
+
+- White text on the gold buttons, and the small gold words (eyebrows, card labels) on white
+  cards, below AA by design.
+- No pause button for the marquees, the floating-contact motion or the pulse rings; reduced
+  motion already stops them.
+- The navbar account button stays.
+- The hero's "1500+ Satisfied Customers" line truncating on the narrowest phones.
+- The WhatsApp button overlapping the hero shop banner at 1024×768.
