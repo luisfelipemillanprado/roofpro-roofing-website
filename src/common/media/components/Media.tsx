@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { blurs, photoBlurs } from "@/data/blurs";
+import { blurs, heroPreviews, photoBlurs } from "@/data/blurs";
 import type { MediaKind, MediaProps, MediaShape } from "@/common/media/types";
 
 /* full-bleed width + per-shape size; fill lets the parent own the box */
@@ -24,7 +24,7 @@ const kinds: Record<MediaKind, { fit: string; blur?: string }> = {
 
 /* a span, so it is valid inside buttons; block, so it takes the shape's height */
 export const Media = ({ src, alt, sizes, shape, kind = "photo", eager }: MediaProps) => {
-  /* a photo's own blur when it has one, else its flat tone; the small kinds load bare */
+  /* a photo's own blur when it has one, else its flat tone; the small kinds load bare; a hero brings its preview ready */
   const blur = kinds[kind].blur && (photoBlurs[src] ?? kinds[kind].blur);
 
   return (
@@ -35,7 +35,7 @@ export const Media = ({ src, alt, sizes, shape, kind = "photo", eager }: MediaPr
         fill
         loading={eager ? "eager" : undefined}
         fetchPriority={eager}
-        placeholder={blur ? "blur" : "empty"}
+        placeholder={heroPreviews[src] ?? (blur ? "blur" : "empty")}
         blurDataURL={blur}
         sizes={sizes}
         className={kinds[kind].fit}

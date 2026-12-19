@@ -61,14 +61,17 @@ Project decisions, historical context, and pending work. Conventions live in
   as the chip gains presence, bottoming out around `#b4b4b9`. Past that the icon reads
   lighter than the chip and recovers. Chips live on the far side now (`--color-pewter`
   `#5c6063` for the pill's check, `--color-ash` `#828689` for the card chips).
+- **The site always opens in English** (2026-12-19, the client's call): `localeDetection` is off
+  in `src/i18n/routing.ts`, so Spanish is only for whoever presses the switch or opens `/es`.
 - **Three golds, two steps each** (2026-12-19): `--color-amber` (primary), `--color-amber-gold`
   (secondary) and `--color-amber-umber` (titles and eyebrows) share one hue family, each a step
   darker than the last. Phones and tablets get their own values, because a vivid AMOLED screen
   stretches sRGB towards P3: about 15% more chroma, two degrees towards orange. The base value is
   the desktop one converted to P3 coordinates, so it lands back on it, then tuned 5% by eye on a
-  real phone (primary down, the other two up). Tried and dropped: the desktop values everywhere
-  (garish on the phone) and a lighter, more orange pair (dull). The title gold sits well
-  below the buttons (3.2:1 on white): nearer to them, thin letters read washed out.
+  real phone (primary down, the other two up). The desktop buttons later took a little more chroma
+  on their own (8% and 5%), so compare on each screen, not by value. Tried and dropped: the
+  desktop values everywhere (garish on the phone) and a lighter, more orange pair (dull). The
+  title gold sits well below the buttons (3.2:1 on white): nearer to them, thin letters wash out.
 - **Each section badge speaks for one network**: Facebook on services and products, Instagram
   (the account, no score) on projects and results, Google on testimonials. One network
   everywhere, or captions that all count reviews, were tried and dropped.

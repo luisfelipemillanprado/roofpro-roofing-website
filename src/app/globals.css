@@ -10,11 +10,11 @@
   /* Brand — the amber family and its soft tint */
   /* each gold has two steps: the base one for phones and tablets, whose screens oversaturate, and -desk */
   --color-amber: oklch(0.753 0.1036 82.3); /* #cfa95e → --primary (accent) */
-  --color-amber-desk: oklch(0.7552 0.1253 80.01); /* #d9a648 */
+  --color-amber-desk: oklch(0.7552 0.1353 80.01); /* #dca53a */
   --color-amber-gold: oklch(0.729 0.1103 84); /* #c8a14f → --secondary */
-  --color-amber-gold-desk: oklch(0.7311 0.12 82.5); /* #cda045 */
+  --color-amber-gold-desk: oklch(0.737 0.126 82); /* #d1a140 */
   --color-amber-umber: oklch(0.658 0.1145 82.6); /* #b48a33 → --heading-accent (light), 3.2:1 by choice */
-  --color-amber-umber-desk: oklch(0.66 0.125 80.5); /* #b98924, 3.2:1 */
+  --color-amber-umber-desk: oklch(0.66 0.1313 80.5); /* #bb8816, 3.2:1 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
   /* Status — WhatsApp, stock and live dots */
