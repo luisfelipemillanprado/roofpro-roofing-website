@@ -8,9 +8,13 @@
   --color-*: initial;
 
   /* Brand — the amber family and its soft tint */
-  --color-amber: oklch(0.7552 0.1253 80.01); /* #d9a648 → --primary (accent) */
-  --color-amber-gold: oklch(0.7311 0.12 82.5); /* #cda045 → --secondary */
-  --color-amber-umber: oklch(0.63 0.125 80); /* #b07f15 → --heading-accent (light), 3.4:1 by choice */
+  /* each gold has two steps: the base one for phones and tablets, whose screens oversaturate, and -desk */
+  --color-amber: oklch(0.753 0.109 82.3); /* #d1a859 → --primary (accent) */
+  --color-amber-desk: oklch(0.7552 0.1253 80.01); /* #d9a648 */
+  --color-amber-gold: oklch(0.729 0.105 84); /* #c7a255 → --secondary */
+  --color-amber-gold-desk: oklch(0.7311 0.12 82.5); /* #cda045 */
+  --color-amber-umber: oklch(0.698 0.109 83); /* #bf9747 → --heading-accent (light), 2.7:1 by choice */
+  --color-amber-umber-desk: oklch(0.7 0.125 81); /* #c69534 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
   /* Status — WhatsApp, stock and live dots */
@@ -207,7 +211,7 @@
   /* a tint of the text: the gold line would read as a highlight on a bare panel or a pill */
   --line-neutral: --alpha(var(--color-eclipse) / 14%);
   --shade: var(--color-onyx); /* shadows */
-  --heading-accent: var(--color-amber-umber); /* darker gold: the vivid one washes out here */
+  --heading-accent: var(--color-amber-umber); /* a step darker than the buttons, so it holds on white */
 }
 
 /* Dark pieces — theme-dark pins these roles on a subtree (navbar, hero, contact panel, footer, viewer); a utility, so a breakpoint can gate it */
@@ -224,6 +228,15 @@
   --line-neutral: var(--line); /* the white line is untinted already */
   --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
+}
+
+/* The desk golds: a saturating phone screen shows the base ones as these (the base is their P3 counterpart) */
+:root {
+  @variant desk {
+    --color-amber: var(--color-amber-desk);
+    --color-amber-gold: var(--color-amber-gold-desk);
+    --color-amber-umber: var(--color-amber-umber-desk);
+  }
 }
 
 /* Base element styles (cascade layer so utilities can override) */
