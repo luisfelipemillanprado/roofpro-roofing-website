@@ -67,8 +67,8 @@ Project decisions, historical context, and pending work. Conventions live in
   stretches sRGB towards P3: about 15% more chroma, two degrees towards orange. The base value is
   the desktop one converted to P3 coordinates, so it lands back on it, then tuned 5% by eye on a
   real phone (primary down, the other two up). Tried and dropped: the desktop values everywhere
-  (garish on the phone) and a lighter, more orange pair (dull). The desktop title gold sits lower
-  (`#b98924`): at the phone's lightness it read washed out on a monitor.
+  (garish on the phone) and a lighter, more orange pair (dull). The title gold sits well
+  below the buttons (3.2:1 on white): nearer to them, thin letters read washed out.
 - **Each section badge speaks for one network**: Facebook on services and products, Instagram
   (the account, no score) on projects and results, Google on testimonials. One network
   everywhere, or captions that all count reviews, were tried and dropped.

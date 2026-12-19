@@ -13,7 +13,7 @@
   --color-amber-desk: oklch(0.7552 0.1253 80.01); /* #d9a648 */
   --color-amber-gold: oklch(0.729 0.1103 84); /* #c8a14f → --secondary */
   --color-amber-gold-desk: oklch(0.7311 0.12 82.5); /* #cda045 */
-  --color-amber-umber: oklch(0.698 0.1145 83); /* #c09741 → --heading-accent (light), 2.7:1 by choice */
+  --color-amber-umber: oklch(0.658 0.1145 82.6); /* #b48a33 → --heading-accent (light), 3.2:1 by choice */
   --color-amber-umber-desk: oklch(0.66 0.125 80.5); /* #b98924, 3.2:1 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
 
