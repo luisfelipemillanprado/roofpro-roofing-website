@@ -75,8 +75,10 @@ Project decisions, historical context, and pending work. Conventions live in
 - **Each section badge speaks for one network**: Facebook on services and products, Instagram
   (the account, no score) on projects and results, Google on testimonials. One network
   everywhere, or captions that all count reviews, were tried and dropped.
-- **A mask texture keeps its tones**: export backdrops with lossless alpha and a fine grain.
-  A low alpha quality cut `shingles.webp` to 11 tones, which showed as vertical stripes.
+- **A mask texture keeps its tones**: a low alpha quality cut `shingles.webp` to 11 tones,
+  which showed as vertical stripes. `shingles.webp` now dithers 17 tones with a fine grain;
+  `pantiles.webp` was smoothed and kept at 256 tones with near lossless alpha (44 KB), which
+  showed fewer contours than grain over 16 tones.
 - **Radius is six roles and no raw values.** `card`/`media` 20px (off-scale), `badge`/
   `panel`/`control` 16px, `pill` 12px. `src/` holds no bare `rounded-xl`/`lg`/`md`; the last
   one (the mobile menu trigger) was folded into `control` on 2026-11-19. Pick the role by
