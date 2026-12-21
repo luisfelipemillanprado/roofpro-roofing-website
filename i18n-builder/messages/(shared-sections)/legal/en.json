@@ -43,11 +43,7 @@
         "title": "Cookies and browser storage",
         "body": [
           "There is no analytics, no advertising network and no tracking pixel on this site. Nothing here records which pages you read or reports it to anyone, so there is no tracking for you to turn off.",
-          "Two small things are kept so the site opens the way you left it, and neither follows you anywhere else:"
-        ],
-        "bullets": [
-          "Your language: one cookie remembers whether you are reading in English or Spanish.",
-          "Your appearance: your choice of the light or dark appearance is kept by your own browser and never leaves your device."
+          "Nothing is stored on your device either: the site sets no cookies and keeps nothing in your browser, so it opens the same way for everyone."
         ]
       },
       "security": {
@@ -251,7 +247,7 @@
         "body": ["What is on the page has to work without sight, without colour and at any text size:"],
         "bullets": [
           "Every control that shows only an icon carries a written label, and every image carries alternative text or is marked as decorative when it adds nothing to the page.",
-          "If your system asks for reduced motion, the animations here stop rather than merely slow down. Colour is never the only way something is marked, and the site ships in both a light and a dark appearance.",
+          "If your system asks for reduced motion, the animations here stop rather than merely slow down. Colour is never the only way something is marked.",
           "The layout holds at larger text sizes and on a narrow screen, without content being cut off or needing to be scrolled sideways."
         ]
       },
@@ -264,7 +260,6 @@
           "With a keyboard alone.",
           "With a screen reader.",
           "With reduced motion on.",
-          "In both the light and the dark appearance.",
           "In both languages.",
           "At phone, tablet and desktop widths."
         ]

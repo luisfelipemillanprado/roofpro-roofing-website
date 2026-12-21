@@ -7,6 +7,8 @@ export const routing = defineRouting({
   localePrefix: "as-needed",
   /* always open in English: no guess from the browser or a past visit, only the switch changes it */
   localeDetection: false,
+  /* nothing reads a remembered locale, so none is stored: the site sets no cookie */
+  localeCookie: false,
 });
 
 export type Locale = (typeof routing.locales)[number];
