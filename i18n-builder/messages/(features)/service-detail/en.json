@@ -6,33 +6,53 @@
   "items": {
     "residential": {
       "titleLead": "Residential Roofs",
-      "titleAccent": "Built For Florida",
+      "titleAccent": "Built To Protect",
       "intro": "Complete roofing for your whole home, with expert work, durable systems, and solid protection, all backed by a full warranty.",
       "included": [
-        "Free inspection",
-        "Estimate in 24 hours",
-        "Financing options",
-        "In house crew",
-        "Daily magnetic sweep",
-        "Written warranty"
+        "Free roof inspection",
+        "Estimate within 24 hours",
+        "Flexible financing options",
+        "Our own in house crew",
+        "Daily magnet nail sweep",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Estimate", "Material & Color", "Schedule & Permit", "Install & Handover"],
-      "ideal": ["Aging roofs", "Hurricane prep", "Failed inspections", "A fresh new look"]
+      "steps": [
+        "Home Visit & Estimate",
+        "Material & Color Choice",
+        "Schedule & City Permit",
+        "Install & Final Handover"
+      ],
+      "ideal": [
+        "Aging or worn out roofs",
+        "Hurricane season prep",
+        "Failed roof inspections",
+        "A fresh new home look"
+      ]
     },
     "metal": {
       "titleLead": "Metal Roof Installs",
       "titleAccent": "Lasting For Years",
       "intro": "Metal roofing brings lasting strength, energy savings, and a sleek modern look, with expert installation built for tough Florida weather.",
       "included": [
-        "Profiles and colors",
-        "High heat underlayment",
+        "Profile and color options",
+        "Heat rated underlayment",
         "Rust resistant flashing",
-        "Hidden fasteners",
-        "Ventilation planning",
-        "Written warranty"
+        "Hidden fastener panels",
+        "Roof ventilation planning",
+        "Full written warranty"
       ],
-      "steps": ["Structure Review", "Panel Selection", "Deck & Membrane", "Install & Review"],
-      "ideal": ["Long term owners", "Coastal homes", "Hurricane zones", "Modern designs"]
+      "steps": [
+        "Roof Structure Review",
+        "Panel & Color Selection",
+        "Deck Prep & Membrane",
+        "Install & Final Review"
+      ],
+      "ideal": [
+        "Long term homeowners",
+        "Homes near the coast",
+        "Hurricane prone zones",
+        "Modern home designs"
+      ]
     },
     "tile": {
       "titleLead": "Premium Tile Roofs",
@@ -41,13 +61,23 @@
       "included": [
         "Concrete or clay tiles",
         "Synthetic underlayment",
-        "New flashing",
+        "All new metal flashing",
         "Florida wind fastening",
-        "Magnetic nail sweep",
-        "Written warranty"
+        "Daily magnet nail sweep",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Evaluation", "Profile & Color", "Install & Secure", "Cleanup & Handover"],
-      "ideal": ["Aging tile roofs", "New tile installs", "Hurricane zones", "Mediterranean look"]
+      "steps": [
+        "Home Visit & Evaluation",
+        "Tile Profile & Color",
+        "Install & Secure Tiles",
+        "Site Cleanup & Handover"
+      ],
+      "ideal": [
+        "Aging or broken tile roofs",
+        "New tile roof installs",
+        "Hurricane prone zones",
+        "A Mediterranean look"
+      ]
     },
     "flat": {
       "titleLead": "Flat Roof Solutions",
@@ -55,134 +85,219 @@
       "intro": "Flat roofing for homes and businesses, with waterproof protection, efficient drainage, and sealed details that keep low slope roofs dry.",
       "included": [
         "Waterproof membrane",
-        "Drainage upgrades",
-        "Sealed seams",
+        "Roof drainage upgrades",
+        "Fully sealed seams",
         "Sealed vents and pipes",
-        "Daily site cleanup",
-        "Written warranty"
+        "Daily job site cleanup",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Evaluation", "System & Estimate", "Install & Seal", "Drainage & Handover"],
-      "ideal": ["Modern homes", "Shops and offices", "Ponding water", "Home additions"]
+      "steps": [
+        "Site Visit & Evaluation",
+        "System Pick & Estimate",
+        "Install & Seal Seams",
+        "Drain Test & Handover"
+      ],
+      "ideal": [
+        "Modern flat roof homes",
+        "Shops and small offices",
+        "Roofs with ponding water",
+        "Garages and additions"
+      ]
     },
     "gutters": {
       "titleLead": "Gutter And Flashing",
       "titleAccent": "For Clean Drainage",
       "intro": "Professional gutter and flashing systems that manage water and protect your home's most vulnerable areas, fitted for lasting reliable performance.",
       "included": [
-        "Proper gutter slope",
-        "Downspout placement",
-        "New roof flashing",
-        "Sealed joints",
+        "Proper slope on all runs",
+        "Best downspout spots",
+        "New roof edge flashing",
+        "Sealed seams and joints",
         "Final water flow check",
-        "Written warranty"
+        "Full written warranty"
       ],
-      "steps": ["Visit & Diagnosis", "Design & Estimate", "Install & Seal", "Cleanup & Handover"],
-      "ideal": ["Overflowing gutters", "Roof edge stains", "Aging gutters", "Water by foundation"]
+      "steps": [
+        "Home Visit & Diagnosis",
+        "Layout Design & Estimate",
+        "Install & Seal Joints",
+        "Site Cleanup & Handover"
+      ],
+      "ideal": [
+        "Gutters that overflow",
+        "Stains along roof edges",
+        "Old or sagging gutters",
+        "Water by the foundation"
+      ]
     },
     "replacement": {
       "titleLead": "Roof Replacements",
       "titleAccent": "With Full Warranty",
       "intro": "Complete roof replacements with full tear off, new underlayment, and premium materials, all installed by expert crews with solid warranties.",
       "included": [
-        "Full tear off",
-        "Deck inspection",
-        "New underlayment",
-        "New flashing",
-        "Debris haul off",
-        "Written warranties"
+        "Full tear off to the deck",
+        "Roof deck inspection",
+        "Brand new underlayment",
+        "All new metal flashing",
+        "Full debris haul off",
+        "Full written warranties"
       ],
-      "steps": ["Visit & Estimate", "Schedule & Permit", "Tear Off & Install", "Cleanup & Handover"],
-      "ideal": ["Roofs 15+ years old", "Widespread damage", "Sagging areas", "Homes for sale"]
+      "steps": [
+        "Home Visit & Estimate",
+        "Schedule & City Permit",
+        "Full Tear Off & Install",
+        "Site Cleanup & Handover"
+      ],
+      "ideal": [
+        "Roofs over 15 years old",
+        "Widespread roof damage",
+        "Sagging or soft areas",
+        "Homes listed for sale"
+      ]
     },
     "repair": {
       "titleLead": "Expert Roof Repairs",
       "titleAccent": "Fixing Leaks Fast",
       "intro": "Professional roof repairs address leaks, damaged materials, and vulnerable areas to restore your home's protection and extend your roof's life.",
       "included": [
-        "Leak source found",
-        "Shingle replacement",
-        "Flashing repairs",
+        "Exact leak source found",
+        "Broken shingles replaced",
+        "Loose flashing repairs",
         "Vent and pipe sealing",
-        "Closest color match",
-        "Written warranty"
+        "Best shingle color match",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Diagnosis", "Estimate & Date", "Repair & Seal", "Review & Warranty"],
-      "ideal": ["Active roof leaks", "Missing shingles", "Ceiling water stains", "Roofs with life left"]
+      "steps": [
+        "Home Visit & Diagnosis",
+        "Estimate & Repair Date",
+        "Repair & Seal Leaks",
+        "Final Review & Warranty"
+      ],
+      "ideal": [
+        "Active leaks in the home",
+        "Missing or lifted shingles",
+        "Ceiling water stains",
+        "Roofs with years left"
+      ]
     },
     "skylights": {
       "titleLead": "Skylight Solutions",
       "titleAccent": "Filled With Light",
       "intro": "Expert skylights that bring natural light into your home and keep the roof watertight, with proper flashing and weather seals.",
       "included": [
-        "Size and placement",
-        "Fixed or venting",
-        "Frame reinforcement",
-        "Approved flashing",
-        "Indoor cleanup",
-        "Written warranty"
+        "Size and placement plan",
+        "Fixed or venting models",
+        "Roof frame reinforcement",
+        "Approved flashing kits",
+        "Full indoor cleanup",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Placement", "Opening & Frame", "Install & Seal", "Review & Warranty"],
-      "ideal": ["Dark interior rooms", "Windowless baths", "Kitchens and living", "Leaking skylights"]
+      "steps": [
+        "Home Visit & Placement",
+        "Roof Opening & Frame",
+        "Install & Seal Flashing",
+        "Final Review & Warranty"
+      ],
+      "ideal": [
+        "Dark interior rooms",
+        "Windowless bathrooms",
+        "Kitchens and living rooms",
+        "Old or leaking skylights"
+      ]
     },
     "storm": {
       "titleLead": "Storm Damage Fixed",
       "titleAccent": "Done Right On Time",
       "intro": "Fast professional storm damage repairs restore your roof after hurricanes, high winds, and hailstorms while preventing additional leaks and deterioration.",
       "included": [
-        "Free inspection",
-        "Damage photos",
-        "Written report",
-        "Leak control",
-        "Shingle replacement",
-        "Written warranty"
+        "Free storm inspection",
+        "Photos of all damage",
+        "Written damage report",
+        "Temporary leak control",
+        "Broken shingles replaced",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Photos", "Report & Estimate", "Repair & Seal", "Review & Warranty"],
-      "ideal": ["Hurricane damage", "High wind damage", "Hail damage", "Post storm leaks"]
+      "steps": [
+        "Storm Visit & Photos",
+        "Report & Clear Estimate",
+        "Repair & Seal Leaks",
+        "Final Review & Warranty"
+      ],
+      "ideal": ["Hurricane roof damage", "High wind roof damage", "Hail impact damage", "Leaks after a storm"]
     },
     "commercial": {
       "titleLead": "Commercial Roofing",
       "titleAccent": "Built For Business",
       "intro": "Commercial roofing that protects offices, stores, warehouses, and multi family buildings with durable systems and little downtime for your business.",
       "included": [
-        "Written proposal",
-        "Detailed schedule",
-        "Permit handling",
-        "Drainage upgrades",
-        "Daily site cleanup",
-        "Written warranty"
+        "Clear written proposal",
+        "Detailed work schedule",
+        "Full permit handling",
+        "Roof drainage upgrades",
+        "Daily job site cleanup",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Evaluation", "Proposal & Schedule", "Build & Site Safety", "Review & Handover"],
-      "ideal": ["Office buildings", "Shopping centers", "Warehouses", "Condos and HOAs"]
+      "steps": [
+        "Site Visit & Evaluation",
+        "Proposal & Schedule",
+        "Build & Site Safety",
+        "Final Review & Handover"
+      ],
+      "ideal": [
+        "Offices and office parks",
+        "Retail shopping centers",
+        "Industrial warehouses",
+        "Condo towers and HOAs"
+      ]
     },
     "inspections": {
       "titleLead": "Pro Roof Inspection",
       "titleAccent": "With Clear Reports",
       "intro": "Professional roof inspections find hidden damage and evaluate your system, with clear photo reports that guide repairs, replacement, or claims.",
       "included": [
-        "Free inspection",
+        "Free full roof inspection",
         "Tile and flashing check",
-        "Moisture check",
-        "Photos of findings",
-        "Written report",
-        "Repair advice"
+        "Hidden moisture check",
+        "Photos of every finding",
+        "Clear written report",
+        "Honest repair advice"
       ],
-      "steps": ["Visit & Review", "Photos & Findings", "Report Explained", "Clear Next Steps"],
-      "ideal": ["Buying or selling", "Annual maintenance", "Insurance checks", "Post storm checks"]
+      "steps": [
+        "Roof Visit & Review",
+        "Photos & Key Findings",
+        "Report Explained Clearly",
+        "Clear Next Steps To Take"
+      ],
+      "ideal": [
+        "Buying or selling a home",
+        "Annual roof maintenance",
+        "Insurance policy checks",
+        "Checks after a storm"
+      ]
     },
     "solar": {
       "titleLead": "Solar Ready Roofing",
       "titleAccent": "For Panel Mounting",
       "intro": "Solar ready roofing with complete structural evaluation, necessary repairs, and sealed flashing around every mount, built to outlast your panels.",
       "included": [
-        "Roof life check",
+        "Remaining roof life check",
         "Damaged area repairs",
-        "Flashing upgrades",
-        "Solar mount prep",
-        "Installer scheduling",
-        "Written warranty"
+        "Roof flashing upgrades",
+        "Solar mount area prep",
+        "Solar installer scheduling",
+        "Full written warranty"
       ],
-      "steps": ["Visit & Evaluation", "Plan & Estimate", "Repair & Upgrade", "Ready For Panels"],
-      "ideal": ["Panels on the way", "Older roofs", "Pre solar reroofs", "Weak roof structure"]
+      "steps": [
+        "Roof Visit & Evaluation",
+        "Repair Plan & Estimate",
+        "Repair & Upgrade Work",
+        "Roof Ready For Panels"
+      ],
+      "ideal": [
+        "Solar panels on the way",
+        "Older roofs before solar",
+        "Reroofs before solar",
+        "Weak or aging structure"
+      ]
     }
   },
   "includedTitle": "What's Included",

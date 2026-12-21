@@ -2,15 +2,15 @@ import clsx from "clsx";
 import { IconPill } from "@/common/icon-pill/components/IconPill";
 import type { ServicePointsProps } from "@/features/service-detail/types";
 
-/* the about pills at about's gaps, lined up as a grid: every one as wide as its column */
+/* the about pills lined up as a grid, every one as wide as its column; closer together while stacked */
 export const ServicePoints = ({ items, columns = 1, numbered = false }: ServicePointsProps) => {
   const List = numbered ? "ol" : "ul";
 
   return (
     <List
       className={clsx(
-        "grid content-start gap-6 max-lg:gap-y-7",
-        columns === 2 && "sm:grid-cols-2 lg:max-xl:grid-cols-1",
+        "grid content-start gap-x-6 gap-y-4 lg:gap-y-6",
+        columns === 2 && "md:max-lg:grid-cols-2",
       )}
     >
       {items.map((item, index) => (

@@ -22,7 +22,7 @@ const { years, call } = aboutData;
 const { badge } = testimonialsData;
 const { ctaHref } = serviceDetailData;
 
-/* one service: the shared section header over a bento of its photo, what it includes, what to expect and who it suits */
+/* one service: the shared section header over a mosaic of its photo, what it includes, what to expect and who it suits */
 export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOverviewProps) => {
   const item = servicesData.items.find((entry) => entry.key === serviceKey);
   if (!item) return null;
@@ -35,6 +35,15 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
   const included = t.raw(`items.${item.key}.included`) as string[];
   const steps = t.raw(`items.${item.key}.steps`) as string[];
   const ideal = t.raw(`items.${item.key}.ideal`) as string[];
+  /* one badge and one card: on the photo until lg, in the mosaic's last corner from lg */
+  const yearsBadge = (
+    <YearsBadge
+      value={years.value}
+      line1={ta(`years.${years.key}.line1`)}
+      line2={ta(`years.${years.key}.line2`)}
+    />
+  );
+  const contactCard = <ContactCard label={ta(call.key)} phone={call.number} href={call.href} />;
 
   return (
     <SectionWrapper id="service-detail" tone={tone} backdrop="alternate">
@@ -58,40 +67,44 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
             </Button>
           </SectionHeader>
 
-          {/* two even columns; from xl one gap between the photo and the panels and between their rows */}
-          <div className="grid gap-7 lg:grid-cols-2 lg:gap-x-13 lg:gap-y-6 lg:max-xl:gap-y-16 xl:grid-rows-[auto_1fr] xl:gap-10.5">
-            {/* stacked, the overhanging card gets about's 5rem before the next panel */}
-            <div className="max-lg:mb-13 xl:row-span-2">
+          {/* three even columns from lg: the photo spans two, the badges close the last corner */}
+          <div className="grid gap-7 md:grid-cols-2 md:gap-x-6 lg:grid-cols-3 lg:gap-6">
+            {/* stacked, the margin clears the overhanging card so the gap below it matches the rest */}
+            <div className="max-lg:mb-10.5 md:col-span-2">
               <Reveal fill>
                 <ServiceCover
                   image={item.image}
                   imageAlt={ts(`items.${item.key}.title`)}
-                  badge={
-                    <YearsBadge
-                      value={years.value}
-                      line1={ta(`years.${years.key}.line1`)}
-                      line2={ta(`years.${years.key}.line2`)}
-                    />
-                  }
-                  contact={<ContactCard label={ta(call.key)} phone={call.number} href={call.href} />}
+                  badge={yearsBadge}
+                  contact={contactCard}
                 />
               </Reveal>
             </div>
-            <Reveal order={1} fill>
-              <ServicePanel title={t("includedTitle")}>
-                <ServicePoints columns={2} items={included} />
-              </ServicePanel>
-            </Reveal>
-            <div className="grid gap-7 md:grid-cols-2 md:gap-6 lg:max-xl:col-span-2 lg:max-xl:grid-cols-subgrid lg:max-xl:gap-x-13 xl:gap-7">
-              <Reveal order={2} fill>
-                <ServicePanel title={t("expectTitle")}>
-                  <ServicePoints numbered items={steps} />
+            {/* the longest list sits beside the photo and sets its height */}
+            <div className="md:col-span-2 lg:col-span-1">
+              <Reveal order={1} fill>
+                <ServicePanel title={t("includedTitle")}>
+                  <ServicePoints columns={2} items={included} />
                 </ServicePanel>
               </Reveal>
-              <Reveal order={3} fill>
-                <ServicePanel title={t("idealTitle")}>
-                  <ServicePoints items={ideal} />
-                </ServicePanel>
+            </div>
+            <Reveal order={2} fill>
+              <ServicePanel title={t("expectTitle")}>
+                <ServicePoints numbered items={steps} />
+              </ServicePanel>
+            </Reveal>
+            <Reveal order={3} fill>
+              <ServicePanel title={t("idealTitle")}>
+                <ServicePoints items={ideal} />
+              </ServicePanel>
+            </Reveal>
+            {/* the years badge grows to fill the corner above the card, its text centered */}
+            <div className="hidden gap-6 lg:grid lg:grid-rows-[1fr_auto]">
+              <Reveal order={4} fill>
+                <div className="grid *:content-center">{yearsBadge}</div>
+              </Reveal>
+              <Reveal order={5} fill>
+                {contactCard}
               </Reveal>
             </div>
           </div>
