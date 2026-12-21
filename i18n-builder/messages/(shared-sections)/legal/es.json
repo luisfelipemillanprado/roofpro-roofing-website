@@ -43,11 +43,7 @@
         "title": "Cookies y almacenamiento del navegador",
         "body": [
           "No hay analítica, ni red publicitaria, ni píxel de seguimiento en este sitio. Aquí nada registra qué páginas lees ni se lo cuenta a nadie, así que no hay seguimiento que desactivar.",
-          "Se guardan dos cosas pequeñas para que el sitio se abra como lo dejaste, y ninguna te sigue a ningún otro sitio:"
-        ],
-        "bullets": [
-          "Tu idioma: una cookie recuerda si lees en inglés o en español.",
-          "Tu apariencia: tu elección de apariencia clara u oscura la guarda tu propio navegador y nunca sale de tu dispositivo."
+          "Tampoco se guarda nada en tu dispositivo: el sitio no usa cookies ni guarda nada en tu navegador, así que se abre igual para todos."
         ]
       },
       "security": {
@@ -253,7 +249,7 @@
         ],
         "bullets": [
           "Todo control que solo muestra un icono lleva una etiqueta escrita, y toda imagen lleva texto alternativo o se marca como decorativa cuando no aporta nada.",
-          "Si tu sistema pide movimiento reducido, aquí las animaciones se detienen en vez de limitarse a ir despacio. El color nunca es la única forma de marcar algo, y el sitio viene en apariencia clara y oscura.",
+          "Si tu sistema pide movimiento reducido, aquí las animaciones se detienen en vez de limitarse a ir despacio. El color nunca es la única forma de marcar algo.",
           "La maquetación aguanta con el texto más grande y en pantalla estrecha, sin que se corte el contenido ni haya que desplazarse en horizontal."
         ]
       },
@@ -266,7 +262,6 @@
           "Solo con teclado.",
           "Con lector de pantalla.",
           "Con movimiento reducido activado.",
-          "En las dos apariencias.",
           "En los dos idiomas.",
           "En anchos de móvil, tableta y escritorio."
         ]
