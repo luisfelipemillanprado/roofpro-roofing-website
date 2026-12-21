@@ -43,9 +43,10 @@ Project decisions, historical context, and pending work. Conventions live in
 - Accessibility lives in the `accessibility-review` skill (the source of truth): what to
   check, and what the client chose to keep (gold contrast, no pause button). Don't restate
   the detail here; update the skill.
-- Responsive leftovers from the 2026-12-18 review: the hero's "24/7 … Miami, FL" badge
-  truncates at 320–360px, and on short laptop windows (1366×768) the height-scaled root
-  brings body text to ~12.8px across the site, not only the hero (a decision for the client).
+- Responsive leftover from the 2026-12-18 review: on short laptop windows (1366×768) the
+  height-scaled root brings body text to ~12.8px across the site, not only the hero (a
+  decision for the client). 320px phones stay as they are (2026-12-21, the client's call):
+  the hero's "24/7 … Miami, FL" badge truncates there and the service detail lines wrap.
 
 ## Important Decisions
 
