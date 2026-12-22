@@ -9,6 +9,8 @@ export interface YearsBadgeProps {
   value: string;
   line1: string;
   line2: string;
+  /* large: fills its slot with bigger, centered text (the service detail corner tile) */
+  size?: "base" | "large";
 }
 
 export interface ContactCardProps {

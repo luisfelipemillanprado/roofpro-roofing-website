@@ -16,12 +16,13 @@ paths:
   OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
 - **The root font size is fluid on large screens:** 16px up to 1280, growing to 17.28px from
   1792 (the look of a 108% zoom), so everything in `rem` scales with it and `px` does not.
-  On desktop (`desk:`, lg width with a mouse) it also follows the height, `1.8625svh`
-  (capped at 17.28px from 928px tall), floored at 13px: a short window such as Windows at 125%
-  (1536×730) keeps the 1920×945 look instead of overflowing. Proportional, so Ctrl+ never
-  shrinks text. A hero length that must keep fitting under the floor adds
-  `desk:…-[min(Lrem, L×1.8625svh)]`, or `clamp(min, a·svh − b·rem, Lrem)` with
-  `b = a ÷ 1.8625% − L` to squeeze faster; both are no-ops wherever the root is not floored.
+  At a 100% scale it follows the **width only**: text reads the same on every PC, short
+  screens included. On desktop at a 125–175% OS scale (`1.2–1.8dppx`; Macs are 2x and stay
+  out) it also follows the height, `1.8625svh`, but never drops more than 12% under the width
+  size (the client's pick on Windows 125%, 1536×757: 14.64px instead of 16.64px). The hero follows the height everywhere, so navbar, hero and marquee fit one
+  desktop screen: its air above and below is `fr` space that gives way down to 1rem, and its
+  h1 and material cards cap at `desk:…-[min(Lrem, L×1.8625svh)]` (no-ops from 928px tall at
+  17.28px).
   A fixed-px `sizes` whose box is in `rem` follows the same curve
   (`clamp(128px, 102.4px + 2vw, 140.8px)` for an 8rem box) when 10% more would cross an
   image candidate.

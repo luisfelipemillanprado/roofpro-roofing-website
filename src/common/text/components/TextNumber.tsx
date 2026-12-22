@@ -7,6 +7,7 @@ const sizes: Record<TextNumberSize, string> = {
   stat: "text-xl" /* 20px — pitch stats (all variants) + service-detail process stats */,
   headline: "text-headline sm:text-3xl" /* 30px from sm — About stats */,
   display: "text-figure" /* shop price, About years */,
+  banner: "text-banner-lg" /* ~44px — the service detail years tile, shown from lg only */,
 };
 
 export const TextNumber = ({ as: Tag = "span", size = "stat", text }: TextNumberProps) => (

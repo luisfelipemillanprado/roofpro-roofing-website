@@ -43,9 +43,11 @@ Project decisions, historical context, and pending work. Conventions live in
 - Accessibility lives in the `accessibility-review` skill (the source of truth): what to
   check, and what the client chose to keep (gold contrast, no pause button). Don't restate
   the detail here; update the skill.
-- Responsive leftover from the 2026-12-18 review: on short laptop windows (1366×768) the
-  height-scaled root brings body text to ~12.8px across the site, not only the hero (a
-  decision for the client). 320px phones stay as they are (2026-12-21, the client's call):
+- Short screens (2026-12-22, the client's call): at 100% the root no longer follows the height,
+  so a short PC (1366×768) reads at full size instead of shrinking to 13px. At a 125–175% OS
+  scale (Macs excluded) it still does, but never more than 12% under the width size (the client
+  compared 15% down to 10% on Windows 125% and picked 12%). The hero follows the height everywhere (fr air, svh-capped h1 and cards). Zooming
+  the whole hero was tried and dropped (two text sizes on one page). 320px phones stay as they are (2026-12-21, the client's call):
   the hero's "24/7 … Miami, FL" badge truncates there and the service detail lines wrap.
 
 ## Important Decisions

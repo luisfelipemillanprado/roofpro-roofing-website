@@ -36,13 +36,11 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
   const steps = t.raw(`items.${item.key}.steps`) as string[];
   const ideal = t.raw(`items.${item.key}.ideal`) as string[];
   /* one badge and one card: on the photo until lg, in the mosaic's last corner from lg */
-  const yearsBadge = (
-    <YearsBadge
-      value={years.value}
-      line1={ta(`years.${years.key}.line1`)}
-      line2={ta(`years.${years.key}.line2`)}
-    />
-  );
+  const yearsText = {
+    value: years.value,
+    line1: ta(`years.${years.key}.line1`),
+    line2: ta(`years.${years.key}.line2`),
+  };
   const contactCard = <ContactCard label={ta(call.key)} phone={call.number} href={call.href} />;
 
   return (
@@ -75,7 +73,7 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
                 <ServiceCover
                   image={item.image}
                   imageAlt={ts(`items.${item.key}.title`)}
-                  badge={yearsBadge}
+                  badge={<YearsBadge {...yearsText} />}
                   contact={contactCard}
                 />
               </Reveal>
@@ -98,10 +96,10 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
                 <ServicePoints items={ideal} />
               </ServicePanel>
             </Reveal>
-            {/* the years badge grows to fill the corner above the card, its text centered */}
+            {/* the years badge grows to fill the corner above the card, with bigger centered text */}
             <div className="hidden gap-6 lg:grid lg:grid-rows-[1fr_auto]">
               <Reveal order={4} fill>
-                <div className="grid *:content-center">{yearsBadge}</div>
+                <YearsBadge {...yearsText} size="large" />
               </Reveal>
               <Reveal order={5} fill>
                 {contactCard}
