@@ -1,6 +1,7 @@
 import type { TextProps, TextSize, TextTone, TextTracking, TextWeight } from "@/common/text/types";
 
 const sizes: Record<TextSize, string> = {
+  tile: "text-lg leading-relaxed" /* 18px — the service detail years tile labels, shown from lg only */,
   subhead:
     "text-subhead leading-relaxed" /* FAQ questions, shop tab labels, shop sort label, product spec values and assurance titles */,
   lead: "text-lead leading-relaxed" /* section/page descriptions, footer tagline, shop tabs, legal page prose */,
