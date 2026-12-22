@@ -45,8 +45,8 @@ Project decisions, historical context, and pending work. Conventions live in
   the detail here; update the skill.
 - Short screens (2026-12-22, the client's call): at 100% the root no longer follows the height,
   so a short PC (1366×768) reads at full size instead of shrinking to 13px. At a 125–175% OS
-  scale (Macs excluded) it still does, but never more than 12% under the width size (the client
-  compared 15% down to 10% on Windows 125% and picked 12%). The hero follows the height everywhere (fr air, svh-capped h1 and cards). Zooming
+  scale (Macs excluded) it still does, but never more than 14% under the width size (the client
+  compared 15% down to 10% on Windows 125% and picked 14%). The hero follows the height everywhere (fr air, svh-capped h1 and cards). Zooming
   the whole hero was tried and dropped (two text sizes on one page). 320px phones stay as they are (2026-12-21, the client's call):
   the hero's "24/7 … Miami, FL" badge truncates there and the service detail lines wrap.
 

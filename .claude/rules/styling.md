@@ -18,8 +18,8 @@ paths:
   1792 (the look of a 108% zoom), so everything in `rem` scales with it and `px` does not.
   At a 100% scale it follows the **width only**: text reads the same on every PC, short
   screens included. On desktop at a 125–175% OS scale (`1.2–1.8dppx`; Macs are 2x and stay
-  out) it also follows the height, `1.8625svh`, but never drops more than 12% under the width
-  size (the client's pick on Windows 125%, 1536×757: 14.64px instead of 16.64px). The hero follows the height everywhere, so navbar, hero and marquee fit one
+  out) it also follows the height, `1.8625svh`, but never drops more than 14% under the width
+  size (the client's pick on Windows 125%, 1536×757: 14.31px instead of 16.64px). The hero follows the height everywhere, so navbar, hero and marquee fit one
   desktop screen: its air above and below is `fr` space that gives way down to 1rem, and its
   h1 and material cards cap at `desk:…-[min(Lrem, L×1.8625svh)]` (no-ops from 928px tall at
   17.28px).
