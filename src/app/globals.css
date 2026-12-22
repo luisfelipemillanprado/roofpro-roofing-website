@@ -244,12 +244,12 @@
   html {
     /* 16px up to 1280, 17.28px (a 108% zoom) from 1792; at 100% text never shrinks with the height */
     font-size: clamp(1rem, 0.8rem + 0.25vw, 1.08rem);
-    /* desktop at a 125–175% OS scale (Macs are 2x): also follows the height (1.8625svh), never more than 12% under the width size */
+    /* desktop at a 125–175% OS scale (Macs are 2x): also follows the height (1.8625svh), never more than 14% under the width size */
     @variant desk {
       @media (min-resolution: 1.2dppx) and (max-resolution: 1.8dppx) {
         font-size: min(
           clamp(1rem, 0.8rem + 0.25vw, 1.08rem),
-          max(1.8625svh, clamp(0.88rem, 0.704rem + 0.22vw, 0.9504rem))
+          max(1.8625svh, clamp(0.86rem, 0.688rem + 0.215vw, 0.9288rem))
         );
       }
     }
