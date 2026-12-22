@@ -24,9 +24,9 @@
     "presence": "Estés o no en casa"
   },
   "stats": {
-    "projects": "Proyectos Completados",
+    "projects": "Obras Completadas",
     "homes": "Hogares Protegidos",
-    "satisfaction": "Satisfacción del Cliente"
+    "satisfaction": "Clientes Satisfechos"
   },
   "action": {
     "viewDetails": "Ver Más Detalles",
