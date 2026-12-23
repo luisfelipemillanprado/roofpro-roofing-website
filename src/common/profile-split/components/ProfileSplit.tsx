@@ -10,9 +10,10 @@ export const ProfileSplit = ({
   stats,
   action,
 }: ProfileSplitProps) => (
-  <div className="grid items-center gap-20 lg:grid-cols-2 lg:gap-13">
-    {/* image side */}
-    <div className="relative">
+  /* side by side from lg, the photo starts level with the eyebrow, as the product page does */
+  <div className="grid items-center gap-20 lg:grid-cols-2 lg:items-start lg:gap-13">
+    {/* image side: stays in view while the copy scrolls past, as on the product page */}
+    <div className="relative lg:sticky lg:top-[calc(var(--spacing-header)+1.5rem)]">
       {/* frame owns the form: square 1:1, 4:3 on tablet, square again from lg */}
       <div className="aspect-square overflow-hidden rounded-media border border-line shadow-float sm:aspect-4/3 lg:aspect-square">
         {media}
