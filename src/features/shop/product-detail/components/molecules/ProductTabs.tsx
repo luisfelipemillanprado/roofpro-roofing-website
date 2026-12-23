@@ -17,6 +17,7 @@ export const ProductTabs = ({
 }: ProductTabsProps) => (
   <Tabs
     label={tabsLabel}
+    centeredAtLg
     tabs={tabs.map(({ key, label }) => ({
       key,
       label,
