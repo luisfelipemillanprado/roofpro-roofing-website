@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Lenis smooth scroll: page height, the auto-toggle hook and nested-scroll containment */
+@import "lenis/dist/lenis.css";
 
 /* Desktop variant (desk:): lg width with a mouse, so landscape tablets keep their own sizes */
 @custom-variant desk (@media (width >= 64rem) and (hover: hover) and (pointer: fine));
