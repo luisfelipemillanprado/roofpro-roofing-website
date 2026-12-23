@@ -10,8 +10,8 @@ export const productsData = {
   },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
-  /* badge: the top rating among the featured picks below, label by key */
-  badge: { mark: socialMarksData.facebook, score: 4.8, key: "badge" },
+  /* badge: Trustpilot, where shoppers rate a store; the top rating among the featured picks below, label by key */
+  badge: { mark: socialMarksData.trustpilot, score: 4.8, key: "badge" },
   /* teaser picks by slug: shingles lead, then a spread, since the catalog is ordered in blocks */
   featured: [
     "timberline-hdz-pewter-gray",
