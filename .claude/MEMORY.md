@@ -97,9 +97,11 @@ Project decisions, historical context, and pending work. Conventions live in
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
 - **The page scrolls through `useSmoothScroll`, not the browser.** A fast native fling on phones
   and tablets outran the paint and showed blank bands. Lenis fixed it by moving the page from
-  the main thread; its own hook replaced it on 2026-12-17 (22.5 → 2.5 KB minified), with the
-  same wheel, a fling that leaves at the finger's own speed up to a ceiling
-  (`FLING_MAX_SPEED`) and pinch zoom free. Do not go back to native touch scrolling.
+  the main thread; an own hook replaced it on 2026-12-17 (22.5 → 2.5 KB minified), but it
+  failed on some devices, so Lenis came back on 2026-12-23 at the client's request, with the
+  two fixes the own hook had brought: a fling ceiling (`FLING_MAX_SCREENS`, capping Lenis's
+  velocity on release) and pinch zoom left to the browser (`virtualScroll`). A press or a key
+  resets the glide in flight. Do not go back to native touch scrolling.
 - `PageHeader` is the shared hero band used across routes.
 - Detail routes use fixed slugs from `src/data/` with `generateStaticParams` and
   `dynamicParams = false`.
