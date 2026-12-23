@@ -45,6 +45,9 @@ export const company = {
   xHref: "https://x.com/roofpro",
   instagramHref: "https://www.instagram.com/roofpro/",
   youtubeHref: "https://www.youtube.com/@roofpro",
+  /* section badges: the Google Maps search and the Trustpilot page, samples until the listings exist */
+  googleHref: "https://www.google.com/maps/search/?api=1&query=Roofpro+Miami+FL",
+  trustpilotHref: "https://www.trustpilot.com/review/roofpro.com",
   /* footer contact: address (the Downtown Miami office in /areas, in parts for structured data) + phone + email + license */
   address: { street: "100 NE 1st Ave", city: "Miami", region: "FL", postalCode: "33132", country: "US" },
   phoneHref: "tel:+13052069717",

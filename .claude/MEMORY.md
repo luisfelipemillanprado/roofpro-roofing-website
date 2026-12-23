@@ -77,9 +77,13 @@ Project decisions, historical context, and pending work. Conventions live in
   on their own (8% and 5%), so compare on each screen, not by value. Tried and dropped: the
   desktop values everywhere (garish on the phone) and a lighter, more orange pair (dull). The
   title gold sits well below the buttons (3.2:1 on white): nearer to them, thin letters wash out.
-- **Each section badge speaks for one network**: Facebook on services and products, Instagram
-  (the account, no score) on projects and results, Google on testimonials. One network
-  everywhere, or captions that all count reviews, were tried and dropped.
+- **Each section badge speaks for one network**: Facebook on services, Trustpilot on products
+  (since 2026-12-23, so home and /services no longer show Facebook twice), Instagram (the
+  account, no score) on projects and results, Google on testimonials. One network everywhere,
+  or captions that all count reviews, were tried and dropped. The Trustpilot mark is a white
+  star on a green rounded square, filled like the other logos. Each badge links to its
+  network's profile in a new tab (`href` on `socialMarksData`); the Google and Trustpilot
+  addresses in `company` are samples until the client's listings exist.
 - **A mask texture keeps its tones**: a low alpha quality cut `shingles.webp` to 11 tones,
   which showed as vertical stripes. `shingles.webp` now dithers 17 tones with a fine grain;
   `pantiles.webp` was smoothed and kept at 256 tones with near lossless alpha (44 KB), which
