@@ -19,8 +19,10 @@ Project decisions, historical context, and pending work. Conventions live in
 ## Placeholder client data (needs real values before launch)
 
 - Contact data is the real company's (designbuilderroofs.com) under the Roofpro brand: the
-  phone and WhatsApp (both (305) 206-9717), address, hours and the footer license
-  `CCC1332783` are real; the email `info@roofpro.com` and the four `roofpro` social handles
+  phone and WhatsApp (both (305) 206-9717), hours and the footer license `CCC1332783` are
+  real. The footer address (also in the structured data) is the sample Downtown Miami office
+  from `/areas` (2026-12-22, the client's call): one line, and when it wraps
+  "Miami, FL 33132" moves down as a whole; the email `info@roofpro.com` and the four `roofpro` social handles
   are the brand's names and may not exist yet.
 - Kept by decision even where the real company differs: `/areas` keeps its six sample
   offices and `yearsExperience` stays 25. See the README "Customizing for the Client"

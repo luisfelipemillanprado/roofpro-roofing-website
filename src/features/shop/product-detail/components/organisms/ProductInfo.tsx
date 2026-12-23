@@ -52,8 +52,8 @@ export const ProductInfo = async ({ product, tone = "base" }: ProductInfoProps) 
   return (
     <SectionWrapper id="product-info" tone={tone} backdrop="alternate">
       <Container>
-        {/* info row: same split, gutter and card grid as the pitch band */}
-        <div className="grid items-start gap-13 lg:grid-cols-[0.9fr_1.1fr]">
+        {/* info row: same split, gutter and card grid as the pitch band; stacked under xl, tabs over the cards */}
+        <div className="grid items-start gap-13 xl:grid-cols-[0.9fr_1.1fr]">
           <ProductTabs
             tabsLabel={t("detail.section.label")}
             tabs={tabItems}
@@ -64,8 +64,8 @@ export const ProductInfo = async ({ product, tone = "base" }: ProductInfoProps) 
           />
 
           {/* the short column rides along while the tabs scroll, like the pitch band */}
-          <div className="lg:sticky lg:top-28">
-            <IconCardList cards={trustCards} />
+          <div className="xl:sticky xl:top-28">
+            <IconCardList cards={trustCards} wideAtLg />
           </div>
         </div>
       </Container>

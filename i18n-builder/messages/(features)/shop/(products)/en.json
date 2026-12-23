@@ -721,7 +721,7 @@
       "description": "Stone coated steel roofing tiles, twenty individual panels per square, warranted against sustained winds reaching one hundred twenty miles hourly."
     },
     "fabral-5-rib-galvanized": {
-      "title": "Fabral 5 Rib Galvanized Steel Roof Panel",
+      "title": "Fabral 5 Rib Galvanized Panel",
       "cardTitle": "Fabral 5 Rib Panel",
       "titleLead": "Fabral 5 Rib",
       "titleAccent": "Galvanized Panel",
@@ -781,10 +781,10 @@
       }
     },
     "gaf-deck-armor": {
-      "title": "GAF Deck Armor Breathable Underlayment",
+      "title": "GAF Deck Armor Breathable Underlay",
       "cardTitle": "Deck Armor Underlayment",
       "titleLead": "GAF Deck Armor",
-      "titleAccent": "Breathable Underlayment",
+      "titleAccent": "Breathable Underlay",
       "description": "Breathable synthetic roof deck protection that lets trapped moisture escape upward while shedding water, in one thousand square foot rolls.",
       "about": [
         "Deck Armor is GAF's premium breathable roof deck protection, the layer that goes over the plywood or OSB before the shingles. Most synthetic underlayments are close to vapor tight, around 0.05 perms, so any moisture already in the deck or rising from the attic has nowhere to go. Deck Armor is rated at 16 perms, more breathable than the 5 to 6 perms of #15 or #30 felt, so that moisture can work its way out through the roof instead of condensing under it.",
@@ -901,7 +901,7 @@
       }
     },
     "gaf-liberty-sbs-cap": {
-      "title": "GAF Liberty SBS Self Adhering Cap Sheet",
+      "title": "GAF Liberty SBS Self Adhering Cap",
       "cardTitle": "Liberty SBS Cap Sheet",
       "titleLead": "GAF Liberty SBS",
       "titleAccent": "Self Adhering Cap",
@@ -1534,7 +1534,7 @@
       "title": "Stanley SharpTooth 20 in Finish Cut Saw",
       "cardTitle": "SharpTooth Finish Saw",
       "titleLead": "Stanley SharpTooth",
-      "titleAccent": "20 in Finish Cut",
+      "titleAccent": "20 in Finish Cut Saw",
       "description": "Twenty inch finish cut handsaw with twelve induction hardened teeth per inch, ground on three faces for clean, fast cuts.",
       "about": [
         "A handsaw still earns a place on a roof. It needs no battery, no cord and no guard check, it starts the moment it touches the wood, and it is the only saw that can be worked lying across a rafter or reaching into a tight bay. The Stanley 20-527 is the 20 in finish cut version of the SharpTooth line, set up for clean cuts in trim, fascia and sheathing.",
@@ -2191,7 +2191,7 @@
       }
     },
     "gibraltar-08331": {
-      "title": "Galvanized Drip Edge White",
+      "title": "Galvanized Drip Edge White Finish",
       "cardTitle": "Galvanized Drip Edge",
       "titleLead": "Galvanized Drip Edge",
       "titleAccent": "White Finish",

@@ -1,10 +1,11 @@
 "use client";
 
 import { useId, useState, type KeyboardEvent } from "react";
+import clsx from "clsx";
 import { Text } from "@/common/text/components/Text";
 import type { TabsProps } from "@/common/tabs/types";
 
-export const Tabs = ({ label, tabs }: TabsProps) => {
+export const Tabs = ({ label, tabs, centeredAtLg = false }: TabsProps) => {
   const id = useId();
   const [active, setActive] = useState(tabs[0]!.key);
 
@@ -27,13 +28,21 @@ export const Tabs = ({ label, tabs }: TabsProps) => {
   };
 
   return (
-    <div className="grid gap-6">
+    <div
+      className={clsx(
+        "grid gap-6",
+        centeredAtLg && "lg:max-xl:w-full lg:max-xl:max-w-3xl lg:max-xl:gap-8 lg:max-xl:justify-self-center",
+      )}
+    >
       {/* the track hugs its segments and scrolls inside itself once the labels outgrow the column */}
       <div
         role="tablist"
         aria-label={label}
         onKeyDown={onKeyDown}
-        className="grid w-fit max-w-full scroll-p-1 scrollbar-none grid-flow-col justify-start overflow-x-auto rounded-full border border-line bg-surface-panel p-1 shadow-raise"
+        className={clsx(
+          "grid w-fit max-w-full scroll-p-1 scrollbar-none grid-flow-col justify-start overflow-x-auto rounded-full border border-line bg-surface-panel p-1 shadow-raise",
+          centeredAtLg && "lg:max-xl:justify-self-center",
+        )}
       >
         {tabs.map(({ key, label }, index) => (
           <button

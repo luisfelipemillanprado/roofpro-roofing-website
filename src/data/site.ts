@@ -41,8 +41,8 @@ export const company = {
   xHref: "https://x.com/roofpro",
   instagramHref: "https://www.instagram.com/roofpro/",
   youtubeHref: "https://www.youtube.com/@roofpro",
-  /* footer contact: address (in parts, as structured data reads it) + linked phone + linked email + license */
-  address: { street: "300 NW 127 Ave", city: "Miami", region: "FL", postalCode: "33182", country: "US" },
+  /* footer contact: address (the Downtown Miami office in /areas, in parts for structured data) + phone + email + license */
+  address: { street: "100 NE 1st Ave", city: "Miami", region: "FL", postalCode: "33132", country: "US" },
   phoneHref: "tel:+13052069717",
   email: "info@roofpro.com",
   emailHref: "mailto:info@roofpro.com",
