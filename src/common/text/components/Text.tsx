@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import type { TextProps, TextSize, TextTone, TextTracking, TextWeight } from "@/common/text/types";
 
 const sizes: Record<TextSize, string> = {
@@ -40,10 +41,18 @@ export const Text = ({
   weight,
   tracking,
   truncate = false,
+  balanced = false,
   text,
 }: TextProps) => (
   <Tag
-    className={`${sizes[size]} ${tones[tone]}${weight ? ` ${weights[weight]}` : ""}${tracking ? ` ${trackings[tracking]}` : ""} ${truncate ? "truncate" : ""}`}
+    className={clsx(
+      sizes[size],
+      tones[tone],
+      weight && weights[weight],
+      tracking && trackings[tracking],
+      truncate && "truncate",
+      balanced && "text-balance",
+    )}
   >
     {text}
   </Tag>

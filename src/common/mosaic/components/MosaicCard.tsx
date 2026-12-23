@@ -11,7 +11,8 @@ export const MosaicCard = ({ image, title, description, action, sizes }: MosaicC
     <div className="absolute inset-x-0 bottom-0 grid grid-cols-[1fr_auto] items-center gap-4 px-5.5 py-4.5">
       <div className="grid min-w-0 gap-2.5">
         <Title as="h3" size="card" tone="white" weight="bold" truncate text={title} />
-        <Text size="body" tone="white" truncate text={description} />
+        {/* a long address or caption takes a second line on a narrow tile (side tiles at 1024) */}
+        <Text size="body" tone="white" balanced text={description} />
       </div>
       {action}
     </div>

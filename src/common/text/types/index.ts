@@ -12,6 +12,7 @@ export interface TextProps {
   weight?: TextWeight;
   tracking?: TextTracking;
   truncate?: boolean;
+  balanced?: boolean; /* too long for its box: even lines instead of one cut with an ellipsis */
   text: ReactNode; /* a string, or rich text from t.rich (the footer copyright) */
 }
 
