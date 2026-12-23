@@ -25,11 +25,15 @@ export const company = {
   /* projects and results badges: the account instagramHref opens */
   instagramHandle: "@roofpro",
   /* areas: branch name and street address, by the key the section's photo and pin share */
+  /* no-break spaces keep a multi-word street or city whole when a narrow tile wraps the address */
   offices: {
-    northMiami: { name: "North Miami", address: "1250 NE 125th St, North Miami, FL" },
+    northMiami: { name: "North Miami", address: "1250 NE 125th St, North\u00a0Miami, FL 33161" },
     downtownMiami: { name: "Downtown Miami", address: "100 NE 1st Ave, Miami, FL 33132" },
-    coralGables: { name: "Coral Gables", address: "1200 Ponce de Leon Blvd, FL 33134" },
-    miamiBeach: { name: "Miami Beach", address: "1688 Alton Rd, Miami Beach, FL" },
+    coralGables: {
+      name: "Coral Gables",
+      address: "1200\u00a0Ponce\u00a0de\u00a0Leon\u00a0Blvd, Coral\u00a0Gables, FL 33134",
+    },
+    miamiBeach: { name: "Miami Beach", address: "1688 Alton Rd, Miami\u00a0Beach, FL 33139" },
     hialeah: { name: "Hialeah", address: "1350 W 49th St, Hialeah, FL 33012" },
     westchester: { name: "Westchester", address: "8900 SW 38th St, Miami, FL 33165" },
   },
