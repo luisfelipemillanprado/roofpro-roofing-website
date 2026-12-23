@@ -20,7 +20,7 @@
   "reviewCount": "{rating} de ({count})",
   "warranty": {
     "lifetime": "De Por Vida",
-    "limitedYears": "Límite {years, plural, one {# Año} other {# Años}}",
+    "limitedYears": "Limitada {years, plural, one {# Año} other {# Años}}",
     "store": "{name} {years, plural, one {# Año} other {# Años}}"
   },
   "spec": {
@@ -724,8 +724,8 @@
       "title": "Panel Fabral 5 Rib De Acero Galvanizado",
       "cardTitle": "Panel Fabral 5 Rib",
       "titleLead": "Panel Fabral 5 Rib",
-      "titleAccent": "Acero Galvanizado",
-      "description": "Panel nervado de acero galvanizado, de doce pies de largo y tres de ancho, para establos, cobertizos, cocheras y naves agrícolas.",
+      "titleAccent": "De Acero Galvanizado",
+      "description": "Panel nervado de acero galvanizado, doce pies de largo por tres de ancho, para establos, cobertizos y naves agrícolas.",
       "about": [
         "El Fabral 5 Rib es el panel sencillo de tornillo visto que tienen en el estante las tiendas de granja y los almacenes de madera de todo Estados Unidos. Cada lámina mide 12 ft de largo y cubre 36 in de ancho una vez solapada, con cinco nervios de 3/4 in prensados a lo ancho. Es el panel que se pone en un granero, un cobertizo de maquinaria, una cochera o un tejadillo, donde la cubierta tiene que ser rápida y económica.",
         "El acero es de calibre 29, grado 80 full hard, de unas 0.015 in de espesor, y cada lámina de 12 ft pesa unas 25 lb, lo bastante ligera para que una persona la suba por la escalera. El acero full hard es lo que permite que una chapa fina salve la distancia entre correas sin combarse, porque la rigidez sale del grado y de la forma del nervio y no de más espesor. El acabado es galvanizado, sin pintura que se tice o se decolore.",
@@ -781,11 +781,11 @@
       }
     },
     "gaf-deck-armor": {
-      "title": "Membrana Transpirable GAF Deck Armor",
+      "title": "GAF Deck Armor Transpirable",
       "cardTitle": "Membrana Deck Armor",
       "titleLead": "GAF Deck Armor",
-      "titleAccent": "Membrana Transpirable",
-      "description": "Protección sintética transpirable del tablero que deja escapar la humedad atrapada y desaloja el agua, en rollos de diez cuadros.",
+      "titleAccent": "Transpirable",
+      "description": "Protección sintética transpirable del tablero que libera la humedad atrapada y desaloja el agua, en rollos de diez cuadros.",
       "about": [
         "Deck Armor es la protección de tablero transpirable de gama alta de GAF, la capa que va sobre el contrachapado o el OSB antes de las tejas. La mayoría de las membranas sintéticas son casi estancas al vapor, en torno a 0.05 perms, así que la humedad que ya hay en el tablero o la que sube del ático no tiene salida. Deck Armor está clasificada en 16 perms, más transpirable que los 5 a 6 perms del fieltro #15 o #30, y esa humedad puede salir a través de la cubierta en lugar de condensarse debajo.",
         "Un rollo completo mide 48 in de ancho por 250 ft de largo y cubre 10 cuadros, 1,000 sq ft sin contar solapes, con un peso de unas 43 lb. La lámina es de polipropileno estabilizado frente al ultravioleta y GAF la califica para quedar expuesta hasta 180 días, lo que cubre una espera larga entre el secado de la cubierta y las tejas. La superficie está pensada para agarrar, de modo que se puede pisar en un faldón inclinado.",
@@ -841,11 +841,11 @@
       }
     },
     "gaf-tri-ply-sbs-granule": {
-      "title": "Lámina De Acabado GAF Tri Ply SBS",
+      "title": "GAF Tri Ply SBS Lámina Granulada",
       "cardTitle": "Lámina Tri Ply SBS",
       "titleLead": "GAF Tri Ply SBS",
       "titleAccent": "Lámina Granulada",
-      "description": "Lámina de acabado SBS granulada para cubiertas de poca pendiente, adherida con asfalto caliente o adhesivo en frío sobre lámina base.",
+      "description": "Lámina de acabado SBS granulada para cubiertas de poca pendiente, adherida en caliente o en frío sobre lámina base.",
       "about": [
         "Tri Ply SBS Granule es la lámina de acabado de GAF que se vende para cubiertas de poca pendiente en las grandes tiendas, la capa superior de una cubierta de betún modificado y la que de verdad recibe el tiempo. Su alma es un fieltro de poliéster no tejido recubierto de asfalto modificado con polímero SBS, flexible, y la cara lleva gránulo mineral que protege el asfalto del ultravioleta. Está pensada para cubiertas nuevas, rehabilitaciones y remates en porches, ampliaciones y otras zonas planas.",
         "Un rollo cubre 100 sq ft netos y pesa unas 90 lb, así que se sube entre dos. El asfalto SBS sigue flexible con frío y acompaña el movimiento del tablero entre días de calor y noches frescas, que es la razón de elegirlo frente al rollo asfáltico común en una cubierta que apenas desagua. GAF indica que cumple la ASTM D6164, Tipo I, Grado G.",
@@ -871,11 +871,11 @@
       }
     },
     "mfm-peel-seal-aluminum": {
-      "title": "Rollo Autoadhesivo MFM Peel & Seal Aluminio",
+      "title": "MFM Peel & Seal Cara De Aluminio",
       "cardTitle": "Peel & Seal Aluminio",
       "titleLead": "MFM Peel & Seal",
       "titleAccent": "Cara De Aluminio",
-      "description": "Rollo autoadhesivo con cara de aluminio para techos planos, pérgolas y casas móviles, que se aplica sin soplete ni asfalto caliente.",
+      "description": "Rollo autoadhesivo con cara de aluminio para techos planos, pérgolas y casas móviles, aplicado sin soplete ni asfalto caliente.",
       "about": [
         "Peel & Seal es el rollo autoadhesivo de MFM, una membrana de asfalto cauchutado con cara de aluminio que se coloca retirando el film protector y presionándola en su sitio. No hace falta soplete, ni caldera, ni adhesivo aparte, y por eso es la solución habitual para el techo de un porche, una pérgola, una cochera o una cubierta baja sobre una ampliación donde no se quiere llama abierta.",
         "Este rollo mide 36 in de ancho por 33 1/2 ft de largo, cubre 100 sq ft y la membrana tiene 45 mil de espesor. La cara de aluminio refleja el sol y protege del ultravioleta el asfalto que tiene debajo, así que la cubierta trabaja más fresca que una superficie oscura. MFM la clasifica para servicio desde 20 bajo cero hasta 170 grados Fahrenheit, lo que cubre de sobra un verano del sur de Florida.",
@@ -901,11 +901,11 @@
       }
     },
     "gaf-liberty-sbs-cap": {
-      "title": "Lámina Autoadhesiva GAF Liberty SBS",
+      "title": "GAF Liberty SBS Lámina Autoadhesiva",
       "cardTitle": "Lámina Liberty SBS",
       "titleLead": "GAF Liberty SBS",
       "titleAccent": "Lámina Autoadhesiva",
-      "description": "Lámina de acabado SBS autoadhesiva para porches, ampliaciones y cubiertas de poca pendiente, que cierra un sistema bicapa sin soplete.",
+      "description": "Lámina de acabado SBS autoadhesiva para porches, ampliaciones y cubiertas de poca pendiente, que cierra sistemas bicapa sin soplete.",
       "about": [
         "Liberty es el sistema de betún modificado autoadhesivo de GAF para las zonas de poca pendiente de una casa: el techo del porche, la ampliación o la buhardilla demasiado plana para tejas. Esta es la lámina de acabado, la capa superior granulada que va sobre una lámina base Liberty. Un fieltro de poliéster recubierto de asfalto modificado SBS lleva la cara inferior autoadhesiva, así que toda la cubierta se coloca sin soplete, sin caldera y sin asfalto caliente.",
         "Un rollo mide 39 3/8 in de ancho por 34 ft de largo y cubre un cuadro, unos 100 sq ft, con un peso aproximado de 98 lb. GAF especifica el sistema bicapa Liberty para pendientes de entre 1/4:12 y 3:12, lo que abarca casi cualquier cubierta residencial plana o casi plana. La lámina cumple la ASTM D6164, y el sistema bicapa completo supera el ensayo de impacto UL 2218 Clase 4.",
@@ -1081,11 +1081,11 @@
       }
     },
     "carlisle-cav-grip-3": {
-      "title": "Adhesivo Carlisle CAV GRIP III Bajo COV",
+      "title": "Carlisle CAV GRIP III Adhesivo Bajo COV",
       "cardTitle": "Adhesivo CAV GRIP III",
       "titleLead": "Carlisle CAV GRIP III",
       "titleAccent": "Adhesivo Bajo COV",
-      "description": "Adhesivo de contacto e imprimación en aerosol de bajo COV, en cilindro presurizado, para EPDM y TPO sin rodillos ni cubos.",
+      "description": "Adhesivo de contacto e imprimación en aerosol presurizado de bajo COV, para EPDM y TPO sin rodillos ni cubos.",
       "about": [
         "CAV GRIP III es el adhesivo de contacto e imprimación de bajo COV de Carlisle, que se sirve en un cilindro presurizado y se pulveriza con manguera y pistola en lugar de extenderse con rodillo desde un cubo. Pega membranas EPDM y TPO al soporte y sirve también de imprimación, así que un solo producto hace los dos trabajos en una cubierta monocapa. Pulverizar deja una película fina y uniforme en poco tiempo, que es lo que cuenta en un paño grande.",
         "Este es el cilindro de la clase de 40 lb, que lleva unas 30 lb de adhesivo; Carlisle fabrica también un cilindro mayor de 85 lb que cubre más superficie por carga. Carlisle indica un tiempo de pegajosidad de menos de cinco minutos, y el adhesivo está listo cuando ya no se pasa al dedo al apretarlo. Las zonas más cargadas se dejan orear un poco más antes de colocar la membrana.",
@@ -1531,9 +1531,9 @@
       }
     },
     "stanley-20-527": {
-      "title": "Serrucho Stanley SharpTooth 20 in Acabado",
+      "title": "Serrucho SharpTooth Corte Fino 20 in",
       "cardTitle": "Serrucho SharpTooth",
-      "titleLead": "Stanley SharpTooth",
+      "titleLead": "Serrucho SharpTooth",
       "titleAccent": "Corte Fino 20 in",
       "description": "Serrucho de acabado de veinte pulgadas con doce dientes por pulgada templados por inducción y afilados en tres caras.",
       "about": [
@@ -2191,11 +2191,11 @@
       }
     },
     "gibraltar-08331": {
-      "title": "Goterón Galvanizado Blanco",
+      "title": "Goterón Galvanizado Acabado Blanco",
       "cardTitle": "Goterón Galvanizado",
       "titleLead": "Goterón Galvanizado",
       "titleAccent": "Acabado Blanco",
-      "description": "Goterón blanco que aleja la escorrentía de las tablas del alero, en acero galvanizado de calibre treinta, tramos de diez pies.",
+      "description": "Goterón blanco que aleja la escorrentía del alero, en acero galvanizado de calibre treinta, en tramos de diez pies.",
       "about": [
         "El goterón es la pieza más pequeña de una cubierta que aun así decide si la madera se podre. El agua que sale de la teja tiende a curvarse por debajo del borde y bajar por la tabla del alero, y este perfil de Gibraltar le da un labio del que caer. La sección es de 1 3/8 in por 1 3/8 in, en acero galvanizado y en tramos rectos de 10 ft. Se fija en el canto del entablado antes de colocar la cubierta. Recorre todo el largo del alero.",
         "El acabado es blanco, aplicado en fábrica sobre el acero galvanizado, y la chapa es de calibre 30. Un tramo de 10 ft de chapa fina deja ver cada pequeña onda a lo largo del alero, así que conviene mirar cada pieza a contraluz antes de fijarla y poner los tramos más rectos en la fachada principal. El blanco combina con alero y canalón blancos sin pintar nada en obra. Gibraltar fabrica el mismo perfil en almendra y en negro. Y no necesita imprimación.",
@@ -2345,7 +2345,7 @@
       "cardTitle": "Cierre Master Rib",
       "titleLead": "Cierre Exterior",
       "titleAccent": "Master Rib",
-      "description": "Cierres de espuma que sellan los nervios del panel Master Rib bajo remates de cumbrera y borde, en paquetes de cuatro.",
+      "description": "Cierres de espuma que sellan los nervios del panel Master Rib bajo cumbreras y bordes, en paquetes de cuatro.",
       "about": [
         "Un panel metálico nervado no puede apoyar plano contra nada, y cada nervio deja un hueco con la forma del perfil abierto al exterior. Un cierre es la pieza cortada con esa forma exacta. Este es el cierre exterior de Union Corrugating para Master Rib, el perfil de nervios de 3/4 in cada 9 in, moldeado para seguir la cara superior del panel nervio a nervio. Un cordón de sellador no rellena bien esa forma.",
         "Un cierre exterior va sobre el panel, debajo de un remate. En la cumbrera el caballete cierra sobre él, y en un borde o contra un muro el remate hace lo mismo, así que el remate sella contra espuma en lugar de puentear sobre nervios abiertos, por donde el viento mete la lluvia y entran los insectos. Es la posición contraria a la del cierre interior, que va bajo el panel en el alero.",
@@ -2375,7 +2375,7 @@
       "cardTitle": "Smart Start Arranque",
       "titleLead": "Arranque De Asfalto",
       "titleAccent": "Smart Start",
-      "description": "Arranque de asfalto polimérico modificado NEX, perforado en dos tiras independientes que sellan la primera hilada en aleros y bordes laterales.",
+      "description": "Arranque de asfalto modificado NEX, perforado en dos tiras independientes que sellan la primera hilada en aleros y aguilones.",
       "about": [
         "Smart Start (código Malarkey 210) es una teja de arranque de asfalto modificado con polímero NEX para techos residenciales de pendiente pronunciada. Se fabrica sobre manto de fibra de vidrio no tejido, recubierto por ambas caras con betún NEX y estabilizador mineral ignífugo, con acabado de gránulo mineral. Malarkey exige Smart Start, o un equivalente conforme a ASTM D3462, bajo todas sus tejas, incluida Windsor, y la recomienda también en los bordes.",
         "Cada teja completa mide 16 3/8 x 38 1/4 in (416 x 972 mm). Una perforación central, a 8 3/16 in (208 mm) de cada borde, la divide a lo largo en dos piezas de arranque conformes al código de 8 3/16 x 38 1/4 in (208 x 972 mm), cada una con su propia banda sellante de fábrica, para exposiciones de hasta 6 3/16 in. Un paquete trae 18 tejas completas (36 piezas) y cubre 114 ft 9 in (35 m); un palé lleva 21 paquetes. La adherencia típica del gránulo es de 0.3 g.",
