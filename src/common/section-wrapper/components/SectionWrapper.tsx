@@ -13,7 +13,11 @@ export const SectionWrapper = ({ children, tone = "base", id, backdrop }: Sectio
   <section
     id={id}
     data-backdrop={backdrop}
-    className={clsx(tones[tone], "py-18 lg:py-28", backdrop && "relative isolate overflow-clip")}
+    className={clsx(
+      tones[tone],
+      "py-18 lg:py-28 desk-full:py-29.5",
+      backdrop && "relative isolate overflow-clip",
+    )}
   >
     {/* alternate mounts both artworks; the page css keeps the one its position calls for */}
     {backdrop === "alternate" ? (

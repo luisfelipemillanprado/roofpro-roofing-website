@@ -4,6 +4,8 @@
 
 /* Desktop variant (desk:): lg width with a mouse, so landscape tablets keep their own sizes */
 @custom-variant desk (@media (width >= 64rem) and (hover: hover) and (pointer: fine));
+/* Full-size desktop (desk-full:): desk at a 100% OS scale, Macs at 2x included; 125–175% keep the scaled look */
+@custom-variant desk-full (@media (width >= 64rem) and (hover: hover) and (pointer: fine) and (not ((min-resolution: 1.2dppx) and (max-resolution: 1.8dppx))));
 
 @theme {
   /* Project palette only: the default Tailwind colors are off */
@@ -78,9 +80,9 @@
   /* Type scale — fluid sizes for Title, Text and TextNumber; the line height stays with each variant */
   --text-label: clamp(0.7625rem, 0.6125rem + 0.6667vw, 0.79375rem); /* 12.2→12.7px, 360→435vw */
   --text-eyebrow: max(12px, var(--text-label)); /* the label size, never under 12px on short laptops */
-  --text-note: clamp(0.825rem, 0.675rem + 0.6667vw, 0.85625rem); /* 13.2→13.7px, 360→435vw */
   --text-caption: clamp(0.8375rem, 0.6575rem + 0.8vw, 0.875rem); /* 13.4→14px, 360→435vw */
   --text-body: clamp(0.95625rem, 0.83625rem + 0.5333vw, 0.98125rem); /* 15.3→15.7px, 360→435vw */
+  --text-intro: clamp(0.95625rem, 0.74625rem + 0.9333vw, 1rem); /* 15.3→16px, 360→435vw, as lead */
   --text-lead: clamp(0.95625rem, 0.74625rem + 0.9333vw, 1rem); /* 15.3→16px, 360→435vw */
   --text-subhead: clamp(1rem, 0.7rem + 1.3333vw, 1.0625rem); /* 16→17px, 360→435vw */
   --text-price: clamp(1.125rem, 0.4432rem + 3.0303vw, 1.1875rem); /* 18→19px, 360→393vw */
@@ -94,7 +96,12 @@
   --text-section-sm: clamp(2.2rem, 1.99375rem + 0.73vw, 2.6875rem); /* from sm: 36.57px, cap ~1595px */
   --text-section-lg: clamp(2.2rem, 2.05625rem + 0.73vw, 2.6875rem); /* from lg: sm + 1px, same cap */
   --text-display: clamp(2.8125rem, 1.03125rem + 8.90625vw, 4.59375rem); /* 45→73.5px, 320→640vw */
-  --text-display-sm: clamp(4.5625rem, 3.5rem + 2.734375vw, 6rem); /* from sm: 73.5px, cap ~1517px */
+  /* from sm: 73px, held on tablets so they never outgrow a 1366 laptop */
+  --text-display-sm: 4.5625rem;
+  /* desk only: grows from 73px at 1024 to 83.3px from ~1780, like peer sites */
+  --text-display-lg: clamp(4.5625rem, 3.685rem + 1.3708vw, 5.2083rem);
+  /* the desk hero title as drawn: never over 11.18% of a short screen */
+  --text-display-desk: min(var(--text-display-lg), 11.18svh);
   --leading-heading: 1.3; /* every title but the hero */
   --tracking-wide: 0.126rem; /* 2px, replacing the default wide: eyebrows, badges, footer titles */
   --tracking-subtle: 0.0625rem; /* 1px: short labels */
@@ -241,18 +248,35 @@
   }
 }
 
+/* The full-size desktop reading sizes: a step over the tablet ones, never a page zoom */
+:root {
+  @variant desk-full {
+    --text-eyebrow: 0.8125rem; /* 13px: section eyebrows */
+    --text-intro: 1.04375rem; /* 16.7px: hero, section and 404 descriptions */
+    --text-body: 1rem; /* 16px: paragraphs, menu, buttons */
+    --text-card: 1.25rem; /* 20px: card titles */
+    --text-section-lg: clamp(
+      2.6875rem,
+      2.5446rem + 0.2232vw,
+      2.8125rem
+    ); /* 43px at 1024 to 45px from 1920: section and contact titles */
+    --text-banner-lg: clamp(
+      2.8125rem,
+      2.6696rem + 0.2232vw,
+      2.9375rem
+    ); /* 45→47px: the years tile figure, a step over */
+  }
+}
+
 /* Base element styles (cascade layer so utilities can override) */
 @layer base {
   html {
-    /* 16px up to 1280, 17.28px (a 108% zoom) from 1792; at 100% text never shrinks with the height */
-    font-size: clamp(1rem, 0.8rem + 0.25vw, 1.08rem);
-    /* desktop at a 125–175% OS scale (Macs are 2x): also follows the height (1.8625svh), never more than 14% under the width size */
+    /* 16px on every screen: desktop sizes come from tokens, never from a zoom */
+    font-size: 1rem;
+    /* desktop at a 125–175% OS scale (Macs are 2x): follows the height (1.8625svh), floored 14% under the old width size */
     @variant desk {
       @media (min-resolution: 1.2dppx) and (max-resolution: 1.8dppx) {
-        font-size: min(
-          clamp(1rem, 0.8rem + 0.25vw, 1.08rem),
-          max(1.8625svh, clamp(0.86rem, 0.688rem + 0.215vw, 0.9288rem))
-        );
+        font-size: min(1rem, max(1.8625svh, clamp(0.86rem, 0.688rem + 0.215vw, 0.9288rem)));
       }
     }
     scroll-behavior: smooth;

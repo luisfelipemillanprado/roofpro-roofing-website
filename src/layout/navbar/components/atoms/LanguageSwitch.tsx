@@ -36,7 +36,7 @@ export const LanguageSwitch = () => {
       <Globe aria-hidden className="size-4.25 text-foreground transition-colors group-hover:text-primary" />
       <Text
         as="span"
-        size="note"
+        size="caption"
         tone="default"
         weight="bold"
         tracking="subtle"

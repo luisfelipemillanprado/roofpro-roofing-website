@@ -39,7 +39,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
           {/* divider stays even while the label is hidden */}
           <div className="h-9 w-px bg-white/15" />
           {/* label returns from lg, where the two-card fan leaves it room */}
-          {/* the pitch reads at the hero description's size, its title a step above */}
+          {/* the pitch reads at the lead size, its title a step above */}
           <div className="hidden gap-1 lg:grid">
             <Text
               as="p"

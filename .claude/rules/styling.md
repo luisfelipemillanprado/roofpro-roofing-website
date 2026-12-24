@@ -14,18 +14,32 @@ paths:
   `vw`/`svh`/`%` where it must flex. `px` only for 1px hairlines and APIs that demand
   pixels: IntersectionObserver `rootMargin`, `next/image` `sizes`, MapLibre padding, the
   OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
-- **The root font size is fluid on large screens:** 16px up to 1280, growing to 17.28px from
-  1792 (the look of a 108% zoom), so everything in `rem` scales with it and `px` does not.
-  At a 100% scale it follows the **width only**: text reads the same on every PC, short
-  screens included. On desktop at a 125–175% OS scale (`1.2–1.8dppx`; Macs are 2x and stay
-  out) it also follows the height, `1.8625svh`, but never drops more than 14% under the width
-  size (the client's pick on Windows 125%, 1536×757: 14.31px instead of 16.64px). The hero follows the height everywhere, so navbar, hero and marquee fit one
+- **The root font size is 16px on every screen, never a page zoom:** large screens get their
+  sizes from tokens, not from a growing root (a 108% root at 1920 read as a zoomed-in site next
+  to peer sites). The full-size desktop (`desk-full:`, desk at a 100% OS scale, Macs at 2x
+  included) reads a step over the tablets: `--text-body` 16px (paragraphs, menu, buttons),
+  `--text-intro` 16.7px (hero, section and 404 descriptions; `lead` stays for the rest), `--text-eyebrow` 13px,
+  `--text-card` 20px, `--text-section-lg` 43px at 1024 growing to 45px at 1920 (section and contact
+  titles, never under a tablet's), `--text-banner-lg` 45→47px (the years tile figure),
+  the `Container` 1320px (`max-w-330`) and section padding 118px (`py-29.5`) — the client's
+  picks; phones and tablets keep their own sizes. On desktop at a 125–175% OS scale
+  (`1.2–1.8dppx`; Macs are 2x and stay out) the root follows the height, `1.8625svh`, floored
+  14% under the old width size (the client's pick on Windows 125%, 1536×757: 14.31px), and the
+  `desk-full` picks stay out so that screen keeps its scaled look. The hero follows the height everywhere, so navbar, hero and marquee fit one
   desktop screen: its air above and below is `fr` space that gives way down to 1rem, and its
-  h1 and material cards cap at `desk:…-[min(Lrem, L×1.8625svh)]` (no-ops from 928px tall at
-  17.28px).
-  A fixed-px `sizes` whose box is in `rem` follows the same curve
-  (`clamp(128px, 102.4px + 2vw, 140.8px)` for an 8rem box) when 10% more would cross an
-  image candidate.
+  h1 caps at `desk:…-[min(Lrem, L×1.8625svh)]`. On `desk-full` from `xl` the copy sits a
+  fixed 8rem (`gap-x-32`) from the cards and takes the rest of the row, so the 1320 container
+  never pushes them apart (about 115px to the eye on every width). The copy column's gaps are even from each
+  baseline with the copy a touch further from the title (1920: 37·45·38·38, phones 36·40·36·36,
+  tablets 37·41·37·37), and the h1's two lines sit 0.06em apart; a scaled desktop keeps its own. The h1
+  holds 73px from `sm` on tablets (`--text-display-sm`) and only grows on desk
+  (`--text-display-lg`, 73px at 1024 up to 83.3px from ~1780), so no screen outgrows a larger one;
+  the tablet cards are 94% of their first size with the overlap shrunk alike. On desk each card
+  size is the smaller of two rules: 3.25× the width-driven title for the middle card (sides and
+  overlap in proportion), so it weighs the same next to the title on every screen, and on short
+  screens the height (`L×2.118svh` tall, `L×2.277svh` wide and overlap), so it keeps a squarer
+  shape near the copy instead of turning flat or drifting away (middle card 256×271 at 1920 and
+  235×231 on Windows 100% 1366×645); the hero does not grow.
 - **Shadows and dark-piece fills go by role, never the raw scale:** `shadow-raise` (small pieces,
   navbar, FABs), `shadow-card` (cards, media, panels and their controls), `shadow-float` (menus,
   overlapping badges, hovered cards); translucent white on a dark piece is `bg-glass-faint|soft|medium|strong`

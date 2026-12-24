@@ -52,10 +52,10 @@
   "action": {
     "upgrade": "Renueva Tu Techo",
     "home": "Volver Al Inicio",
-    "viewServices": "Nuestros Servicios",
-    "viewProjects": "Nuestros Proyectos",
+    "viewServices": "Ver Los Servicios",
+    "viewProjects": "Ver Los Proyectos",
     "viewShop": "Ver La Tienda",
-    "viewWork": "Nuestros Trabajos",
+    "viewWork": "Ver Los Trabajos",
     "viewStore": "Ver Tienda",
     "getQuote": "Cotizar Ahora"
   },

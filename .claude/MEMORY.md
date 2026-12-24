@@ -51,6 +51,12 @@ Project decisions, historical context, and pending work. Conventions live in
   compared 15% down to 10% on Windows 125% and picked 14%). The hero follows the height everywhere (fr air, svh-capped h1 and cards). Zooming
   the whole hero was tried and dropped (two text sizes on one page). 320px phones stay as they are (2026-12-21, the client's call):
   the hero's "24/7 … Miami, FL" badge truncates there and the service detail lines wrap.
+- No page zoom (2026-12-24, the client's call): the 108% root at 1920 read as a zoomed-in site
+  next to peer sites, so the root is 16px on every screen and the full-size desktop
+  (`desk-full:`) gets its own sizes: body 16, intro 16.7, eyebrow 13, card titles 20, section and
+  contact titles 43→45 (1024→1920), container 1320, section padding 118, buttons 54. The hero
+  keeps a fixed 8rem gap to its cards from xl, so its second CTAs were shortened ("See Our …",
+  "Ver Los …") to fit the 1280 column; phones and tablets keep their sizes.
 
 ## Important Decisions
 

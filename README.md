@@ -247,9 +247,10 @@ Theming is CSS-first in [`src/app/globals.css`](src/app/globals.css):
   `text-foreground-muted`, `border-line`, `bg-primary`…).
 - **One theme, light** — the roles are defined light on `:root`; `.theme-dark` pins the
   dark roles on a subtree that sits on a dark surface or a photo (navbar, hero, contact
-  panel, footer, viewer). `desk:` (lg width with a mouse) is defined with
-  `@custom-variant`; under it the root font size also follows the viewport height so short
-  desktop windows keep the 1920×945 look.
+  panel, footer, viewer). `desk:` (lg width with a mouse) and `desk-full:` (desk at a 100%
+  OS scale) are defined with `@custom-variant`. The root font size is 16px everywhere; at a
+  125–175% OS scale it also follows the viewport height so short desktop windows keep the
+  1920×945 look, and `desk-full:` carries the larger desktop reading sizes.
 - The layering scale is `--z-index-*` under `@theme`, used as `z-behind`, `z-dropdown`,
   `z-overlay` and `z-modal`.
 - The type scale is `@theme` too: fluid `--text-*` sizes, `--leading-heading` and
