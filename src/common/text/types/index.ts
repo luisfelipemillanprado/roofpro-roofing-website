@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-export type TextSize = "tile" | "subhead" | "lead" | "body" | "caption" | "note" | "eyebrow" | "label";
+export type TextSize = "tile" | "subhead" | "intro" | "lead" | "body" | "caption" | "eyebrow" | "label";
 export type TextTone = "default" | "muted" | "white" | "primary" | "accent";
 export type TextWeight = "medium" | "semibold" | "bold";
 export type TextTracking = "wide" | "subtle";

@@ -5,11 +5,12 @@ const sizes: Record<TextSize, string> = {
   tile: "text-lg leading-relaxed" /* 18px — the service detail years tile labels, shown from lg only */,
   subhead:
     "text-subhead leading-relaxed" /* FAQ questions, shop tab labels, shop sort label, product spec values and assurance titles */,
-  lead: "text-lead leading-relaxed" /* section/page descriptions, footer tagline, shop tabs, legal page prose */,
+  intro:
+    "text-intro leading-relaxed" /* hero, section and 404 descriptions: a step over the body on desktop */,
+  lead: "text-lead leading-relaxed" /* footer tagline, shop tabs, legal page prose, hero banner pitch */,
   body: "text-body leading-relaxed" /* card body, buttons, navbar, footer, hero rating, contact phone, shop tab prose, product price unit, stock, rating and about pills */,
   caption:
-    "text-caption leading-relaxed" /* marquee, stat and rating badge captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions */,
-  note: "text-note leading-relaxed" /* hero availability badge, navbar locale code */,
+    "text-caption leading-relaxed" /* marquee, stat and rating badge captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions, hero availability badge, navbar locale code */,
   eyebrow: "text-eyebrow leading-relaxed" /* section eyebrows */,
   label: "text-label leading-relaxed" /* hero material labels */,
 };

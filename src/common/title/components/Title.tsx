@@ -10,8 +10,9 @@ import type {
 
 const sizes: Record<TitleSize, string> = {
   display:
-    "text-display sm:text-display-sm desk:text-[length:min(var(--text-display-sm),11.18svh)] leading-none" /* hero h1; desk follows short screens */,
-  banner: "text-banner sm:text-section-sm lg:text-banner-lg leading-heading" /* CTA banner h2 */,
+    "text-display sm:text-display-sm desk:text-display-desk leading-none [&>.block]:mt-[0.06em] desk:[&>.block]:mt-0 desk-full:[&>.block]:mt-[0.06em]" /* hero h1: fixed from sm, grows on desk, follows short screens; lines a touch apart but on a scaled desktop */,
+  banner:
+    "text-banner sm:text-section-sm lg:text-banner-lg leading-heading desk-full:text-section-lg" /* CTA banner h2; the section size on desk-full */,
   section: "text-section sm:text-section-sm lg:text-section-lg leading-heading" /* section headings */,
   feature: "text-feature leading-heading" /* service detail included panel, legal page section headings */,
   card: "text-card leading-heading" /* service, product, project and icon card titles */,

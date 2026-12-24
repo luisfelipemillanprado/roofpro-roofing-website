@@ -60,7 +60,7 @@ export const SectionHeading = ({
       />
       {/* w-0 keeps the title as the sole width driver; min-w-full then fills it */}
       <div className="w-0 min-w-full">
-        <Text size="lead" tone="muted" text={description} />
+        <Text size="intro" tone="muted" text={description} />
       </div>
     </div>
   </div>

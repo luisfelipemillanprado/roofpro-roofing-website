@@ -25,7 +25,7 @@ export const ErrorView = ({ retry }: ErrorViewProps) => {
           text={t(heading.titleLead)}
           accent={t(heading.titleAccent)}
         />
-        <Text size="lead" tone="muted" text={t(heading.description)} />
+        <Text size="intro" tone="muted" text={t(heading.description)} />
         <div className="mt-1 grid justify-items-start gap-4 sm:grid-flow-col sm:items-center sm:justify-start">
           {/* a form action, since the action button only submits */}
           <form action={retry}>

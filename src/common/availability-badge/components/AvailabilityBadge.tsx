@@ -6,6 +6,6 @@ import type { AvailabilityBadgeProps } from "@/common/availability-badge/types";
 export const AvailabilityBadge = ({ label }: AvailabilityBadgeProps) => (
   <div className="inline-grid max-w-full grid-cols-[auto_minmax(0,1fr)] items-center gap-2 rounded-badge border border-line-chip bg-glass-faint px-4 py-2">
     <LiveDot color="malachite" />
-    <Text size="note" tone="white" weight="semibold" tracking="subtle" truncate text={label} />
+    <Text size="caption" tone="white" weight="semibold" tracking="subtle" truncate text={label} />
   </div>
 );

@@ -58,7 +58,7 @@ export const Navbar = async () => {
 
             {/* from sm; wrapper owns visibility so the link keeps its own display */}
             <div className="max-sm:hidden">
-              <Button href={navbar.ctaHref.href} variant="primary" pulse>
+              <Button href={navbar.ctaHref.href} variant="primary" size="compact" pulse>
                 {t(navbar.ctaHref.key)}
               </Button>
             </div>

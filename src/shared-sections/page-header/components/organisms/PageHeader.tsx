@@ -44,30 +44,36 @@ export const PageHeader = async ({
 
   return (
     <HeroWrapper id={id} image={src} imageAlt={t(altKey)}>
-      <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_auto]">
+      {/* full-size desktop from xl: a fixed gap to the cards, the copy takes the rest */}
+      <div className="grid items-center gap-10 md:grid-cols-[minmax(0,1fr)_auto] desk-full:xl:gap-x-32">
         {/* grid-cols-1 (minmax(0,1fr)) keeps nowrap text from widening the column */}
-        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120 desk:gap-[clamp(0.75rem,8svh_-_2.67rem,1.625rem)]">
+        <div className="grid grid-cols-1 gap-6.5 sm:max-w-120 desk:gap-[clamp(0.75rem,8svh_-_2.67rem,1.625rem)] desk-full:xl:max-w-none">
           <Reveal hero>
             <AvailabilityBadge label={t(badgeKey, { city: badgeCity })} />
           </Reveal>
 
+          {/* even gaps from each baseline, the copy a touch further from the title; scaled desktops keep their own */}
           <Reveal hero order={1}>
-            <Title
-              as="h1"
-              size="display"
-              tone="white"
-              accentTone="faint"
-              text={titleLead}
-              accent={titleAccent}
-            />
+            <div className="mt-1 sm:mt-0.25 desk:mt-0">
+              <Title
+                as="h1"
+                size="display"
+                tone="white"
+                accentTone="faint"
+                text={titleLead}
+                accent={titleAccent}
+              />
+            </div>
           </Reveal>
 
           <Reveal hero order={2}>
-            <Text size="lead" tone="muted" text={description} />
+            <div className="mt-0.75 sm:mt-0.25 desk:mt-0 desk-full:mt-1">
+              <Text size="intro" tone="muted" text={description} />
+            </div>
           </Reveal>
 
           <Reveal hero order={3}>
-            <div className="mt-1">
+            <div className="mt-0.75 sm:mt-1">
               <HeroActions
                 primaryHref={ctaHref[primaryCta].href}
                 primaryLabel={t(ctaHref[primaryCta].key)}
@@ -78,7 +84,7 @@ export const PageHeader = async ({
           </Reveal>
 
           <Reveal hero order={4}>
-            <div className="mt-2.5">
+            <div className="mt-2.5 sm:mt-2.75 desk:mt-2.5 desk-full:mt-3">
               <CustomerRating avatars={avatars} label={t(customersKey, { count: customersCount })} />
             </div>
           </Reveal>

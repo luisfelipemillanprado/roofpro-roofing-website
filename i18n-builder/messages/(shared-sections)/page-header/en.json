@@ -52,10 +52,10 @@
   "action": {
     "upgrade": "Upgrade Your Roof",
     "home": "Back To Home",
-    "viewServices": "View Our Services",
-    "viewProjects": "View Our Projects",
+    "viewServices": "See Our Services",
+    "viewProjects": "See Our Projects",
     "viewShop": "Browse The Shop",
-    "viewWork": "View Our Work",
+    "viewWork": "See Our Work",
     "viewStore": "View Shop",
     "getQuote": "Get A Quote"
   },
