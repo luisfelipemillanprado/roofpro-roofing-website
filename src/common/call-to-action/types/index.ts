@@ -16,6 +16,7 @@ export interface ButtonProps {
 export interface ActionButtonProps {
   label: string;
   disabled?: boolean;
+  pulse?: boolean;
 }
 
 /* Circular icon link (renders <a>); a card's trailing arrow affordance */

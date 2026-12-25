@@ -17,12 +17,20 @@ const masks: Record<BackdropPattern, string> = {
   roof: "mask-bottom-left mask-no-repeat mask-size-[40rem_49.3125rem] sm:mask-size-[65rem_54.375rem] lg:mask-size-[50.625rem_42.375rem]",
 };
 
-/* artwork on every other section (page css); the text color at a faint opacity, the footer roof in its white */
+/* per artwork: the text color at a faint alpha, set so every pattern reads with the same presence (mean mask ink × alpha) */
+const tints: Record<BackdropPattern, string> = {
+  interlocking: "bg-foreground/7" /* 30% ink, the reference */,
+  shingles: "bg-foreground/[6.1%]" /* 34.3% ink */,
+  pantiles: "bg-foreground/[6.2%]" /* 33.9% ink */,
+  roof: "bg-foreground/6" /* the footer's lone roof, in its white */,
+};
+
+/* artwork on every other section (page css); a tinted fill through the mask, no layer opacity */
 export const Backdrop = ({ pattern }: BackdropProps) => (
   <div
     aria-hidden="true"
     data-backdrop-layer={pattern}
-    className={`pointer-events-none absolute inset-0 z-behind bg-foreground mask-(--backdrop) ${pattern === "roof" ? "opacity-6" : "opacity-7"} ${masks[pattern]}`}
+    className={`pointer-events-none absolute inset-0 z-behind mask-(--backdrop) ${tints[pattern]} ${masks[pattern]}`}
     style={{ "--backdrop": `url(${backdropsData[pattern]})` } as CSSProperties}
   />
 );
