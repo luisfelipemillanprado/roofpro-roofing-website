@@ -77,6 +77,7 @@ export const EmailForm = ({
       <ActionButton
         label={status === "submitting" ? sendingLabel : submitLabel}
         disabled={status === "submitting"}
+        pulse
       />
       <p role="status" aria-live="polite" className="text-sm text-white/90 sm:col-span-2">
         {message}

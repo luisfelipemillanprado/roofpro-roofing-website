@@ -18,8 +18,8 @@ paths:
   sizes from tokens, not from a growing root (a 108% root at 1920 read as a zoomed-in site next
   to peer sites). The full-size desktop (`desk-full:`, desk at a 100% OS scale, Macs at 2x
   included) reads a step over the tablets: `--text-body` 16px (paragraphs, menu, buttons),
-  `--text-intro` 16.7px (hero, section and 404 descriptions; `lead` stays for the rest), `--text-eyebrow` 13px,
-  `--text-card` 20px, `--text-section-lg` 43px at 1024 growing to 45px at 1920 (section and contact
+  `--text-intro` 16.7px (hero, section and 404 descriptions; `lead` stays for the rest), `--text-eyebrow` 13px (fixed per device: 12.4 phones, 12.7 tablets, 12 floor on scaled desktops), caption 14px (13.6 on phones), block titles 20px (19.5 on phones),
+  `--text-card` 20px (18.5 on phones, 19.2 on tablets), `--text-section-lg` 43px at 1024 growing to 45px at 1920 (section and contact
   titles, never under a tablet's), `--text-banner-lg` 45→47px (the years tile figure),
   the `Container` 1320px (`max-w-330`) and section padding 118px (`py-29.5`) — the client's
   picks; phones and tablets keep their own sizes. On desktop at a 125–175% OS scale
@@ -44,6 +44,9 @@ paths:
   navbar, FABs), `shadow-card` (cards, media, panels and their controls), `shadow-float` (menus,
   overlapping badges, hovered cards); translucent white on a dark piece is `bg-glass-faint|soft|medium|strong`
   (5/10/15/20%), never `bg-white/5`. Retune a level in its `@theme` token, not per component.
+- **Section backdrops are tinted by color alpha, never layer opacity:** each pattern's alpha in
+  `Backdrop` is set so its mask ink × alpha matches the interlocking reference (7%), so every
+  pattern reads with the same presence; retune it there when an artwork changes.
 - **Palette colors are primitives:** every color is `--color-<name>` under `@theme`; theme
   blocks and semantic roles **reference** it with `var(--color-x)` — never hardcode an
   `oklch(…)`/hex literal inline.
