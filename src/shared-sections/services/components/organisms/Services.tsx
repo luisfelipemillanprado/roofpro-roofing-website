@@ -37,7 +37,7 @@ export const Services = async ({ variant, tone = "muted", limit }: ServicesProps
             description={t(heading.description)}
             badge={<RatingBadge mark={badge.mark} score={badge.score} caption={t(badge.key)} />}
           >
-            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+            <Button href={ctaHref[variant].href} pulse>
               {t(ctaHref[variant].key)}
             </Button>
           </SectionHeader>

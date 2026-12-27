@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /* Link button (renders <a>) */
-export type ButtonVariant = "primary" | "secondary" | "ghost";
+export type ButtonVariant = "primary" | "ghost";
 export type ButtonSize = "regular" | "compact";
 
 export interface ButtonProps {

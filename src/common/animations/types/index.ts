@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 /* color keys resolved to color utilities inside PulseRing */
-export type PulseColor = "primary" | "secondary" | "malachite";
+export type PulseColor = "primary" | "malachite";
 
 export interface PulseRingProps {
   /* ring color key (resolved to a utility in PulseRing) */

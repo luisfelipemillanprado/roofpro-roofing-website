@@ -99,7 +99,7 @@ export const ProductOverview = async ({ product, tone = "base" }: ProductOvervie
           stats={<ProductSpecStrip rows={specRows} />}
           action={
             /* calling is covered by the floating contact, so the quote stands alone */
-            <Button href={ctaHref.href} variant="secondary" pulse>
+            <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}
             </Button>
           }

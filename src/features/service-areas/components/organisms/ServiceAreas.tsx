@@ -34,7 +34,7 @@ export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
             accent={t(heading.titleAccent)}
             description={t(heading.description)}
           >
-            <Button href={ctaHref.href} variant="secondary" pulse>
+            <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}
             </Button>
           </SectionHeader>

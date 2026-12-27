@@ -50,7 +50,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
             />
             <Text as="p" size="lead" tone="muted" text={t(`${showcase.bannerKey[variant]}.description`)} />
           </div>
-          <Button href={cta.href} variant="secondary" pulse>
+          <Button href={cta.href} pulse>
             {cta.label}
           </Button>
         </div>

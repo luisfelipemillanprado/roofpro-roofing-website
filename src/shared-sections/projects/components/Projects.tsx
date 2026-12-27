@@ -38,7 +38,7 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0, ser
             description={t(heading.description)}
             badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
-            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+            <Button href={ctaHref[variant].href} pulse>
               {t(ctaHref[variant].key)}
             </Button>
           </SectionHeader>

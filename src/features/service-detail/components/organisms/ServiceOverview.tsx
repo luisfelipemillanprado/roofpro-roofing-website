@@ -60,7 +60,7 @@ export const ServiceOverview = async ({ serviceKey, tone = "base" }: ServiceOver
               />
             }
           >
-            <Button href={ctaHref.href} variant="secondary" pulse>
+            <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}
             </Button>
           </SectionHeader>
