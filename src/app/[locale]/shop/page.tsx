@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { routeMetadata } from "@/seo/metadata";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ShopCatalog } from "@/features/shop/catalog/components/organisms/ShopCatalog";
 import { Brands } from "@/shared-sections/brands/components/organisms/Brands";
@@ -29,9 +28,9 @@ export default async function ShopPage() {
     <>
       <PageHeader
         image="shop"
-        titleLead={t(pageHeaderData.titleLeadKey)}
-        titleAccent={t(pageHeaderData.titleAccentKey)}
-        description={t(pageHeaderData.descriptionKey)}
+        titleLead={t("titleLead")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
         secondaryCta="services"
       />
       <Marquee />

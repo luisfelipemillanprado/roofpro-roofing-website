@@ -7,7 +7,7 @@ import { faqData } from "@/data/shared-sections/faq";
 import type { FaqProps } from "@/shared-sections/faq/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref } = faqData;
+const { ctaHref } = faqData;
 
 export const Faq = async ({ variant, tone = "muted" }: FaqProps) => {
   const t = await getTranslations("faq");
@@ -23,10 +23,10 @@ export const Faq = async ({ variant, tone = "muted" }: FaqProps) => {
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            accent={t("titleAccent")}
+            description={t("description")}
           >
             <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}

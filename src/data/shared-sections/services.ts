@@ -3,13 +3,6 @@ import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Services section: ordered items (image), text by key */
 export const servicesData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleRise: "titleRise",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* badge: the Facebook score, where clients recommend a business; label by key */
   badge: { mark: socialMarksData.facebook, score: company.facebookScore, key: "badge" },
   /* CTA per variant: i18n key (text) + href (destination) */

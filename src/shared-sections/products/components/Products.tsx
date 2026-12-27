@@ -10,7 +10,7 @@ import { formatPrice } from "@/utils/helpers/price";
 import type { ProductsProps } from "@/shared-sections/products/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, badge, ctaHref, featured } = productsData;
+const { badge, ctaHref, featured } = productsData;
 const { items } = shopProductsData;
 
 export const Products = async ({ tone = "muted", limit, category }: ProductsProps) => {
@@ -42,10 +42,10 @@ export const Products = async ({ tone = "muted", limit, category }: ProductsProp
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            accent={t("titleAccent")}
+            description={t("description")}
             badge={<RatingBadge mark={badge.mark} score={badge.score} caption={t(badge.key)} />}
           >
             <Button href={ctaHref.href} pulse>

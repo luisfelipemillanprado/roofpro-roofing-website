@@ -1,11 +1,5 @@
 /* Service Areas section: branch office photos + the interactive Miami map */
 export const serviceAreasData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.contact", href: "#contact" },
   /* image viewer controls: labels by key */

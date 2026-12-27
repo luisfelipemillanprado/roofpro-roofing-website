@@ -1,13 +1,7 @@
 import { socialMarksData } from "@/data/shared-sections/social-marks";
 
-/* Products section: heading + CTA; cards from the shop catalog */
+/* Products section: CTA, rating badge and the featured cards from the shop catalog; text by key */
 export const productsData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* section CTA: i18n key (text) + href (destination) */
   ctaHref: { key: "action.viewAll", href: "/shop" },
   /* badge: Trustpilot, where shoppers rate a store; the top rating among the featured picks below, label by key */

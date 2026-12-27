@@ -15,13 +15,6 @@ export const aboutData = {
   call: { key: "callAnytime", number: company.phone, href: company.phoneHref },
   /* company name: ICU arg for videoAlt + description */
   name: company.name,
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleRise: "titleRise",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* points per variant: long and short alternate, so every row opens with its widest pill */
   points: {
     learnMore: [{ key: "residentialCommercial" }, { key: "team" }, { key: "roofTypes" }, { key: "support" }],

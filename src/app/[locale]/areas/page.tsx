@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { metadataFacts, routeMetadata } from "@/seo/metadata";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ServiceAreas } from "@/features/service-areas/components/organisms/ServiceAreas";
 import { Products } from "@/shared-sections/products/components/Products";
@@ -28,9 +27,9 @@ export default async function AreasPage() {
   return (
     <>
       <PageHeader
-        titleLead={t(pageHeaderData.titleLeadKey)}
-        titleAccent={t(pageHeaderData.titleAccentKey)}
-        description={t(pageHeaderData.descriptionKey)}
+        titleLead={t("titleLead")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
         secondaryCta="services"
       />
       <Marquee />

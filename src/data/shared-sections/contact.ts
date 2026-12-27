@@ -1,11 +1,5 @@
 /* Contact section: banner image + email form; text by key */
 export const contactData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* submit button + status labels, no navigating href */
   cta: {
     key: "action.submit",

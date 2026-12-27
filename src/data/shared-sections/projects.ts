@@ -3,13 +3,6 @@ import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Projects section: ordered items (image), text by key */
 export const projectsData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleRise: "titleRise",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* badge: the Instagram account, since a photo network has no score; label by key */
   badge: { mark: socialMarksData.instagram, handle: company.instagramHandle, key: "badge" },
   /* CTA per variant: i18n key (text) + href (destination) */
