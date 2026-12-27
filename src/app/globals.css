@@ -139,19 +139,17 @@
     }
   }
 
-  /* Pulse ring — expanding box-shadow halo (utility: animate-soft-pulse) */
+  /* Pulse ring — a fill scaled 0.5rem past each edge (utility: animate-soft-pulse); a box-shadow spread steps by whole pixels in Firefox */
   --animate-soft-pulse: soft-pulse 3s ease-in-out infinite;
   @keyframes soft-pulse {
     0% {
-      box-shadow: 0 0 0 0 currentColor;
+      scale: 1;
       opacity: 0.6;
     }
-    70% {
-      box-shadow: 0 0 0 0.5rem currentColor;
-      opacity: 0;
-    }
+    /* 1 + 1rem ÷ the container's width and height (tan∘atan2 divides two lengths into a number) */
+    70%,
     100% {
-      box-shadow: 0 0 0 0.5rem currentColor;
+      scale: calc(1 + tan(atan2(1rem, 100cqw))) calc(1 + tan(atan2(1rem, 100cqh)));
       opacity: 0;
     }
   }

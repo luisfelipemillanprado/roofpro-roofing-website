@@ -3,24 +3,24 @@ import type { PulseColor, PulseRingProps } from "@/common/animations/types";
 /* staggered ring delays */
 const LAYERS = [0, 0.7, 1.4];
 
-/* text color per key — box-shadow halo via currentColor */
+/* fill color per key */
 const glow: Record<PulseColor, string> = {
-  primary: "text-primary",
-  malachite: "text-malachite",
+  primary: "bg-primary",
+  malachite: "bg-malachite",
 };
 
 /* expanding, fading rings — host must be relative isolate (scopes the z-behind) */
 export const PulseRing = ({ color, rounded }: PulseRingProps) => (
-  <>
+  /* the size container the layers read the control's width and height from */
+  <span aria-hidden className="@container-size absolute inset-0 z-behind">
     {LAYERS.map((delay) => (
       <span
         key={delay}
-        aria-hidden
         style={{ animationDelay: `${delay}s` }}
-        className={`absolute inset-0 z-behind animate-soft-pulse ${
+        className={`absolute inset-0 animate-soft-pulse opacity-0 ${
           rounded ? "rounded-full" : "rounded-control"
         } ${glow[color]}`}
       />
     ))}
-  </>
+  </span>
 );

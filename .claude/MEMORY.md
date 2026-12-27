@@ -96,6 +96,12 @@ Project decisions, historical context, and pending work. Conventions live in
   star on a green rounded square, filled like the other logos. Each badge links to its
   network's profile in a new tab (`href` on `socialMarksData`); the Google and Trustpilot
   addresses in `company` are samples until the client's listings exist.
+- **The pulse rings grow by `scale`, not `box-shadow`** (2026-12-27, the client's call): Firefox
+  rounds a box-shadow spread to whole pixels (3, 3.25 and 3.5px draw the same) and repaints it
+  on the main thread, so its rings stepped and froze while Lenis scrolled. Each ring is now a
+  fill behind the control, scaled 0.5rem past each edge (`1 + 1rem ÷ 100cqw`, read from an
+  `@container-size` wrapper), which runs on the compositor; Chrome shows no difference. Firefox
+  still steps it a little. `will-change` was not adopted.
 - **A mask texture keeps its tones**: a low alpha quality cut `shingles.webp` to 11 tones,
   which showed as vertical stripes. `shingles.webp` now dithers 17 tones with a fine grain;
   `pantiles.webp` was smoothed and kept at 256 tones with near lossless alpha (44 KB), which
