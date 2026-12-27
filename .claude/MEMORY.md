@@ -117,13 +117,17 @@ Project decisions, historical context, and pending work. Conventions live in
 - An opaque `background-color` hides a translucent border: `background-clip` defaults to
   `border-box`, so the element's own fill composites under its border instead of the
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
-- **The page scrolls through `useSmoothScroll`, not the browser.** A fast native fling on phones
-  and tablets outran the paint and showed blank bands. Lenis fixed it by moving the page from
-  the main thread; an own hook replaced it on 2026-12-17 (22.5 → 2.5 KB minified), but it
-  failed on some devices, so Lenis came back on 2026-12-23 at the client's request, with the
-  two fixes the own hook had brought: a fling ceiling (`FLING_MAX_SCREENS`, capping Lenis's
-  velocity on release) and pinch zoom left to the browser (`virtualScroll`). A press or a key
-  resets the glide in flight. Do not go back to native touch scrolling.
+- **Lenis at its factory settings, and none in Firefox** (2026-12-27, the client's call):
+  `useSmoothScroll` passes only `autoRaf` and `autoToggle` (the dialog and menu lock), so touch
+  scrolls natively (`syncTouch` off) and Lenis's own `respectReducedMotion` covers reduced
+  motion. Firefox (`Firefox/` in the user agent; Firefox on iOS is WebKit) gets no Lenis:
+  Lenis registers its wheel and touch listeners as non-passive even with `syncTouch` off, so
+  Firefox waited on the main thread before every gesture and its scroll stopped, jerked or
+  slowed on phone and desktop. On a test preview (?scroll=lenis | sin-nested | nativo) the
+  client found native clearly best there. Replaced: `syncTouch` with a fling ceiling
+  (`FLING_MAX_SCREENS`), the pinch guard and the press/key reset, from 2026-12-23, which came
+  from blank bands seen on fast native flings; if those bands come back on Chrome phones,
+  `syncTouch` is the lever.
 - `PageHeader` is the shared hero band used across routes.
 - Detail routes use fixed slugs from `src/data/` with `generateStaticParams` and
   `dynamicParams = false`.
