@@ -1,5 +1,5 @@
 import { Logo } from "@/common/logo/components/Logo";
-import { Socials } from "@/common/social/components/Socials";
+import { Socials } from "@/common/socials/components/Socials";
 import { Text } from "@/common/text/components/Text";
 import { FooterCertifications } from "@/layout/footer/components/molecules/FooterCertifications";
 import type { FooterBrandProps } from "@/layout/footer/types";

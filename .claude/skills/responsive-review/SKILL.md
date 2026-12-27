@@ -17,21 +17,24 @@ dependency.
 - **Locale by address only:** `/` always opens in English (`localeDetection` is off), so load
   `/es` for Spanish; neither the browser's language nor the cookie changes it.
 - Open your own tab and close it when finished; never reuse the user's tabs.
+- **Default settings only:** review at the default OS scale and 100% browser zoom; a case that
+  only shows under manual zoom is out of scope, never raise it.
 
 ## Review matrix
 
 Cover every combination relevant to the change, in **both locales** (Spanish runs longer):
 
-| Device           | Viewport          | Why                                                      |
-| ---------------- | ----------------- | -------------------------------------------------------- |
-| Small phone      | 320×640, 360×800  | narrowest columns: truncation and wrapping               |
-| Phone            | 390×844           | the common phone width                                   |
-| Tablet portrait  | 768×1024          | `md`: two-column layouts start                           |
-| Tablet landscape | 1024×768, touch   | `lg` without `desk:` (no fine pointer): 16px root        |
-| Small desktop    | 1024 to 1279 wide | `lg` to `xl`: where side-by-side bands get cramped       |
-| Desktop          | 1280×800          | `xl`                                                     |
-| Windows at 125%  | 1536×730          | `desk:` follows the height: the root shrinks toward 13px |
-| Large desktop    | 1920×945          | the design's reference size                              |
+| Device           | Viewport          | Why                                                       |
+| ---------------- | ----------------- | --------------------------------------------------------- |
+| Small phone      | 320×640, 360×800  | narrowest columns: truncation and wrapping                |
+| Phone            | 390×844           | the common phone width                                    |
+| Tablet portrait  | 768×1024          | `md`: two-column layouts start                            |
+| Tablet landscape | 1024×768, touch   | `lg` without `desk:` (no fine pointer): 16px root         |
+| Small desktop    | 1024 to 1279 wide | `lg` to `xl`: where side-by-side bands get cramped        |
+| Desktop          | 1280×800          | `xl`                                                      |
+| Windows at 125%  | 1536×757 @1.25    | `desk-scaled:`: the root follows the window, about 14.3px |
+| Large desktop    | 1920×945          | the design's reference size                               |
+| User's laptop    | 1920×993          | `desk-full:` at 100%: root 16px, the full desktop sizes   |
 
 Tablets must be emulated **with touch** (`mobile,touch` in the viewport string): `desk:`
 needs a mouse, so a desktop-width check alone misses their larger text.

@@ -20,6 +20,9 @@ is green.
 4. **`pnpm exec tsc --noEmit`** — the TypeScript check (there is no standalone typecheck
    script). Never run `pnpm build` while `pnpm dev` is running (see the race below); the
    pull request's Vercel preview build covers the full production build.
+   Then **`pnpm format:check`** (Prettier, the same check lint-staged runs at commit) and,
+   when copy changed, the locale parity check
+   (`node .claude/skills/updating-copy/scripts/check-parity.mjs`).
 5. **Visual e2e** — only when UI/styling/copy changed, and only when the user asks for it
    (the baselines date from 2026-12-04 and predate later UI work, so expect diffs):
 

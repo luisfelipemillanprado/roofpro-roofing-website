@@ -5,7 +5,7 @@ import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { About } from "@/shared-sections/about/components/organisms/About";
-import { Services } from "@/shared-sections/services/components/organisms/Services";
+import { Services } from "@/shared-sections/services/components/Services";
 import { Pitch } from "@/shared-sections/pitch/components/organisms/Pitch";
 import { Projects } from "@/shared-sections/projects/components/Projects";
 import { Testimonials } from "@/shared-sections/testimonials/components/organisms/Testimonials";

@@ -1,7 +1,7 @@
 import type { NavLinkData } from "@/layout/navbar/types";
 import type { FloatingActionData } from "@/layout/floating-contact/types";
 import type { CertificationData } from "@/layout/footer/types";
-import type { SocialData } from "@/common/social/types";
+import type { SocialData } from "@/common/socials/types";
 import { company } from "@/data/site";
 
 /* Site-wide layout shell data (logo, socials, navbar, footer, floating-contact); labels by key */
