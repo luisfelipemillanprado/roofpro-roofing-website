@@ -15,10 +15,8 @@
 
   /* Brand — the amber family and its soft tint */
   /* each gold has two steps: the base one for phones and tablets, whose screens oversaturate, and -desk */
-  --color-amber: oklch(0.753 0.1036 82.3); /* #cfa95e → --primary (accent) */
+  --color-amber: oklch(0.753 0.114 82.3); /* #d3a854 → --primary (accent) */
   --color-amber-desk: oklch(0.7552 0.1353 80.01); /* #dca53a */
-  --color-amber-gold: oklch(0.729 0.1103 84); /* #c8a14f → --secondary */
-  --color-amber-gold-desk: oklch(0.737 0.126 82); /* #d1a140 */
   --color-amber-umber: oklch(0.658 0.1145 82.6); /* #b48a33 → --heading-accent (light), 3.2:1 by choice */
   --color-amber-umber-desk: oklch(0.66 0.1313 80.5); /* #bb8816, 3.2:1 */
   --color-peach: oklch(0.8789 0.0479 51.54); /* → --primary-light (soft accent) */
@@ -42,13 +40,12 @@
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
   /* Neutrals — light theme, the site's only theme */
   --color-stone: oklch(0.46 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
-  --color-mist: oklch(0.9816 0.0017 247.84); /* #f8f9fa → --surface-muted (light), the alternating sections */
+  --color-mist: oklch(0.966 0.0017 247.84); /* #f3f4f5 → --surface-muted (light), the alternating sections */
 
   /* Static semantic roles — theme-switching ones in @theme inline */
   --color-primary: var(--color-amber); /* accent: buttons, links, eyebrow, icons */
   --color-primary-light: var(--color-peach); /* CTA input focus (EmailForm) */
   --color-primary-foreground: var(--color-white); /* text on primary/accent fills */
-  --color-secondary: var(--color-amber-gold); /* secondary button fill (section CTAs) */
   --color-contrast: var(--color-onyx); /* dark fills: CTA, viewer, gradient scrims */
   --color-pill-chip: var(--color-pewter); /* the label pill's check square, same in both themes */
   /* Edges on imagery or a dark fill — theme-independent; --line is the surface separator */
@@ -254,7 +251,6 @@
   /* the desk golds: a saturating phone screen brings the base ones close to these (their P3 counterpart, tuned by eye) */
   @variant desk {
     --color-amber: var(--color-amber-desk);
-    --color-amber-gold: var(--color-amber-gold-desk);
     --color-amber-umber: var(--color-amber-umber-desk);
   }
   /* a scaled desktop keeps the tablet sizes on its smaller root; only the eyebrow steps up, 12px on Windows 125% */

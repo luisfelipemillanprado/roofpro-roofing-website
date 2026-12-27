@@ -6,7 +6,6 @@ const LAYERS = [0, 0.7, 1.4];
 /* text color per key — box-shadow halo via currentColor */
 const glow: Record<PulseColor, string> = {
   primary: "text-primary",
-  secondary: "text-secondary",
   malachite: "text-malachite",
 };
 

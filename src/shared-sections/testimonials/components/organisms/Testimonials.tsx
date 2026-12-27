@@ -35,7 +35,7 @@ export const Testimonials = async ({ variant, tone = "muted", group }: Testimoni
               <RatingBadge mark={badge.mark} score={badge.score} caption={`${badge.count} ${t(badge.key)}`} />
             }
           >
-            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+            <Button href={ctaHref[variant].href} pulse>
               {t(ctaHref[variant].key)}
             </Button>
           </SectionHeader>

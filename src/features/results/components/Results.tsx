@@ -34,7 +34,7 @@ export const Results = async ({ category, tone = "base", limit }: ResultsProps) 
             description={t(heading.description)}
             badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
-            <Button href={ctaHref.href} variant="secondary" pulse>
+            <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}
             </Button>
           </SectionHeader>

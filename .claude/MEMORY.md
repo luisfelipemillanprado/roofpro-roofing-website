@@ -79,9 +79,10 @@ Project decisions, historical context, and pending work. Conventions live in
   `#5c6063` for both the pill's check and the card chips).
 - **The site always opens in English** (2026-12-19, the client's call): `localeDetection` is off
   in `src/i18n/routing.ts`, so Spanish is only for whoever presses the switch or opens `/es`.
-- **Three golds, two steps each** (2026-12-19): `--color-amber` (primary), `--color-amber-gold`
-  (secondary) and `--color-amber-umber` (titles and eyebrows) share one hue family, each a step
-  darker than the last. Phones and tablets get their own values, because a vivid AMOLED screen
+- **Two golds, two steps each** (2026-12-19; the section CTAs' own `--color-amber-gold` left on
+  2026-12-27, every gold button is `--color-amber` now, its phone step 10% more chroma): `--color-amber`
+  (primary) and `--color-amber-umber` (titles and eyebrows) share one hue family, the second a step
+  darker. Phones and tablets get their own values, because a vivid AMOLED screen
   stretches sRGB towards P3: about 15% more chroma, two degrees towards orange. The base value is
   the desktop one converted to P3 coordinates, so it lands back on it, then tuned 5% by eye on a
   real phone (primary down, the other two up). The desktop buttons later took a little more chroma

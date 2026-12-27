@@ -22,12 +22,15 @@ export const FloatingActions = ({ actions }: FloatingActionsProps) => (
           aria-label={label}
           target={external ? "_blank" : undefined}
           rel={external ? "noopener noreferrer" : undefined}
-          className={`relative isolate grid size-14 place-items-center rounded-control shadow-raise ${
+          className={`relative isolate grid size-14 place-items-center rounded-control shadow-raise sm:size-14.5 desk:size-15 ${
             key === "whatsapp" ? "bg-malachite" : "bg-primary"
           }`}
         >
           <PulseRing color={key === "whatsapp" ? "malachite" : "primary"} />
-          <Icon className="size-7 animate-tada text-primary-foreground" aria-hidden />
+          <Icon
+            className="size-7 animate-tada text-primary-foreground sm:size-7.25 desk:size-7.5"
+            aria-hidden
+          />
         </a>
       );
     })}

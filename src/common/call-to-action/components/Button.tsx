@@ -6,8 +6,7 @@ import { PulseRing } from "@/common/animations/components/PulseRing";
 import type { ButtonProps, ButtonSize, ButtonVariant } from "@/common/call-to-action/types";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-primary" /* main CTA — navbar quote, hero, highlighted plan */,
-  secondary: "bg-secondary" /* section CTAs — most common */,
+  primary: "bg-primary" /* every gold CTA: navbar quote, hero, sections */,
   ghost:
     "border border-line-control bg-glass-faint hover:bg-glass-medium desk-full:border-0 desk-full:ring-1 desk-full:ring-line-control desk-full:ring-inset" /* over hero imagery; an inset ring on desk-full keeps the others' height */,
 };

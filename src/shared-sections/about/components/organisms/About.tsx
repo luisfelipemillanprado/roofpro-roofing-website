@@ -76,7 +76,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
             </Reveal>
           }
           action={
-            <Button href={ctaHref[variant].href} variant="secondary" pulse>
+            <Button href={ctaHref[variant].href} pulse>
               {t(ctaHref[variant].key)}
             </Button>
           }
