@@ -128,7 +128,7 @@ src/
   utils/
     hooks/<slice>/useX.ts        # every custom hook, filed by the slice its imports belong to
     hooks/carousel/              # self-contained carousel engine: hooks + types
-    helpers/<file>.ts            # pure functions (price formatting)
+    helpers/<file>.ts            # pure functions (price formatting, nav aria-current)
   data/
     site.ts                      # company facts (company)
     blurs.ts                     # blur placeholders, read by Media (the only next/image user)
@@ -346,8 +346,11 @@ If you invoke `tsc` directly, run `pnpm i18n:build` first so the generated `mess
 - **Copy / translations:** edit the split JSON in `i18n-builder/messages/`. Adding a locale:
   see [Content model & i18n](#content-model--i18n).
 - **Company details:** edit `company` in [`src/data/site.ts`](src/data/site.ts) (name,
-  phone, WhatsApp, email, address, hours, offices, figures, social profiles, builder credit).
-  The name reaches every page title and description through `{name}`.
+  phone, WhatsApp, email, address, hours, offices, figures, social profiles, builder credit,
+  lead email time zone). The name reaches every page title and description through
+  `{name}`; it is written out in two testimonial quotes and the shop copy (the "Roofpro 1
+  Year" warranty and product texts read with `t.raw`, which does not interpolate), so a
+  rename edits those by hand.
 - **Section content (icons / images / keys):** edit `src/data/shared-sections/*` and
   `src/data/features/*`.
 - **Navigation & shell:** edit [`src/data/global/layout.ts`](src/data/global/layout.ts)
@@ -398,6 +401,6 @@ Development is assisted by Claude Code. [`CLAUDE.md`](CLAUDE.md) is the entry po
 conventions live in [`.claude/rules/`](.claude/rules/) (architecture, code style,
 components, styling, images, data & i18n, copy, accessibility) and repeatable workflows in
 [`.claude/skills/`](.claude/skills/) (verifying-changes, updating-copy, responsive-review,
-accessibility-review, reviewing-comments). Browser-facing checks use MCP servers as development-time tooling —
+accessibility-review, reviewing-comments, shipping-changes). Browser-facing checks use MCP servers as development-time tooling —
 Chrome DevTools for navigation, responsive checks, debugging, inspection and performance,
 and Next DevTools for the dev server's own diagnostics. These are not project dependencies.

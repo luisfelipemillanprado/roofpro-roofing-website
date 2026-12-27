@@ -23,7 +23,7 @@ export const useSmoothScroll = () => {
       autoRaf: true,
       /* pauses while a dialog or the mobile menu locks the page through the html overflow */
       autoToggle: true,
-      /* the sort panel, the viewer and other inner scrollers keep their native wheel and swipe */
+      /* the side-scrolling strips (tabs, shop categories) keep their native swipe; dialogs and the menu stop lenis */
       allowNestedScroll: true,
       /* a link to another page drops the glide still in flight */
       stopInertiaOnNavigate: true,

@@ -63,4 +63,6 @@ export const company = {
   builderHref: "https://remiux.com",
   /* floating contact: whatsapp deep link */
   whatsappHref: "https://wa.me/13052069717",
+  /* contact lead email: the business's own zone, whatever zone the server runs in */
+  timeZone: "America/New_York",
 } as const;

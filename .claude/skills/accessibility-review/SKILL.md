@@ -78,3 +78,5 @@ The client reviewed these and chose to keep them (2026-12-17):
 - The navbar account button stays.
 - The hero's "1500+ Satisfied Customers" line truncating on the narrowest phones.
 - The WhatsApp button overlapping the hero shop banner at 1024×768.
+- The hero's "24/7 … Miami, FL" badge truncating at 320, 360 and 375 wide.
+- The gold contact eyebrow below AA on phones and tablets (2026-12-27).

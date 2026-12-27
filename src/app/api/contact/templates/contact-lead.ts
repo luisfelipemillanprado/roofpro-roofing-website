@@ -1,4 +1,5 @@
 import { getTranslations } from "next-intl/server";
+import { company } from "@/data/site";
 import type { Locale } from "@/i18n/routing";
 
 /* input for the internal lead-notification email */
@@ -9,10 +10,10 @@ export interface ContactLead {
   submittedAt: Date;
 }
 
-/* the business reads its leads in Miami time, whatever zone the server runs in */
+/* the business reads its leads in its own time */
 const formatSubmittedAt = ({ locale, submittedAt }: ContactLead) =>
   new Intl.DateTimeFormat(`${locale}-US`, {
-    timeZone: "America/New_York",
+    timeZone: company.timeZone,
     year: "numeric",
     month: "short",
     day: "numeric",

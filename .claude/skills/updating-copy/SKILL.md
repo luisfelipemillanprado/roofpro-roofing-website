@@ -37,6 +37,9 @@ Each namespace folder holds one `en.json` and one `es.json`.
    node .claude/skills/updating-copy/scripts/check-parity.mjs
    ```
 
+   ICU placeholders (`{name}`) only work in strings read with `t()`; a list read with
+   `t.raw` comes back verbatim, so write values out there or move them to `t()` keys.
+
 6. `pnpm exec tsc --noEmit` — message keys are type-checked against the generated `en.json`
    shape via `src/global.d.ts`, so a missing/renamed key fails here.
 

@@ -1,7 +1,7 @@
 import type { ComponentType, SVGProps } from "react";
 import { SiFacebook, SiX, SiInstagram, SiYoutube } from "@icons-pack/react-simple-icons";
 import { layoutData } from "@/data/global/layout";
-import type { SocialKey } from "@/common/social/types";
+import type { SocialKey } from "@/common/socials/types";
 
 /* semantic key → icon component */
 const ICONS: Record<SocialKey, ComponentType<SVGProps<SVGSVGElement>>> = {
