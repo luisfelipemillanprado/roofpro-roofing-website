@@ -117,17 +117,16 @@ Project decisions, historical context, and pending work. Conventions live in
 - An opaque `background-color` hides a translucent border: `background-clip` defaults to
   `border-box`, so the element's own fill composites under its border instead of the
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
-- **Lenis at its factory settings, and none in Firefox** (2026-12-27, the client's call):
-  `useSmoothScroll` passes only `autoRaf` and `autoToggle` (the dialog and menu lock), so touch
-  scrolls natively (`syncTouch` off) and Lenis's own `respectReducedMotion` covers reduced
-  motion. Firefox (`Firefox/` in the user agent; Firefox on iOS is WebKit) gets no Lenis:
+- **Lenis at its factory values, and none in Firefox** (2026-12-27, the client's call):
+  `useSmoothScroll` passes only `autoRaf`, `autoToggle` (the dialog and menu lock) and
+  `syncTouch` (Lenis drives the finger too); every value (lerp, syncTouchLerp, inertia) is
+  Lenis's own, and its `respectReducedMotion` covers reduced motion. Firefox (`Firefox/` in the user agent; Firefox on iOS is WebKit) gets no Lenis:
   Lenis registers its wheel and touch listeners as non-passive even with `syncTouch` off, so
   Firefox waited on the main thread before every gesture and its scroll stopped, jerked or
   slowed on phone and desktop. On a test preview (?scroll=lenis | sin-nested | nativo) the
-  client found native clearly best there. Replaced: `syncTouch` with a fling ceiling
-  (`FLING_MAX_SCREENS`), the pinch guard and the press/key reset, from 2026-12-23, which came
-  from blank bands seen on fast native flings; if those bands come back on Chrome phones,
-  `syncTouch` is the lever.
+  client found native clearly best there. Dropped from the 2026-12-23 setup: the fling ceiling
+  (`FLING_MAX_SCREENS`), the pinch guard and the press/key reset; if a fast fling outruns the
+  paint again, or a pinch fights the page, those were the fixes.
 - `PageHeader` is the shared hero band used across routes.
 - Detail routes use fixed slugs from `src/data/` with `generateStaticParams` and
   `dynamicParams = false`.
