@@ -15,8 +15,8 @@ The coding conventions Claude follows in this repo are documented in
   (`@theme`, `@theme inline`, `@layer base`, `@utility`, `@custom-variant`).
 - **next-intl v4** — locale routing (`localePrefix: "as-needed"`), server/client
   translations, message keys type-checked via [`src/global.d.ts`](src/global.d.ts).
-- **Lenis** — smooth wheel and trackpad scrolling at its factory settings (`useSmoothScroll`);
-  touch and reduced motion stay native, and Firefox keeps its own scroll.
+- **Lenis** — smooth wheel, trackpad and touch scrolling at its factory values
+  (`useSmoothScroll`); reduced motion stays native, and Firefox keeps its own scroll.
 - **lucide-react** + **@icons-pack/react-simple-icons** for icons, **next/font**
   (Plus Jakarta Sans + Inter), **next/image** (WebP sources, served as AVIF with a WebP
   fallback), **clsx** for class composition.
