@@ -40,7 +40,7 @@
   --color-slate: oklch(0.8 0.027 255.6); /* → --foreground-muted (dark) */
   /* Neutrals — light theme, the site's only theme */
   --color-stone: oklch(0.46 0.0276 259.8); /* → --foreground-muted (light), tracks the surfaces down */
-  --color-mist: oklch(0.966 0.0017 247.84); /* #f3f4f5 → --surface-muted (light), the alternating sections */
+  --color-mist: oklch(0.972 0.0017 247.84); /* #f5f6f7 → --surface-muted (light), the alternating sections */
 
   /* Static semantic roles — theme-switching ones in @theme inline */
   --color-primary: var(--color-amber); /* accent: buttons, links, eyebrow, icons */
