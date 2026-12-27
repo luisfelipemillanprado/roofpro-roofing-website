@@ -438,32 +438,14 @@ html:has([data-mobile-menu]) {
   /* fades out to the left, where the side scrim already darkens the copy */
   mask-image: linear-gradient(to right, transparent, black 55%);
 }
-/* Contact scrims — each band the lightest that keeps the titles and copy at AA; the right opens up for the photo */
+/* Contact scrims — one side scrim for every screen, the lightest that keeps the titles and copy at AA */
 @utility overlay-contact-side {
   background-image: linear-gradient(
     to right,
-    --alpha(var(--color-contrast) / 86.6%),
-    --alpha(var(--color-contrast) / 56.2%) 50%,
-    --alpha(var(--color-contrast) / 4.7%)
+    --alpha(var(--color-contrast) / 78%),
+    --alpha(var(--color-contrast) / 60%) 50%,
+    --alpha(var(--color-contrast) / 33%)
   );
-  /* phones center the copy, so the right half carries it too */
-  @media (width < 40rem) {
-    background-image: linear-gradient(
-      to right,
-      --alpha(var(--color-contrast) / 74%),
-      --alpha(var(--color-contrast) / 48%) 50%,
-      --alpha(var(--color-contrast) / 41%)
-    );
-  }
-  /* sm to md: the left-aligned copy still runs nearly the full width */
-  @media (40rem <= width < 48rem) {
-    background-image: linear-gradient(
-      to right,
-      var(--color-contrast),
-      --alpha(var(--color-contrast) / 68.2%) 50%,
-      --alpha(var(--color-contrast) / 5.7%)
-    );
-  }
 }
 @utility overlay-contact-bottom {
   background-image: linear-gradient(to top, --alpha(var(--color-contrast) / 46%), transparent 50%);
