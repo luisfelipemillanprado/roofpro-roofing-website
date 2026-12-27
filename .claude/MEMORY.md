@@ -118,8 +118,9 @@ Project decisions, historical context, and pending work. Conventions live in
   `border-box`, so the element's own fill composites under its border instead of the
   backdrop. This is why the `Contact` panel's border was invisible until `bg-contrast` went.
 - **Lenis at its factory values, and none in Firefox** (2026-12-27, the client's call):
-  `useSmoothScroll` passes only `autoRaf`, `autoToggle` (the dialog and menu lock) and
-  `syncTouch` (Lenis drives the finger too); every value (lerp, syncTouchLerp, inertia) is
+  `useSmoothScroll` passes only `autoRaf`, `autoToggle` (the dialog and menu lock),
+  `syncTouch` (Lenis drives the finger too) and `allowNestedScroll` (without it Lenis took the
+  swipes meant for the shop categories and the tabs); every value (lerp, syncTouchLerp, inertia) is
   Lenis's own, and its `respectReducedMotion` covers reduced motion. Firefox (`Firefox/` in the user agent; Firefox on iOS is WebKit) gets no Lenis:
   Lenis registers its wheel and touch listeners as non-passive even with `syncTouch` off, so
   Firefox waited on the main thread before every gesture and its scroll stopped, jerked or

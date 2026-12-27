@@ -10,7 +10,8 @@ export const useSmoothScroll = () => {
     if (navigator.userAgent.includes("Firefox/")) return;
 
     /* its own frame loop, a pause while a dialog or the menu locks the page, and the finger handed to it */
-    const lenis = new Lenis({ autoRaf: true, autoToggle: true, syncTouch: true });
+    /* allowNestedScroll: the side-scrolling strips (shop categories, tabs) keep their own swipe */
+    const lenis = new Lenis({ autoRaf: true, autoToggle: true, syncTouch: true, allowNestedScroll: true });
     return () => lenis.destroy();
   }, []);
 };
