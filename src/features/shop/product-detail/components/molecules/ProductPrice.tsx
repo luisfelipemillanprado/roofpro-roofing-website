@@ -1,4 +1,4 @@
-import { AvailabilityDot } from "@/common/availability-dot/components/AvailabilityDot";
+import { StockStatus } from "@/common/stock-status/components/StockStatus";
 import { Text } from "@/common/text/components/Text";
 import { TextNumber } from "@/common/text/components/TextNumber";
 import type { ProductPriceProps } from "@/features/shop/product-detail/types";
@@ -12,7 +12,7 @@ export const ProductPrice = ({ priceLabel, unit, availability, availabilityLabel
     </span>
     {/* inline-grid keeps the dot wrapper off a text baseline; mb-1 works either way */}
     <span className="mb-1 ml-3 inline-grid">
-      <AvailabilityDot availability={availability} label={availabilityLabel} size="body" />
+      <StockStatus availability={availability} label={availabilityLabel} size="body" />
     </span>
   </div>
 );

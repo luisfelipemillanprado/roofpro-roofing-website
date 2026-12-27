@@ -4,7 +4,7 @@ import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapp
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { Media } from "@/common/media/components/Media";
 import { MediaVideo } from "@/common/media-video/components/MediaVideo";
-import { ProfileSplit } from "@/common/profile-split/components/ProfileSplit";
+import { ProfileSplit } from "@/shared-sections/about/components/molecules/ProfileSplit";
 import { Reveal } from "@/common/reveal/components/Reveal";
 import { YearsBadge } from "@/shared-sections/about/components/molecules/YearsBadge";
 import { ContactCard } from "@/shared-sections/about/components/molecules/ContactCard";
@@ -38,7 +38,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
               <Media
                 src={image.src}
                 alt={t(image.altKey, { name })}
-                sizes="(min-width: 1024px) 50vw, 100vw"
+                sizes="(min-width: 64rem) 50vw, 100vw"
                 shape="fill"
               />
             ) : (
@@ -46,7 +46,7 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
                 src={video.src}
                 poster={video.poster}
                 alt={t(video.altKey, { name })}
-                sizes="(min-width: 1024px) 50vw, 100vw"
+                sizes="(min-width: 64rem) 50vw, 100vw"
               />
             )
           }

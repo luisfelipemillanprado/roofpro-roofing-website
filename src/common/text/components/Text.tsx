@@ -8,9 +8,8 @@ const sizes: Record<TextSize, string> = {
   intro:
     "text-intro leading-relaxed" /* hero, section and 404 descriptions: a step over the body on desktop */,
   lead: "text-lead leading-relaxed" /* footer tagline, shop tabs, legal page prose, hero banner pitch */,
-  body: "text-body leading-relaxed" /* card body, buttons, navbar, footer, hero rating, contact phone, shop tab prose, product price unit, stock, rating and about pills */,
-  caption:
-    "text-caption leading-relaxed" /* marquee, stat and rating badge captions, contact/years labels, shop card meta (brand, stock, rating, unit), icon highlights, shop category chips, assurance descriptions, hero availability badge, navbar locale code */,
+  body: "text-body leading-relaxed" /* card body, buttons, navbar, footer and most running text */,
+  caption: "text-caption leading-relaxed" /* captions, badges, shop card meta and chips, small labels */,
   eyebrow: "text-eyebrow leading-relaxed" /* section eyebrows */,
   label: "text-label leading-relaxed" /* hero material labels */,
 };

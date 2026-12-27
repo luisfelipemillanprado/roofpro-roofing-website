@@ -7,7 +7,12 @@ export const ServiceCover = ({ image, imageAlt, badge, contact }: ServiceCoverPr
   <div className="relative min-w-0">
     {/* about's photo sizes: square, 4:3 on tablet; from lg it fills the row the panel beside it sets */}
     <div className="relative aspect-square w-full overflow-hidden rounded-media border border-line-gold shadow-float sm:aspect-4/3 lg:aspect-auto lg:h-full">
-      <Media src={image} alt={imageAlt} shape="fill" sizes="(min-width: 1024px) min(66vw, 845px), 100vw" />
+      <Media
+        src={image}
+        alt={imageAlt}
+        shape="fill"
+        sizes="(min-width: 64rem) min(66vw, 52.8125rem), 100vw"
+      />
     </div>
     {/* from lg both move out to the mosaic's last corner */}
     <div className="absolute top-7 -right-3 lg:hidden">{badge}</div>

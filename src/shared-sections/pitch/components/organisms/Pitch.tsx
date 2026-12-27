@@ -1,6 +1,6 @@
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
-import { PitchWrapper } from "@/common/pitch-wrapper/components/PitchWrapper";
+import { PitchWrapper } from "@/shared-sections/pitch/components/molecules/PitchWrapper";
 import { Button } from "@/common/call-to-action/components/Button";
 import { StatList } from "@/common/stat-list/components/StatList";
 import { IconCardList } from "@/common/icon-card/components/IconCardList";

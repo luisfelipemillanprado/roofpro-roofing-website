@@ -4,7 +4,7 @@ import { Text } from "@/common/text/components/Text";
 import { TextNumber } from "@/common/text/components/TextNumber";
 import type { RatingBadgeProps } from "@/common/rating-badge/types";
 
-/* badge beside a section CTA: network logo + score with stars, or the account + the section's caption; a link to the network's profile, raised like a card */
+/* section CTA badge: network score and stars, or the account; links to the profile */
 export const RatingBadge = ({ mark, score, handle, caption }: RatingBadgeProps) => (
   <a
     href={mark.href}

@@ -1,4 +1,4 @@
-import type { ProductAvailability } from "@/common/availability-dot/types";
+import type { ProductAvailability } from "@/common/stock-status/types";
 
 /* product card: resolved fields + view CTA */
 export interface ProductCardProps {

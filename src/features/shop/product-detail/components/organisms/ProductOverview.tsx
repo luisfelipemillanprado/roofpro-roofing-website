@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapper";
 import { Container } from "@/common/container/components/Container";
 import { SectionHeading } from "@/common/section-header/components/SectionHeading";
-import { ProductSplit } from "@/common/product-split/components/ProductSplit";
+import { ProductSplit } from "@/features/shop/product-detail/components/molecules/ProductSplit";
 import { Button } from "@/common/call-to-action/components/Button";
 import { ProductRating } from "@/common/product-rating/components/ProductRating";
 import { ProductGallery } from "@/features/shop/product-detail/components/molecules/ProductGallery";

@@ -1,4 +1,5 @@
-import type { ProductAvailability } from "@/common/availability-dot/types";
+import type { ReactNode } from "react";
+import type { ProductAvailability } from "@/common/stock-status/types";
 import type { IconBadgeKey } from "@/common/icon-badge/types";
 import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 import type { productDetailData } from "@/data/features/shop/product-detail";
@@ -115,4 +116,15 @@ export interface ProductTabsProps {
   specRows: SpecRow[];
   compatible: ProductCompatibleListProps;
   checklists: ChecklistItem[];
+}
+
+export interface ProductSplitProps {
+  /* gallery side: passed through whole, the caller owns its frame and thumb strip */
+  media: ReactNode;
+  /* copy side */
+  heading: ReactNode;
+  points: ReactNode;
+  assurances: ReactNode;
+  stats: ReactNode;
+  action: ReactNode;
 }

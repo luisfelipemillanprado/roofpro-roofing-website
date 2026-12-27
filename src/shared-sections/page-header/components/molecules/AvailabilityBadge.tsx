@@ -1,6 +1,6 @@
 import { LiveDot } from "@/common/animations/components/LiveDot";
 import { Text } from "@/common/text/components/Text";
-import type { AvailabilityBadgeProps } from "@/common/availability-badge/types";
+import type { AvailabilityBadgeProps } from "@/shared-sections/page-header/types";
 
 /* availability badge: live dot + service label */
 export const AvailabilityBadge = ({ label }: AvailabilityBadgeProps) => (

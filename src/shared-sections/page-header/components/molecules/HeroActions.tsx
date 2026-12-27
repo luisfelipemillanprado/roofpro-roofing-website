@@ -1,5 +1,5 @@
 import { Button } from "@/common/call-to-action/components/Button";
-import type { HeroActionsProps } from "@/common/hero-actions/types";
+import type { HeroActionsProps } from "@/shared-sections/page-header/types";
 
 /* hero band CTA pair: primary + ghost; stacked md–xl, where the showcase narrows the column */
 export const HeroActions = ({

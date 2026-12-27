@@ -1,5 +1,5 @@
 import { ArrowLink } from "@/common/call-to-action/components/ArrowLink";
-import { AvailabilityDot } from "@/common/availability-dot/components/AvailabilityDot";
+import { StockStatus } from "@/common/stock-status/components/StockStatus";
 import { Media } from "@/common/media/components/Media";
 import { ProductRating } from "@/common/product-rating/components/ProductRating";
 import { Text } from "@/common/text/components/Text";
@@ -28,7 +28,7 @@ export const ProductCard = ({
       alt={title}
       shape="wide"
       /* the list grid: 1 column, 2 from sm, 3 from lg inside the 1280px container */
-      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, (max-width: 1279px) 33vw, 410px"
+      sizes="(max-width: 39.9375rem) 100vw, (max-width: 63.9375rem) 50vw, (max-width: 79.9375rem) 33vw, 25.625rem"
     />
 
     <div className="grid grid-cols-[1fr_auto] items-center gap-4 px-5.5 py-4.5">
@@ -41,7 +41,7 @@ export const ProductCard = ({
         {/* flex to wrap: each stays whole, and the stock drops under the brand when both do not fit */}
         <div className="flex flex-wrap items-center gap-x-3 *:whitespace-nowrap">
           <Text as="span" size="caption" tone="muted" text={brand} />
-          <AvailabilityDot availability={availability} label={availabilityLabel} size="caption" />
+          <StockStatus availability={availability} label={availabilityLabel} size="caption" />
         </div>
         <ProductRating rating={rating} label={ratingLabel} size="caption" />
         {/* flex to wrap: a unit too long for the line drops whole under the price */}

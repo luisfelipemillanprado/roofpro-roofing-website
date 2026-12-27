@@ -1,4 +1,4 @@
-import type { PitchWrapperProps } from "@/common/pitch-wrapper/types";
+import type { PitchWrapperProps } from "@/shared-sections/pitch/types";
 
 /* two column band from xl: sticky pitch column left, content right; below it the content runs full width */
 export const PitchWrapper = ({ heading, stats, action, children }: PitchWrapperProps) => (

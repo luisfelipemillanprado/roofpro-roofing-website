@@ -1,10 +1,16 @@
 "use client";
 
 import { createContext, use, useState } from "react";
+import dynamic from "next/dynamic";
 import { Expand } from "lucide-react";
 import { IconButton } from "@/common/call-to-action/components/IconButton";
-import { ImageViewer } from "@/common/image-viewer/components/ImageViewer";
+import { useIdlePreload } from "@/utils/hooks/idle/useIdlePreload";
 import type { ViewerProviderProps, ViewerExpandButtonProps } from "@/common/image-viewer/types";
+
+/* the viewer and its carousel stay out of the first load; they arrive once the page is idle */
+const loadImageViewer = () =>
+  import("@/common/image-viewer/components/ImageViewer").then((m) => m.ImageViewer);
+const ImageViewer = dynamic(loadImageViewer, { ssr: false });
 
 /* seam for the buttons: everything between them and this state is server rendered */
 const ViewerContext = createContext<(index: number) => void>(() => {});
@@ -18,6 +24,7 @@ export const ViewerProvider = ({
   nextLabel,
 }: ViewerProviderProps) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  useIdlePreload(loadImageViewer);
 
   return (
     <ViewerContext value={setOpenIndex}>

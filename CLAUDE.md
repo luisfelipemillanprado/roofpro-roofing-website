@@ -2,7 +2,7 @@
 
 A multi-page, fully localized (EN `/`, ES `/es`), light-themed, statically prerendered
 roofing marketing site on the Next.js 16 App Router (React 19, TypeScript, Tailwind v4,
-next-intl v4, an own smooth-scroll hook). **See `README.md` for the full stack, routes, folder layout,
+next-intl v4, Lenis smooth scroll through an own hook). **See `README.md` for the full stack, routes, folder layout,
 content-wiring model, theming, and scripts** — do not duplicate the README.
 
 ## Source of Truth

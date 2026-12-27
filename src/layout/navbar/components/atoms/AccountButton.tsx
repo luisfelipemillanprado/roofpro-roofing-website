@@ -1,9 +1,7 @@
-"use client";
-
 import { UsersRound } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-/* account entry in the navbar; no action wired yet */
+/* account entry in the navbar; no action wired yet, so it renders on the server */
 export const AccountButton = () => {
   const t = useTranslations("navbar");
 

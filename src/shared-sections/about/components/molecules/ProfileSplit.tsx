@@ -1,4 +1,4 @@
-import type { ProfileSplitProps } from "@/common/profile-split/types";
+import type { ProfileSplitProps } from "@/shared-sections/about/types";
 
 /* split band: framed media with floating badge + contact left, heading/points/stats/action right */
 export const ProfileSplit = ({

@@ -32,9 +32,10 @@ export const ProductGallery = ({
       previousLabel={previousLabel}
       nextLabel={nextLabel}
     >
-      <div className="grid gap-4">
-        {/* frame owns the form as in about: square, 4:3 on tablet, square again from lg */}
-        <div className="group relative isolate aspect-square overflow-hidden rounded-media border border-line shadow-float sm:aspect-4/3 lg:aspect-square">
+      {/* from lg it starts level with the brand and stays in view; a flex column, so the photo can give up height */}
+      <div className="grid gap-4 lg:sticky lg:top-[calc(var(--spacing-header)+1.5rem)] lg:flex lg:max-h-full lg:flex-col">
+        {/* frame owns the form as in about: square, 4:3 on tablet, square again from lg, shorter where the copy is */}
+        <div className="group relative isolate aspect-square overflow-hidden rounded-media border border-line shadow-float sm:aspect-4/3 lg:aspect-square lg:min-h-0">
           {/* wanted shots stay stacked, so a thumb swaps to one already loaded; the marked one on top */}
           {images.map(
             ({ src }, index) =>
@@ -49,7 +50,7 @@ export const ProductGallery = ({
                     src={src}
                     alt={title}
                     shape="fill"
-                    sizes="(max-width: 1023px) 100vw, min(45vw, 640px)"
+                    sizes="(max-width: 63.9375rem) 100vw, min(45vw, 40rem)"
                   />
                 </div>
               ),
@@ -60,7 +61,7 @@ export const ProductGallery = ({
         </div>
 
         {/* five columns for the five shots every product carries; a tighter gap where thumbs run small */}
-        <div className="grid grid-cols-5 gap-2 sm:gap-3 lg:gap-2 xl:gap-3">
+        <div className="grid grid-cols-5 gap-2 sm:gap-3 lg:shrink-0 lg:gap-2 xl:gap-3">
           {images.map(({ src, label }, index) => (
             <button
               key={src}
@@ -79,7 +80,12 @@ export const ProductGallery = ({
               }`}
             >
               {/* the shot's own name, so a thumb that fails to load says which of the five it was */}
-              <Media src={src} alt={label} shape="thumb" sizes="(max-width: 1023px) 18vw, min(9vw, 128px)" />
+              <Media
+                src={src}
+                alt={label}
+                shape="thumb"
+                sizes="(max-width: 63.9375rem) 18vw, min(9vw, 8rem)"
+              />
             </button>
           ))}
         </div>

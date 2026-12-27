@@ -58,6 +58,11 @@ Project decisions, historical context, and pending work. Conventions live in
   keeps a fixed 8rem gap to its cards from xl, so its second CTAs were shortened ("See Our …",
   "Ver Los …") to fit the 1280 column; phones and tablets keep their sizes.
 
+- next-intl's `experimental.messages.precompile` (2026-12-25, reviewed and deferred): about 9 KB
+  compressed off every page, but it is experimental ("changes are expected") and drops `t.raw`,
+  which `ServiceOverview`, `ProductInfo` and `Legal` use for their lists. Revisit once it is
+  stable and supports structured messages, or after those lists move to one key per string.
+
 ## Important Decisions
 
 - **Edges are a five-token system**, picked by what sits on each side of the line, never by
@@ -71,7 +76,7 @@ Project decisions, historical context, and pending work. Conventions live in
   0.76, so darkening a chip from near-white walks _toward_ it and the icon loses contrast
   as the chip gains presence, bottoming out around `#b4b4b9`. Past that the icon reads
   lighter than the chip and recovers. Chips live on the far side now (`--color-pewter`
-  `#5c6063` for the pill's check, `--color-ash` `#828689` for the card chips).
+  `#5c6063` for both the pill's check and the card chips).
 - **The site always opens in English** (2026-12-19, the client's call): `localeDetection` is off
   in `src/i18n/routing.ts`, so Spanish is only for whoever presses the switch or opens `/es`.
 - **Three golds, two steps each** (2026-12-19): `--color-amber` (primary), `--color-amber-gold`
@@ -95,8 +100,8 @@ Project decisions, historical context, and pending work. Conventions live in
   `pantiles.webp` was smoothed and kept at 256 tones with near lossless alpha (44 KB), which
   showed fewer contours than grain over 16 tones.
 - **Radius is six roles and no raw values.** `card`/`media` 20px (off-scale), `badge`/
-  `panel`/`control` 16px, `pill` 12px. `src/` holds no bare `rounded-xl`/`lg`/`md`; the last
-  one (the mobile menu trigger) was folded into `control` on 2026-11-19. Pick the role by
+  `panel`/`control` 16px, `pill` 12px. `src/` holds no bare `rounded-xl`/`2xl`/`lg`/`md`; the last
+  one (the desktop nav links' `2xl`) was folded into `control` on 2026-12-25. Pick the role by
   what the thing _is_, not by the value that happens to match: a short label pill reads far
   rounder than a card at the same radius, so `pill` exists for pieces under ~40px tall.
 - **A border on a `.theme-dark` subtree belongs outside the pin.** `.theme-dark` redefines
