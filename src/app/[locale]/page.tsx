@@ -11,7 +11,6 @@ import { Projects } from "@/shared-sections/projects/components/Projects";
 import { Testimonials } from "@/shared-sections/testimonials/components/organisms/Testimonials";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -27,9 +26,9 @@ export default async function Home({ params }: Props) {
       {/* shared hero band with the home's own copy and anchor */}
       <PageHeader
         id="home"
-        titleLead={t(pageHeaderData.titleLeadKey)}
-        titleAccent={t(pageHeaderData.titleAccentKey)}
-        description={t(pageHeaderData.descriptionKey)}
+        titleLead={t("titleLead")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
         secondaryCta="work"
       />
       <Marquee />

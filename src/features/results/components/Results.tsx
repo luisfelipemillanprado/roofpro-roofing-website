@@ -9,7 +9,7 @@ import { ViewerProvider, ViewerExpandButton } from "@/common/image-viewer/compon
 import { resultsData } from "@/data/features/results";
 import type { ResultsProps } from "@/features/results/types";
 
-const { heading, badge, ctaHref, items, viewer } = resultsData;
+const { badge, ctaHref, items, viewer } = resultsData;
 
 /* finished jobs that show how one material looks once installed */
 export const Results = async ({ category, tone = "base", limit }: ResultsProps) => {
@@ -28,10 +28,10 @@ export const Results = async ({ category, tone = "base", limit }: ResultsProps) 
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            accent={t("titleAccent")}
+            description={t("description")}
             badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
             <Button href={ctaHref.href} pulse>

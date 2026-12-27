@@ -6,7 +6,6 @@ import { routeMetadata } from "@/seo/metadata";
 import { breadcrumbJsonLd, productJsonLd } from "@/seo/structured-data";
 import { JsonLd } from "@/common/json-ld/components/JsonLd";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { ProductOverview } from "@/features/shop/product-detail/components/organisms/ProductOverview";
 import { ProductInfo } from "@/features/shop/product-detail/components/organisms/ProductInfo";
@@ -67,9 +66,9 @@ export default async function ProductDetailPage({ params }: Props) {
       {/* shop hero verbatim, only the ghost CTA swaps to a way back to the catalog */}
       <PageHeader
         image="shop"
-        titleLead={t(pageHeaderData.titleLeadKey)}
-        titleAccent={t(pageHeaderData.titleAccentKey)}
-        description={t(pageHeaderData.descriptionKey)}
+        titleLead={t("titleLead")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
         secondaryCta="shop"
       />
       <Marquee />

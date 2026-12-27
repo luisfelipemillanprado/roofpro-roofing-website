@@ -14,7 +14,7 @@ import { aboutData } from "@/data/shared-sections/about";
 import { Container } from "@/common/container/components/Container";
 import type { AboutProps } from "@/shared-sections/about/types";
 
-const { name, video, image, heading, ctaHref, years, call, points, stats } = aboutData;
+const { name, video, image, ctaHref, years, call, points, stats } = aboutData;
 
 /* About section: media + heading, selling points, stats, and CTA */
 export const About = async ({ variant, tone = "base" }: AboutProps) => {
@@ -61,11 +61,11 @@ export const About = async ({ variant, tone = "base" }: AboutProps) => {
           heading={
             <SectionHeading
               layout="profile"
-              eyebrow={t(heading.eyebrow)}
-              title={t(heading.titleLead)}
-              rise={t(heading.titleRise)}
-              accent={t(heading.titleAccent)}
-              description={t(heading.description, { name })}
+              eyebrow={t("eyebrow")}
+              title={t("titleLead")}
+              rise={t("titleRise")}
+              accent={t("titleAccent")}
+              description={t("description", { name })}
             />
           }
           points={<SellingPoints items={pointItems} />}

@@ -10,10 +10,6 @@ export const pageHeaderData = {
   /* availability badge: label by key + the city it names (from site) */
   badgeKey: "badge",
   badgeCity: company.city,
-  /* hero copy: explicit i18n keys, read from page-header.pages.<page> per page */
-  titleLeadKey: "titleLead",
-  titleAccentKey: "titleAccent",
-  descriptionKey: "description",
   /* primary CTA per page: i18n key (text) + href (destination); the 404 leads home */
   ctaHref: {
     upgrade: { key: "action.upgrade", href: "#contact" },

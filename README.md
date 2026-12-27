@@ -277,8 +277,12 @@ The UI follows a consistent set of accessibility conventions (the enforced list 
   `globals.css`) and JS (carousel autoplay guards on `matchMedia`).
 - **`<html lang>`** tracks the active locale, and forms label inputs via `htmlFor`/`id`.
 
-Known gaps still open (focus-visible rings, dialog focus trapping, `aria-current`, a skip
-link) are tracked in the `accessibility-review` skill and in `.claude/MEMORY.md`.
+- **Keyboard and focus:** a skip link to `#main` is the first tab stop, navigation marks the
+  current page with `aria-current`, controls show a `focus-visible` ring, and dialogs move
+  focus in, make the page behind `inert` and close on `Escape`.
+
+What to check on new UI, and what the client chose to keep, lives in the
+`accessibility-review` skill.
 
 ## Getting Started
 

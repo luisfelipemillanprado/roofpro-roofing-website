@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import { metadataFacts, routeMetadata } from "@/seo/metadata";
 import { PageHeader } from "@/shared-sections/page-header/components/organisms/PageHeader";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 import { Marquee } from "@/shared-sections/marquee/components/organisms/Marquee";
 import { Legal } from "@/shared-sections/legal/components/organisms/Legal";
 import { Products } from "@/shared-sections/products/components/Products";
@@ -28,9 +27,9 @@ export default async function AccessibilityPage() {
   return (
     <>
       <PageHeader
-        titleLead={t(pageHeaderData.titleLeadKey)}
-        titleAccent={t(pageHeaderData.titleAccentKey)}
-        description={t(pageHeaderData.descriptionKey)}
+        titleLead={t("titleLead")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
         secondaryCta="shop"
       />
       <Marquee />

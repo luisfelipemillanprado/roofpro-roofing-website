@@ -8,7 +8,7 @@ import { testimonialsData } from "@/data/shared-sections/testimonials";
 import type { TestimonialsProps } from "@/shared-sections/testimonials/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, ctaHref, badge, items } = testimonialsData;
+const { ctaHref, badge, items } = testimonialsData;
 
 export const Testimonials = async ({ variant, tone = "muted", group }: TestimonialsProps) => {
   const t = await getTranslations("testimonials");
@@ -26,11 +26,11 @@ export const Testimonials = async ({ variant, tone = "muted", group }: Testimoni
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            rise={t(heading.titleRise)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            rise={t("titleRise")}
+            accent={t("titleAccent")}
+            description={t("description")}
             badge={
               <RatingBadge mark={badge.mark} score={badge.score} caption={`${badge.count} ${t(badge.key)}`} />
             }

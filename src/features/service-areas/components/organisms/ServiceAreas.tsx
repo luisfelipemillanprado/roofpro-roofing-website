@@ -10,7 +10,7 @@ import { serviceAreasData } from "@/data/features/service-areas";
 import { company } from "@/data/site";
 import type { ServiceAreasProps } from "@/features/service-areas/types";
 
-const { heading, ctaHref, viewer, offices, map } = serviceAreasData;
+const { ctaHref, viewer, offices, map } = serviceAreasData;
 
 export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
   const t = await getTranslations("service-areas");
@@ -29,10 +29,10 @@ export const ServiceAreas = async ({ tone = "base" }: ServiceAreasProps) => {
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            accent={t("titleAccent")}
+            description={t("description")}
           >
             <Button href={ctaHref.href} pulse>
               {t(ctaHref.key)}

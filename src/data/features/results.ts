@@ -3,12 +3,6 @@ import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Results section: finished jobs by the material they show; shop category keys, project photos, text by key */
 export const resultsData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* badge: the Instagram account, as in projects; label by key */
   badge: { mark: socialMarksData.instagram, handle: company.instagramHandle, key: "badge" },
   /* single CTA: the contact form, same wording as every other section */

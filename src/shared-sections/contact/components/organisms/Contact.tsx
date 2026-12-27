@@ -7,7 +7,7 @@ import { SectionWrapper } from "@/common/section-wrapper/components/SectionWrapp
 import { contactData } from "@/data/shared-sections/contact";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, image, cta, input } = contactData;
+const { image, cta, input } = contactData;
 
 /* the closing band of every page: always white with its pantiles art, wherever it falls */
 export const Contact = async () => {
@@ -36,10 +36,10 @@ export const Contact = async () => {
             <Reveal>
               <SectionHeading
                 layout="banner"
-                eyebrow={t(heading.eyebrow)}
-                title={t(heading.titleLead)}
-                accent={t(heading.titleAccent)}
-                description={t(heading.description)}
+                eyebrow={t("eyebrow")}
+                title={t("titleLead")}
+                accent={t("titleAccent")}
+                description={t("description")}
               />
             </Reveal>
             <EmailForm

@@ -13,7 +13,6 @@ import { Faq } from "@/shared-sections/faq/components/organisms/Faq";
 import { Products } from "@/shared-sections/products/components/Products";
 import { Contact } from "@/shared-sections/contact/components/organisms/Contact";
 import { servicesData } from "@/data/shared-sections/services";
-import { pageHeaderData } from "@/data/shared-sections/page-header";
 
 const { items } = servicesData;
 
@@ -72,9 +71,9 @@ export default async function ServiceDetailPage({ params }: Props) {
       />
       {/* the /services hero with a way back to every service; the service names itself in the overview below */}
       <PageHeader
-        titleLead={th(pageHeaderData.titleLeadKey)}
-        titleAccent={th(pageHeaderData.titleAccentKey)}
-        description={th(pageHeaderData.descriptionKey)}
+        titleLead={th("titleLead")}
+        titleAccent={th("titleAccent")}
+        description={th("description")}
         secondaryCta="services"
       />
       <Marquee />

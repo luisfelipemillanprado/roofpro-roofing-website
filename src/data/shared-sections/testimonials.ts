@@ -3,13 +3,6 @@ import { socialMarksData } from "@/data/shared-sections/social-marks";
 
 /* Testimonials section: ordered items (avatar), text by key */
 export const testimonialsData = {
-  heading: {
-    eyebrow: "eyebrow",
-    titleLead: "titleLead",
-    titleRise: "titleRise",
-    titleAccent: "titleAccent",
-    description: "description",
-  },
   /* CTA per variant: i18n key (text) + href (destination) */
   ctaHref: {
     viewAll: { key: "action.viewAll", href: "/about" },

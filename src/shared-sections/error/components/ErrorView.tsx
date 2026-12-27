@@ -7,7 +7,7 @@ import { ActionButton } from "@/common/call-to-action/components/ActionButton";
 import { errorData } from "@/data/shared-sections/error";
 import type { ErrorViewProps } from "@/shared-sections/error/types";
 
-const { image, heading, cta, ctaHref } = errorData;
+const { image, cta, ctaHref } = errorData;
 
 /* error hero: the page header band with a retry and a way back home */
 export const ErrorView = ({ retry }: ErrorViewProps) => {
@@ -22,10 +22,10 @@ export const ErrorView = ({ retry }: ErrorViewProps) => {
           size="display"
           tone="white"
           accentTone="faint"
-          text={t(heading.titleLead)}
-          accent={t(heading.titleAccent)}
+          text={t("titleLead")}
+          accent={t("titleAccent")}
         />
-        <Text size="intro" tone="muted" text={t(heading.description)} />
+        <Text size="intro" tone="muted" text={t("description")} />
         <div className="mt-1 grid justify-items-start gap-4 sm:grid-flow-col sm:items-center sm:justify-start">
           {/* a form action, since the action button only submits */}
           <form action={retry}>

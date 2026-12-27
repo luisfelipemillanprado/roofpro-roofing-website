@@ -10,7 +10,7 @@ import { projectsData } from "@/data/shared-sections/projects";
 import type { ProjectsProps } from "@/shared-sections/projects/types";
 import { Container } from "@/common/container/components/Container";
 
-const { heading, badge, ctaHref, items, byService, viewer } = projectsData;
+const { badge, ctaHref, items, byService, viewer } = projectsData;
 
 export const Projects = async ({ variant, tone = "muted", limit, offset = 0, service }: ProjectsProps) => {
   const t = await getTranslations("projects");
@@ -31,11 +31,11 @@ export const Projects = async ({ variant, tone = "muted", limit, offset = 0, ser
       <Container>
         <div className="grid gap-13">
           <SectionHeader
-            eyebrow={t(heading.eyebrow)}
-            title={t(heading.titleLead)}
-            rise={t(heading.titleRise)}
-            accent={t(heading.titleAccent)}
-            description={t(heading.description)}
+            eyebrow={t("eyebrow")}
+            title={t("titleLead")}
+            rise={t("titleRise")}
+            accent={t("titleAccent")}
+            description={t("description")}
             badge={<RatingBadge mark={badge.mark} handle={badge.handle} caption={t(badge.key)} />}
           >
             <Button href={ctaHref[variant].href} pulse>
