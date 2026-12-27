@@ -39,6 +39,8 @@ export const Tabs = ({ label, tabs, centeredAtLg = false }: TabsProps) => {
         role="tablist"
         aria-label={label}
         onKeyDown={onKeyDown}
+        /* a sideways swipe scrolls the track natively; an up or down one stays with lenis */
+        data-lenis-prevent-horizontal
         className={clsx(
           "grid w-fit max-w-full scroll-p-1 scrollbar-none grid-flow-col justify-start overflow-x-auto rounded-full border border-line bg-surface-panel p-1 shadow-raise",
           centeredAtLg && "lg:max-xl:justify-self-center",

@@ -8,7 +8,11 @@ export const CategoryStrip = ({ categories, active, onSelect }: CategoryStripPro
   /* mandatory snap: a phone fits 2.7 chips, so a free swipe left one cut in half */
   /* the row never stretches a chip: a wrapped label would push a short one's text off its photo */
   /* safe center: were the row ever to overflow, a plain center would hide its first chip */
-  <div className="grid snap-x snap-mandatory scrollbar-none grid-flow-col items-start justify-start gap-2.5 overflow-x-auto sm:gap-4 lg:justify-center-safe xl:gap-6 2xl:gap-8">
+  /* a sideways swipe scrolls the strip natively; an up or down one stays with lenis */
+  <div
+    data-lenis-prevent-horizontal
+    className="grid snap-x snap-mandatory scrollbar-none grid-flow-col items-start justify-start gap-2.5 overflow-x-auto sm:gap-4 lg:justify-center-safe xl:gap-6 2xl:gap-8"
+  >
     {categories.map(({ key, label, image }) => (
       <button
         key={key}

@@ -12,6 +12,17 @@ export const useSmoothScroll = () => {
     /* reduced motion keeps the browser's own scroll, untouched */
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    /* TEST ONLY: ?scroll=lenis | sin-nested | nativo, kept for the session, shown in a corner badge */
+    const asked = new URLSearchParams(location.search).get("scroll");
+    if (asked) sessionStorage.setItem("scroll-mode", asked);
+    const mode = sessionStorage.getItem("scroll-mode") ?? "lenis";
+    const badge = document.createElement("div");
+    badge.textContent = `scroll: ${mode}`;
+    badge.style.cssText =
+      "position:fixed;top:0.5rem;left:0.5rem;z-index:2147483647;padding:0.25rem 0.5rem;border-radius:0.5rem;background:#111c;color:#fff;font:0.75rem system-ui;pointer-events:none";
+    document.body.append(badge);
+    if (mode === "nativo") return () => badge.remove();
+
     /* a pinch, or the rest of a gesture that began as one, belongs to the browser */
     let pinching = false;
 
@@ -24,7 +35,7 @@ export const useSmoothScroll = () => {
       /* pauses while a dialog or the mobile menu locks the page through the html overflow */
       autoToggle: true,
       /* the side-scrolling strips (tabs, shop categories) keep their native swipe; dialogs and the menu stop lenis */
-      allowNestedScroll: true,
+      allowNestedScroll: mode !== "sin-nested",
       /* a link to another page drops the glide still in flight */
       stopInertiaOnNavigate: true,
       virtualScroll: ({ event }) => {
@@ -51,6 +62,7 @@ export const useSmoothScroll = () => {
     return () => {
       listeners.abort();
       lenis.destroy();
+      badge.remove();
     };
   }, []);
 };
