@@ -62,7 +62,7 @@ const nextConfig: NextConfig = {
   /* AVIF first (about 45% lighter than WebP at the same look), WebP for browsers without it */
   images: {
     formats: ["image/avif", "image/webp"],
-    /* 10 srcset widths instead of 15: a px `sizes` lists them all, so a 26px logo carried 15 urls */
+    /* 10 srcset widths instead of 15: a fixed `sizes` lists them all, so a 26px logo carried 15 urls */
     deviceSizes: [640, 828, 1200, 1920, 2048, 3840],
     imageSizes: [64, 128, 256, 384],
   },

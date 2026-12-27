@@ -16,7 +16,7 @@ export const Logo = async () => {
       aria-label={t("logoLabel", { name: logo.name })}
     >
       <span className="size-10">
-        <Media src={logo.src} alt="" shape="fill" kind="logo" sizes="40px" />
+        <Media src={logo.src} alt="" shape="fill" kind="logo" sizes="2.5rem" />
       </span>
       <span>{logo.name}</span>
     </Link>

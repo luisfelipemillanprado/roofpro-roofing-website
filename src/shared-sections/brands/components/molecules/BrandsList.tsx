@@ -12,7 +12,7 @@ export const BrandsList = ({ items }: BrandsListProps) => (
           shape="fill"
           kind="mark"
           /* the 8rem box: 128px at the 16px root, smaller on scaled desktops */
-          sizes="128px"
+          sizes="8rem"
           /* eager: a clipped track moved by transform never intersects; low: after the hero photo */
           eager="low"
         />

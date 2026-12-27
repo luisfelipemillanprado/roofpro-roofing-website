@@ -6,6 +6,8 @@
 @custom-variant desk (@media (width >= 64rem) and (hover: hover) and (pointer: fine));
 /* Full-size desktop (desk-full:): desk at a 100% OS scale, Macs at 2x included; 125–175% keep the scaled look */
 @custom-variant desk-full (@media (width >= 64rem) and (hover: hover) and (pointer: fine) and (not ((min-resolution: 1.2dppx) and (max-resolution: 1.8dppx))));
+/* Scaled desktop (desk-scaled:): desk at a 125–175% OS scale, the screens desk-full leaves out */
+@custom-variant desk-scaled (@media (width >= 64rem) and (hover: hover) and (pointer: fine) and (min-resolution: 1.2dppx) and (max-resolution: 1.8dppx));
 
 @theme {
   /* Project palette only: the default Tailwind colors are off */
@@ -57,7 +59,7 @@
   /* Fills on a dark piece — translucent white by strength (bg-glass-*), the lines' companions */
   --color-glass-faint: --alpha(var(--color-white) / 5%); /* glass panels, chips, inputs, ghost, nav hover */
   --color-glass-soft: --alpha(var(--color-white) / 10%); /* the current nav link, viewer controls */
-  --color-glass-medium: --alpha(var(--color-white) / 15%); /* ghost button hover */
+  --color-glass-medium: --alpha(var(--color-white) / 15%); /* ghost button hover, hero showcase divider */
   --color-glass-strong: --alpha(var(--color-white) / 20%); /* viewer control hover */
 
   /* Header height — navbar + mobile-menu offset */
@@ -78,23 +80,25 @@
     0 0.625rem 0.9375rem -0.1875rem rgb(0 0 0 / 0.1), 0 0.25rem 0.375rem -0.25rem rgb(0 0 0 / 0.1);
 
   /* Type scale — fluid sizes for Title, Text and TextNumber; the line height stays with each variant */
-  --text-label: clamp(0.7625rem, 0.6125rem + 0.6667vw, 0.79375rem); /* 12.2→12.7px, 360→435vw */
+  --text-label: 0.79375rem; /* 12.7px: the hero card labels, shown from md only */
   --text-eyebrow: 0.775rem; /* 12.4px on phones, fixed per device (see the per-device block) */
   --text-caption: 0.85rem; /* 13.6px on phones, fixed per device (see the per-device block) */
   --text-body: clamp(0.95625rem, 0.83625rem + 0.5333vw, 0.98125rem); /* 15.3→15.7px, 360→435vw */
-  --text-intro: clamp(0.95625rem, 0.74625rem + 0.9333vw, 1rem); /* 15.3→16px, 360→435vw, as lead */
   --text-lead: clamp(0.95625rem, 0.74625rem + 0.9333vw, 1rem); /* 15.3→16px, 360→435vw */
+  --text-intro: var(--text-lead); /* the lead size, a step over it on desk-full */
   --text-subhead: clamp(1rem, 0.7rem + 1.3333vw, 1.0625rem); /* 16→17px, 360→435vw */
   --text-price: clamp(1.125rem, 0.4432rem + 3.0303vw, 1.1875rem); /* 18→19px, 360→393vw */
   --text-card: 1.15625rem; /* 18.5px on phones, fixed per device (see the per-device block) */
   --text-feature: 1.21875rem; /* 19.5px on phones, fixed per device (see the per-device block) */
-  --text-headline: clamp(1.5rem, 6.6667vw, 1.625rem); /* 24→26px */
+  --text-headline: clamp(1.5rem, 6.6667vw, 1.625rem); /* 24→26px, 360→390vw */
   --text-figure: clamp(1.75rem, -0.9773rem + 12.1212vw, 2rem); /* 28→32px, 360→393vw */
   --text-banner: clamp(1.875rem, 0.375rem + 6.6667vw, 2.25rem); /* 30→36px, 360→450vw */
   --text-banner-lg: 2.75rem; /* from lg: ~44px, a step over the section titles */
   --text-section: clamp(1.875rem, 0.675rem + 5.3333vw, 2.125rem); /* 30→34px, 360→435vw */
-  --text-section-sm: clamp(2.2rem, 1.99375rem + 0.73vw, 2.6875rem); /* from sm: 36.57px, cap ~1595px */
-  --text-section-lg: clamp(2.2rem, 2.05625rem + 0.73vw, 2.6875rem); /* from lg: sm + 1px, same cap */
+  /* from sm: 36.57px at 640, 43px from ~1520 */
+  --text-section-sm: clamp(2.2rem, 1.99375rem + 0.73vw, 2.6875rem);
+  /* from lg: sm + 1px, 40.4px at 1024, 43px from ~1384 */
+  --text-section-lg: clamp(2.2rem, 2.05625rem + 0.73vw, 2.6875rem);
   --text-display: clamp(2.8125rem, 1.03125rem + 8.90625vw, 4.59375rem); /* 45→73.5px, 320→640vw */
   /* from sm: 73px, held on tablets so they never outgrow a 1366 laptop */
   --text-display-sm: 4.5625rem;
@@ -103,7 +107,7 @@
   /* the desk hero title as drawn: never over 11.18% of a short screen */
   --text-display-desk: min(var(--text-display-lg), 11.18svh);
   --leading-heading: 1.3; /* every title but the hero */
-  --tracking-wide: 0.126rem; /* 2px, replacing the default wide: eyebrows, badges, footer titles */
+  --tracking-wide: 0.126rem; /* 2.016px, replacing the default wide: eyebrows, badges, footer titles */
   --tracking-subtle: 0.0625rem; /* 1px: short labels */
 
   /* Layering scale (utilities: z-behind, z-dropdown, z-overlay, z-modal) */
@@ -235,49 +239,38 @@
   --foreground-muted: var(--color-slate); /* secondary text */
   --line: --alpha(var(--color-white) / 9%); /* borders & dividers */
   --line-neutral: var(--line); /* the white line is untinted already */
-  --shade: var(--color-onyx); /* shadows */
   --heading-accent: var(--color-amber); /* heading accent, same gold as --primary */
 }
 
-/* The desk golds: a saturating phone screen brings the base ones close to these (their P3 counterpart, tuned by eye) */
+/* Per device, from phones up: the tokens each screen retunes (phones read the @theme values) */
 :root {
-  @variant desk {
-    --color-amber: var(--color-amber-desk);
-    --color-amber-gold: var(--color-amber-gold-desk);
-    --color-amber-umber: var(--color-amber-umber-desk);
-  }
-}
-
-/* Sizes fixed per device: on phones eyebrow 12.4px, caption 13.6px, card titles 18.5px, block titles 19.5px; from sm 12.7, 14, 19.2 and 20px; a 12px eyebrow floor on scaled desktops */
-:root {
+  /* from sm, sizes fixed per device: eyebrow 12.7px, caption 14px, card titles 19.2px, block titles 20px (phones 12.4, 13.6, 18.5 and 19.5) */
   @variant sm {
     --text-eyebrow: 0.79375rem;
     --text-caption: 0.875rem;
     --text-card: 1.2rem;
     --text-feature: 1.25rem;
   }
+  /* the desk golds: a saturating phone screen brings the base ones close to these (their P3 counterpart, tuned by eye) */
   @variant desk {
-    --text-eyebrow: max(12px, 0.79375rem);
+    --color-amber: var(--color-amber-desk);
+    --color-amber-gold: var(--color-amber-gold-desk);
+    --color-amber-umber: var(--color-amber-umber-desk);
   }
-}
-
-/* The full-size desktop reading sizes: a step over the tablet ones, never a page zoom */
-:root {
+  /* a scaled desktop keeps the tablet sizes on its smaller root; only the eyebrow steps up, 12px on Windows 125% */
+  @variant desk-scaled {
+    --text-eyebrow: 0.8386rem;
+  }
+  /* the full-size desktop reading sizes: a step over the tablet ones, never a page zoom */
   @variant desk-full {
     --text-eyebrow: 0.8125rem; /* 13px: section eyebrows */
     --text-intro: 1.04375rem; /* 16.7px: hero, section and 404 descriptions */
     --text-body: 1rem; /* 16px: paragraphs, menu, buttons */
     --text-card: 1.25rem; /* 20px: card titles */
-    --text-section-lg: clamp(
-      2.6875rem,
-      2.5446rem + 0.2232vw,
-      2.8125rem
-    ); /* 43px at 1024 to 45px from 1920: section and contact titles */
-    --text-banner-lg: clamp(
-      2.8125rem,
-      2.6696rem + 0.2232vw,
-      2.9375rem
-    ); /* 45→47px: the years tile figure, a step over */
+    /* 43px at 1024 to 45px from 1920: section and contact titles */
+    --text-section-lg: clamp(2.6875rem, 2.5446rem + 0.2232vw, 2.8125rem);
+    /* 45→47px: the years tile figure, a step over */
+    --text-banner-lg: clamp(2.8125rem, 2.6696rem + 0.2232vw, 2.9375rem);
   }
 }
 
@@ -287,10 +280,8 @@
     /* 16px on every screen: desktop sizes come from tokens, never from a zoom */
     font-size: 1rem;
     /* desktop at a 125–175% OS scale (Macs are 2x): follows the height (1.8625svh), floored 14% under the old width size */
-    @variant desk {
-      @media (min-resolution: 1.2dppx) and (max-resolution: 1.8dppx) {
-        font-size: min(1rem, max(1.8625svh, clamp(0.86rem, 0.688rem + 0.215vw, 0.9288rem)));
-      }
+    @variant desk-scaled {
+      font-size: min(1rem, max(1.8625svh, clamp(0.86rem, 0.688rem + 0.215vw, 0.9288rem)));
     }
     scroll-behavior: smooth;
     /* a focused control never lands under the fixed navbar */
@@ -433,41 +424,62 @@ html:has([data-mobile-menu]) {
   }
 }
 
-/* Hero scrims (contrast) — side for copy legibility, bottom seats the section */
+/* Hero scrims (contrast) — side for copy legibility, bottom seats the section; as light as AA allows */
 @utility overlay-hero-side {
   background-image: linear-gradient(
     to right,
-    --alpha(var(--color-contrast) / 76%),
-    --alpha(var(--color-contrast) / 72%) 50%,
-    --alpha(var(--color-contrast) / 28%)
+    --alpha(var(--color-contrast) / 68.4%),
+    --alpha(var(--color-contrast) / 64.8%) 50%,
+    --alpha(var(--color-contrast) / 25.2%)
   );
 }
 @utility overlay-hero-bottom {
-  background-image: linear-gradient(to top, --alpha(var(--color-contrast) / 60%), transparent 50%);
+  background-image: linear-gradient(to top, --alpha(var(--color-contrast) / 54%), transparent 50%);
   /* fades out to the left, where the side scrim already darkens the copy */
   mask-image: linear-gradient(to right, transparent, black 55%);
 }
-/* Contact scrims — the copy sits in the left third, so the right opens up for the photo */
+/* Contact scrims — each band the lightest that keeps the titles and copy at AA; the right opens up for the photo */
 @utility overlay-contact-side {
   background-image: linear-gradient(
     to right,
-    --alpha(var(--color-contrast) / 74%),
-    --alpha(var(--color-contrast) / 48%) 50%,
-    --alpha(var(--color-contrast) / 4%)
+    --alpha(var(--color-contrast) / 86.6%),
+    --alpha(var(--color-contrast) / 56.2%) 50%,
+    --alpha(var(--color-contrast) / 4.7%)
   );
+  /* phones center the copy, so the right half carries it too */
+  @media (width < 40rem) {
+    background-image: linear-gradient(
+      to right,
+      --alpha(var(--color-contrast) / 74%),
+      --alpha(var(--color-contrast) / 48%) 50%,
+      --alpha(var(--color-contrast) / 41%)
+    );
+  }
+  /* sm to md: the left-aligned copy still runs nearly the full width */
+  @media (40rem <= width < 48rem) {
+    background-image: linear-gradient(
+      to right,
+      var(--color-contrast),
+      --alpha(var(--color-contrast) / 68.2%) 50%,
+      --alpha(var(--color-contrast) / 5.7%)
+    );
+  }
 }
 @utility overlay-contact-bottom {
   background-image: linear-gradient(to top, --alpha(var(--color-contrast) / 46%), transparent 50%);
   /* fades out to the left, where the side scrim already darkens the copy */
   mask-image: linear-gradient(to right, transparent, black 55%);
 }
-/* masonry caption scrim: hold density under the text, then fade */
+/* card caption scrim: 56% behind the title and copy at any card height, then an eased fade just above them */
 @utility overlay-card-bottom {
   background-image: linear-gradient(
     to top,
-    --alpha(var(--color-contrast) / 68%),
-    --alpha(var(--color-contrast) / 44%) 36%,
-    transparent 60%
+    --alpha(var(--color-contrast) / 60%),
+    --alpha(var(--color-contrast) / 56%) 6rem,
+    --alpha(var(--color-contrast) / 47.8%) 6.75rem,
+    --alpha(var(--color-contrast) / 28%) 7.5rem,
+    --alpha(var(--color-contrast) / 8.2%) 8.25rem,
+    transparent 9rem
   );
 }
 
@@ -487,7 +499,7 @@ html:has([data-mobile-menu]) {
 /* Offices map (MapLibre DOM): branded popup; two-class selectors beat the library CSS */
 .office-popup .maplibregl-popup-content {
   padding: 0.875rem 1rem;
-  border: 1px solid var(--line);
+  border: 0.0625rem solid var(--line);
   border-radius: var(--radius-card);
   background-color: var(--surface-panel);
   color: var(--foreground);
@@ -500,14 +512,20 @@ html:has([data-mobile-menu]) {
   font-size: 1.25rem;
   color: var(--foreground-muted);
 }
-.office-popup.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
-.office-popup.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
-.office-popup.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+.office-popup:is(
+    .maplibregl-popup-anchor-bottom,
+    .maplibregl-popup-anchor-bottom-left,
+    .maplibregl-popup-anchor-bottom-right
+  )
+  .maplibregl-popup-tip {
   border-top-color: var(--surface-panel);
 }
-.office-popup.maplibregl-popup-anchor-top .maplibregl-popup-tip,
-.office-popup.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
-.office-popup.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+.office-popup:is(
+    .maplibregl-popup-anchor-top,
+    .maplibregl-popup-anchor-top-left,
+    .maplibregl-popup-anchor-top-right
+  )
+  .maplibregl-popup-tip {
   border-bottom-color: var(--surface-panel);
 }
 .office-popup.maplibregl-popup-anchor-left .maplibregl-popup-tip {

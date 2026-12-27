@@ -1,7 +1,7 @@
 import { Avatar } from "@/common/avatar/components/Avatar";
 import { Stars } from "@/common/stars/components/Stars";
 import { Text } from "@/common/text/components/Text";
-import type { CustomerRatingProps } from "@/common/customer-rating/types";
+import type { CustomerRatingProps } from "@/shared-sections/page-header/types";
 
 /* avatars shown on mobile; extras reveal at tablet so the label fits */
 const mobileAvatars = 3;

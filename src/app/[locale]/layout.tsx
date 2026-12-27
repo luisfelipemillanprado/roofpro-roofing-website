@@ -22,7 +22,7 @@ type Props = {
 /* Server-rendered <meta>: dark browser chrome (the navbar stays dark) + light color-scheme hint */
 export const viewport: Viewport = {
   colorScheme: "light",
-  themeColor: "#1a2126",
+  themeColor: "#1a2126" /* --color-night: the API takes a literal */,
 };
 
 /* fixed locale set: unknown ones fall to the global 404 */

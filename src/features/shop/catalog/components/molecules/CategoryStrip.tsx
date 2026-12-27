@@ -29,7 +29,7 @@ export const CategoryStrip = ({ categories, active, onSelect }: CategoryStripPro
             src={image}
             alt=""
             shape="thumb"
-            sizes="(max-width: 640px) 70px, (max-width: 1024px) 74px, 78px"
+            sizes="(max-width: 40rem) 4.375rem, (max-width: 64rem) 4.625rem, 4.875rem"
           />
         </span>
         <Text

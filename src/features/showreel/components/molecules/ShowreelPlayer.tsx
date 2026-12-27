@@ -1,17 +1,24 @@
 "use client";
 
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import { Play } from "lucide-react";
 import { Media } from "@/common/media/components/Media";
 import { MediaVideo } from "@/common/media-video/components/MediaVideo";
-import { CarouselViewer } from "@/common/carousel-viewer/components/CarouselViewer";
 import { MosaicList } from "@/common/mosaic/components/MosaicList";
 import { IconButton } from "@/common/call-to-action/components/IconButton";
+import { useIdlePreload } from "@/utils/hooks/idle/useIdlePreload";
 import type { ShowreelPlayerProps } from "@/features/showreel/types";
+
+/* the viewer and its carousel stay out of the first load; they arrive once the page is idle */
+const loadCarouselViewer = () =>
+  import("@/common/carousel-viewer/components/CarouselViewer").then((m) => m.CarouselViewer);
+const CarouselViewer = dynamic(loadCarouselViewer, { ssr: false });
 
 /* the mosaic plus the viewer its discs open; a reel is heavy, so none mounts until asked */
 export const ShowreelPlayer = ({ items, closeLabel, previousLabel, nextLabel }: ShowreelPlayerProps) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  useIdlePreload(loadCarouselViewer);
 
   return (
     <>

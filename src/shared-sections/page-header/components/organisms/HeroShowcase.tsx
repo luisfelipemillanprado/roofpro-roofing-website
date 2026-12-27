@@ -37,7 +37,7 @@ export const HeroShowcase = async ({ cta, cardCta, variant }: HeroShowcaseProps)
             <ShoppingBag aria-hidden className="size-7 text-primary" />
           )}
           {/* divider stays even while the label is hidden */}
-          <div className="h-9 w-px bg-white/15" />
+          <div className="h-9 w-px bg-glass-medium" />
           {/* label returns from lg, where the two-card fan leaves it room */}
           {/* the pitch reads at the lead size, its title a step above */}
           <div className="hidden gap-1 lg:grid">

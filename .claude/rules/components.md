@@ -11,7 +11,7 @@ paths:
 - **Types live in a dedicated `types/` folder** (`<slice>/types/index.ts`), imported via
   `@/…/types`. Never inline a component's types; never delete the folder to "simplify".
 - **Type-suffix meaning is fixed:** `*Data` is reserved for the `as const` exports in
-  `src/data`; component input props are `*Props`; the shape of one **resolved** list-item an
+  `src/data` and the shape of one data entry they `satisfies` (`NavLinkData`); component input props are `*Props`; the shape of one **resolved** list-item an
   organism builds is `*Item`. Never put `*Data` on a component interface.
 - **Organism vs molecule:** organisms handle positioning, composition, and data resolution
   (including a `.map` that uses `t()` to produce a data array — that's data prep). Any JSX

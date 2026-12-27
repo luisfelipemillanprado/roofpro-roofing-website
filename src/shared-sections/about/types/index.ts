@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import type { SectionWrapperTone } from "@/common/section-wrapper/types";
 
 export interface AboutProps {
@@ -37,4 +38,16 @@ interface SellingPointItem {
 
 export interface SellingPointsProps {
   items: SellingPointItem[];
+}
+
+export interface ProfileSplitProps {
+  /* image side: framed media with two floating overlays */
+  media: ReactNode;
+  badge: ReactNode;
+  contact: ReactNode;
+  /* copy side */
+  heading: ReactNode;
+  points: ReactNode;
+  stats: ReactNode;
+  action: ReactNode;
 }

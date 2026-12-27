@@ -6,6 +6,6 @@ export const Avatar = ({ src, alt, bordered = false }: AvatarProps) => (
   <span
     className={`size-11 shrink-0 overflow-hidden rounded-full ${bordered ? "border border-primary" : ""}`}
   >
-    <Media src={src} alt={alt} shape="fill" kind="avatar" sizes="44px" />
+    <Media src={src} alt={alt} shape="fill" kind="avatar" sizes="2.75rem" />
   </span>
 );

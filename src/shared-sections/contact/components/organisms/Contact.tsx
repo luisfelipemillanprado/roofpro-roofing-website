@@ -25,7 +25,7 @@ export const Contact = async () => {
               alt={t("imageAlt")}
               shape="fill"
               /* the panel spans the container, capped at 1280px */
-              sizes="(max-width: 1280px) 100vw, 1280px"
+              sizes="(max-width: 80rem) 100vw, 80rem"
             />
             <div className="absolute inset-0 overlay-contact-side" />
             <div className="absolute inset-0 overlay-contact-bottom" />

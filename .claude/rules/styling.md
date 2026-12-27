@@ -11,19 +11,20 @@ paths:
   `bg-[var(--…)]`. Spacing too: prefer a generated scale unit (`h-104`, not `h-[26rem]`;
   conversion `rem ÷ 0.25 = unit`); reach for `[…]` only when the value is off-scale.
 - **Every length is `rem`** (classes, arbitrary values, `globals.css`), mixed with
-  `vw`/`svh`/`%` where it must flex. `px` only for 1px hairlines and APIs that demand
-  pixels: IntersectionObserver `rootMargin`, `next/image` `sizes`, MapLibre padding, the
-  OG image. A comment may quote the px equivalent (`/* 20px — stats */`).
+  `vw`/`svh`/`%` where it must flex. `px` only where an API refuses anything else:
+  IntersectionObserver `rootMargin`, MapLibre padding, the OG image. Hand-written hairlines are
+  `0.0625rem` (Tailwind's own `border`, `w-px` and `h-px` stay: a rem line blurs on a scaled
+  desktop), and `next/image` `sizes` is `rem` too (it reads the browser's 16px, not the page root). A comment may quote the px equivalent (`/* 20px — stats */`).
 - **The root font size is 16px on every screen, never a page zoom:** large screens get their
   sizes from tokens, not from a growing root (a 108% root at 1920 read as a zoomed-in site next
   to peer sites). The full-size desktop (`desk-full:`, desk at a 100% OS scale, Macs at 2x
   included) reads a step over the tablets: `--text-body` 16px (paragraphs, menu, buttons),
-  `--text-intro` 16.7px (hero, section and 404 descriptions; `lead` stays for the rest), `--text-eyebrow` 13px (fixed per device: 12.4 phones, 12.7 tablets, 12 floor on scaled desktops), caption 14px (13.6 on phones), block titles 20px (19.5 on phones),
+  `--text-intro` 16.7px (hero, section and 404 descriptions; `lead` stays for the rest), `--text-eyebrow` 13px (fixed per device: 12.4 phones, 12.7 tablets, 12 on Windows 125%, where it follows the scaled root), caption 14px (13.6 on phones), block titles 20px (19.5 on phones),
   `--text-card` 20px (18.5 on phones, 19.2 on tablets), `--text-section-lg` 43px at 1024 growing to 45px at 1920 (section and contact
   titles, never under a tablet's), `--text-banner-lg` 45→47px (the years tile figure),
   the `Container` 1320px (`max-w-330`) and section padding 118px (`py-29.5`) — the client's
   picks; phones and tablets keep their own sizes. On desktop at a 125–175% OS scale
-  (`1.2–1.8dppx`; Macs are 2x and stay out) the root follows the height, `1.8625svh`, floored
+  (`desk-scaled:`, `1.2–1.8dppx`; Macs are 2x and stay out) the root follows the height, `1.8625svh`, floored
   14% under the old width size (the client's pick on Windows 125%, 1536×757: 14.31px), and the
   `desk-full` picks stay out so that screen keeps its scaled look. The hero follows the height everywhere, so navbar, hero and marquee fit one
   desktop screen: its air above and below is `fr` space that gives way down to 1rem, and its

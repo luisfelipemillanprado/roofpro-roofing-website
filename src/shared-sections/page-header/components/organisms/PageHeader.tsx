@@ -1,11 +1,11 @@
 import { Reveal } from "@/common/reveal/components/Reveal";
 import { Text } from "@/common/text/components/Text";
 import { Title } from "@/common/title/components/Title";
-import { AvailabilityBadge } from "@/common/availability-badge/components/AvailabilityBadge";
-import { HeroActions } from "@/common/hero-actions/components/HeroActions";
+import { AvailabilityBadge } from "@/shared-sections/page-header/components/molecules/AvailabilityBadge";
+import { HeroActions } from "@/shared-sections/page-header/components/molecules/HeroActions";
 import { HeroWrapper } from "@/common/hero-wrapper/components/HeroWrapper";
 import { HeroShowcase } from "@/shared-sections/page-header/components/organisms/HeroShowcase";
-import { CustomerRating } from "@/common/customer-rating/components/CustomerRating";
+import { CustomerRating } from "@/shared-sections/page-header/components/molecules/CustomerRating";
 import { getTranslations } from "next-intl/server";
 import { pageHeaderData } from "@/data/shared-sections/page-header";
 import type { PageHeaderProps } from "@/shared-sections/page-header/types";
