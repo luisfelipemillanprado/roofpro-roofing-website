@@ -98,7 +98,7 @@ Report the PR number, the merge commit and what was checked live.
 The VPS (Contabo, Dokploy) deploys the private
 `luisfelipemillanprado/roofpro-roofing-website-prod` repo, whose history is one
 `chore: sync with the public site at <sha>` commit per sync holding the exact tree of public
-`main`. It has no webhook: a push there does not deploy until the API is called.
+`main`. A push to its `main` deploys by itself.
 
 1. **Snapshot `main` into a shallow clone** in the scratchpad, never force pushing:
 
@@ -113,11 +113,13 @@ The VPS (Contabo, Dokploy) deploys the private
    attribution and `git -c core.hooksPath=/dev/null commit` (the prod clone has no modules
    for the hooks) and push.
 
-2. **Deploy through the Dokploy API** (`https://vmi2956971.contaboserver.net/api`, header
-   `x-api-key` read from the user's `apis-dokploy.txt`, never printed):
-   `POST application.deploy {"applicationId":"Arz9nsqzxu9PpVWEwqh4F"}`, then poll
-   `application.one` until `applicationStatus` leaves `running`, and read the newest entry of
-   `deployment.all` for its status and title.
+2. **The push deploys.** Dokploy's GitHub App (`Dokploy-2026-12-29-4xl630`, installed on the
+   prod repo only) starts a deploy on every push to its `main`. Watch it, or start one by
+   hand if it never shows, through the Dokploy API
+   (`https://vmi2956971.contaboserver.net/api`, header `x-api-key` read from the user's
+   `apis-dokploy.txt`, never printed): `deployment.all?applicationId=Arz9nsqzxu9PpVWEwqh4F`
+   lists the deploys (the newest carries the commit title), `POST application.deploy` starts
+   one, and `application.one` shows `applicationStatus` until it leaves `running`.
 
 3. **Verify the VPS** at `https://roofpro-web-z5sncs-336fd3-62-146-175-137.sslip.io`:
    `/api/health` answers `{"status":"ok"}`, the main routes answer 200, and the visible text
