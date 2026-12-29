@@ -45,6 +45,8 @@ const movedProducts = {
 };
 
 const nextConfig: NextConfig = {
+  /* the VPS image runs .next/standalone (server.js + only the traced modules); Vercel ignores it */
+  output: "standalone",
   /* pin the root here, or a stray home-directory lockfile is inferred instead */
   turbopack: {
     root: import.meta.dirname,

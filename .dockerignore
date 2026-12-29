@@ -1,0 +1,25 @@
+# build inputs only: no installed modules, build output, history, tooling or secrets in the image
+node_modules
+.next
+out
+build
+.git
+.github
+.husky
+.claude
+.vscode
+.idea
+e2e
+playwright-report
+test-results
+messages/*.json
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.*
+!.env.example
+*.pem
+npm-debug.log*
+.DS_Store
+Dockerfile
+.dockerignore
