@@ -15,6 +15,14 @@ Project decisions, historical context, and pending work. Conventions live in
   rate limit). It needs `AWS_REGION`/`SES_FROM`/`CONTACT_TO` plus AWS credentials in every
   environment (SES is configured on AWS; production runs on a VPS, not Vercel); without
   them the API answers 502, never a fake success.
+- **The VPS builds the `Dockerfile`** since 2026-12-29 (the client's call), not Railpack: a
+  560 MB standalone image instead of a 2.8 GB auto-detected one, run as `node`, with
+  `/api/health`, Swarm `start-first` + rollback and a 1 GB memory cap; the first deploy had
+  zero failed requests in 135 one-second checks. The image cache volume had to be
+  `chown`ed to 1000:1000 first (it was root's from the Railpack image). To go back, the old
+  Dokploy settings (Railpack 0.15.4, command `next start`) are saved in
+  `roofpro-web-config-antes-dockerfile-2026-12-29.json` next to the user's Dokploy notes,
+  and a Contabo snapshot (`antes-dockerfile-2026-12-27`) holds the whole server as it was.
 
 ## Placeholder client data (needs real values before launch)
 
@@ -33,6 +41,16 @@ Project decisions, historical context, and pending work. Conventions live in
   now; it feeds `metadataBase`, so a custom domain only changes that one value.
 
 ## Pending work
+
+- **VPS, still to do (2026-12-29 audit):** the Contabo firewall (open only 22/TCP, 80/TCP,
+  443/TCP+UDP and ICMP; today 3000, 2377, 7946 and 4789 are reachable, UFW is off);
+  SSH hardening (`PasswordAuthentication no`, `X11Forwarding no`, Fail2Ban: about 11,000
+  failed logins a day, none possible since every password is locked); auto-deploy through
+  Dokploy's GitHub App (the prod repo has no webhook, so deploys go through the API);
+  backups of Dokploy to S3 (no destination yet; Contabo Auto Backup is a paid add-on);
+  CPU/RAM alert thresholds (both 0) and pruning about 14 GB of unused Docker images; the
+  Dokploy update the panel offers (v0.30.10), after a fresh snapshot. Done the same day:
+  2FA on Contabo and Dokploy, the old key and the `ubuntu` user retired.
 
 - 30 of the 71 shop products still show other products' photos in their gallery. Wire a
   folder's own `-2` to `-5` as soon as it holds five shots, as the other 41 already do.

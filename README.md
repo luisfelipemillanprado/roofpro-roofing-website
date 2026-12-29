@@ -93,6 +93,8 @@ i18n-builder/
         (catalog)/               #   categories, sort, search
         (product-detail)/        #   detail
 messages/{en,es}.json            # GENERATED (gitignored) — never edit by hand
+Dockerfile                       # VPS image: Next.js standalone server, Node 26 slim, run as node
+.dockerignore                    # keeps modules, build output, git, tooling and .env out of the image
 
 src/
   app/
@@ -104,6 +106,7 @@ src/
     styles/fonts.ts              # font definitions, shared by the root layout and the global 404
     styles/og-fonts/             # Jakarta + Inter as ttf (and their OFL) for the share card
     api/contact/route.ts         # contact form endpoint: SES email, bot hardening, rate limit
+    api/health/route.ts          # liveness for the container health check: no cache, no outside calls
     robots.ts                    # robots.txt: all but /api/, points at the sitemap
     sitemap.ts                   # localized sitemap from the nav, legal, service and product data
     [locale]/
@@ -385,9 +388,24 @@ Phone, WhatsApp, address and hours are the company's real ones. Still to settle:
 
 ## Deployment
 
-Production runs on a VPS (Dokploy) as one long-running `pnpm start` process behind a
-reverse proxy; the SES and AWS variables live in that environment. Pull requests also get a
-Vercel preview build, which works as the build check before merging. The known routes and
+Production runs on a VPS (Contabo, Dokploy on Docker Swarm, Traefik in front) from a private
+repo that holds snapshots of this repo's `main`; the SES and AWS variables live in Dokploy.
+
+- **Image:** Dokploy builds the [`Dockerfile`](Dockerfile) in three stages (dependencies
+  from the lockfile, `pnpm build`, then the runner) on Node 26.15.0 slim with pnpm 10.34.9.
+  The runner holds the Next.js `standalone` server plus what it does not trace on its own
+  (`.next/static`, `public/`, the share card fonts) and runs `node server.js` as the
+  unprivileged `node` user on port 3000. `output: "standalone"` in `next.config.ts` feeds
+  it; Vercel ignores both.
+- **Health and rollouts:** the image's `HEALTHCHECK` and the Swarm health check call
+  [`/api/health`](src/app/api/health/route.ts). Updates start the new container first
+  (`start-first`) and roll back to the previous one if it never turns healthy, so a deploy
+  has no downtime. The service is capped at 1 GB of memory (256 MB reserved).
+- **Image cache:** optimized images persist across deploys in the `roofpro-image-cache`
+  volume on `/app/.next/cache/images`, owned by uid 1000 (`node`).
+
+Pull requests also get a Vercel preview build, which works as the build check before
+merging. The known routes and
 every slug enumerated by `generateStaticParams` are statically prerendered for the
 supported locales (`en`, `es`).
 

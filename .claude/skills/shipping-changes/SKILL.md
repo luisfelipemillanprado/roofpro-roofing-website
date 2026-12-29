@@ -9,7 +9,7 @@ Take approved work from the working tree to the live Vercel site
 (`https://roofpro-roofing-website.vercel.app`, deployed from `main` of
 `luisfelipemillanprado/roofpro-roofing-website`). Run it only when the user asks to commit,
 push or publish; every step past the commit is outward facing. The VPS is a separate step
-(the private `-prod` repo), synced only when the user asks for it.
+(the private `-prod` repo), synced only when the user asks for it; step 8 covers it.
 
 ## 1. Before committing
 
@@ -92,3 +92,37 @@ git branch -d <branch> && git push origin --delete <branch>
 ```
 
 Report the PR number, the merge commit and what was checked live.
+
+## 8. Sync the VPS (only when the user asks)
+
+The VPS (Contabo, Dokploy) deploys the private
+`luisfelipemillanprado/roofpro-roofing-website-prod` repo, whose history is one
+`chore: sync with the public site at <sha>` commit per sync holding the exact tree of public
+`main`. It has no webhook: a push there does not deploy until the API is called.
+
+1. **Snapshot `main` into a shallow clone** in the scratchpad, never force pushing:
+
+   ```bash
+   gh repo clone luisfelipemillanprado/roofpro-roofing-website-prod <scratchpad>/prod -- --depth 1
+   cd <scratchpad>/prod && git rm -rq .
+   (cd <project> && git archive <main-sha>) | tar -x -C <scratchpad>/prod && git add -A
+   ```
+
+   Check that `git ls-files` equals `git ls-tree -r --name-only <main-sha>` of the public
+   repo and that no `.env` or credentials file is staged, then commit with the session's
+   attribution and `git -c core.hooksPath=/dev/null commit` (the prod clone has no modules
+   for the hooks) and push.
+
+2. **Deploy through the Dokploy API** (`https://vmi2956971.contaboserver.net/api`, header
+   `x-api-key` read from the user's `apis-dokploy.txt`, never printed):
+   `POST application.deploy {"applicationId":"Arz9nsqzxu9PpVWEwqh4F"}`, then poll
+   `application.one` until `applicationStatus` leaves `running`, and read the newest entry of
+   `deployment.all` for its status and title.
+
+3. **Verify the VPS** at `https://roofpro-web-z5sncs-336fd3-62-146-175-137.sslip.io`:
+   `/api/health` answers `{"status":"ok"}`, the main routes answer 200, and the visible text
+   of the pages matches Vercel. The build is the repo's `Dockerfile` with `start-first` and
+   rollback, so a failed container never replaces the running one; a failed deploy shows in
+   `deployment.all` while the site keeps serving the previous image.
+
+4. **Delete the clone.** Report the prod commit, the deploy status and what was checked.
