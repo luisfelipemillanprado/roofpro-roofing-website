@@ -45,12 +45,21 @@ Project decisions, historical context, and pending work. Conventions live in
 - **VPS, still to do (2026-12-29 audit):** the Contabo firewall (open only 22/TCP, 80/TCP,
   443/TCP+UDP and ICMP; today 3000, 2377, 7946 and 4789 are reachable, UFW is off);
   SSH hardening (`PasswordAuthentication no`, `X11Forwarding no`, Fail2Ban: about 11,000
-  failed logins a day, none possible since every password is locked); auto-deploy through
-  Dokploy's GitHub App (the prod repo has no webhook, so deploys go through the API);
-  backups of Dokploy to S3 (no destination yet; Contabo Auto Backup is a paid add-on);
-  CPU/RAM alert thresholds (both 0) and pruning about 14 GB of unused Docker images; the
-  Dokploy update the panel offers (v0.30.10), after a fresh snapshot. Done the same day:
-  2FA on Contabo and Dokploy, the old key and the `ubuntu` user retired.
+  failed logins a day, none possible since every password is locked); CPU/RAM alert
+  thresholds (both 0) and pruning about 14 GB of unused Docker images; the Dokploy update
+  the panel offers (v0.30.10), after a fresh snapshot. Done the same day: 2FA on Contabo and
+  Dokploy, the old key and the `ubuntu` user retired, and auto-deploy through the GitHub App
+  `Dokploy-2026-12-29-4xl630` (installed on the prod repo only), so a push to its `main`
+  deploys by itself; the deploy key `roofpro-github-deploy` is no longer used.
+- **Backups go off the server, never into an S3 on the same VPS** (2026-12-29, the client's
+  call). A Garage or MinIO on this VPS shares its disk with Dokploy and the apps, so one disk
+  failure, wipe or suspended account takes the backups with them. Follow 3-2-1: a backup
+  destination lives on another machine, ideally another provider (AWS S3, Cloudflare R2,
+  Backblaze B2). Garage on the VPS stays planned for serving the site's images and videos,
+  whose originals live in GitHub. Off-server backups are deferred until a project holds data
+  that exists nowhere else (a database, user uploads); here everything but the Dokploy
+  settings is in GitHub, and a manual Contabo snapshot guards each risky change. The reusable checklist for the next client VPS lives in the user-level skill
+  `~/.claude/skills/deploying-to-vps`.
 
 - 30 of the 71 shop products still show other products' photos in their gallery. Wire a
   folder's own `-2` to `-5` as soon as it holds five shots, as the other 41 already do.
